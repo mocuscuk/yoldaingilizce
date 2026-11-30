@@ -25,6 +25,7 @@ object Catalog {
         Triple(Lessons.GRAMMAR_EXPLAIN, "Gramer konu anlatımı", "Şu anki konuyu dinle, sonra soru çöz"),
         Triple(Lessons.PLACEMENT, "Seviye tespiti", "40 doğru/yanlış soru, yarıda kalırsa devam eder"),
         Triple(Lessons.SUMMARY, "Yolculuk özeti", "Bugün ne öğrendin, serin kaç gün"),
+        Triple(Lessons.REPORT, "Haftalık rapor", "Geçen hafta ne ilerledi, bu hafta neye odaklanıyoruz"),
     )
 
     val root: MediaItem = folder(ROOT, "Yolda İngilizce", "")

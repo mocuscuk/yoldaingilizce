@@ -12,6 +12,7 @@ import com.mocuscuk.yoldaingilizce.data.EventLog
 import com.mocuscuk.yoldaingilizce.data.LearningEvent
 import com.mocuscuk.yoldaingilizce.data.MemoryStore
 import com.mocuscuk.yoldaingilizce.data.ProgressStore
+import com.mocuscuk.yoldaingilizce.data.ReportStore
 import com.mocuscuk.yoldaingilizce.data.Skill
 import com.mocuscuk.yoldaingilizce.data.SkillScores
 import com.mocuscuk.yoldaingilizce.data.TripTracker
@@ -64,6 +65,8 @@ class LessonContext(
     val memory: MemoryStore,
     /** Every answer, one line each. */
     val events: EventLog,
+    /** Weekly progress aggregates and the weekly report's focus skill. */
+    val reports: ReportStore,
     /** Speech recognition, or null when voice answers are switched off. */
     private val ear: Ear?,
     /** For background work that must not hold up the lesson. */

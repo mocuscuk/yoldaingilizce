@@ -64,6 +64,13 @@ object TripPlan {
     /** The chance weight of a skill: higher when the score is lower. */
     fun weight(score: Double?): Double = FLOOR + (1 - (score ?: SkillScores.UNKNOWN))
 
+    /** How much weaker the weekly report's focus skill counts: it comes first and more often. */
+    const val FOCUS_FACTOR = 0.5
+
+    /** The scores with this week's [focus] skill made weaker, so the journey gives it more room. */
+    fun withFocus(scores: Map<Skill, Double?>, focus: Skill?): Map<Skill, Double?> =
+        if (focus == null) scores else scores + (focus to (scores[focus] ?: SkillScores.UNKNOWN) * FOCUS_FACTOR)
+
     /** The skill with the lowest score; unknown skills count as [SkillScores.UNKNOWN]. */
     fun weakest(skills: List<Skill>, scores: Map<Skill, Double?>): Skill? =
         skills.minByOrNull { scores[it] ?: SkillScores.UNKNOWN }

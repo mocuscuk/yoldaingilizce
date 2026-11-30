@@ -21,6 +21,8 @@ object Lessons {
     /** Mistakes from the conversation, asked again. */
     const val ERRORS = "errors"
     const val SUMMARY = "summary"
+    /** Last week's spoken progress report, again. */
+    const val REPORT = "report"
 
     /** "topic:travel" sets the word theme and starts the journey. "topic:all" clears it. */
     const val TOPIC_PREFIX = "topic:"
@@ -30,6 +32,7 @@ object Lessons {
         try {
             when {
                 id == SUMMARY -> ctx.tripSummary()
+                id == REPORT -> ctx.weeklyReport(force = true)
                 id.startsWith(TOPIC_PREFIX) -> {
                     ctx.pickTopic(id.removePrefix(TOPIC_PREFIX))
                     ctx.journey(greet = false)
@@ -67,6 +70,7 @@ object Lessons {
             listOf("hata", "defter", "mistake").any { it in q } -> ERRORS
             listOf("senaryo", "rol ", "role play", "roleplay", "scenario", "otel", "restoran").any { it in q } -> SCENARIO
             listOf("sohbet", "konuş", "chat", "conversation", "talk").any { it in q } -> CHAT
+            listOf("rapor", "report", "gelişim", "progress").any { it in q } -> REPORT
             listOf("özet", "summary", "bitir").any { it in q } -> SUMMARY
             listOf("seviye", "test", "level", "placement").any { it in q } -> PLACEMENT
             listOf("tekrar", "review", "öğrendi", "learned").any { it in q } -> REVIEW

@@ -29,6 +29,7 @@ object ModeStyles {
         Lessons.GRAMMAR_EXPLAIN to ModeStyle("🎓", 0xFF4DABF7.toInt(), 0xFF1971C2.toInt()),
         Lessons.PLACEMENT to ModeStyle("🎯", 0xFFFF5A5F.toInt(), 0xFFD6336C.toInt()),
         Lessons.SUMMARY to ModeStyle("🏆", 0xFF00C2D1.toInt(), 0xFF2F80ED.toInt()),
+        Lessons.REPORT to ModeStyle("📈", 0xFF20C997.toInt(), 0xFF5C7CFA.toInt()),
         Catalog.TOPICS to ModeStyle("🗂️", 0xFF8E7CFF.toInt(), 0xFF4D7CFF.toInt()),
         Lessons.TOPIC_PREFIX + "business" to ModeStyle("💼", 0xFF5C7CFA.toInt(), 0xFF364FC7.toInt()),
         Lessons.TOPIC_PREFIX + "travel" to ModeStyle("✈️", 0xFF15AABF.toInt(), 0xFF1C7ED6.toInt()),

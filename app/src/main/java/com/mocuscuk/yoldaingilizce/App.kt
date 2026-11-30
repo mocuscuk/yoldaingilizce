@@ -7,6 +7,7 @@ import com.mocuscuk.yoldaingilizce.data.EventLog
 import com.mocuscuk.yoldaingilizce.data.MemoryStore
 import com.mocuscuk.yoldaingilizce.data.Migrations
 import com.mocuscuk.yoldaingilizce.data.ProgressStore
+import com.mocuscuk.yoldaingilizce.data.ReportStore
 import com.mocuscuk.yoldaingilizce.data.StudentSummary
 import com.mocuscuk.yoldaingilizce.data.TripTracker
 
@@ -25,6 +26,9 @@ class App : Application() {
     /** Every answer, for reports later (events/YYYY-MM.jsonl). */
     lateinit var events: EventLog
         private set
+    /** Weekly progress aggregates for the reports (reports.json). */
+    lateinit var reports: ReportStore
+        private set
 
     override fun onCreate() {
         super.onCreate()
@@ -34,11 +38,18 @@ class App : Application() {
         ai = AiClient(this)
         memory = MemoryStore(filesDir)
         events = EventLog(filesDir)
+        reports = ReportStore(filesDir)
         trip = TripTracker(progress, memory)
         ai.learner = { StudentSummary.build(progress.value, memory.value, content.topics).toPayload() }
         migrateGrammarTopic()
         migrateGrammarStreak()
         runCatching { Migrations.run(filesDir, progress, memory) }
+        refreshReports()
+    }
+
+    /** Works out this week's progress again in the background (reads the event log). */
+    fun refreshReports() {
+        Thread({ runCatching { reports.refresh(events, memory.value.trips) } }, "reports").apply { isDaemon = true }.start()
     }
 
     /** Progress saved before topics had ids in progress holds only an index: store the topic id. */
