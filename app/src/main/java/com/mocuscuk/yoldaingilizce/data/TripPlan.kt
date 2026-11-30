@@ -55,7 +55,7 @@ object SkillScores {
 
 /**
  * Picks the next block of the journey. Weak skills get a higher chance, but every
- * skill keeps a share and none waits longer than one full turn of the others.
+ * skill keeps a share and none waits longer than two full turns of the others.
  */
 object TripPlan {
     /** Every skill keeps at least this weight, however strong it is. */
@@ -71,13 +71,13 @@ object TripPlan {
     /**
      * The next skill. [history] is the skills of the blocks played so far on this trip, oldest first.
      *  - The first block goes to the weakest skill.
-     *  - A skill not played in the last `skills.size + 1` blocks comes now, so none is left out.
+     *  - A skill not played in the last `2 * skills.size` blocks comes now, so none is left out.
      *  - Otherwise a weighted draw, never the same skill twice in a row.
      */
     fun next(skills: List<Skill>, scores: Map<Skill, Double?>, history: List<Skill>, random: Random = Random): Skill? {
         if (skills.isEmpty()) return null
         if (history.isEmpty()) return weakest(skills, scores)
-        val window = skills.size + 1
+        val window = 2 * skills.size
         if (history.size >= window) {
             val recent = history.takeLast(window).toSet()
             skills.filter { it !in recent }

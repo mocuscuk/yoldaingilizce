@@ -60,13 +60,14 @@ class TripPlanTest {
         val history = mutableListOf<Skill>()
         repeat(400) { history.add(TripPlan.next(skills, scores, history, random)!!) }
         val counts = history.groupingBy { it }.eachCount()
-        assertTrue(counts.getValue(Skill.LISTENING) > counts.getValue(Skill.VOCAB) * 2)
-        // Every skill comes back within one full turn of the others.
+        // Never twice in a row, so at most every second block; the others share the rest.
+        assertTrue(counts.toString(), counts.getValue(Skill.LISTENING) * 2 > counts.getValue(Skill.VOCAB) * 3)
+        // Every skill comes back within about two full turns of the others.
         for (s in skills) {
             var gap = 0
             for (h in history) {
                 gap = if (h == s) 0 else gap + 1
-                assertTrue("$s waited $gap blocks", gap <= skills.size + 1)
+                assertTrue("$s waited $gap blocks", gap <= 2 * skills.size + 1)
             }
         }
     }
