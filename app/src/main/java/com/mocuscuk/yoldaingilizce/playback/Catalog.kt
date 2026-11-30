@@ -15,7 +15,8 @@ object Catalog {
         Triple(Lessons.CHAT, "Serbest sohbet", "Yapay zekayla İngilizce konuş"),
         Triple(Lessons.VOCAB, "Kelime turu", "En yaygın kelimeler, aralıklı tekrar"),
         Triple(Lessons.REVIEW, "Öğrenilen kelimeleri tekrar et", "Sadece çalıştığın kelimeler, yeni kelime yok"),
-        Triple(Lessons.GRAMMAR, "Gramer merdiveni", "Kolaydan zora"),
+        Triple(Lessons.GRAMMAR, "Gramer merdiveni", "Kolaydan zora, 60 konu"),
+        Triple(Lessons.GRAMMAR_EXPLAIN, "Gramer konu anlatımı", "Şu anki konuyu dinle, sonra soru çöz"),
         Triple(Lessons.PLACEMENT, "Seviye tespiti", "Yaklaşık 10 dakika"),
         Triple(Lessons.SUMMARY, "Yolculuk özeti", "Bugün ne öğrendin, serin kaç gün"),
     )

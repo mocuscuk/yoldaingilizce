@@ -23,6 +23,18 @@ class App : Application() {
         progress = ProgressStore(this)
         ai = AiClient(this)
         trip = TripTracker(progress)
+        migrateGrammarTopic()
+    }
+
+    /** Progress saved before the ladder had 60 topics holds only an index: store the topic id. */
+    private fun migrateGrammarTopic() {
+        val p = progress.value
+        if (p.grammarTopicId.isNotEmpty()) return
+        runCatching {
+            val i = content.topicIndex(p)
+            val id = content.topics[i].id
+            progress.update { it.copy(grammarTopic = i, grammarTopicId = id) }
+        }
     }
 
     companion object {

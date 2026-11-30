@@ -29,9 +29,9 @@ private const val TR_RATE = 1.2f
 
 /**
  * What the driver can "say": with the steering wheel buttons (NEXT, PREV)
- * or by voice ("biliyorum", "bilmiyorum", "tekrar").
+ * or by voice ("biliyorum", "bilmiyorum", "tekrar", and "anlat" in grammar).
  */
-enum class Input { NEXT, PREV, REPEAT }
+enum class Input { NEXT, PREV, REPEAT, EXPLAIN }
 
 /** Thrown when the driver says "bitir": the lesson stops and the trip summary is spoken. */
 class EndTrip : Exception("Trip ended by voice")
@@ -80,6 +80,12 @@ class LessonContext(
     fun clearInput() {
         input.value = null
     }
+
+    /** True when a button press (or voice command) is waiting to be read. */
+    val hasPendingInput: Boolean get() = input.value != null
+
+    /** When true, saying "anlat" returns [Input.EXPLAIN]. Only grammar questions use it. */
+    var acceptExplain: Boolean = false
 
     fun show(title: String, subtitle: String) = onDisplay(title, subtitle)
 
@@ -247,6 +253,13 @@ class LessonContext(
                 VoiceCommands.Command.NO -> input.value = Input.PREV
                 VoiceCommands.Command.REPEAT -> input.value = Input.REPEAT
                 VoiceCommands.Command.END -> ended.value = true
+                VoiceCommands.Command.EXPLAIN -> {
+                    if (!acceptExplain) {
+                        delay(250)
+                        continue
+                    }
+                    input.value = Input.EXPLAIN
+                }
                 null -> {
                     delay(250)
                     continue

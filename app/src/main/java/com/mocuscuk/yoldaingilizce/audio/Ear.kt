@@ -107,11 +107,12 @@ class Ear(context: Context) {
 
 /** Turkish voice answers mapped to the steering wheel meanings. */
 object VoiceCommands {
-    enum class Command { YES, NO, REPEAT, END }
+    enum class Command { YES, NO, REPEAT, END, EXPLAIN }
 
     private val tr = java.util.Locale.forLanguageTag("tr-TR")
 
     private val end = listOf("bitir", "yolculuk bitti", "bitti", "kapat", "finish", "stop")
+    private val explain = listOf("anlat", "açıkla", "konu anlatımı", "explain")
     private val repeat = listOf("tekrar", "bir daha", "yeniden", "anlamadım", "repeat", "again")
     private val no = listOf("bilmiyorum", "bilmiyom", "bilemedim", "bilmedim", "hayır", "yanlış", "değil", "no", "wrong", "don't know")
     private val yes = listOf("biliyorum", "biliyom", "bildim", "evet", "doğru", "yes", "correct", "i know")
@@ -123,6 +124,7 @@ object VoiceCommands {
             // "No" words first, so that "doğru değil" counts as no.
             when {
                 end.any { " $it " in t } -> return Command.END
+                explain.any { it in t } -> return Command.EXPLAIN
                 repeat.any { it in t } -> return Command.REPEAT
                 no.any { " $it " in t || (it.length > 5 && it in t) } -> return Command.NO
                 yes.any { " $it " in t || (it.length > 5 && it in t) } -> return Command.YES

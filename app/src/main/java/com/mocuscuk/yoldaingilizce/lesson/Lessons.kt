@@ -11,6 +11,8 @@ object Lessons {
     const val VOCAB = "vocab"
     const val REVIEW = "review"
     const val GRAMMAR = "grammar"
+    /** Plays the current grammar topic's explanation, then asks questions. */
+    const val GRAMMAR_EXPLAIN = "grammar_explain"
     const val CHAT = "chat"
     const val SUMMARY = "summary"
 
@@ -30,6 +32,7 @@ object Lessons {
                 id == VOCAB -> ctx.vocabRound(size = 25, newWords = 10)
                 id == REVIEW -> ctx.reviewRound(size = 20)
                 id == GRAMMAR -> ctx.grammarRound(questions = 15)
+                id == GRAMMAR_EXPLAIN -> ctx.grammarRound(questions = 15, explain = true)
                 id == CHAT -> if (!ctx.chat()) ctx.journey(greet = false)
                 else -> ctx.journey()
             }
@@ -52,6 +55,7 @@ object Lessons {
             listOf("seviye", "test", "level", "placement").any { it in q } -> PLACEMENT
             listOf("tekrar", "review", "öğrendi", "learned").any { it in q } -> REVIEW
             listOf("kelime", "word", "vocab").any { it in q } -> VOCAB
+            listOf("anlatım", "anlat", "explain").any { it in q } -> GRAMMAR_EXPLAIN
             listOf("gramer", "grammar", "dilbilgisi").any { it in q } -> GRAMMAR
             else -> JOURNEY
         }
@@ -122,9 +126,6 @@ private fun LessonContext.prefetch() {
                 levelNeedingWords()?.let { content.expandWords(ai, it) }
             }
         }
-        quietly {
-            val topic = currentTopic()
-            if (content.itemsFor(topic.id).size < 12) content.expandGrammar(ai, topic)
-        }
+        quietly { prefetchGrammar() }
     }
 }

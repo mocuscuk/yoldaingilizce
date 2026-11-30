@@ -21,6 +21,7 @@ object ModeStyles {
         Lessons.VOCAB to ModeStyle("📚", 0xFF22C58B.toInt(), 0xFF0E9AA7.toInt()),
         Lessons.REVIEW to ModeStyle("🔁", 0xFFB45CFF.toInt(), 0xFF7B3DFF.toInt()),
         Lessons.GRAMMAR to ModeStyle("🧩", 0xFFFFB627.toInt(), 0xFFFF7A1A.toInt()),
+        Lessons.GRAMMAR_EXPLAIN to ModeStyle("🎓", 0xFF4DABF7.toInt(), 0xFF1971C2.toInt()),
         Lessons.PLACEMENT to ModeStyle("🎯", 0xFFFF5A5F.toInt(), 0xFFD6336C.toInt()),
         Lessons.SUMMARY to ModeStyle("🏆", 0xFF00C2D1.toInt(), 0xFF2F80ED.toInt()),
         Catalog.TOPICS to ModeStyle("🗂️", 0xFF8E7CFF.toInt(), 0xFF4D7CFF.toInt()),
