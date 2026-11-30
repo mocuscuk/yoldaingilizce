@@ -15,6 +15,9 @@ object Lessons {
     /** Turkish to English: words, then short sentences on the grammar topic. */
     const val SPEAK = "speak"
     const val LISTENING = "listening"
+    /** A role play that fits the level; "scenario:<id>" plays that one. */
+    const val SCENARIO = "scenario"
+    const val SCENARIO_PREFIX = "scenario:"
     /** Mistakes from the conversation, asked again. */
     const val ERRORS = "errors"
     const val SUMMARY = "summary"
@@ -39,6 +42,9 @@ object Lessons {
                 id == SPEAK -> ctx.speakRound()
                 id == LISTENING -> ctx.listeningRound(dialogues = 4)
                 id == CHAT -> if (!ctx.chat()) ctx.journey(greet = false)
+                id == SCENARIO -> if (!ctx.scenario()) ctx.journey(greet = false)
+                id.startsWith(SCENARIO_PREFIX) ->
+                    if (!ctx.scenario(id.removePrefix(SCENARIO_PREFIX))) ctx.journey(greet = false)
                 id == ERRORS -> ctx.errorReview(max = 15)
                 else -> ctx.journey()
             }
@@ -59,6 +65,7 @@ object Lessons {
             listOf("karışık", "mixed").any { it in q } -> TOPIC_PREFIX + TOPIC_ALL
             listOf("türkçeden", "cümle kur", "speak", "say it").any { it in q } -> SPEAK
             listOf("hata", "defter", "mistake").any { it in q } -> ERRORS
+            listOf("senaryo", "rol ", "role play", "roleplay", "scenario", "otel", "restoran").any { it in q } -> SCENARIO
             listOf("sohbet", "konuş", "chat", "conversation", "talk").any { it in q } -> CHAT
             listOf("özet", "summary", "bitir").any { it in q } -> SUMMARY
             listOf("seviye", "test", "level", "placement").any { it in q } -> PLACEMENT

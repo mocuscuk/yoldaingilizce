@@ -40,6 +40,10 @@ fun tripLines(t: TripSummary): List<String> = buildList {
     if (t.built > 0) add("Türkçeden İngilizceye ${t.built} cümle kurdun, ${t.builtRight} tanesi doğru.")
     if (t.listening > 0) add("Dinlemede ${t.listening} sorudan ${t.listeningRight} tanesi doğru.")
     if (t.chatTurns > 0) add("Sohbette ${t.chatTurns} kez İngilizce cevap verdin.")
+    if (t.scenarios > 0) add(
+        if (t.scenarios == 1) (if (t.scenariosReached == 1) "Bir senaryo oynadın ve hedefe ulaştın." else "Bir senaryo oynadın.")
+        else "${t.scenarios} senaryo oynadın, ${t.scenariosReached} tanesinde hedefe ulaştın."
+    )
     if (t.newErrors > 0) add("Hata defterine ${t.newErrors} yeni cümle yazdım, sonra tekrar soracağım.")
     if (t.errorReview > 0) add("Hata defterinden ${t.errorReview} soruda ${t.errorRight} doğru.")
     if (t.xp > 0) add("${t.xp} puan kazandın.")

@@ -35,8 +35,8 @@ class JourneyBlock(
 
 /**
  * The blocks the journey picks from, one per skill.
- * A new mode becomes part of the journey by adding its block here, e.g. the scenario chat:
- * `JourneyBlock(Skill.COMMUNICATION, available = { canScenario() }) { scenarioRound(turns = 4) }`.
+ * A new mode becomes part of the journey by adding its block here with the skill it trains;
+ * its answers count towards that skill when it calls [LessonContext.log] with it.
  */
 fun journeyBlocks(): List<JourneyBlock> = listOf(
     JourneyBlock(Skill.VOCAB) { vocabRound(size = 8, newWords = 3) },
@@ -45,6 +45,8 @@ fun journeyBlocks(): List<JourneyBlock> = listOf(
     JourneyBlock(Skill.SPEAKING, available = { canBuild() || store.value.seenWords >= 5 }) {
         if (canBuild()) buildRound(count = 3) else speakWordsRound(size = 6)
     },
+    // A short role play; needs the AI and the microphone.
+    JourneyBlock(Skill.COMMUNICATION, available = { ai.configured && voiceOn }) { scenario(short = true) },
 )
 
 /** Turkish name of a skill (or of the error notebook), for the spoken summary. */

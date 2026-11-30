@@ -8,6 +8,7 @@ import com.mocuscuk.yoldaingilizce.data.BuildItem
 import com.mocuscuk.yoldaingilizce.data.Dialogue
 import com.mocuscuk.yoldaingilizce.data.GrammarItem
 import com.mocuscuk.yoldaingilizce.data.GrammarTopic
+import com.mocuscuk.yoldaingilizce.data.Scenario
 import com.mocuscuk.yoldaingilizce.data.Word
 import com.mocuscuk.yoldaingilizce.data.WordTopic
 import kotlinx.coroutines.tasks.await
@@ -134,6 +135,60 @@ class AiClient(private val context: Context) {
         return json.decodeFromString<ChatReply>(text)
     }
 
+    /**
+     * One turn of a role play. Like [chat], but the AI plays the other person in [scenario].
+     * [turns] is how many times the learner has answered and [maxTurns] how many they get,
+     * so the AI can wrap up in time.
+     */
+    suspend fun scenario(
+        scenario: Scenario,
+        history: List<Pair<String, String>>,
+        level: String,
+        turns: Int,
+        maxTurns: Int,
+        focus: List<String> = emptyList(),
+        grammar: String = "",
+    ): ScenarioReply {
+        val text = call(
+            mapOf(
+                "task" to "scenario",
+                "level" to level,
+                "role" to scenario.role,
+                "setting" to scenario.setting,
+                "goal" to scenario.goal,
+                "turns" to turns,
+                "maxTurns" to maxTurns,
+                "focus" to focus.take(3).map { it.take(200) },
+                "grammar" to grammar.take(100),
+                "history" to history.takeLast(20).map { (who, said) -> mapOf("who" to who, "text" to said.take(400)) },
+            ),
+            timeoutMs = 45_000,
+        )
+        return json.decodeFromString<ScenarioReply>(text)
+    }
+
+    /** Short Turkish feedback at the end of a role play. [fixes] are the corrected sentences of this play. */
+    suspend fun scenarioEnd(
+        scenario: Scenario,
+        history: List<Pair<String, String>>,
+        level: String,
+        fixes: List<String>,
+    ): ScenarioEnd {
+        val text = call(
+            mapOf(
+                "task" to "scenario_end",
+                "level" to level,
+                "role" to scenario.role,
+                "setting" to scenario.setting,
+                "goal" to scenario.goal,
+                "fixes" to fixes.take(8).map { it.take(200) },
+                "history" to history.takeLast(24).map { (who, said) -> mapOf("who" to who, "text" to said.take(400)) },
+            ),
+            timeoutMs = 45_000,
+        )
+        return json.decodeFromString<ScenarioEnd>(text)
+    }
+
     private suspend fun signIn(): String {
         val auth = FirebaseAuth.getInstance()
         auth.currentUser?.let { return it.uid }
@@ -169,6 +224,36 @@ class AiClient(private val context: Context) {
         /** Short label of the rule behind the correction, e.g. "past simple". */
         val rule: String = "",
     )
+
+    /** The other person's answer in a role play. */
+    @Serializable
+    data class ScenarioReply(
+        val fixed: String = "",
+        val note: String = "",
+        /** The character's next line in English. */
+        val reply: String = "",
+        val tr: String = "",
+        val rule: String = "",
+        /** A short English sentence the learner could say next, for when they are stuck. */
+        val hint: String = "",
+        /** True when the learner has reached the goal; [reply] then closes the scene. */
+        val goalMet: Boolean = false,
+        /** True when the learner's line made no sense (likely a recognition error). */
+        val unclear: Boolean = false,
+    )
+
+    /** Feedback after a role play. */
+    @Serializable
+    data class ScenarioEnd(
+        val reached: Boolean = false,
+        /** One or two short Turkish sentences: was the goal reached, a word of praise. */
+        val feedback: String = "",
+        /** The one or two most useful corrections. */
+        val tips: List<Tip> = emptyList(),
+    )
+
+    @Serializable
+    data class Tip(val fixed: String = "", val note: String = "")
 
     /** The tutor's verdict on a built sentence. */
     @Serializable

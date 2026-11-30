@@ -18,6 +18,8 @@ object ModeStyles {
     private val styles = mapOf(
         Lessons.JOURNEY to ModeStyle("🚗", 0xFFFF8A3D.toInt(), 0xFFFF3D7F.toInt()),
         Lessons.LISTENING to ModeStyle("🎧", 0xFF12B886.toInt(), 0xFF1098AD.toInt()),
+        Lessons.SCENARIO to ModeStyle("🎭", 0xFF845EF7.toInt(), 0xFF5F3DC4.toInt()),
+        Catalog.SCENARIOS to ModeStyle("🎬", 0xFF9775FA.toInt(), 0xFF7048E8.toInt()),
         Lessons.CHAT to ModeStyle("💬", 0xFF3DA9FF.toInt(), 0xFF6A5CFF.toInt()),
         Lessons.SPEAK to ModeStyle("🗣️", 0xFF94D82D.toInt(), 0xFF2B8A3E.toInt()),
         Lessons.ERRORS to ModeStyle("📝", 0xFFFF6B6B.toInt(), 0xFFC2255C.toInt()),
@@ -35,7 +37,8 @@ object ModeStyles {
     )
     private val fallback = ModeStyle("🎧", 0xFF7C4DFF.toInt(), 0xFF448AFF.toInt())
 
-    fun of(id: String): ModeStyle = styles[id] ?: fallback
+    fun of(id: String): ModeStyle = styles[id]
+        ?: if (id.startsWith(Lessons.SCENARIO_PREFIX)) styles.getValue(Lessons.SCENARIO) else fallback
 
     private val pngCache = HashMap<String, ByteArray>()
 
