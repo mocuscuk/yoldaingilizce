@@ -14,7 +14,12 @@ suspend fun LessonContext.tripSummary() {
         tr("Bu yolculukta henüz ders yapmadık.")
     } else {
         tripLines(t).forEach { tr(it) }
-        if (p.learnedWords > 0) tr("Toplamda ${p.learnedWords} kelimeyi kalıcı olarak öğrendin.")
+        if (p.seenWords > 0) {
+            tr(
+                if (p.learnedWords > 0) "Toplamda ${p.seenWords} kelime çalıştın, ${p.learnedWords} tanesi artık kalıcı."
+                else "Toplamda ${p.seenWords} kelime çalıştın."
+            )
+        }
     }
     streakLine(p.streakDays, p.lastActiveDay == ProgressStore.today())?.let { tr(it) }
     tr("İyi yolculuklar!")
@@ -23,7 +28,7 @@ suspend fun LessonContext.tripSummary() {
 /** The spoken lines for one trip, also used for "last time" at the start of a drive. */
 fun tripLines(t: TripSummary): List<String> = buildList {
     if (t.words > 0) {
-        add("Bu yolculukta ${t.words} kelime çalıştın, ${t.known} tanesini bildin.")
+        add(if (t.known > 0) "Bu yolculukta ${t.words} kelime çalıştın, ${t.known} tanesini bildin." else "Bu yolculukta ${t.words} kelime çalıştın.")
         if (t.newWords > 0) add("${t.newWords} yeni kelimeyle tanıştın.")
     }
     if (t.grammar > 0) add("Gramerde ${t.grammar} sorudan ${t.grammarRight} tanesi doğru.")

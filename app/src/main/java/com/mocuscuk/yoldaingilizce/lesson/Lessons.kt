@@ -91,7 +91,7 @@ suspend fun LessonContext.journey(greet: Boolean = true) {
         round++
         if (round % 2 == 0) {
             val p = store.value
-            tr("Kısa bir özet: ${p.xp} puanın var ve ${p.learnedWords} kelimeyi öğrendin.")
+            tr("Kısa bir özet: ${p.xp} puanın var ve şimdiye kadar ${p.seenWords} kelime çalıştın.")
             if (round == 2) tr("Yolculuk bitince bitir de, ya da ekrandaki bitir tuşuna bas, özetini söyleyeyim.")
         }
     }
