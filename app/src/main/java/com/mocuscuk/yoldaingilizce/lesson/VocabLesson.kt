@@ -56,7 +56,7 @@ suspend fun LessonContext.vocabRound(size: Int = 15, newWords: Int = 6) {
         }
     }
     store.markActiveToday()
-    tr("Kelime turu bitti. $total kelimenin $known tanesini bildin.")
+    tr(if (known > 0) "Kelime turu bitti. $total kelime çalıştın, $known tanesini bildin." else "Kelime turu bitti. $total kelime çalıştın.")
 }
 
 private suspend fun LessonContext.askWord(word: Word, promptHint: Boolean): Input? {

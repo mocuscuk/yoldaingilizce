@@ -175,11 +175,14 @@ private fun StatsCard(p: Progress) {
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
                 StatTile("🔥", "${p.streakDays}", "günlük seri", Accent.streak, Modifier.weight(1f))
                 StatTile("⭐", "${p.xp}", "XP", MaterialTheme.colorScheme.primary, Modifier.weight(1f))
-                StatTile("🧠", "${p.learnedWords}", "kelime", Accent.known, Modifier.weight(1f))
+                StatTile("🧠", "${p.seenWords}", "kelime çalıştın", Accent.known, Modifier.weight(1f))
             }
 
             Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                LabelValue("Kelimeler", "${p.learnedWords} öğrenildi · ${p.seenWords} görüldü")
+                LabelValue(
+                    "Kelimeler",
+                    if (p.learnedWords > 0) "${p.seenWords} çalışıldı · ${p.learnedWords} kalıcı" else "${p.seenWords} çalışıldı",
+                )
                 LinearProgressIndicator(
                     progress = { if (p.seenWords == 0) 0f else p.learnedWords.toFloat() / p.seenWords },
                     modifier = Modifier.fillMaxWidth().height(6.dp).clip(CircleShape),
