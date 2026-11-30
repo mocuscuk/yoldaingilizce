@@ -32,6 +32,7 @@ fun tripLines(t: TripSummary): List<String> = buildList {
         if (t.newWords > 0) add("${t.newWords} yeni kelimeyle tanıştın.")
     }
     if (t.grammar > 0) add("Gramerde ${t.grammar} sorudan ${t.grammarRight} tanesi doğru.")
+    if (t.built > 0) add("Türkçeden İngilizceye ${t.built} cümle kurdun, ${t.builtRight} tanesi doğru.")
     if (t.listening > 0) add("Dinlemede ${t.listening} sorudan ${t.listeningRight} tanesi doğru.")
     if (t.chatTurns > 0) add("Sohbette ${t.chatTurns} kez İngilizce cevap verdin.")
     if (t.scenarios > 0) add(

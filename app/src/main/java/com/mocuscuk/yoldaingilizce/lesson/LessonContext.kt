@@ -43,7 +43,8 @@ class EndTrip : Exception("Trip ended by voice")
 
 /** What came back while waiting for the driver to talk. */
 sealed interface Heard {
-    data class Speech(val text: String) : Heard
+    /** [all] holds every transcript the recognizer offered, best first. */
+    data class Speech(val text: String, val all: List<String> = listOf(text)) : Heard
     data class Button(val input: Input) : Heard
     data object Silence : Heard
 }
@@ -210,17 +211,41 @@ class LessonContext(
     }
 
     /**
+     * Waits a moment for a button press only, without opening the microphone.
+     * Used right after an answer, to let the driver overrule speech recognition.
+     * Pausing restarts the wait.
+     */
+    suspend fun awaitButton(timeoutMs: Long): Input? {
+        while (true) {
+            if (ended.value) throw EndTrip()
+            paused.first { !it }
+            val event: Any? = withTimeoutOrNull(timeoutMs) {
+                merge(input.filterNotNull(), paused.filter { it }.map { PauseEvent }, ended.filter { it }.map { EndEvent }).first()
+            }
+            when (event) {
+                null -> return null
+                is Input -> {
+                    input.value = null
+                    return event
+                }
+                EndEvent -> throw EndTrip()
+                else -> continue
+            }
+        }
+    }
+
+    /**
      * Listens for a free sentence (conversation mode). A button press also ends the wait.
      * Pausing (navigation talking) restarts the listening afterwards.
      */
-    suspend fun listenText(lang: Lang, timeoutMs: Long): Heard {
+    suspend fun listenText(lang: Lang, timeoutMs: Long, longSpeech: Boolean = true): Heard {
         val e = ear ?: return Heard.Silence
         val deadline = SystemClock.elapsedRealtime() + timeoutMs
         while (SystemClock.elapsedRealtime() < deadline) {
             paused.first { !it }
             if (ended.value) throw EndTrip()
             val result: Any? = coroutineScope {
-                val speech = async { e.hear(lang, longSpeech = true) }
+                val speech = async { e.hear(lang, longSpeech = longSpeech) }
                 val other = async {
                     merge(input.filterNotNull(), paused.filter { it }.map { PauseEvent }, ended.filter { it }.map { EndEvent }).first()
                 }
@@ -241,8 +266,8 @@ class LessonContext(
                 EndEvent -> throw EndTrip()
                 PauseEvent -> continue
                 is List<*> -> {
-                    val text = result.firstOrNull() as? String
-                    if (!text.isNullOrBlank()) return Heard.Speech(text)
+                    val all = result.filterIsInstance<String>().filter { it.isNotBlank() }
+                    if (all.isNotEmpty()) return Heard.Speech(all.first(), all)
                     delay(200)
                 }
             }

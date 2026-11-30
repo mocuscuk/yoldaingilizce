@@ -43,6 +43,11 @@ class TripTracker(private val store: ProgressStore, private val memory: MemorySt
     }
 
     @Synchronized
+    fun built(correct: Boolean) = record {
+        it.copy(built = it.built + 1, builtRight = it.builtRight + if (correct) 1 else 0)
+    }
+
+    @Synchronized
     fun listening(correct: Boolean) = record {
         it.copy(listening = it.listening + 1, listeningRight = it.listeningRight + if (correct) 1 else 0)
     }

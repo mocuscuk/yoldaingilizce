@@ -21,6 +21,7 @@ object ModeStyles {
         Lessons.SCENARIO to ModeStyle("🎭", 0xFF845EF7.toInt(), 0xFF5F3DC4.toInt()),
         Catalog.SCENARIOS to ModeStyle("🎬", 0xFF9775FA.toInt(), 0xFF7048E8.toInt()),
         Lessons.CHAT to ModeStyle("💬", 0xFF3DA9FF.toInt(), 0xFF6A5CFF.toInt()),
+        Lessons.SPEAK to ModeStyle("🗣️", 0xFF94D82D.toInt(), 0xFF2B8A3E.toInt()),
         Lessons.ERRORS to ModeStyle("📝", 0xFFFF6B6B.toInt(), 0xFFC2255C.toInt()),
         Lessons.VOCAB to ModeStyle("📚", 0xFF22C58B.toInt(), 0xFF0E9AA7.toInt()),
         Lessons.REVIEW to ModeStyle("🔁", 0xFFB45CFF.toInt(), 0xFF7B3DFF.toInt()),

@@ -16,6 +16,7 @@ class ContentRepository(private val context: Context) {
     private val json = Json { ignoreUnknownKeys = true }
     private val aiWordsFile = File(context.filesDir, "ai_words.json")
     private val aiGrammarFile = File(context.filesDir, "ai_grammar.json")
+    private val aiBuildFile = File(context.filesDir, "ai_build.json")
     private val aiDialoguesFile = File(context.filesDir, "ai_dialogues.json")
 
     private val seedWords: List<Word> by lazy { readAsset("words.json") }
@@ -26,6 +27,7 @@ class ContentRepository(private val context: Context) {
 
     @Volatile private var aiWords: List<Word> = readFile(aiWordsFile) ?: emptyList()
     @Volatile private var aiGrammar: List<GrammarItem> = readFile(aiGrammarFile) ?: emptyList()
+    @Volatile private var aiBuild: List<BuildItem> = readFile(aiBuildFile) ?: emptyList()
     @Volatile private var aiDialogues: List<Dialogue> = readFile(aiDialoguesFile) ?: emptyList()
 
     val topics: List<GrammarTopic> get() = seedGrammar.topics
@@ -115,6 +117,23 @@ class ContentRepository(private val context: Context) {
         if (added.isNotEmpty()) {
             aiGrammar = aiGrammar + added
             writeFile(aiGrammarFile, aiGrammar)
+        }
+        return added.size
+    }
+
+    /** Turkish sentences to say in English for this grammar topic (written by the AI, kept offline). */
+    fun buildItemsFor(topicId: String): List<BuildItem> = aiBuild.filter { it.topic == topicId }
+
+    /** Asks the AI for new Turkish sentences to build on this topic. Returns how many were added. */
+    suspend fun expandBuild(ai: AiClient, topic: GrammarTopic, count: Int = 12): Int {
+        val existing = buildItemsFor(topic.id).map { it.tr.lowercase() }.toSet()
+        val added = ai.buildSentences(topic, count, existing.toList())
+            .map { it.copy(topic = topic.id) }
+            .filter { it.tr.isNotBlank() && it.en.isNotBlank() && it.tr.lowercase() !in existing }
+            .distinctBy { it.tr.lowercase() }
+        if (added.isNotEmpty()) {
+            aiBuild = aiBuild + added
+            writeFile(aiBuildFile, aiBuild)
         }
         return added.size
     }

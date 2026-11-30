@@ -71,6 +71,14 @@ data class GrammarFile(
     val items: List<GrammarItem>,
 )
 
+/** A sentence to build: the learner hears [tr] and says it in English; [en] is one good answer. */
+@Serializable
+data class BuildItem(
+    val topic: String,
+    val tr: String,
+    val en: String,
+)
+
 /** A listening question: an English sentence, its Turkish meaning and two close but wrong meanings. */
 @Serializable
 data class ListenItem(
@@ -199,8 +207,12 @@ data class Progress(
     /** Answer by voice ("biliyorum", "bilmiyorum", "tekrar") as well as buttons. */
     val voice: Boolean = true,
     val voiceHintDone: Boolean = false,
+    /** The "I say the Turkish, you say the English" hint was played. */
+    val speakHintDone: Boolean = false,
     /** Word theme id, empty means mixed. */
     val wordTopic: String = "",
+    /** Hashes of Turkish sentences already given to build, so new ones come first. */
+    val buildAsked: List<Int> = emptyList(),
     /** The last finished trip, shown on the phone. */
     val lastTrip: TripSummary? = null,
 ) {
@@ -240,6 +252,9 @@ data class TripSummary(
     val grammar: Int = 0,
     val grammarRight: Int = 0,
     val chatTurns: Int = 0,
+    /** Turkish sentences said in English, and how many were right. */
+    val built: Int = 0,
+    val builtRight: Int = 0,
     val listening: Int = 0,
     val listeningRight: Int = 0,
     /** Role play scenarios finished on this trip, and how many reached their goal. */
@@ -254,6 +269,6 @@ data class TripSummary(
     /** False when the trip ended without the spoken summary (e.g. the car was turned off). */
     val spoken: Boolean = false,
 ) {
-    val empty: Boolean get() =
-        words == 0 && grammar == 0 && chatTurns == 0 && errorReview == 0 && listening == 0 && scenarios == 0
+    val empty: Boolean get() = words == 0 && grammar == 0 && chatTurns == 0 && built == 0 &&
+        errorReview == 0 && listening == 0 && scenarios == 0
 }
