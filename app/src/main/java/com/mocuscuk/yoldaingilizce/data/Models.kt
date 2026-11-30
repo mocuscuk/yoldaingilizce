@@ -103,6 +103,29 @@ data class ListenItem(
     val wrong: List<String>,
 )
 
+/** One adaptive staircase of the placement test (words or grammar), saved so the test can resume. */
+@Serializable
+data class PlacementTrack(
+    val level: Int = 1,
+    val streak: Int = 0,
+    val asked: List<Int> = List(LEVELS.size) { 0 },
+    val right: List<Int> = List(LEVELS.size) { 0 },
+)
+
+/** A placement test in progress. Saved after every question, cleared when the test ends. */
+@Serializable
+data class PlacementState(
+    val next: Int = 0,
+    val words: PlacementTrack = PlacementTrack(),
+    val grammar: PlacementTrack = PlacementTrack(),
+    val listenAsked: Int = 0,
+    val listenRight: Int = 0,
+    val unanswered: Int = 0,
+    val saidTrue: Int = 0,
+    val saidFalse: Int = 0,
+    val used: List<String> = emptyList(),
+)
+
 /** Leitner box for one word. due is an epoch day. */
 @Serializable
 data class WordState(
@@ -119,6 +142,10 @@ data class Progress(
     val level: String = "A1",
     /** Grammar level from the placement test; empty in files saved before it was measured apart. */
     val grammarLevel: String = "",
+    /** Listening score of the last placement test, e.g. "7 / 10"; empty before one was taken. */
+    val listeningScore: String = "",
+    /** The placement test that was stopped midway (e.g. the drive ended), or null. */
+    val placement: PlacementState? = null,
     val words: Map<String, WordState> = emptyMap(),
     /** Position on the ladder. Kept in step with [grammarTopicId], which wins when they differ. */
     val grammarTopic: Int = 0,

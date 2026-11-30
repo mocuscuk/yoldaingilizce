@@ -36,8 +36,8 @@ private const val FRESH_AI_MIN = 4
 /** A checkpoint exam after every this many ladder topics. */
 private const val SECTION = 10
 
-/** Right answers out of the section's questions needed to pass a checkpoint (7 of 10). */
-private const val CHECKPOINT_PASS_PERCENT = 70
+/** Right answers out of the section's questions needed to pass a checkpoint (8 of 10). */
+private const val CHECKPOINT_PASS_PERCENT = 80
 
 /** A topic missed in a checkpoint needs this many right answers in review questions to clear. */
 private const val REVIEW_RIGHT = 3
@@ -501,8 +501,8 @@ private suspend fun LessonContext.checkpointIfDue(before: Int, finishedLadder: B
 }
 
 /**
- * A short exam over the ten topics of one ladder section: one "which sentence is correct"
- * question per topic. It never blocks the ladder. Passing gives bonus points; either way the
+ * A short exam over the ten topics of one ladder section: one true/false sentence
+ * per topic, answered like the ladder (Next = correct, Back = wrong). It never blocks the ladder. Passing gives bonus points; either way the
  * missed topics come back as review questions on the ladder until answered right
  * [REVIEW_RIGHT] times, and are asked more often in mixed review.
  */
@@ -513,24 +513,27 @@ suspend fun LessonContext.checkpointExam(section: Int) {
     val topics = content.topics.subList(from, to).shuffled()
     show("Ara sınav", "${from + 1}–$to. konular")
     tr("Ara sınav zamanı! ${from + 1} ile $to arasındaki konuları bitirdin. Her konudan bir soru soracağım.")
-    tr("Her soruda üç cümle duyacaksın, doğru olanı seç.")
-    if (store.value.grammarCheckpoints.isEmpty()) explainChoices()
+    tr(if (voiceOn) "Cümle doğruysa ileri ya da doğru, yanlışsa geri ya da yanlış." else "Cümle doğruysa ileri, yanlışsa geri.")
 
     val missed = mutableListOf<GrammarTopic>()
     var asked = 0
     for (topic in topics) {
-        val title = "Ara sınav ${asked + 1} / ${topics.size}"
-        val (correct, right) = correctSentenceQuestion(topic, title, avoid = recentlyAsked.toSet()) ?: continue
+        val items = content.itemsFor(topic.id)
+        val wantOk = Random.nextBoolean()
+        val fresh = items.filter { it.s !in recentlyAsked }.ifEmpty { items }
+        val item = fresh.filter { it.ok == wantOk }.randomOrNull() ?: fresh.randomOrNull() ?: continue
+        remember(item)
+        show("Ara sınav ${asked + 1} / ${topics.size}", "")
+        val answer = ask(topic, item)
         asked++
-        trip.grammar(correct)
-        if (correct) {
-            store.addXp(10)
-            tr("Doğru.")
+        val correct = answer != null && (answer == Input.NEXT) == item.ok
+        if (answer == null) {
+            trip.grammar(false)
+            tr("Cevap gelmedi, yanlış sayıyorum.")
         } else {
-            missed.add(topic)
-            tr("Doğrusu:")
-            say(right.s, Lang.EN, 0.9f)
+            feedback(item, correct)
         }
+        if (!correct) missed.add(topic)
         gap(400)
     }
     if (asked == 0) return
