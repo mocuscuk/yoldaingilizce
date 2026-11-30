@@ -24,6 +24,7 @@ class App : Application() {
         ai = AiClient(this)
         trip = TripTracker(progress)
         migrateGrammarTopic()
+        migrateGrammarStreak()
     }
 
     /** Progress saved before topics had ids in progress holds only an index: store the topic id. */
@@ -34,6 +35,19 @@ class App : Application() {
             val i = content.topicIndex(p)
             val id = content.topics[i].id
             progress.update { it.copy(grammarTopic = i, grammarTopicId = id) }
+        }
+    }
+
+    /**
+     * The ladder used to count answers in a row. Seed the new "last answers" list from
+     * that streak, so a learner halfway up a topic keeps that progress.
+     */
+    private fun migrateGrammarStreak() {
+        val p = progress.value
+        if (p.grammarRecent.isNotEmpty() || (p.grammarStreak == 0 && p.grammarMiss == 0)) return
+        val recent = List(p.grammarMiss) { false } + List(p.grammarStreak) { true }
+        progress.update {
+            it.copy(grammarRecent = recent, grammarTopicAnswers = recent.size, grammarStreak = 0, grammarMiss = 0)
         }
     }
 

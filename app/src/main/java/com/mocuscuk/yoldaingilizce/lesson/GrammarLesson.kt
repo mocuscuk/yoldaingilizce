@@ -7,11 +7,25 @@ import kotlinx.coroutines.launch
 import java.util.Collections
 import kotlin.random.Random
 
-/** Correct answers in a row needed to climb one step. */
-private const val CLIMB_AFTER = 4
+/** Climb when at least [CLIMB_RIGHT] of the last [CLIMB_WINDOW] answers on the topic are right... */
+private const val CLIMB_WINDOW = 10
+private const val CLIMB_RIGHT = 8
 
-/** Wrong answers in a row that take you one step down. */
-private const val DROP_AFTER = 2
+/** ...and at least this many correct sentences and this many wrong sentences were judged right. */
+private const val CLIMB_EACH_KIND = 3
+
+/** Step down when only [DROP_RIGHT] or fewer of the last [DROP_WINDOW] answers are right. */
+private const val DROP_WINDOW = 6
+private const val DROP_RIGHT = 2
+
+/** After this many answers on one topic without climbing: replay the explanation with examples. */
+private const val HELP_AFTER = 20
+
+/** After this many: mark the topic weak and move on. */
+private const val PASS_AFTER = 30
+
+/** A sentence answered wrongly comes back after this many other questions. */
+private const val RETRY_AFTER = 3
 
 /** How many asked AI sentences are remembered across drives. */
 private const val MAX_ASKED = 3000
@@ -25,7 +39,10 @@ private val recentlyAsked = ArrayDeque<String>()
 /** Topics with an AI request in flight, so the same topic is not requested twice at once. */
 private val generating: MutableSet<String> = Collections.synchronizedSet(mutableSetOf())
 
-private enum class Move { UP, DOWN, FINISHED }
+/** Sentences answered wrongly, each with the number of questions still to wait. */
+private val retryQueue = mutableListOf<Pair<GrammarItem, Int>>()
+
+private enum class Move { UP, DOWN, FINISHED, HELP, PASSED, PASSED_LAST }
 
 /**
  * Grammar. You hear a sentence and judge it: Next = correct, Previous = wrong.
@@ -67,14 +84,41 @@ private suspend fun LessonContext.ladder(questions: Int, explain: Boolean) {
         }
         val correct = (answer == Input.NEXT) == item.ok
         feedback(item, correct)
-        when (recordLadder(topic, correct)) {
+        tickRetries()
+        if (!correct) retryQueue.add(item to RETRY_AFTER)
+        when (recordLadder(topic, item, correct)) {
+            Move.HELP -> {
+                tr("Bu konuda biraz zorlanıyorsun, hiç sorun değil. Konuyu bir kez daha anlatayım ve birkaç örneğe birlikte bakalım.")
+                explainTopic(topic)
+                workedExamples(topic)
+                tr("Şimdi sorulara devam.")
+            }
+            Move.PASSED, Move.PASSED_LAST -> {
+                tr(
+                    "Bu konuda epey zaman geçirdik. ${topic.tr} konusunu zayıf konu olarak işaretliyorum. " +
+                        "Bir sonraki konuya geçiyoruz, bu konu da karışık tekrarda daha sık karşına çıkacak."
+                )
+                retryQueue.clear()
+                if (store.value.grammarMixed) {
+                    show("Gramer", "Merdiven bitti 🎉")
+                    tr("Gramer merdiveninin sonuna geldin. Bundan sonra karışık tekrar yapacağız.")
+                    if (asked < questions) mixedReview(questions - asked, explain = false, greet = false)
+                    return
+                }
+                topic = currentTopic()
+                show("Gramer", topic.title)
+                tr("Yeni konu: ${topic.tr}.")
+                introduce(topic)
+            }
             Move.UP -> {
+                retryQueue.clear()
                 topic = currentTopic()
                 show("Gramer", topic.title)
                 tr("Harika, bir basamak yukarı çıktın. Yeni konu: ${topic.tr}.")
                 introduce(topic)
             }
             Move.DOWN -> {
+                retryQueue.clear()
                 topic = currentTopic()
                 show("Gramer", topic.title)
                 tr("Bir basamak geri dönelim: ${topic.tr}.")
@@ -216,36 +260,89 @@ private suspend fun LessonContext.feedback(item: GrammarItem, correct: Boolean) 
     }
 }
 
-/** Updates the ladder and the mistake count. */
-private fun LessonContext.recordLadder(topic: GrammarTopic, correct: Boolean): Move? {
+/**
+ * Updates the ladder. Climbing needs at least 8 of the last 10 answers right, with at least
+ * 3 correct and 3 wrong sentences judged right, so pressing one button all the time never
+ * climbs. Two or fewer right in the last 6 steps down. A learner stuck for 20 answers hears
+ * the explanation again; after 30 the topic is marked weak and the ladder moves on.
+ */
+private fun LessonContext.recordLadder(topic: GrammarTopic, item: GrammarItem, correct: Boolean): Move? {
     var moved: Move? = null
     val topics = content.topics
     val last = topics.lastIndex
-    store.update { p ->
+    store.update { p0 ->
         moved = null
-        var streak = if (correct) p.grammarStreak + 1 else 0
-        var miss = if (correct) 0 else p.grammarMiss + 1
-        var index = content.topicIndex(p)
-        var mixed = p.grammarMixed
-        if (streak >= CLIMB_AFTER && index < last) {
-            index++; streak = 0; miss = 0; moved = Move.UP
-        } else if (streak >= CLIMB_AFTER) {
-            streak = 0; miss = 0; mixed = true; moved = Move.FINISHED
-        } else if (miss >= DROP_AFTER && index > 0) {
-            index--; streak = 0; miss = 0; moved = Move.DOWN
-        }
-        p.copy(
-            grammarTopic = index,
-            grammarTopicId = topics[index].id,
-            grammarStreak = streak,
-            grammarMiss = miss,
-            grammarMixed = mixed,
-            grammarMistakes = if (correct) p.grammarMistakes else p.grammarMistakes.bump(topic.id, +1),
-            grammarAnswered = p.grammarAnswered + 1,
-            grammarCorrect = p.grammarCorrect + if (correct) 1 else 0,
+        val base = p0.copy(
+            grammarMistakes = if (correct) p0.grammarMistakes else p0.grammarMistakes.bump(topic.id, +1),
+            grammarAnswered = p0.grammarAnswered + 1,
+            grammarCorrect = p0.grammarCorrect + if (correct) 1 else 0,
         )
+        val recent = (p0.grammarRecent + correct).takeLast(CLIMB_WINDOW)
+        val answers = p0.grammarTopicAnswers + 1
+        val okRight = p0.grammarOkRight + if (correct && item.ok) 1 else 0
+        val badRight = p0.grammarBadRight + if (correct && !item.ok) 1 else 0
+        val index = content.topicIndex(p0)
+        val canClimb = recent.size >= CLIMB_WINDOW && recent.count { it } >= CLIMB_RIGHT &&
+            okRight >= CLIMB_EACH_KIND && badRight >= CLIMB_EACH_KIND
+        val lastSix = recent.takeLast(DROP_WINDOW)
+        val shouldDrop = lastSix.size >= DROP_WINDOW && lastSix.count { it } <= DROP_RIGHT
+        when {
+            canClimb && index < last -> {
+                moved = Move.UP
+                base.onGrammarTopic(index + 1, topics[index + 1].id)
+            }
+            canClimb -> {
+                moved = Move.FINISHED
+                base.onGrammarTopic(index, topics[index].id).copy(grammarMixed = true)
+            }
+            answers >= PASS_AFTER -> {
+                val weak = base.grammarWeak + topic.id
+                if (index < last) {
+                    moved = Move.PASSED
+                    base.onGrammarTopic(index + 1, topics[index + 1].id).copy(grammarWeak = weak)
+                } else {
+                    moved = Move.PASSED_LAST
+                    base.onGrammarTopic(index, topics[index].id).copy(grammarWeak = weak, grammarMixed = true)
+                }
+            }
+            shouldDrop && index > 0 -> {
+                moved = Move.DOWN
+                base.onGrammarTopic(index - 1, topics[index - 1].id)
+            }
+            else -> {
+                val help = answers >= HELP_AFTER && !p0.grammarHelped
+                if (help) moved = Move.HELP
+                // After a step down, a fresh window avoids dropping again straight away.
+                base.copy(
+                    grammarRecent = if (shouldDrop) emptyList() else recent,
+                    grammarTopicAnswers = answers,
+                    grammarOkRight = okRight,
+                    grammarBadRight = badRight,
+                    grammarHelped = p0.grammarHelped || help,
+                )
+            }
+        }
     }
     return moved
+}
+
+/** Counts down the wait of each sentence that was answered wrongly. */
+private fun tickRetries() {
+    for (i in retryQueue.indices) retryQueue[i] = retryQueue[i].first to retryQueue[i].second - 1
+}
+
+/** A few wrong sentences of the topic, each with its correction and the reason. */
+private suspend fun LessonContext.workedExamples(topic: GrammarTopic) {
+    val examples = content.itemsFor(topic.id).filter { !it.ok && it.fix.isNotBlank() }.shuffled().take(3)
+    for (ex in examples) {
+        show(topic.title, ex.s)
+        tr("Örnek. Şu cümle yanlış:")
+        say(ex.s, Lang.EN, 0.85f)
+        tr("Doğrusu:")
+        say(ex.fix, Lang.EN, 0.85f)
+        if (ex.why.isNotBlank()) tr(ex.why)
+        gap(500)
+    }
 }
 
 /** In mixed review a mistake raises the topic's weight, a correct answer lowers it. */
@@ -264,7 +361,10 @@ private fun Map<String, Int>.bump(id: String, by: Int): Map<String, Int> {
     return if (n == 0) this - id else this + (id to n)
 }
 
-private fun LessonContext.weight(topic: GrammarTopic): Int = 1 + 3 * (store.value.grammarMistakes[topic.id] ?: 0)
+private fun LessonContext.weight(topic: GrammarTopic): Int {
+    val p = store.value
+    return 1 + 3 * (p.grammarMistakes[topic.id] ?: 0) + if (topic.id in p.grammarWeak) 4 else 0
+}
 
 private fun LessonContext.pickWeighted(avoid: String?): GrammarTopic {
     val pool = content.topics.filter { it.id != avoid }.ifEmpty { content.topics }
@@ -285,6 +385,11 @@ private fun LessonContext.weakestTopic(): GrammarTopic {
 }
 
 private suspend fun LessonContext.nextLadderItem(topic: GrammarTopic): GrammarItem? {
+    retryQueue.removeAll { it.first.topic != topic.id }
+    retryQueue.firstOrNull { it.second <= 0 }?.let { due ->
+        retryQueue.remove(due)
+        return due.first
+    }
     var fresh = content.itemsFor(topic.id).filter { it.s !in recentlyAsked }
     if (fresh.size < 3 && ai.configured) {
         quietly { content.expandGrammar(ai, topic) }
