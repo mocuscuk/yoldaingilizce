@@ -55,6 +55,10 @@ class TripTracker(private val store: ProgressStore, private val memory: MemorySt
     @Synchronized
     fun chatTurn() = record { it.copy(chatTurns = it.chatTurns + 1) }
 
+    fun scenario(reached: Boolean) = record {
+        it.copy(scenarios = it.scenarios + 1, scenariosReached = it.scenariosReached + if (reached) 1 else 0)
+    }
+
     /** A mistake was written into the error notebook. */
     @Synchronized
     fun newError() = record { it.copy(newErrors = it.newErrors + 1) }

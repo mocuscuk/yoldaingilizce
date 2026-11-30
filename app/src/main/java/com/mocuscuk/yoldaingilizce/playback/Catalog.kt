@@ -2,6 +2,7 @@ package com.mocuscuk.yoldaingilizce.playback
 
 import androidx.media3.common.MediaItem
 import androidx.media3.common.MediaMetadata
+import com.mocuscuk.yoldaingilizce.data.Scenarios
 import com.mocuscuk.yoldaingilizce.data.WORD_TOPICS
 import com.mocuscuk.yoldaingilizce.lesson.Lessons
 
@@ -9,10 +10,12 @@ import com.mocuscuk.yoldaingilizce.lesson.Lessons
 object Catalog {
     const val ROOT = "root"
     const val TOPICS = "topics"
+    const val SCENARIOS = "scenarios"
 
     private val entries = listOf(
         Triple(Lessons.JOURNEY, "Yolculuk modu", "Kelime ve gramer, sırayla"),
         Triple(Lessons.LISTENING, "Dinleme", "Kısa konuşmalar, ardından doğru/yanlış soruları"),
+        Triple(Lessons.SCENARIO, "Senaryolu sohbet", "Otel, restoran, toplantı: hedefe ulaş"),
         Triple(Lessons.CHAT, "Serbest sohbet", "Yapay zekayla İngilizce konuş"),
         Triple(Lessons.SPEAK, "Türkçeden İngilizceye", "Türkçesini duy, İngilizcesini söyle"),
         Triple(Lessons.ERRORS, "Hata defterim", "Sohbetteki hatalarını tekrar et"),
@@ -26,6 +29,12 @@ object Catalog {
 
     val root: MediaItem = folder(ROOT, "Yolda İngilizce", "")
     val topicsFolder: MediaItem = folder(TOPICS, "Kelime konusu", "İş, seyahat, günlük konuşma")
+    val scenariosFolder: MediaItem = folder(SCENARIOS, "Senaryolar", "Bir senaryo seç")
+
+    /** Every role play, easiest first. */
+    val scenarios: List<MediaItem> = Scenarios.ALL.map {
+        playable(Lessons.SCENARIO_PREFIX + it.id, it.title, "${it.lv} · Hedef: ${it.goalTr}")
+    }
 
     /** Playable lessons, for the phone screen. */
     val lessons: List<MediaItem> = entries.map { (id, title, subtitle) -> playable(id, title, subtitle) }
@@ -36,18 +45,20 @@ object Catalog {
             playable(Lessons.TOPIC_PREFIX + Lessons.TOPIC_ALL, "Karışık", "Konu seçimini kaldır")
 
     /** What the car shows at the top level. */
-    val children: List<MediaItem> = lessons + topicsFolder
+    val children: List<MediaItem> = lessons + scenariosFolder + topicsFolder
 
     fun childrenOf(parentId: String): List<MediaItem> = when (parentId) {
         ROOT -> children
         TOPICS -> topics
+        SCENARIOS -> scenarios
         else -> emptyList()
     }
 
     fun find(id: String): MediaItem? = when (id) {
         ROOT -> root
         TOPICS -> topicsFolder
-        else -> (lessons + topics).firstOrNull { it.mediaId == id }
+        SCENARIOS -> scenariosFolder
+        else -> (lessons + topics + scenarios).firstOrNull { it.mediaId == id }
     }
 
     fun item(id: String): MediaItem = find(id)?.takeIf { it.mediaMetadata.isPlayable == true } ?: lessons.first()

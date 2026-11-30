@@ -62,6 +62,13 @@ class MemoryStore(dir: File) {
 
     fun saveTrip(trip: TripSummary) = update { ErrorBook.saveTrip(it, trip) }
 
+    // ---- scenarios ----
+
+    fun nextScenario(level: String, avoid: String = ""): Scenario = Scenarios.next(level, value.scenarios, avoid)
+
+    fun scenarioPlayed(id: String, reached: Boolean) =
+        update { it.copy(scenarios = Scenarios.record(it.scenarios, id, reached, ProgressStore.today())) }
+
     private fun load(): MemoryState =
         runCatching { if (file.exists()) json.decodeFromString<MemoryState>(file.readText()) else null }
             .getOrNull() ?: MemoryState()
