@@ -97,8 +97,21 @@ data class Progress(
     val grammarMixed: Boolean = false,
     /** Hashes of AI sentences already asked, so mixed review prefers new ones. */
     val grammarAsked: List<Int> = emptyList(),
+    /** Old ladder rule (answers in a row). Only read once, to seed [grammarRecent]. */
     val grammarStreak: Int = 0,
     val grammarMiss: Int = 0,
+    /** Results on the current topic, oldest first, at most the last 10. */
+    val grammarRecent: List<Boolean> = emptyList(),
+    /** Answers given on the current topic since reaching it. */
+    val grammarTopicAnswers: Int = 0,
+    /** Correct sentences the learner judged right on the current topic. */
+    val grammarOkRight: Int = 0,
+    /** Wrong sentences the learner spotted on the current topic. */
+    val grammarBadRight: Int = 0,
+    /** The explanation and extra examples were already replayed because the learner was stuck. */
+    val grammarHelped: Boolean = false,
+    /** Topics the learner moved past after getting stuck. Mixed review asks them more. */
+    val grammarWeak: Set<String> = emptySet(),
     val grammarAnswered: Int = 0,
     val grammarCorrect: Int = 0,
     val xp: Int = 0,
@@ -114,6 +127,19 @@ data class Progress(
     val lastTrip: TripSummary? = null,
 ) {
     val learnedWords: Int get() = words.values.count { it.box >= 3 }
+
+    /** Moves to another grammar topic and clears the per-topic counters. */
+    fun onGrammarTopic(index: Int, id: String): Progress = copy(
+        grammarTopic = index,
+        grammarTopicId = id,
+        grammarStreak = 0,
+        grammarMiss = 0,
+        grammarRecent = emptyList(),
+        grammarTopicAnswers = 0,
+        grammarOkRight = 0,
+        grammarBadRight = 0,
+        grammarHelped = false,
+    )
     val seenWords: Int get() = words.size
 }
 

@@ -54,12 +54,8 @@ suspend fun LessonContext.placementTest() {
         it.copy(
             placementDone = true,
             level = name,
-            grammarTopic = topicIndex,
-            grammarTopicId = content.topics[topicIndex].id,
             grammarMixed = false,
-            grammarStreak = 0,
-            grammarMiss = 0,
-        )
+        ).onGrammarTopic(topicIndex, content.topics[topicIndex].id)
     }
     store.addXp(50)
     store.markActiveToday()
