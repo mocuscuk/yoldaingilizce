@@ -49,6 +49,23 @@ const ChatTurn = z.object({
   reply: z.string().describe("Your next spoken line in English: react briefly and ask one simple question"),
 });
 
+const BuildBatch = z.object({
+  items: z.array(
+    z.object({
+      tr: z.string().describe("Natural Turkish sentence, 5 to 10 words"),
+      en: z.string().describe("A natural English translation that uses the grammar topic"),
+    }),
+  ),
+});
+
+const BuildCheck = z.object({
+  ok: z.boolean().describe("true if the learner's English says the same thing correctly"),
+  fixed: z
+    .string()
+    .describe("The learner's sentence corrected (as close to their words as possible); empty when ok is true"),
+  note: z.string().describe("One short Turkish sentence on the main mistake; empty when ok is true"),
+});
+
 const SYSTEM =
   "You write content for a Turkish adult learning English by listening while driving. " +
   "Everything will be read aloud by text-to-speech, so avoid symbols, brackets, abbreviations " +
@@ -82,6 +99,10 @@ export const tutor = onCall(
         return { json: JSON.stringify(await words(client, data)) };
       case "grammar":
         return { json: JSON.stringify(await grammar(client, data)) };
+      case "sentences":
+        return { json: JSON.stringify(await sentences(client, data)) };
+      case "check":
+        return { json: JSON.stringify(await check(client, data)) };
       case "chat":
         return { json: JSON.stringify(await chat(client, data)) };
       default:
@@ -137,6 +158,47 @@ async function grammar(client: Anthropic, data: Record<string, unknown>) {
     `For each give: s, ok, fix (the corrected sentence, empty if ok), ` +
     `why (one short Turkish sentence explaining the mistake, empty if ok).`;
   return ask(client, prompt, GrammarBatch);
+}
+
+async function sentences(client: Anthropic, data: Record<string, unknown>) {
+  const lv = level(data.level);
+  const n = count(data.count, 20);
+  const topic = text(data.topic);
+  const topicTr = text(data.topicTr);
+  const exclude = Array.isArray(data.exclude)
+    ? data.exclude.filter((s): s is string => typeof s === "string").slice(-60).map((s) => s.slice(0, 120))
+    : [];
+  const prompt =
+    `Write ${n} short Turkish sentences for a Turkish adult at CEFR level ${lv} to say in English out loud ` +
+    `while driving. Each sentence must practise the grammar topic "${topic}" (Turkish: ${topicTr}) and be ` +
+    `5 to 10 words long, about work, commuting, family and daily life, with words at level ${lv} or easier. ` +
+    `Use plain, natural Turkish that has one clear English translation. ` +
+    (exclude.length ? `Do not repeat these: ${exclude.join(" | ")}.\n` : "") +
+    `For each give: tr (the Turkish sentence) and en (the most natural English translation, using the topic).`;
+  return ask(client, prompt, BuildBatch);
+}
+
+async function check(client: Anthropic, data: Record<string, unknown>) {
+  const lv = level(data.level);
+  const tr = text(data.tr, 300);
+  const en = text(data.en, 300);
+  const topic = text(data.topic);
+  const said = Array.isArray(data.said)
+    ? data.said.filter((s): s is string => typeof s === "string").slice(0, 3).map((s) => s.slice(0, 300))
+    : [];
+  const prompt =
+    `A Turkish learner of English at CEFR level ${lv} heard this Turkish sentence and said it in English.\n` +
+    `Turkish: ${tr}\n` +
+    `One good answer: ${en}\n` +
+    (topic ? `Grammar topic being practised: ${topic}\n` : "") +
+    `What speech recognition heard (best guess first, the others are alternatives of the same speech):\n` +
+    said.map((s, i) => `${i + 1}. ${s}`).join("\n") +
+    `\n\nDecide if the learner's English correctly says the same thing. Any natural, correct wording counts, ` +
+    `it does not have to match the good answer. Ignore punctuation, capital letters and obvious speech ` +
+    `recognition slips (if any alternative is right, it is right). If it is wrong, put the learner's sentence ` +
+    `corrected, staying as close to their words as possible, in "fixed", and explain the main mistake in one ` +
+    `short, simple Turkish sentence in "note". If it is right, set ok to true and leave fixed and note empty.`;
+  return ask(client, prompt, BuildCheck);
 }
 
 async function chat(client: Anthropic, data: Record<string, unknown>) {

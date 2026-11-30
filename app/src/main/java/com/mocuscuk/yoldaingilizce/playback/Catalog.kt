@@ -13,6 +13,7 @@ object Catalog {
     private val entries = listOf(
         Triple(Lessons.JOURNEY, "Yolculuk modu", "Kelime ve gramer, sırayla"),
         Triple(Lessons.CHAT, "Serbest sohbet", "Yapay zekayla İngilizce konuş"),
+        Triple(Lessons.SPEAK, "Türkçeden İngilizceye", "Türkçesini duy, İngilizcesini söyle"),
         Triple(Lessons.VOCAB, "Kelime turu", "En yaygın kelimeler, aralıklı tekrar"),
         Triple(Lessons.REVIEW, "Öğrenilen kelimeleri tekrar et", "Sadece çalıştığın kelimeler, yeni kelime yok"),
         Triple(Lessons.GRAMMAR, "Gramer merdiveni", "Kolaydan zora, 100 konu"),

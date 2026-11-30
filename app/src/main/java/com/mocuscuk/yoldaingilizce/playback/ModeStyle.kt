@@ -18,6 +18,7 @@ object ModeStyles {
     private val styles = mapOf(
         Lessons.JOURNEY to ModeStyle("🚗", 0xFFFF8A3D.toInt(), 0xFFFF3D7F.toInt()),
         Lessons.CHAT to ModeStyle("💬", 0xFF3DA9FF.toInt(), 0xFF6A5CFF.toInt()),
+        Lessons.SPEAK to ModeStyle("🗣️", 0xFF12B886.toInt(), 0xFF5C940D.toInt()),
         Lessons.VOCAB to ModeStyle("📚", 0xFF22C58B.toInt(), 0xFF0E9AA7.toInt()),
         Lessons.REVIEW to ModeStyle("🔁", 0xFFB45CFF.toInt(), 0xFF7B3DFF.toInt()),
         Lessons.GRAMMAR to ModeStyle("🧩", 0xFFFFB627.toInt(), 0xFFFF7A1A.toInt()),

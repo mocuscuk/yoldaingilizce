@@ -71,6 +71,29 @@ data class GrammarFile(
     val items: List<GrammarItem>,
 )
 
+/** A sentence to build: the learner hears [tr] and says it in English; [en] is one good answer. */
+@Serializable
+data class BuildItem(
+    val topic: String,
+    val tr: String,
+    val en: String,
+)
+
+/**
+ * One entry of the error notebook: what was asked (in Turkish), what the learner said,
+ * the right answer and a short Turkish note. [kind] is "word" or "build".
+ */
+@Serializable
+data class Mistake(
+    val kind: String,
+    val prompt: String,
+    val said: String,
+    val correct: String,
+    val why: String = "",
+    val topic: String = "",
+    val day: Long = 0,
+)
+
 /** A listening question: an English sentence, its Turkish meaning and two close but wrong meanings. */
 @Serializable
 data class ListenItem(
@@ -140,8 +163,14 @@ data class Progress(
     /** Answer by voice ("biliyorum", "bilmiyorum", "tekrar") as well as buttons. */
     val voice: Boolean = true,
     val voiceHintDone: Boolean = false,
+    /** The "I say the Turkish, you say the English" hint was played. */
+    val speakHintDone: Boolean = false,
     /** Word theme id, empty means mixed. */
     val wordTopic: String = "",
+    /** Hashes of Turkish sentences already given to build, so new ones come first. */
+    val buildAsked: List<Int> = emptyList(),
+    /** Error notebook: the latest mistakes from speaking practice, oldest first. */
+    val mistakes: List<Mistake> = emptyList(),
     /** The last finished trip, shown on the phone. */
     val lastTrip: TripSummary? = null,
 ) {
@@ -176,9 +205,12 @@ data class TripSummary(
     val grammar: Int = 0,
     val grammarRight: Int = 0,
     val chatTurns: Int = 0,
+    /** Turkish sentences said in English, and how many were right. */
+    val built: Int = 0,
+    val builtRight: Int = 0,
     val xp: Int = 0,
     /** False when the trip ended without the spoken summary (e.g. the car was turned off). */
     val spoken: Boolean = false,
 ) {
-    val empty: Boolean get() = words == 0 && grammar == 0 && chatTurns == 0
+    val empty: Boolean get() = words == 0 && grammar == 0 && chatTurns == 0 && built == 0
 }
