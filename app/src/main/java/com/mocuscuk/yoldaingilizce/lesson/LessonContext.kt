@@ -193,6 +193,30 @@ class LessonContext(
     }
 
     /**
+     * Waits a moment for a button press only, without opening the microphone.
+     * Used right after an answer, to let the driver overrule speech recognition.
+     * Pausing restarts the wait.
+     */
+    suspend fun awaitButton(timeoutMs: Long): Input? {
+        while (true) {
+            if (ended.value) throw EndTrip()
+            paused.first { !it }
+            val event: Any? = withTimeoutOrNull(timeoutMs) {
+                merge(input.filterNotNull(), paused.filter { it }.map { PauseEvent }, ended.filter { it }.map { EndEvent }).first()
+            }
+            when (event) {
+                null -> return null
+                is Input -> {
+                    input.value = null
+                    return event
+                }
+                EndEvent -> throw EndTrip()
+                else -> continue
+            }
+        }
+    }
+
+    /**
      * Listens for a free sentence (conversation mode). A button press also ends the wait.
      * Pausing (navigation talking) restarts the listening afterwards.
      */
