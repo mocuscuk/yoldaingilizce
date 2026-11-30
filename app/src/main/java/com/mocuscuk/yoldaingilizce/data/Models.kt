@@ -35,6 +35,25 @@ data class GrammarTopic(
     val tr: String,
     val lv: String,
     val tip: String,
+    /** Spoken explanation, played when the learner first reaches the topic. */
+    val intro: List<IntroLine> = emptyList(),
+)
+
+/** One line of a topic explanation: Turkish, or an English example when [en]. */
+@Serializable
+data class IntroLine(val t: String, val en: Boolean = false)
+
+/**
+ * The grammar ladder before it grew to 60 topics. Old progress files saved only the
+ * position in this list, so it is used once to find the topic by id.
+ */
+val LEGACY_GRAMMAR_ORDER = listOf(
+    "be_present", "present_simple", "do_does", "there_is", "articles", "can",
+    "present_continuous", "past_be", "past_simple", "going_to", "comparatives", "superlatives",
+    "countable", "present_perfect", "will_future", "perfect_vs_past", "first_conditional",
+    "second_conditional", "passive", "modals_obligation", "relative_clauses", "used_to",
+    "gerund_infinitive", "past_perfect", "third_conditional", "reported_speech", "wish",
+    "inversion", "cleft", "mixed_conditional",
 )
 
 @Serializable
@@ -66,7 +85,18 @@ data class Progress(
     val placementDone: Boolean = false,
     val level: String = "A1",
     val words: Map<String, WordState> = emptyMap(),
+    /** Position on the ladder. Kept in step with [grammarTopicId], which wins when they differ. */
     val grammarTopic: Int = 0,
+    /** Topic id on the ladder; empty in files saved before topics had ids in progress. */
+    val grammarTopicId: String = "",
+    /** Topics whose spoken explanation was already played. */
+    val grammarIntros: Set<String> = emptySet(),
+    /** Mistakes per topic id. Mixed review asks the weak topics more often. */
+    val grammarMistakes: Map<String, Int> = emptyMap(),
+    /** True after the last topic: grammar becomes a mixed review of all topics. */
+    val grammarMixed: Boolean = false,
+    /** Hashes of AI sentences already asked, so mixed review prefers new ones. */
+    val grammarAsked: List<Int> = emptyList(),
     val grammarStreak: Int = 0,
     val grammarMiss: Int = 0,
     val grammarAnswered: Int = 0,

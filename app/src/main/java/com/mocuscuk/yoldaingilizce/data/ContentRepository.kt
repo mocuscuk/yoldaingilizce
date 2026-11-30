@@ -34,6 +34,23 @@ class ContentRepository(private val context: Context) {
 
     fun wordsAt(level: String): List<Word> = allWords().filter { it.lv == level }
 
+    /** Where the learner is on the ladder. Old progress (index only) is mapped by topic id. */
+    fun topicIndex(p: Progress): Int {
+        val list = topics
+        if (p.grammarTopicId.isNotEmpty()) {
+            val i = list.indexOfFirst { it.id == p.grammarTopicId }
+            if (i >= 0) return i
+            return p.grammarTopic.coerceIn(0, list.lastIndex)
+        }
+        val legacy = LEGACY_GRAMMAR_ORDER.getOrNull(p.grammarTopic) ?: return p.grammarTopic.coerceIn(0, list.lastIndex)
+        return list.indexOfFirst { it.id == legacy }.coerceAtLeast(0)
+    }
+
+    fun topicById(id: String): GrammarTopic? = topics.firstOrNull { it.id == id }
+
+    /** Sentences the AI wrote for this topic. */
+    fun aiItemsFor(topicId: String): List<GrammarItem> = aiGrammar.filter { it.topic == topicId }
+
     fun itemsFor(topicId: String): List<GrammarItem> =
         seedGrammar.items.filter { it.topic == topicId } + aiGrammar.filter { it.topic == topicId }
 

@@ -190,7 +190,9 @@ private fun GameBar(fraction: Float, fill: Brush, height: Int = 12) {
 
 @Composable
 private fun StatsCard(p: Progress) {
-    val topic = App.instance.content.topics.getOrNull(p.grammarTopic)
+    val content = App.instance.content
+    val topicIndex = content.topicIndex(p)
+    val topic = content.topics.getOrNull(topicIndex)
     Card(
         modifier = Modifier.fillMaxWidth(),
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer),
@@ -235,7 +237,8 @@ private fun StatsCard(p: Progress) {
                     if (p.grammarAnswered > 0) "%${p.grammarCorrect * 100 / p.grammarAnswered} doğru" else "",
                 )
                 Text(
-                    "${p.grammarTopic + 1}. basamak · ${topic?.tr ?: ""}",
+                    if (p.grammarMixed) "Merdiven bitti 🎉 · karışık tekrar"
+                    else "${topicIndex + 1} / ${content.topics.size}. basamak · ${topic?.tr ?: ""}",
                     style = MaterialTheme.typography.bodyLarge,
                 )
             }

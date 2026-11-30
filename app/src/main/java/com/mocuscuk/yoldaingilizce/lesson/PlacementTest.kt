@@ -55,6 +55,8 @@ suspend fun LessonContext.placementTest() {
             placementDone = true,
             level = name,
             grammarTopic = topicIndex,
+            grammarTopicId = content.topics[topicIndex].id,
+            grammarMixed = false,
             grammarStreak = 0,
             grammarMiss = 0,
         )
