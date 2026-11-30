@@ -23,6 +23,12 @@ import kotlinx.serialization.json.Json
 class AiClient(private val context: Context) {
     private val json = Json { ignoreUnknownKeys = true }
 
+    /**
+     * Returns the short learner summary (levels, weak skills and topics, recent mistakes,
+     * hard words) sent with every request, so the tutor can tailor its answers. Set by [App].
+     */
+    @Volatile var learner: (() -> Map<String, Any>?)? = null
+
     /** False when the APK was built without google-services.json. */
     val configured: Boolean
         get() = FirebaseApp.getApps(context).isNotEmpty()
@@ -199,11 +205,13 @@ class AiClient(private val context: Context) {
     private suspend fun call(payload: Map<String, Any>, timeoutMs: Long = 90_000): String {
         check(configured) { "Firebase is not configured" }
         signIn()
+        val summary = runCatching { learner?.invoke() }.getOrNull()
+        val body = if (summary != null) payload + ("learner" to summary) else payload
         val result = withTimeout(timeoutMs) {
             FirebaseFunctions.getInstance(REGION)
                 .getHttpsCallable("tutor")
                 .apply { setTimeout(timeoutMs, java.util.concurrent.TimeUnit.MILLISECONDS) }
-                .call(payload)
+                .call(body)
                 .await()
         }
         val data = result.getData() as? Map<*, *> ?: error("Unexpected response")

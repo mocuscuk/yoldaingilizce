@@ -94,14 +94,17 @@ class ContentRepository(private val context: Context) {
         return added.size
     }
 
-    /** Asks the AI for new words at this level (and theme). Returns how many were added. */
+    /**
+     * Asks the AI for new words at this level (and theme). The server keeps only words a second
+     * pass agreed with, and [ContentCheck] drops what is still broken. Returns how many were added.
+     */
     suspend fun expandWords(ai: AiClient, level: String, count: Int = 30, topic: WordTopic? = null): Int {
         val known = allWords().map { it.w }
         val fresh = ai.words(level, count, known, topic)
-            .filter { it.w.isNotBlank() && it.tr.isNotBlank() }
-            .map { it.copy(lv = level, tp = topic?.id.orEmpty()) }
+            .map { it.copy(w = it.w.trim(), tr = it.tr.trim(), ex = it.ex.trim(), lv = level, tp = topic?.id.orEmpty()) }
+            .filter { ContentCheck.word(it) }
         val existing = known.map { it.lowercase() }.toSet()
-        val added = fresh.filter { it.w.lowercase() !in existing }
+        val added = fresh.filter { it.w.lowercase() !in existing }.distinctBy { it.w.lowercase() }
         if (added.isNotEmpty()) {
             aiWords = aiWords + added
             writeFile(aiWordsFile, aiWords)
@@ -113,7 +116,8 @@ class ContentRepository(private val context: Context) {
     suspend fun expandGrammar(ai: AiClient, topic: GrammarTopic, count: Int = 10): Int {
         val fresh = ai.grammar(topic, count).map { it.copy(topic = topic.id) }
         val existing = itemsFor(topic.id).map { it.s.lowercase() }.toSet()
-        val added = fresh.filter { it.s.isNotBlank() && it.s.lowercase() !in existing }
+        val added = fresh.filter { ContentCheck.grammar(it) && it.s.lowercase() !in existing }
+            .distinctBy { it.s.lowercase() }
         if (added.isNotEmpty()) {
             aiGrammar = aiGrammar + added
             writeFile(aiGrammarFile, aiGrammar)
@@ -129,7 +133,7 @@ class ContentRepository(private val context: Context) {
         val existing = buildItemsFor(topic.id).map { it.tr.lowercase() }.toSet()
         val added = ai.buildSentences(topic, count, existing.toList())
             .map { it.copy(topic = topic.id) }
-            .filter { it.tr.isNotBlank() && it.en.isNotBlank() && it.tr.lowercase() !in existing }
+            .filter { ContentCheck.build(it) && it.tr.lowercase() !in existing }
             .distinctBy { it.tr.lowercase() }
         if (added.isNotEmpty()) {
             aiBuild = aiBuild + added
