@@ -1,0 +1,83 @@
+package com.mocuscuk.yoldaingilizce.data
+
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.update
+import kotlinx.serialization.encodeToString
+import kotlinx.serialization.json.Json
+import java.io.File
+import java.util.concurrent.Executors
+import java.util.concurrent.TimeUnit
+import java.util.concurrent.atomic.AtomicBoolean
+
+/**
+ * The learning memory (error notebook, grammar retry queue, trip history) in memory.json,
+ * next to progress.json. Changes are visible at once; the file is written in the background,
+ * several quick changes in one go.
+ */
+class MemoryStore(dir: File) {
+    private val json = Json { ignoreUnknownKeys = true; encodeDefaults = true }
+    private val file = File(dir, FILE)
+    private val _state = MutableStateFlow(load())
+    val state: StateFlow<MemoryState> = _state.asStateFlow()
+    val value: MemoryState get() = _state.value
+
+    /** True when memory.json was there when the app started. */
+    val existed: Boolean = file.exists()
+
+    private val writer = Executors.newSingleThreadExecutor { r -> Thread(r, "memory-writer").apply { isDaemon = true } }
+    private val pending = AtomicBoolean(false)
+
+    @Synchronized
+    fun update(change: (MemoryState) -> MemoryState) {
+        _state.update(change)
+        if (pending.compareAndSet(false, true)) {
+            writer.execute {
+                pending.set(false)
+                save(_state.value)
+            }
+        }
+    }
+
+    /** Waits until the last change is on disk (tests, and before a backup). */
+    fun flush() {
+        writer.submit {}.get(5, TimeUnit.SECONDS)
+    }
+
+    // ---- error notebook ----
+
+    /** Notes a correction from the conversation. Returns true when it was new or counted again. */
+    fun addFix(said: String, fixed: String, note: String, tr: String, rule: String): Boolean {
+        val before = value
+        update { ErrorBook.add(it, said, fixed, note, tr, rule, ProgressStore.today()) }
+        return value !== before
+    }
+
+    fun dueErrors(limit: Int): List<ErrorEntry> = ErrorBook.due(value, ProgressStore.today(), limit)
+
+    fun gradeError(id: String, ok: Boolean?) = update { ErrorBook.grade(it, id, ok, ProgressStore.today()) }
+
+    fun removeError(id: String) = update { ErrorBook.remove(it, id) }
+
+    fun saveTrip(trip: TripSummary) = update { ErrorBook.saveTrip(it, trip) }
+
+    private fun load(): MemoryState =
+        runCatching { if (file.exists()) json.decodeFromString<MemoryState>(file.readText()) else null }
+            .getOrNull() ?: MemoryState()
+
+    private fun save(m: MemoryState) {
+        runCatching {
+            val tmp = File(file.parentFile, file.name + ".tmp")
+            tmp.writeText(json.encodeToString(m))
+            if (!tmp.renameTo(file)) {
+                file.delete()
+                tmp.renameTo(file)
+            }
+        }
+    }
+
+    companion object {
+        const val FILE = "memory.json"
+    }
+}

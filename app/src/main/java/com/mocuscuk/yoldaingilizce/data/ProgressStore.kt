@@ -11,9 +11,11 @@ import java.io.File
 import java.time.LocalDate
 
 /** The learner's progress, kept in one small JSON file. */
-class ProgressStore(context: Context) {
+class ProgressStore(dir: File) {
+    constructor(context: Context) : this(context.filesDir)
+
     private val json = Json { ignoreUnknownKeys = true; encodeDefaults = true }
-    private val file = File(context.filesDir, "progress.json")
+    private val file = File(dir, FILE)
     private val _state = MutableStateFlow(load())
     val state: StateFlow<Progress> = _state.asStateFlow()
     val value: Progress get() = _state.value
@@ -51,6 +53,8 @@ class ProgressStore(context: Context) {
     }
 
     companion object {
+        const val FILE = "progress.json"
+
         fun today(): Long = LocalDate.now().toEpochDay()
     }
 }

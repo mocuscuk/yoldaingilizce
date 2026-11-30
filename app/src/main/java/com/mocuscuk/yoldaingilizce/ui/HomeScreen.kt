@@ -1,6 +1,9 @@
 package com.mocuscuk.yoldaingilizce.ui
 
 import androidx.compose.foundation.background
+import androidx.compose.ui.text.style.TextDecoration
+import com.mocuscuk.yoldaingilizce.data.ErrorBook
+import com.mocuscuk.yoldaingilizce.data.MemoryState
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -100,6 +103,7 @@ fun HomeScreen(
 ) {
     val app = App.instance
     val progress by app.progress.state.collectAsStateWithLifecycle()
+    val memory by app.memory.state.collectAsStateWithLifecycle()
     var uid by remember { mutableStateOf<String?>(null) }
     LaunchedEffect(Unit) { uid = app.ai.uid() }
 
@@ -118,6 +122,7 @@ fun HomeScreen(
         StatsCard(progress)
         PlayerCard(nowTitle, nowSubtitle, isPlaying, onPrevious, onPlayPause, onNext, onEndTrip)
         JourneyHero(journey, progress) { onStart(journey.mediaId) }
+        ErrorBookCard(memory) { onStart(Lessons.ERRORS) }
 
         SectionTitle("🎮 Oyun modları")
         others.chunked(2).forEach { pair ->
@@ -502,6 +507,43 @@ private fun ModeCard(item: MediaItem, highlight: Boolean, modifier: Modifier, on
                 maxLines = 2,
                 overflow = TextOverflow.Ellipsis,
             )
+        }
+    }
+}
+
+/** The error notebook: how many sentences are open and learned, and the latest ones. */
+@Composable
+private fun ErrorBookCard(m: MemoryState, onClick: () -> Unit) {
+    Card(
+        onClick = onClick,
+        modifier = Modifier.fillMaxWidth(),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer),
+    ) {
+        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            Text("📝 Hata defteri", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+            if (m.errors.isEmpty()) {
+                Text(
+                    "Henüz boş. Serbest sohbette düzelttiğim cümleler buraya yazılır ve sonraki yolculuklarda tekrar sorulur.",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            } else {
+                Text(
+                    "${m.openErrors} açık · ${m.masteredErrors} öğrenildi",
+                    style = MaterialTheme.typography.bodyMedium,
+                )
+                ErrorBook.focus(m, 3).forEach { e ->
+                    Column {
+                        Text(
+                            e.said,
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            textDecoration = TextDecoration.LineThrough,
+                        )
+                        Text("✓ ${e.fixed}", style = MaterialTheme.typography.bodyMedium)
+                    }
+                }
+            }
         }
     }
 }

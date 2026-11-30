@@ -14,6 +14,7 @@ object Catalog {
         Triple(Lessons.JOURNEY, "Yolculuk modu", "Kelime ve gramer, sırayla"),
         Triple(Lessons.LISTENING, "Dinleme", "Kısa konuşmalar, ardından doğru/yanlış soruları"),
         Triple(Lessons.CHAT, "Serbest sohbet", "Yapay zekayla İngilizce konuş"),
+        Triple(Lessons.ERRORS, "Hata defterim", "Sohbetteki hatalarını tekrar et"),
         Triple(Lessons.VOCAB, "Kelime turu", "En yaygın kelimeler, aralıklı tekrar"),
         Triple(Lessons.REVIEW, "Öğrenilen kelimeleri tekrar et", "Sadece çalıştığın kelimeler, yeni kelime yok"),
         Triple(Lessons.GRAMMAR, "Gramer merdiveni", "Kolaydan zora, 100 konu"),
