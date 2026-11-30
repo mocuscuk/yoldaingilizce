@@ -8,7 +8,11 @@ import com.mocuscuk.yoldaingilizce.audio.Lang
 import com.mocuscuk.yoldaingilizce.audio.Speaker
 import com.mocuscuk.yoldaingilizce.audio.VoiceCommands
 import com.mocuscuk.yoldaingilizce.data.ContentRepository
+import com.mocuscuk.yoldaingilizce.data.EventLog
+import com.mocuscuk.yoldaingilizce.data.LearningEvent
+import com.mocuscuk.yoldaingilizce.data.MemoryStore
 import com.mocuscuk.yoldaingilizce.data.ProgressStore
+import com.mocuscuk.yoldaingilizce.data.Skill
 import com.mocuscuk.yoldaingilizce.data.TripTracker
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
@@ -30,8 +34,9 @@ private const val TR_RATE = 1.2f
 /**
  * What the driver can "say": with the steering wheel buttons (NEXT, PREV)
  * or by voice ("biliyorum", "bilmiyorum", "tekrar", and "anlat" in grammar).
+ * DELETE ("sil") removes a sentence from the error notebook.
  */
-enum class Input { NEXT, PREV, REPEAT, EXPLAIN }
+enum class Input { NEXT, PREV, REPEAT, EXPLAIN, DELETE }
 
 /** Thrown when the driver says "bitir": the lesson stops and the trip summary is spoken. */
 class EndTrip : Exception("Trip ended by voice")
@@ -54,6 +59,10 @@ class LessonContext(
     val content: ContentRepository,
     val ai: AiClient,
     val trip: TripTracker,
+    /** Error notebook, grammar retry queue and trip history. */
+    val memory: MemoryStore,
+    /** Every answer, one line each. */
+    val events: EventLog,
     /** Speech recognition, or null when voice answers are switched off. */
     private val ear: Ear?,
     /** For background work that must not hold up the lesson. */
@@ -87,6 +96,14 @@ class LessonContext(
 
     /** When true, saying "anlat" returns [Input.EXPLAIN]. Only grammar questions use it. */
     var acceptExplain: Boolean = false
+
+    /** When true, saying "sil" returns [Input.DELETE]. Only the error notebook uses it. */
+    var acceptDelete: Boolean = false
+
+    /** Writes one answer to the event log. Never fails. */
+    fun log(skill: Skill, kind: String, item: String, ok: Boolean?, topic: String = "") {
+        runCatching { events.log(LearningEvent(System.currentTimeMillis(), skill, kind, item.take(300), ok, topic)) }
+    }
 
     fun show(title: String, subtitle: String) = onDisplay(title, subtitle)
 
@@ -273,11 +290,12 @@ class LessonContext(
         val e = ear ?: return
         while (true) {
             val heard = e.hear(Lang.TR) ?: return
-            when (VoiceCommands.parse(heard)) {
+            when (VoiceCommands.parse(heard, delete = acceptDelete)) {
                 VoiceCommands.Command.YES -> input.value = Input.NEXT
                 VoiceCommands.Command.NO -> input.value = Input.PREV
                 VoiceCommands.Command.REPEAT -> input.value = Input.REPEAT
                 VoiceCommands.Command.END -> ended.value = true
+                VoiceCommands.Command.DELETE -> input.value = Input.DELETE
                 VoiceCommands.Command.EXPLAIN -> {
                     if (!acceptExplain) {
                         delay(250)

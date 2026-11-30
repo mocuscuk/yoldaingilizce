@@ -61,7 +61,6 @@ internal suspend fun LessonContext.produceWord(word: Word, hint: Boolean): Input
                 VoiceCommands.Command.END -> throw EndTrip()
                 VoiceCommands.Command.NO -> {
                     reveal(word)
-                    noteMistake("word", word.tr, "", word.w, "")
                     return Input.PREV
                 }
                 else -> Unit
@@ -81,14 +80,12 @@ internal suspend fun LessonContext.produceWord(word: Word, hint: Boolean): Input
         }
         is Heard.Button -> {
             reveal(word)
-            if (heard.input == Input.PREV) noteMistake("word", word.tr, "", word.w, "")
             return heard.input.takeIf { it == Input.NEXT || it == Input.PREV }
         }
         Heard.Silence -> {
             reveal(word)
             tr("Biliyor muydun? Biliyorum ya da bilmiyorum de.", interruptible = true)
             val answer = awaitAnswer(6_000) { reveal(word) }
-            if (answer == Input.PREV) noteMistake("word", word.tr, "", word.w, "")
             return answer
         }
     }
@@ -102,7 +99,6 @@ private suspend fun LessonContext.produceWordByButtons(word: Word, hint: Boolean
         tr(if (hint) "Bildin mi? Bildiysen ileri, bilmediysen geri." else "Bildin mi?", interruptible = true)
         awaitAnswer(6_000) { reveal(word) }
     }
-    if (answer == Input.PREV) noteMistake("word", word.tr, "", word.w, "")
     return answer
 }
 
@@ -117,7 +113,8 @@ private suspend fun LessonContext.reveal(word: Word) {
 /**
  * Sentence building: a short Turkish sentence on the current grammar topic is said,
  * the learner says it in English, and the AI checks it and corrects it with a short
- * Turkish note. Mistakes go into the error notebook. Without voice answers (or without
+ * Turkish note. Wrong answers the learner actually said go into the error notebook
+ * ("I don't know" only counts in the score). Without voice answers (or without
  * a connection) the learner thinks, hears a good answer and says if they got it.
  * With [fetchIfEmpty], waits a little for new sentences when none are stored.
  */
@@ -194,12 +191,7 @@ private suspend fun LessonContext.buildOne(topic: GrammarTopic, item: BuildItem)
             tr("Şöyle söylenir:")
             show(item.en, item.tr)
             say(item.en, Lang.EN, factor = 0.9f)
-            if (heard.input == Input.PREV) {
-                noteMistake("build", item.tr, "", item.en, "", topic.id)
-                false
-            } else {
-                null
-            }
+            if (heard.input == Input.PREV) false else null
         }
         is Heard.Speech -> {
             if (VoiceCommands.isEndOfChat(heard.text) && heard.text.split(" ").size <= 2) throw EndTrip()
@@ -268,7 +260,6 @@ private suspend fun LessonContext.buildByButtons(topic: GrammarTopic, item: Buil
         tr("Bildin mi?", interruptible = true)
         awaitAnswer(6_000) { say(item.en, Lang.EN, factor = 0.8f) }
     }
-    if (answer == Input.PREV) noteMistake("build", item.tr, "", item.en, "", topic.id)
     return when (answer) {
         Input.NEXT -> true
         Input.PREV -> false

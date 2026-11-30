@@ -1,20 +1,25 @@
 package com.mocuscuk.yoldaingilizce.lesson
 
-import com.mocuscuk.yoldaingilizce.data.Mistake
-import com.mocuscuk.yoldaingilizce.data.ProgressStore
-
-/** How many mistakes the notebook keeps. */
-private const val MAX_MISTAKES = 300
+import com.mocuscuk.yoldaingilizce.data.Skill
 
 /**
- * Writes a mistake into the error notebook. [kind] is "word" or "build",
- * [prompt] is what was asked in Turkish, [said] what the learner said,
- * [correct] the right answer and [why] a short Turkish note.
+ * Writes a mistake into the error notebook, from any lesson. [prompt] is the Turkish
+ * meaning (asked again later as "say it in English"), [said] what the learner said,
+ * [correct] the right English, [why] a short Turkish explanation, [kind] a short label
+ * such as "word", "build" or a grammar rule. Returns true when it was noted.
  */
-fun LessonContext.noteMistake(kind: String, prompt: String, said: String, correct: String, why: String, topic: String = "") {
-    val entry = Mistake(kind, prompt, said, correct, why, topic, ProgressStore.today())
-    store.update { p ->
-        val rest = p.mistakes.filterNot { it.kind == kind && it.prompt == prompt }
-        p.copy(mistakes = (rest + entry).takeLast(MAX_MISTAKES))
+fun LessonContext.noteMistake(
+    kind: String,
+    prompt: String,
+    said: String,
+    correct: String,
+    why: String,
+    topic: String = "",
+): Boolean {
+    val noted = memory.addFix(said = said, fixed = correct, note = why, tr = prompt, rule = kind)
+    if (noted) {
+        trip.newError()
+        log(Skill.SPEAKING, "mistake_$kind", correct, ok = false, topic = topic)
     }
+    return noted
 }

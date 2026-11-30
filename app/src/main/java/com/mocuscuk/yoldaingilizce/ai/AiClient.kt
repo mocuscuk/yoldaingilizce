@@ -90,14 +90,23 @@ class AiClient(private val context: Context) {
     /**
      * One turn of the free conversation. [history] holds (speaker, text) pairs,
      * speaker "tutor" or "learner", oldest first; the last one is what the learner just said
-     * (or nothing, to start).
+     * (or nothing, to start). [focus] holds corrected sentences of recent mistakes and
+     * [grammar] the grammar topic being studied, so the tutor can give a chance to use them.
      */
-    suspend fun chat(history: List<Pair<String, String>>, level: String, topic: WordTopic?): ChatReply {
+    suspend fun chat(
+        history: List<Pair<String, String>>,
+        level: String,
+        topic: WordTopic?,
+        focus: List<String> = emptyList(),
+        grammar: String = "",
+    ): ChatReply {
         val text = call(
             mapOf(
                 "task" to "chat",
                 "level" to level,
                 "topic" to (topic?.en ?: ""),
+                "focus" to focus.take(3).map { it.take(200) },
+                "grammar" to grammar.take(100),
                 "history" to history.takeLast(16).map { (who, said) -> mapOf("who" to who, "text" to said.take(400)) },
             ),
             timeoutMs = 45_000,
@@ -134,6 +143,10 @@ class AiClient(private val context: Context) {
         val note: String = "",
         /** The tutor's next line in English. */
         val reply: String = "",
+        /** Turkish meaning of [fixed], empty when there was no correction (or an older server). */
+        val tr: String = "",
+        /** Short label of the rule behind the correction, e.g. "past simple". */
+        val rule: String = "",
     )
 
     /** The tutor's verdict on a built sentence. */

@@ -47,6 +47,10 @@ const ChatTurn = z.object({
     .describe("The learner's last sentence rewritten as natural, correct English; empty if it was already fine"),
   note: z.string().describe("One short Turkish sentence explaining the main correction; empty when fixed is empty"),
   reply: z.string().describe("Your next spoken line in English: react briefly and ask one simple question"),
+  tr: z.string().describe("Natural Turkish meaning of the fixed sentence; empty when fixed is empty"),
+  rule: z
+    .string()
+    .describe("Two to four English words naming the rule behind the correction, like past simple; empty when fixed is empty"),
 });
 
 const BuildBatch = z.object({
@@ -215,20 +219,36 @@ async function chat(client: Anthropic, data: Record<string, unknown>) {
     ? history.map((t) => `${t.who}: ${t.text}`).join("\n")
     : "(The conversation has not started yet.)";
   const lastIsLearner = history.length > 0 && history[history.length - 1].who === "Learner";
+  const focus = Array.isArray(data.focus)
+    ? data.focus.map((f) => text(f, 200)).filter(Boolean).slice(0, 3)
+    : [];
+  const grammarTopic = text(data.grammar, 100);
+  const memory =
+    (focus.length
+      ? `Earlier the learner made mistakes that were corrected to: ${focus.map((f) => `"${f}"`).join("; ")}. ` +
+        `When it fits naturally, ask questions that give them a chance to use these correct forms, ` +
+        `but never mention the old mistakes. `
+      : "") +
+    (grammarTopic
+      ? `They are currently studying the grammar topic "${grammarTopic}"; now and then ask a question that invites it. `
+      : "");
   const prompt =
     `You are a friendly English conversation partner for a Turkish adult at CEFR level ${lv}. ` +
     `The learner is driving, so everything is spoken: keep it light and easy, never ask them to look ` +
     `at, read or write anything, and avoid stressful or emotional subjects. ` +
     (topic ? `Prefer the theme: ${topic}. ` : `Talk about everyday life: work, commuting, family, plans, hobbies. `) +
-    `Use simple words for level ${lv} and at most two short sentences per reply, ending with one easy question.\n\n` +
+    `Use simple words for level ${lv} and at most two short sentences per reply, ending with one easy question. ` +
+    memory +
+    `\n\n` +
     `Conversation so far:\n${transcript}\n\n` +
     (lastIsLearner
       ? `The learner's last line comes from speech recognition, so ignore missing punctuation, capital letters ` +
         `and obvious recognition mistakes. If it has a real grammar or word choice mistake, put the natural ` +
         `correct version in "fixed" and explain the main point in one short Turkish sentence in "note". ` +
-        `If it is fine or only slightly unnatural, leave both empty. Then write your reply.`
+        `Then put the natural Turkish meaning of the fixed sentence in "tr" and name the rule in two to four ` +
+        `English words in "rule". If it is fine or only slightly unnatural, leave all four empty. Then write your reply.`
       : `Start the conversation: greet the learner in one short sentence and ask one easy question. ` +
-        `Leave "fixed" and "note" empty.`);
+        `Leave "fixed", "note", "tr" and "rule" empty.`);
   return ask(client, prompt, ChatTurn);
 }
 

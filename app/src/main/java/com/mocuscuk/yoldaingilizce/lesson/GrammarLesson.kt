@@ -3,6 +3,8 @@ package com.mocuscuk.yoldaingilizce.lesson
 import com.mocuscuk.yoldaingilizce.audio.Lang
 import com.mocuscuk.yoldaingilizce.data.GrammarItem
 import com.mocuscuk.yoldaingilizce.data.GrammarTopic
+import com.mocuscuk.yoldaingilizce.data.RetryEntry
+import com.mocuscuk.yoldaingilizce.data.Skill
 import kotlinx.coroutines.launch
 import java.util.Collections
 import kotlin.random.Random
@@ -54,6 +56,21 @@ private val generating: MutableSet<String> = Collections.synchronizedSet(mutable
 /** Sentences answered wrongly, each with the number of questions still to wait. */
 private val retryQueue = mutableListOf<Pair<GrammarItem, Int>>()
 
+/** After the app was closed: the retry queue and recent sentences come back from memory.json. */
+private fun LessonContext.restoreGrammarQueue() {
+    if (retryQueue.isNotEmpty() || recentlyAsked.isNotEmpty()) return
+    val m = memory.value
+    m.grammarRetry.forEach { retryQueue.add(it.item to it.wait) }
+    m.grammarRecent.forEach { recentlyAsked.addLast(it) }
+}
+
+/** Keeps the retry queue and recent sentences in memory.json, so closing the app loses nothing. */
+private fun LessonContext.saveGrammarQueue() {
+    val retry = retryQueue.takeLast(30).map { RetryEntry(it.first, it.second) }
+    val recent = recentlyAsked.toList().takeLast(60)
+    memory.update { it.copy(grammarRetry = retry, grammarRecent = recent) }
+}
+
 private enum class Move { UP, DOWN, FINISHED, HELP, PASSED, PASSED_LAST }
 
 /**
@@ -65,10 +82,12 @@ private enum class Move { UP, DOWN, FINISHED, HELP, PASSED, PASSED_LAST }
  */
 suspend fun LessonContext.grammarRound(questions: Int = 8, explain: Boolean = false) {
     acceptExplain = true
+    restoreGrammarQueue()
     try {
         if (store.value.grammarMixed) mixedReview(questions, explain) else ladder(questions, explain)
     } finally {
         acceptExplain = false
+        saveGrammarQueue()
     }
     store.markActiveToday()
 }
@@ -108,6 +127,7 @@ private suspend fun LessonContext.ladder(questions: Int, explain: Boolean) {
         feedback(item, correct)
         tickRetries()
         if (!correct) retryQueue.add(item to RETRY_AFTER)
+        saveGrammarQueue()
         val before = content.topicIndex(store.value)
         val move = recordLadder(topic, item, correct)
         when (move) {
@@ -269,6 +289,7 @@ private suspend fun LessonContext.askSentence(topic: GrammarTopic, item: Grammar
 
 private suspend fun LessonContext.feedback(item: GrammarItem, correct: Boolean) {
     trip.grammar(correct)
+    log(Skill.GRAMMAR, "grammar", item.s, correct, item.topic)
     if (correct) {
         store.addXp(10)
         tr("Doğru!")

@@ -79,21 +79,6 @@ data class BuildItem(
     val en: String,
 )
 
-/**
- * One entry of the error notebook: what was asked (in Turkish), what the learner said,
- * the right answer and a short Turkish note. [kind] is "word" or "build".
- */
-@Serializable
-data class Mistake(
-    val kind: String,
-    val prompt: String,
-    val said: String,
-    val correct: String,
-    val why: String = "",
-    val topic: String = "",
-    val day: Long = 0,
-)
-
 /** A listening question: an English sentence, its Turkish meaning and two close but wrong meanings. */
 @Serializable
 data class ListenItem(
@@ -137,6 +122,8 @@ data class WordState(
 
 @Serializable
 data class Progress(
+    /** Data format, see [Migrations]. 1 in files saved before the field existed. */
+    val schema: Int = 1,
     val placementDone: Boolean = false,
     /** Word level from the placement test. Sets where the word list starts. */
     val level: String = "A1",
@@ -196,8 +183,6 @@ data class Progress(
     val wordTopic: String = "",
     /** Hashes of Turkish sentences already given to build, so new ones come first. */
     val buildAsked: List<Int> = emptyList(),
-    /** Error notebook: the latest mistakes from speaking practice, oldest first. */
-    val mistakes: List<Mistake> = emptyList(),
     /** The last finished trip, shown on the phone. */
     val lastTrip: TripSummary? = null,
 ) {
@@ -224,6 +209,8 @@ data class Progress(
 /** What happened during one drive. */
 @Serializable
 data class TripSummary(
+    /** Wall clock millis when the trip started; 0 in trips saved before trips had ids. */
+    val id: Long = 0,
     val day: Long = 0,
     val minutes: Int = 0,
     val words: Int = 0,
@@ -235,9 +222,14 @@ data class TripSummary(
     /** Turkish sentences said in English, and how many were right. */
     val built: Int = 0,
     val builtRight: Int = 0,
+    /** Mistakes written into the error notebook on this trip. */
+    val newErrors: Int = 0,
+    /** Error notebook sentences asked again, and how many of them were right. */
+    val errorReview: Int = 0,
+    val errorRight: Int = 0,
     val xp: Int = 0,
     /** False when the trip ended without the spoken summary (e.g. the car was turned off). */
     val spoken: Boolean = false,
 ) {
-    val empty: Boolean get() = words == 0 && grammar == 0 && chatTurns == 0 && built == 0
+    val empty: Boolean get() = words == 0 && grammar == 0 && chatTurns == 0 && built == 0 && errorReview == 0
 }

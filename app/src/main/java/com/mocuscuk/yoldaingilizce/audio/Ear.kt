@@ -107,23 +107,29 @@ class Ear(context: Context) {
 
 /** Turkish voice answers mapped to the steering wheel meanings. */
 object VoiceCommands {
-    enum class Command { YES, NO, REPEAT, END, EXPLAIN }
+    enum class Command { YES, NO, REPEAT, END, EXPLAIN, DELETE }
 
     private val tr = java.util.Locale.forLanguageTag("tr-TR")
 
     private val end = listOf("bitir", "yolculuk bitti", "bitti", "kapat", "finish", "stop")
+    /** Removes a wrongly noted sentence from the error notebook. Only understood there. */
+    private val delete = listOf("sil", "defterden sil", "kaldır", "delete")
     private val explain = listOf("anlat", "açıkla", "konu anlatımı", "explain")
     private val repeat = listOf("tekrar", "bir daha", "yeniden", "anlamadım", "repeat", "again")
     private val no = listOf("bilmiyorum", "bilmiyom", "bilemedim", "bilmedim", "hayır", "yanlış", "değil", "no", "wrong", "don't know")
     private val yes = listOf("biliyorum", "biliyom", "bildim", "evet", "doğru", "yes", "correct", "i know")
 
-    /** The first transcript that means something, or null. */
-    fun parse(candidates: List<String>): Command? {
+    /**
+     * The first transcript that means something, or null.
+     * With [delete], "sil" is understood too.
+     */
+    fun parse(candidates: List<String>, delete: Boolean = false): Command? {
         for (raw in candidates) {
             val t = " " + raw.lowercase(tr).replace(Regex("[^\\p{L}' ]"), " ") + " "
             // "No" words first, so that "doğru değil" counts as no.
             when {
                 end.any { " $it " in t } -> return Command.END
+                delete && this.delete.any { " $it " in t } -> return Command.DELETE
                 explain.any { it in t } -> return Command.EXPLAIN
                 repeat.any { it in t } -> return Command.REPEAT
                 no.any { " $it " in t || (it.length > 5 && it in t) } -> return Command.NO

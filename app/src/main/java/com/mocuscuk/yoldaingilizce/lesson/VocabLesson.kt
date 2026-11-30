@@ -3,6 +3,7 @@ package com.mocuscuk.yoldaingilizce.lesson
 import com.mocuscuk.yoldaingilizce.audio.Lang
 import com.mocuscuk.yoldaingilizce.data.LEVELS
 import com.mocuscuk.yoldaingilizce.data.ProgressStore
+import com.mocuscuk.yoldaingilizce.data.Skill
 import com.mocuscuk.yoldaingilizce.data.Word
 import com.mocuscuk.yoldaingilizce.data.WordState
 import com.mocuscuk.yoldaingilizce.data.levelIndex
@@ -144,6 +145,7 @@ private suspend fun LessonContext.askWord(word: Word, promptHint: Boolean): Inpu
 }
 
 private fun LessonContext.grade(word: Word, knew: Boolean?) {
+    log(Skill.VOCAB, "word", word.w, knew, word.tp)
     val today = ProgressStore.today()
     store.update { p ->
         val old = p.words[word.w] ?: WordState()

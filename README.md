@@ -38,6 +38,7 @@ dersi arabaya binince telefondaki **Oynat** tuşuyla başlat, sonra telefonu bı
 - **Türkçeden İngilizceye:** Daha önce bildiğin kelimelerde artık Türkçesi söylenir, sen İngilizcesini sesli söylersin, uygulama ses tanımayla kontrol eder (yanlış duyduysa ileri tuşuyla doğru saydırabilirsin). Sesli cevap kapalıysa düşünme süresinden sonra doğrusu söylenir, ileri ya da geri tuşuna basarsın. Cümle kurmada gramer konuna uygun 5-10 kelimelik bir Türkçe cümle söylenir, sen İngilizcesini kurarsın; yapay zeka kontrol eder, düzeltir ve kısa bir Türkçe açıklama yapar. Hatalar hata defterine yazılır. Yolculuk modunda her iki turda bir 3 cümle gelir; ayrıca **Türkçeden İngilizceye** modu olarak da başlatılabilir. Cümle kontrolü için fonksiyonların yeniden yüklenmesi gerekir: `firebase deploy --only functions`.
 - **Serbest sohbet:** Yapay zeka İngilizce bir soru sorar, sen İngilizce cevap verirsin. Cümlende hata varsa önce doğrusunu ve kısa bir Türkçe açıklama söyler, sonra sohbete devam eder. "Stop" ya da "bitir" deyince biter. İleri tuşu konuyu değiştirir, geri tuşu son cümleyi tekrarlar. İnternet ve mikrofon gerekir.
 - **Kelime konusu:** İş İngilizcesi, Seyahat ya da Günlük konuşma. Android Auto'da **Kelime konusu** klasöründen ya da telefondan seçilir. Yeni kelimeler o konudan gelir (her konu için 30 kelime içinde gelir, bitince yapay zeka yenilerini üretir). Sohbet de o konuda olur.
+- **Hata defteri:** Sohbette düzeltilen cümleler deftere yazılır ve sonraki yolculuklarda sürerken tekrar sorulur: ya Türkçesini duyup İngilizcesini söylersin, ya da cümleyi duyup doğru mu yanlış mı diye cevaplarsın. Bildikçe aralar açılır (1, 3, 7, 21 gün), beş kez doğru bilinen cümle öğrenilmiş sayılır. Yolculuk modu her turun başında vadesi gelen en fazla 3 cümleyi sorar; **Hata defterim** modu hepsini sorar. Yanlış not edilmiş bir cümle için "sil" demen yeterli. İnternetsiz çalışır.
 - **Yolculuk özeti:** "Bitir" deyince ya da Android Auto ekranındaki **Bitir** tuşuna basınca bu yolculukta kaç kelime çalıştığını, kaç yenisini öğrendiğini, gramer sonucunu ve kaç günlük serin olduğunu söyler. Araba özetten önce kapanırsa, bir sonraki yolculuğun başında kısaca söyler.
 
 Uygulama yapay zeka olmadan da çalışır (130 kelime ve 120 gramer sorusu içinde gelir).
@@ -96,7 +97,9 @@ Sadece `ALLOWED_UIDS` listesindeki telefonlar çağırabilir, böylece anahtarı
 app/                     Android uygulaması (Kotlin, Jetpack Compose, Media3)
   playback/              Android Auto medya servisi ve "ders oynatıcı"
   lesson/                Seviye testi, kelime turu, gramer merdiveni, yolculuk modu
-  data/                  İçerik ve ilerleme (JSON dosyaları)
+  data/                  İçerik ve ilerleme (JSON dosyaları): progress.json, memory.json
+                         (hata defteri, yolculuk geçmişi), events/ (her cevap, aylık dosya),
+                         backups/ (format yükseltmeden önce progress.json yedeği)
   ai/                    Firebase Functions istemcisi
   assets/                Başlangıç kelimeleri ve gramer soruları
 functions/               Firebase Cloud Function: Claude proxy
