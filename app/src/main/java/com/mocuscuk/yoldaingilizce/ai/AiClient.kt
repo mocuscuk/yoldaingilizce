@@ -4,6 +4,7 @@ import android.content.Context
 import com.google.firebase.FirebaseApp
 import com.google.firebase.auth.FirebaseAuth
 import com.google.firebase.functions.FirebaseFunctions
+import com.mocuscuk.yoldaingilizce.data.BuildItem
 import com.mocuscuk.yoldaingilizce.data.Dialogue
 import com.mocuscuk.yoldaingilizce.data.GrammarItem
 import com.mocuscuk.yoldaingilizce.data.GrammarTopic
@@ -54,6 +55,37 @@ class AiClient(private val context: Context) {
         return json.decodeFromString<GrammarBatch>(text).items.map {
             GrammarItem(topic = topic.id, s = it.s, ok = it.ok, fix = it.fix, why = it.why)
         }
+    }
+
+    /** Short Turkish sentences (5 to 10 words) to say in English, on this grammar topic. */
+    suspend fun buildSentences(topic: GrammarTopic, count: Int, exclude: List<String>): List<BuildItem> {
+        val text = call(
+            mapOf(
+                "task" to "sentences",
+                "topic" to topic.title,
+                "topicTr" to topic.tr,
+                "level" to topic.lv,
+                "count" to count,
+                "exclude" to exclude.takeLast(60),
+            )
+        )
+        return json.decodeFromString<BuildBatch>(text).items.map { BuildItem(topic = topic.id, tr = it.tr, en = it.en) }
+    }
+
+    /** Checks the learner's spoken English for a Turkish sentence. */
+    suspend fun checkSentence(tr: String, en: String, said: List<String>, level: String, topic: GrammarTopic?): Check {
+        val text = call(
+            mapOf(
+                "task" to "check",
+                "tr" to tr,
+                "en" to en,
+                "said" to said.take(3).map { it.take(300) },
+                "level" to level,
+                "topic" to (topic?.title ?: ""),
+            ),
+            timeoutMs = 30_000,
+        )
+        return json.decodeFromString<Check>(text)
     }
 
     /**
@@ -137,6 +169,23 @@ class AiClient(private val context: Context) {
         /** Short label of the rule behind the correction, e.g. "past simple". */
         val rule: String = "",
     )
+
+    /** The tutor's verdict on a built sentence. */
+    @Serializable
+    data class Check(
+        /** True when the meaning and the grammar are right (small slips of speech recognition aside). */
+        val ok: Boolean = false,
+        /** The learner's sentence corrected, or the best answer; empty when it was already fine. */
+        val fixed: String = "",
+        /** One short Turkish sentence on the main mistake; empty when ok. */
+        val note: String = "",
+    )
+
+    @Serializable
+    private data class BuildBatch(val items: List<RawBuild>)
+
+    @Serializable
+    private data class RawBuild(val tr: String, val en: String)
 
     @Serializable
     private data class DialogueBatch(val dialogues: List<RawDialogue>)

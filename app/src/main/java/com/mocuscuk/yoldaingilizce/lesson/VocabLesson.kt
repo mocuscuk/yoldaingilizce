@@ -20,6 +20,21 @@ suspend fun LessonContext.vocabRound(size: Int = 15, newWords: Int = 6) {
 }
 
 /**
+ * Turkish to English only: words you studied, the ones you knew most recently first.
+ * You hear the Turkish and say (or think of) the English.
+ */
+suspend fun LessonContext.speakWordsRound(size: Int = 12) {
+    wordRound(
+        reviewQueue(size),
+        title = "Türkçeden İngilizceye kelime",
+        empty = "Henüz çalıştığın kelime yok. Önce kelime turuyla birkaç kelime çalış.",
+        done = "Kelimeler bitti. %d kelimenin İngilizcesini denedin.",
+        doneKnown = "Kelimeler bitti. %d kelimenin İngilizcesini denedin, %d tanesini bildin.",
+        reverse = { true },
+    )
+}
+
+/**
  * Reviews only words already studied, whatever their due date: words you knew
  * at least once come first, weakest box and longest-waiting first. No new words.
  */
@@ -39,6 +54,8 @@ private suspend fun LessonContext.wordRound(
     empty: String,
     done: String = "Kelime turu bitti. %d kelime çalıştın.",
     doneKnown: String = "Kelime turu bitti. %d kelime çalıştın, %d tanesini bildin.",
+    /** Words asked Turkish to English. By default: words you knew last time (box 1 and up). */
+    reverse: (Word) -> Boolean = { (store.value.words[it.w]?.box ?: 0) >= 1 },
 ) {
     val queue = words.toMutableList()
     if (queue.isEmpty()) {
@@ -50,6 +67,13 @@ private suspend fun LessonContext.wordRound(
     tr("$title. ${queue.size} kelime.")
     if (store.value.seenWords < 20) {
         tr("Kelimeyi biliyorsan ileri, bilmiyorsan geri tuşuna bas.")
+    }
+    if (!store.value.speakHintDone && queue.any(reverse)) {
+        tr(
+            if (voiceOn) "Bazı kelimelerin Türkçesini söyleyeceğim. O zaman İngilizcesini sesli söyle, ben kontrol edeyim."
+            else "Bazı kelimelerin Türkçesini söyleyeceğim. İngilizcesini düşün, sonra ben söyleyeceğim."
+        )
+        store.update { it.copy(speakHintDone = true) }
     }
     if (voiceOn && !store.value.voiceHintDone) {
         tr("İstersen konuşarak da cevap verebilirsin. Biliyorum, bilmiyorum ya da tekrar de.")
@@ -63,7 +87,7 @@ private suspend fun LessonContext.wordRound(
         val word = queue[index]
         index++
         val isNew = word.w !in store.value.words
-        val answer = askWord(word, promptHint = index <= 3)
+        val answer = if (!isNew && reverse(word)) produceWord(word, hint = index <= 3) else askWord(word, promptHint = index <= 3)
         trip.word(isNew = isNew, knew = when (answer) { Input.NEXT -> true; Input.PREV -> false; else -> null })
         when (answer) {
             Input.NEXT -> {

@@ -14,6 +14,8 @@ object Lessons {
     /** Plays the current grammar topic's explanation, then asks questions. */
     const val GRAMMAR_EXPLAIN = "grammar_explain"
     const val CHAT = "chat"
+    /** Turkish to English: words, then short sentences on the grammar topic. */
+    const val SPEAK = "speak"
     const val LISTENING = "listening"
     /** Mistakes from the conversation, asked again. */
     const val ERRORS = "errors"
@@ -36,6 +38,7 @@ object Lessons {
                 id == REVIEW -> ctx.reviewRound(size = 20)
                 id == GRAMMAR -> ctx.grammarRound(questions = 15)
                 id == GRAMMAR_EXPLAIN -> ctx.grammarRound(questions = 15, explain = true)
+                id == SPEAK -> ctx.speakRound()
                 id == LISTENING -> ctx.listeningRound(dialogues = 4)
                 id == CHAT -> if (!ctx.chat()) ctx.journey(greet = false)
                 id == ERRORS -> ctx.errorReview(max = 15)
@@ -56,6 +59,7 @@ object Lessons {
             listOf("iş ingilizce", "business", "ofis", " iş ").any { it in q } -> TOPIC_PREFIX + "business"
             listOf("günlük", "daily").any { it in q } -> TOPIC_PREFIX + "daily"
             listOf("karışık", "mixed").any { it in q } -> TOPIC_PREFIX + TOPIC_ALL
+            listOf("türkçeden", "cümle kur", "speak", "say it").any { it in q } -> SPEAK
             listOf("hata", "defter", "mistake").any { it in q } -> ERRORS
             listOf("sohbet", "konuş", "chat", "conversation", "talk").any { it in q } -> CHAT
             listOf("özet", "summary", "bitir").any { it in q } -> SUMMARY
@@ -107,6 +111,11 @@ suspend fun LessonContext.journey(greet: Boolean = true) {
         gap(800)
         grammarRound(questions = 8)
         gap(800)
+        // Short Turkish to English sentences on the same topic, taking turns with listening.
+        if (round % 2 == 1 && canBuild()) {
+            buildRound(count = 3)
+            gap(800)
+        }
         round++
         if (round % 2 == 1) {
             listeningRound(dialogues = 1)
@@ -143,5 +152,6 @@ private fun LessonContext.prefetch() {
             }
         }
         quietly { prefetchGrammar() }
+        quietly { prefetchBuild() }
     }
 }
