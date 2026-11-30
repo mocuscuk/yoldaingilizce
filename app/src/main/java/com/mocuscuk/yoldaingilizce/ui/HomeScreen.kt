@@ -158,7 +158,11 @@ private fun Header(p: Progress) {
                 .padding(horizontal = 14.dp, vertical = 8.dp),
         ) {
             Text(
-                if (p.placementDone) "🏅 ${p.level}" else "🏅 ?",
+                when {
+                    !p.placementDone -> "🏅 ?"
+                    p.grammarLevelOrWord == p.level -> "🏅 ${p.level}"
+                    else -> "🏅 Kelime ${p.level} · Gramer ${p.grammarLevelOrWord}"
+                },
                 fontWeight = FontWeight.Black,
                 color = Color(0xFF3A2400),
             )

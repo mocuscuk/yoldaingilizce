@@ -20,6 +20,7 @@ class ContentRepository(private val context: Context) {
     private val seedWords: List<Word> by lazy { readAsset("words.json") }
     private val topicWords: List<Word> by lazy { readAsset("topic_words.json") }
     private val seedGrammar: GrammarFile by lazy { readAsset("grammar.json") }
+    private val listening: List<ListenItem> by lazy { readAsset("listening.json") }
 
     @Volatile private var aiWords: List<Word> = readFile(aiWordsFile) ?: emptyList()
     @Volatile private var aiGrammar: List<GrammarItem> = readFile(aiGrammarFile) ?: emptyList()
@@ -58,6 +59,9 @@ class ContentRepository(private val context: Context) {
         val ids = topics.filter { it.lv == level }.map { it.id }.toSet()
         return seedGrammar.items.filter { it.topic in ids }
     }
+
+    /** Listening questions at this level. */
+    fun listeningAt(level: String): List<ListenItem> = listening.filter { it.lv == level }
 
     /** Asks the AI for new words at this level (and theme). Returns how many were added. */
     suspend fun expandWords(ai: AiClient, level: String, count: Int = 30, topic: WordTopic? = null): Int {

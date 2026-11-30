@@ -17,7 +17,7 @@ object Catalog {
         Triple(Lessons.REVIEW, "Öğrenilen kelimeleri tekrar et", "Sadece çalıştığın kelimeler, yeni kelime yok"),
         Triple(Lessons.GRAMMAR, "Gramer merdiveni", "Kolaydan zora, 100 konu"),
         Triple(Lessons.GRAMMAR_EXPLAIN, "Gramer konu anlatımı", "Şu anki konuyu dinle, sonra soru çöz"),
-        Triple(Lessons.PLACEMENT, "Seviye tespiti", "Yaklaşık 10 dakika"),
+        Triple(Lessons.PLACEMENT, "Seviye tespiti", "Yaklaşık 15 dakika, kelime ve gramer ayrı"),
         Triple(Lessons.SUMMARY, "Yolculuk özeti", "Bugün ne öğrendin, serin kaç gün"),
     )
 

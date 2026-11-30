@@ -71,6 +71,15 @@ data class GrammarFile(
     val items: List<GrammarItem>,
 )
 
+/** A listening question: an English sentence, its Turkish meaning and two close but wrong meanings. */
+@Serializable
+data class ListenItem(
+    val lv: String,
+    val en: String,
+    val tr: String,
+    val wrong: List<String>,
+)
+
 /** Leitner box for one word. due is an epoch day. */
 @Serializable
 data class WordState(
@@ -83,7 +92,10 @@ data class WordState(
 @Serializable
 data class Progress(
     val placementDone: Boolean = false,
+    /** Word level from the placement test. Sets where the word list starts. */
     val level: String = "A1",
+    /** Grammar level from the placement test; empty in files saved before it was measured apart. */
+    val grammarLevel: String = "",
     val words: Map<String, WordState> = emptyMap(),
     /** Position on the ladder. Kept in step with [grammarTopicId], which wins when they differ. */
     val grammarTopic: Int = 0,
@@ -112,6 +124,13 @@ data class Progress(
     val grammarHelped: Boolean = false,
     /** Topics the learner moved past after getting stuck. Mixed review asks them more. */
     val grammarWeak: Set<String> = emptySet(),
+    /** Ladder sections (0 = topics 1 to 10) whose checkpoint exam was already taken. */
+    val grammarCheckpoints: Set<Int> = emptySet(),
+    /**
+     * Topics missed in a checkpoint exam, with how many right answers are still needed
+     * to clear them. The ladder mixes in questions from these topics until they are cleared.
+     */
+    val grammarReview: Map<String, Int> = emptyMap(),
     val grammarAnswered: Int = 0,
     val grammarCorrect: Int = 0,
     val xp: Int = 0,
@@ -126,6 +145,9 @@ data class Progress(
     /** The last finished trip, shown on the phone. */
     val lastTrip: TripSummary? = null,
 ) {
+    /** Grammar level for display; old saves had one level for both. */
+    val grammarLevelOrWord: String get() = grammarLevel.ifEmpty { level }
+
     val learnedWords: Int get() = words.values.count { it.box >= 3 }
 
     /** Moves to another grammar topic and clears the per-topic counters. */

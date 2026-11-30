@@ -76,7 +76,7 @@ private suspend fun LessonContext.wordRound(
                 // Bring it back a few words later, once.
                 if (retried.add(word.w)) queue.add(minOf(queue.size, index + 4), word)
             }
-            Input.REPEAT, Input.EXPLAIN, null -> grade(word, knew = null)
+            else -> grade(word, knew = null)
         }
     }
     store.markActiveToday()

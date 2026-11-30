@@ -33,6 +33,18 @@ private const val MAX_ASKED = 3000
 /** In mixed review, ask for new AI sentences when a topic has fewer unseen ones than this. */
 private const val FRESH_AI_MIN = 4
 
+/** A checkpoint exam after every this many ladder topics. */
+private const val SECTION = 10
+
+/** Right answers out of the section's questions needed to pass a checkpoint (7 of 10). */
+private const val CHECKPOINT_PASS_PERCENT = 70
+
+/** A topic missed in a checkpoint needs this many right answers in review questions to clear. */
+private const val REVIEW_RIGHT = 3
+
+/** On the ladder, every this many questions one comes from a topic missed in a checkpoint. */
+private const val REVIEW_EVERY = 4
+
 /** Sentences already asked in this app session, to avoid repeats. */
 private val recentlyAsked = ArrayDeque<String>()
 
@@ -72,6 +84,16 @@ private suspend fun LessonContext.ladder(questions: Int, explain: Boolean) {
 
     var asked = 0
     while (asked < questions) {
+        if (asked % REVIEW_EVERY == REVIEW_EVERY - 1) {
+            val review = reviewTopic(avoid = topic.id)
+            if (review != null) {
+                reviewQuestion(review)
+                asked++
+                show("Gramer", topic.title)
+                gap(500)
+                continue
+            }
+        }
         val item = nextLadderItem(topic) ?: run {
             tr("Bu konu için soru kalmadı.")
             return
@@ -86,7 +108,14 @@ private suspend fun LessonContext.ladder(questions: Int, explain: Boolean) {
         feedback(item, correct)
         tickRetries()
         if (!correct) retryQueue.add(item to RETRY_AFTER)
-        when (recordLadder(topic, item, correct)) {
+        val before = content.topicIndex(store.value)
+        val move = recordLadder(topic, item, correct)
+        when (move) {
+            Move.UP, Move.PASSED -> checkpointIfDue(before, finishedLadder = false)
+            Move.FINISHED, Move.PASSED_LAST -> checkpointIfDue(before, finishedLadder = true)
+            else -> Unit
+        }
+        when (move) {
             Move.HELP -> {
                 tr("Bu konuda biraz zorlanıyorsun, hiç sorun değil. Konuyu bir kez daha anlatayım ve birkaç örneğe birlikte bakalım.")
                 explainTopic(topic)
@@ -363,7 +392,9 @@ private fun Map<String, Int>.bump(id: String, by: Int): Map<String, Int> {
 
 private fun LessonContext.weight(topic: GrammarTopic): Int {
     val p = store.value
-    return 1 + 3 * (p.grammarMistakes[topic.id] ?: 0) + if (topic.id in p.grammarWeak) 4 else 0
+    return 1 + 3 * (p.grammarMistakes[topic.id] ?: 0) +
+        (if (topic.id in p.grammarWeak) 4 else 0) +
+        (if (topic.id in p.grammarReview) 4 else 0)
 }
 
 private fun LessonContext.pickWeighted(avoid: String?): GrammarTopic {
@@ -455,4 +486,110 @@ suspend fun LessonContext.prefetchGrammar() {
     for (topic in weakest.ifEmpty { listOf(content.topics.random()) }) {
         if (unseenAi(topic).size < FRESH_AI_MIN * 2) quietly { content.expandGrammar(ai, topic) }
     }
+}
+
+/**
+ * Runs the checkpoint exam of the section the learner just left, once per section:
+ * when the ladder moved from topic 10 to 11, 20 to 21 and so on, or reached the end.
+ */
+private suspend fun LessonContext.checkpointIfDue(before: Int, finishedLadder: Boolean) {
+    val after = content.topicIndex(store.value)
+    val section = before / SECTION
+    if (!finishedLadder && after / SECTION <= section) return
+    if (section in store.value.grammarCheckpoints) return
+    checkpointExam(section)
+}
+
+/**
+ * A short exam over the ten topics of one ladder section: one "which sentence is correct"
+ * question per topic. It never blocks the ladder. Passing gives bonus points; either way the
+ * missed topics come back as review questions on the ladder until answered right
+ * [REVIEW_RIGHT] times, and are asked more often in mixed review.
+ */
+suspend fun LessonContext.checkpointExam(section: Int) {
+    val from = section * SECTION
+    val to = minOf(from + SECTION, content.topics.size)
+    if (from >= to) return
+    val topics = content.topics.subList(from, to).shuffled()
+    show("Ara sınav", "${from + 1}–$to. konular")
+    tr("Ara sınav zamanı! ${from + 1} ile $to arasındaki konuları bitirdin. Her konudan bir soru soracağım.")
+    tr("Her soruda üç cümle duyacaksın, doğru olanı seç.")
+    if (store.value.grammarCheckpoints.isEmpty()) explainChoices()
+
+    val missed = mutableListOf<GrammarTopic>()
+    var asked = 0
+    for (topic in topics) {
+        val title = "Ara sınav ${asked + 1} / ${topics.size}"
+        val (correct, right) = correctSentenceQuestion(topic, title, avoid = recentlyAsked.toSet()) ?: continue
+        asked++
+        trip.grammar(correct)
+        if (correct) {
+            store.addXp(10)
+            tr("Doğru.")
+        } else {
+            missed.add(topic)
+            tr("Doğrusu:")
+            say(right.s, Lang.EN, 0.9f)
+        }
+        gap(400)
+    }
+    if (asked == 0) return
+
+    val score = asked - missed.size
+    val passed = score * 100 >= asked * CHECKPOINT_PASS_PERCENT
+    store.update { p ->
+        var mistakes = p.grammarMistakes
+        for (t in missed) mistakes = mistakes.bump(t.id, +1)
+        p.copy(
+            grammarCheckpoints = p.grammarCheckpoints + section,
+            grammarReview = p.grammarReview + missed.associate { it.id to REVIEW_RIGHT },
+            grammarMistakes = mistakes,
+            grammarAnswered = p.grammarAnswered + asked,
+            grammarCorrect = p.grammarCorrect + score,
+        )
+    }
+    store.addXp(if (passed) 100 else 30)
+    show("Ara sınav: $score / $asked", if (passed) "Geçtin 🎉" else "Zayıf konular işaretlendi")
+    if (passed) {
+        tr("Ara sınavı geçtin! $asked sorudan $score doğru. Yüz bonus puan kazandın.")
+    } else {
+        tr("$asked sorudan $score doğru. Geçmek için yüzde $CHECKPOINT_PASS_PERCENT gerekiyordu, ama merdiven durmuyor, devam ediyoruz.")
+    }
+    if (missed.isNotEmpty()) {
+        tr("Zorlandığın konular: ${missed.joinToString(", ") { it.tr }}.")
+        tr("Bu konulardan derslerin arasına tekrar soruları koyacağım. Her birini üç kez doğru bilince listeden çıkacak.")
+    }
+}
+
+/** A topic missed in a checkpoint and not cleared yet, other than [avoid]. */
+private fun LessonContext.reviewTopic(avoid: String): GrammarTopic? =
+    store.value.grammarReview.keys.filter { it != avoid }.mapNotNull { content.topicById(it) }.randomOrNull()
+
+/** One true/false review question from a topic missed in a checkpoint. It does not move the ladder. */
+private suspend fun LessonContext.reviewQuestion(topic: GrammarTopic) {
+    val item = content.itemsFor(topic.id).filter { it.s !in recentlyAsked }.randomOrNull()
+        ?: content.itemsFor(topic.id).randomOrNull() ?: return
+    remember(item)
+    show("Tekrar · ${topic.title}", "")
+    tr("Araya bir tekrar sorusu, ara sınavda zorlandığın konudan: ${topic.tr}.")
+    val answer = ask(topic, item)
+    if (answer == null) {
+        tr("Cevap gelmedi, geçiyorum.")
+        return
+    }
+    val correct = (answer == Input.NEXT) == item.ok
+    feedback(item, correct)
+    var cleared = false
+    store.update { p ->
+        val left = (p.grammarReview[topic.id] ?: REVIEW_RIGHT)
+        val now = if (correct) left - 1 else REVIEW_RIGHT
+        cleared = now <= 0
+        p.copy(
+            grammarReview = if (cleared) p.grammarReview - topic.id else p.grammarReview + (topic.id to now),
+            grammarMistakes = p.grammarMistakes.bump(topic.id, if (correct) -1 else +1),
+            grammarAnswered = p.grammarAnswered + 1,
+            grammarCorrect = p.grammarCorrect + if (correct) 1 else 0,
+        )
+    }
+    if (cleared) tr("${topic.tr} konusunu sağlamlaştırdın, tekrar listesinden çıkardım.")
 }
