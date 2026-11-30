@@ -30,10 +30,10 @@ jobs:
             echo "No GOOGLE_SERVICES_JSON secret: building without AI features."
           fi
 
-      - name: Build
+      - name: Test and build
         run: |
           chmod +x gradlew
-          ./gradlew --no-daemon assembleDebug
+          ./gradlew --no-daemon testDebugUnitTest assembleDebug
 
       - uses: actions/upload-artifact@v4
         with:

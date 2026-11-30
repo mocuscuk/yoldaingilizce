@@ -14,6 +14,8 @@ object Lessons {
     /** Plays the current grammar topic's explanation, then asks questions. */
     const val GRAMMAR_EXPLAIN = "grammar_explain"
     const val CHAT = "chat"
+    /** Mistakes from the conversation, asked again. */
+    const val ERRORS = "errors"
     const val SUMMARY = "summary"
 
     /** "topic:travel" sets the word theme and starts the journey. "topic:all" clears it. */
@@ -34,6 +36,7 @@ object Lessons {
                 id == GRAMMAR -> ctx.grammarRound(questions = 15)
                 id == GRAMMAR_EXPLAIN -> ctx.grammarRound(questions = 15, explain = true)
                 id == CHAT -> if (!ctx.chat()) ctx.journey(greet = false)
+                id == ERRORS -> ctx.errorReview(max = 15)
                 else -> ctx.journey()
             }
         } catch (e: EndTrip) {
@@ -50,6 +53,7 @@ object Lessons {
             listOf("iş ingilizce", "business", "ofis", " iş ").any { it in q } -> TOPIC_PREFIX + "business"
             listOf("günlük", "daily").any { it in q } -> TOPIC_PREFIX + "daily"
             listOf("karışık", "mixed").any { it in q } -> TOPIC_PREFIX + TOPIC_ALL
+            listOf("hata", "defter", "mistake").any { it in q } -> ERRORS
             listOf("sohbet", "konuş", "chat", "conversation", "talk").any { it in q } -> CHAT
             listOf("özet", "summary", "bitir").any { it in q } -> SUMMARY
             listOf("seviye", "test", "level", "placement").any { it in q } -> PLACEMENT
@@ -94,6 +98,8 @@ suspend fun LessonContext.journey(greet: Boolean = true) {
     var round = 0
     while (true) {
         prefetch()
+        // Mistakes from earlier conversations that are due, a few at a time.
+        if (errorReview(max = 3, standalone = false) > 0) gap(800)
         vocabRound(size = 12, newWords = 5)
         gap(800)
         grammarRound(questions = 8)
