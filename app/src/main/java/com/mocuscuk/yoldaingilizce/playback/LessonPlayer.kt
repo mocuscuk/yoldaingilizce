@@ -76,6 +76,7 @@ class LessonPlayer(
             .setAlbumTitle("Yolda İngilizce")
             .setDisplayTitle(title)
             .setSubtitle(subtitle)
+            .setArtworkData(ModeStyles.artwork(lessonId), MediaMetadata.PICTURE_TYPE_FRONT_COVER)
             .setIsPlayable(true)
             .setIsBrowsable(false)
             .build()

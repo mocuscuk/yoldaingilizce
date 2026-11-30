@@ -10,39 +10,40 @@ import androidx.compose.ui.unit.dp
 
 /** Accent colours used outside the Material scheme. */
 object Accent {
-    val streak = Color(0xFFFFB454)
-    val known = Color(0xFF5BD6A2)
-    val unknown = Color(0xFFFF7A85)
+    val streak = Color(0xFFFF8A3D)
+    val xp = Color(0xFFFFC83D)
+    val known = Color(0xFF2BD99A)
+    val unknown = Color(0xFFFF5C7A)
 }
 
 private val Colors = darkColorScheme(
-    primary = Color(0xFF8AA4FF),
-    onPrimary = Color(0xFF0B1640),
-    primaryContainer = Color(0xFF26346B),
-    onPrimaryContainer = Color(0xFFDCE3FF),
-    secondary = Color(0xFF6FD3C7),
-    onSecondary = Color(0xFF00201C),
-    secondaryContainer = Color(0xFF1C3A37),
-    onSecondaryContainer = Color(0xFFBFF1EA),
-    background = Color(0xFF0E1015),
-    onBackground = Color(0xFFE6E8EF),
-    surface = Color(0xFF0E1015),
-    onSurface = Color(0xFFE6E8EF),
-    surfaceVariant = Color(0xFF1E222C),
-    onSurfaceVariant = Color(0xFFA3A9B8),
-    surfaceContainerLowest = Color(0xFF0A0C10),
-    surfaceContainerLow = Color(0xFF151820),
-    surfaceContainer = Color(0xFF181C25),
-    surfaceContainerHigh = Color(0xFF1F2430),
-    surfaceContainerHighest = Color(0xFF272C39),
-    outline = Color(0xFF3A4050),
-    outlineVariant = Color(0xFF2A2F3B),
+    primary = Color(0xFFB69CFF),
+    onPrimary = Color(0xFF22005D),
+    primaryContainer = Color(0xFF4A2FA8),
+    onPrimaryContainer = Color(0xFFEADDFF),
+    secondary = Color(0xFFFFC83D),
+    onSecondary = Color(0xFF3A2400),
+    secondaryContainer = Color(0xFF5A4310),
+    onSecondaryContainer = Color(0xFFFFE6A8),
+    background = Color(0xFF140D26),
+    onBackground = Color(0xFFF1ECFF),
+    surface = Color(0xFF140D26),
+    onSurface = Color(0xFFF1ECFF),
+    surfaceVariant = Color(0xFF2C2257),
+    onSurfaceVariant = Color(0xFFB9AEDB),
+    surfaceContainerLowest = Color(0xFF0E0A1A),
+    surfaceContainerLow = Color(0xFF1B1336),
+    surfaceContainer = Color(0xFF221944),
+    surfaceContainerHigh = Color(0xFF2C2257),
+    surfaceContainerHighest = Color(0xFF382B6B),
+    outline = Color(0xFF5A4C8F),
+    outlineVariant = Color(0xFF34295C),
 )
 
 private val AppShapes = Shapes(
-    small = RoundedCornerShape(12.dp),
-    medium = RoundedCornerShape(18.dp),
-    large = RoundedCornerShape(24.dp),
+    small = RoundedCornerShape(14.dp),
+    medium = RoundedCornerShape(22.dp),
+    large = RoundedCornerShape(28.dp),
 )
 
 @Composable
