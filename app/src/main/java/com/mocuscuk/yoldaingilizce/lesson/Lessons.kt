@@ -81,7 +81,10 @@ suspend fun LessonContext.pickTopic(id: String) {
  */
 suspend fun LessonContext.journey(greet: Boolean = true) {
     if (!store.value.placementDone) {
-        tr("Merhaba! Önce seviyeni belirleyelim.")
+        tr(if (store.value.placement == null) "Merhaba! Önce seviyeni belirleyelim." else "Merhaba!")
+        placementTest()
+    } else if (store.value.placement != null) {
+        tr("Merhaba! Yarım kalan seviye testini bitirelim.")
         placementTest()
     } else if (greet) {
         tr("Merhaba! Yolculuk modu başlıyor. ${store.value.streakDays} günlük serin var.")

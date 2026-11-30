@@ -2,163 +2,265 @@ package com.mocuscuk.yoldaingilizce.lesson
 
 import com.mocuscuk.yoldaingilizce.audio.Lang
 import com.mocuscuk.yoldaingilizce.data.LEVELS
+import com.mocuscuk.yoldaingilizce.data.PlacementState
+import com.mocuscuk.yoldaingilizce.data.PlacementTrack
+import kotlin.random.Random
 
-private const val QUESTIONS = 30
+private const val QUESTIONS = 40
 
 /** Right answers in a row needed to move one level up. One wrong answer moves one down. */
 private const val CLIMB_STREAK = 3
 
-/** A level counts as reached with at least this many questions asked on it... */
-private const val PASS_MIN_ASKED = 3
-
-/** ...and at least 3 of every 4 of them answered right. */
+/**
+ * A level counts as reached with at least this many questions asked on it and at least
+ * 3 of every 4 answered right. With two options a guess is right half the time, so a
+ * level needs more than a lucky streak.
+ */
+private const val PASS_MIN_ASKED = 4
 private const val PASS_RIGHT_OF_4 = 3
 
-/**
- * One adaptive staircase: words (word meaning and listening) or grammar.
- * Starts at A2; 3 right in a row go up, a wrong answer goes down.
- */
-private class Track {
-    var level = 1
-    private var streak = 0
-    private val asked = IntArray(LEVELS.size)
-    private val right = IntArray(LEVELS.size)
+/** Seconds to answer one question. No answer counts as wrong. */
+private const val ANSWER_MS = 10_000L
 
-    fun record(correct: Boolean) {
-        asked[level]++
-        if (correct) {
-            right[level]++
-            streak++
-            if (streak >= CLIMB_STREAK) {
-                level = (level + 1).coerceAtMost(LEVELS.lastIndex)
-                streak = 0
-            }
-        } else {
-            level = (level - 1).coerceAtLeast(0)
-            streak = 0
-        }
-    }
-
-    /**
-     * The highest level answered well enough: at least 3 questions, 75% right.
-     * A level the learner only touched briefly at the end does not count, so the
-     * result leans low rather than high. A1 when no level was passed.
-     */
-    fun result(): Int {
-        for (l in LEVELS.indices.reversed()) {
-            if (asked[l] >= PASS_MIN_ASKED && right[l] * 4 >= asked[l] * PASS_RIGHT_OF_4) return l
-        }
-        return 0
+private fun PlacementTrack.record(correct: Boolean): PlacementTrack {
+    val a = asked.toMutableList().also { it[level]++ }
+    val r = right.toMutableList().also { if (correct) it[level]++ }
+    return when {
+        correct && streak + 1 >= CLIMB_STREAK ->
+            copy(level = (level + 1).coerceAtMost(LEVELS.lastIndex), streak = 0, asked = a, right = r)
+        correct -> copy(streak = streak + 1, asked = a, right = r)
+        else -> copy(level = (level - 1).coerceAtLeast(0), streak = 0, asked = a, right = r)
     }
 }
 
+/** The highest level answered well enough; A1 when none was. Leans low rather than high. */
+private fun PlacementTrack.result(): Int {
+    for (l in LEVELS.indices.reversed()) {
+        if (asked[l] >= PASS_MIN_ASKED && right[l] * 4 >= asked[l] * PASS_RIGHT_OF_4) return l
+    }
+    return 0
+}
+
+private val PlacementTrack.totalAsked: Int get() = asked.sum()
+private val PlacementTrack.totalRight: Int get() = right.sum()
+
+/** What happened on one question. [said] is null when there was no answer. */
+private open class Answer(val correct: Boolean, val said: Boolean?)
+
+private enum class Kind { WORD, GRAMMAR, LISTENING }
+
+/** Word, grammar, listening, grammar: 20 grammar, 10 word and 10 listening questions. */
+private fun kindOf(i: Int): Kind = when (i % 4) {
+    0 -> Kind.WORD
+    2 -> Kind.LISTENING
+    else -> Kind.GRAMMAR
+}
+
 /**
- * About fifteen minutes of adaptive three option questions. Words and grammar are measured
- * apart: word meaning and listening questions move the word level, "which sentence is correct"
- * questions move the grammar level. The word list starts from the word level, the grammar
- * ladder from the first topic of the grammar level.
+ * About fifteen minutes of adaptive true/false questions, all answerable with the
+ * Next (true) and Back (false) buttons or by saying "doğru" / "yanlış".
+ * Words and grammar are measured apart: word meaning and listening questions move the
+ * word level, sentence questions the grammar level. The listening score is reported too.
+ * Progress is saved after every question, so a test stopped midway (the drive ended)
+ * resumes where it stopped. A result that looks unreliable gets a retest offer.
  */
 suspend fun LessonContext.placementTest() {
-    show("Seviye tespiti", "Yaklaşık 15 dakika")
-    tr("Seviye tespit testi. Otuz soru, yaklaşık on beş dakika sürecek. Kelime ve gramer seviyeni ayrı ayrı ölçeceğim.")
-    tr("Soruların bir kısmında bir kelimenin anlamını, bir kısmında doğru cümleyi seçeceksin. Bazılarında da bir İngilizce cümle duyup Türkçe anlamını bulacaksın.")
-    explainChoices()
-    tr("Emin değilsen tahmin etme, bilmiyorum demek daha doğru sonuç verir. Başlıyoruz.")
-
-    val words = Track()
-    val grammar = Track()
-    val usedWords = mutableSetOf<String>()
-    val usedListening = mutableSetOf<String>()
-    val usedTopics = mutableSetOf<String>()
-
-    for (i in 0 until QUESTIONS) {
-        val title = "Soru ${i + 1} / $QUESTIONS"
-        // Word, grammar, listening, grammar: 15 grammar questions and 15 on words.
-        when (i % 4) {
-            0 -> wordChoice(LEVELS[words.level], usedWords, title)?.let { words.record(it) }
-            2 -> listeningChoice(LEVELS[words.level], usedListening, title)
-                ?.let { words.record(it) }
-                ?: wordChoice(LEVELS[words.level], usedWords, title)?.let { words.record(it) }
-            else -> grammarChoice(LEVELS[grammar.level], usedTopics, title)?.let { grammar.record(it) }
-        }
-        gap(300)
+    var state = store.value.placement
+    show("Seviye tespiti", "40 soru, yaklaşık 15 dakika")
+    if (state != null && state.next in 1 until QUESTIONS) {
+        tr("Seviye tespit testine kaldığın yerden devam ediyoruz. ${state.next + 1}. soru.")
+        howToAnswerPlacement(short = true)
+    } else {
+        state = PlacementState()
+        store.update { it.copy(placement = PlacementState()) }
+        tr("Seviye tespit testi. Kırk soru, yaklaşık on beş dakika sürecek. Kelime ve gramer seviyeni ayrı ayrı ölçeceğim.")
+        tr(
+            "Bir kelime ve bir anlam, bir İngilizce cümle, ya da bir cümle ve Türkçe anlamını duyacaksın. " +
+                "Söylenen doğruysa ileri, yanlışsa geri tuşuna bas."
+        )
+        howToAnswerPlacement(short = false)
+        tr("Cevap vermezsen o soru yanlış sayılır. Yolculuk biterse test kaldığı yerden devam eder. Başlıyoruz.")
     }
 
-    val wordLevel = LEVELS[words.result()]
-    val grammarLevel = LEVELS[grammar.result()]
+    var s: PlacementState = state ?: PlacementState()
+    while (s.next < QUESTIONS) {
+        val i = s.next
+        show("Seviye tespiti", "Soru ${i + 1} / $QUESTIONS")
+        val used = s.used.toMutableSet()
+        val kind = kindOf(i)
+        val answer = when (kind) {
+            Kind.WORD -> wordQuestion(LEVELS[s.words.level], used)
+            Kind.LISTENING -> listeningQuestion(LEVELS[s.words.level], used)
+                ?: wordQuestion(LEVELS[s.words.level], used)
+            Kind.GRAMMAR -> sentenceQuestion(LEVELS[s.grammar.level], used)
+        }
+        s = if (answer == null) {
+            s.copy(next = i + 1) // nothing left to ask at this level
+        } else {
+            val isListening = kind == Kind.LISTENING && answer !is WordAnswer
+            s.copy(
+                next = i + 1,
+                words = if (kind == Kind.GRAMMAR) s.words else s.words.record(answer.correct),
+                grammar = if (kind == Kind.GRAMMAR) s.grammar.record(answer.correct) else s.grammar,
+                listenAsked = s.listenAsked + if (isListening) 1 else 0,
+                listenRight = s.listenRight + if (isListening && answer.correct) 1 else 0,
+                unanswered = s.unanswered + if (answer.said == null) 1 else 0,
+                saidTrue = s.saidTrue + if (answer.said == true) 1 else 0,
+                saidFalse = s.saidFalse + if (answer.said == false) 1 else 0,
+                used = used.toList(),
+            )
+        }
+        val saved = s
+        store.update { it.copy(placement = saved) }
+        gap(300)
+    }
+    finishPlacement(s)
+}
+
+private suspend fun LessonContext.howToAnswerPlacement(short: Boolean) {
+    if (short) {
+        tr(if (voiceOn) "Doğruysa ileri ya da doğru, yanlışsa geri ya da yanlış." else "Doğruysa ileri, yanlışsa geri.")
+    } else if (voiceOn) {
+        tr("Tuşlar yerine doğru ya da yanlış da diyebilirsin. Tekrar dersen soruyu yeniden söylerim.")
+    }
+}
+
+private suspend fun LessonContext.finishPlacement(s: PlacementState) {
+    val wordLevel = LEVELS[s.words.result()]
+    val grammarLevel = LEVELS[s.grammar.result()]
+    val listening = if (s.listenAsked > 0) "${s.listenRight} / ${s.listenAsked}" else ""
     val topicIndex = content.topics.indexOfFirst { it.lv == grammarLevel }.coerceAtLeast(0)
     store.update {
         it.copy(
             placementDone = true,
+            placement = null,
             level = wordLevel,
             grammarLevel = grammarLevel,
+            listeningScore = listening,
             grammarMixed = false,
             grammarReview = emptyMap(),
         ).onGrammarTopic(topicIndex, content.topics[topicIndex].id)
     }
     store.addXp(50)
     store.markActiveToday()
-    show("Kelime $wordLevel · Gramer $grammarLevel", "Dersler bu seviyelerden başlayacak")
-    if (wordLevel == grammarLevel) {
-        tr("Test bitti. Kelime ve gramer seviyen aynı: $wordLevel. Dersler bu seviyeden başlayacak.")
+    show("Kelime $wordLevel · Gramer $grammarLevel", if (listening.isEmpty()) "" else "Dinleme: $listening")
+    tr("Test bitti. Kelime seviyen $wordLevel, gramer seviyen $grammarLevel.")
+    if (s.listenAsked > 0) tr("Dinleme sorularında ${s.listenAsked} sorudan ${s.listenRight} doğru.")
+    tr("Kelimeler $wordLevel seviyesinden, gramer merdiveni $grammarLevel seviyesinin ilk konusundan başlayacak.")
+
+    val reason = unreliableReason(s)
+    if (reason != null) {
+        offerRetest(reason)
     } else {
-        tr("Test bitti. Kelime seviyen $wordLevel, gramer seviyen $grammarLevel.")
-        tr("Kelimeler $wordLevel seviyesinden, gramer merdiveni $grammarLevel seviyesinin ilk konusundan başlayacak.")
+        tr("Gramer merdiveninde her on konuda bir kısa bir ara sınav olacak.")
     }
-    tr("Gramer merdiveninde her on konuda bir kısa bir ara sınav olacak.")
 }
 
-/** "What does this word mean?" with three Turkish meanings. Null when there was nothing to ask. */
-private suspend fun LessonContext.wordChoice(level: String, used: MutableSet<String>, title: String): Boolean? {
+/** Why the result may not show the real level, or null when it looks fine. */
+private fun unreliableReason(s: PlacementState): String? {
+    val total = s.words.totalAsked + s.grammar.totalAsked
+    if (total == 0) return null
+    val right = s.words.totalRight + s.grammar.totalRight
+    val answered = s.saidTrue + s.saidFalse
+    return when {
+        s.unanswered * 4 >= total -> "birçok soru cevapsız kaldı"
+        right == total -> "bütün soruları doğru bildin, seviyen testin ölçebildiğinden yüksek olabilir"
+        right == 0 -> "hiçbir soruyu doğru bilemedin"
+        answered >= 10 && maxOf(s.saidTrue, s.saidFalse) * 10 >= answered * 9 -> "neredeyse hep aynı tuşa bastın"
+        right * 100 <= total * 55 -> "doğru sayısı tahminle tutturulabilecek kadar düşük"
+        else -> null
+    }
+}
+
+/** Asks whether to take the test again; Next or "evet" starts it from the beginning. */
+private suspend fun LessonContext.offerRetest(reason: String) {
+    show("Sonuç güvenilir olmayabilir", "İleri: tekrar test · Geri: devam")
+    tr("Bu sonuç pek güvenilir görünmüyor, çünkü $reason.")
+    clearInput()
+    tr("Testi şimdi baştan yapmak ister misin? Evet için ileri, hayır için geri.", interruptible = true)
+    val answer = awaitAnswer(ANSWER_MS) {
+        tr("Testi baştan yapmak ister misin? Evet için ileri, hayır için geri.")
+    }
+    if (answer == Input.NEXT) {
+        tr("Tamam, testi baştan başlatıyorum.")
+        store.update { it.copy(placement = null) }
+        placementTest()
+    } else {
+        tr("Tamam, bu sonuçla devam ediyoruz. İstediğin zaman Seviye tespiti'ni seçip testi yeniden yapabilirsin.")
+    }
+}
+
+/** A word question's answer; also used when a listening question fell back to a word. */
+private class WordAnswer(correct: Boolean, said: Boolean?) : Answer(correct, said)
+
+/** Reads the answer: Next/"doğru" means true, Back/"yanlış" false. */
+private suspend fun LessonContext.judge(isTrue: Boolean, again: suspend () -> Unit): Pair<Boolean, Boolean?> {
+    val input = awaitAnswer(ANSWER_MS, again)
+    val said = when (input) {
+        Input.NEXT -> true
+        Input.PREV -> false
+        else -> null
+    }
+    return (said == isTrue) to said
+}
+
+/** "Word = meaning?" with the right meaning half the time. Null when there was nothing to ask. */
+private suspend fun LessonContext.wordQuestion(level: String, used: MutableSet<String>): Answer? {
     val atLevel = content.wordsAt(level)
-    val word = atLevel.filter { it.w !in used }.randomOrNull() ?: return null
-    used.add(word.w)
-    val others = atLevel.map { it.tr }.distinct().filter { it != word.tr && !it.equals(word.tr, ignoreCase = true) }
-        .shuffled().take(2)
-    if (others.size < 2) return null
-    val options = (others + word.tr).shuffled()
-    val answer = askChoice("$title · ${word.w}", options, Lang.TR) {
-        say(word.w, Lang.EN, 0.9f, interruptible = true)
-        tr("Anlamı ne?", interruptible = true)
+    val word = atLevel.filter { "w:" + it.w !in used }.randomOrNull() ?: return null
+    used.add("w:" + word.w)
+    val other = atLevel.filter { it.tr != word.tr }.randomOrNull()?.tr
+    val meaning = if (other == null || Random.nextBoolean()) word.tr else other
+    val isTrue = meaning == word.tr
+    clearInput()
+    show(word.w, "= $meaning ?")
+    say(word.w, Lang.EN, 0.9f, interruptible = true)
+    gap(300)
+    tr("Anlamı: $meaning. Doğru mu?", interruptible = true)
+    val (correct, said) = judge(isTrue) {
+        say(word.w, Lang.EN, 0.8f)
+        tr("Anlamı: $meaning. Doğru mu?")
     }
-    val correct = answer is Choice.Picked && options[answer.index] == word.tr
-    shortFeedback(correct, word.tr)
-    return correct
+    return WordAnswer(correct, said)
 }
 
-/** Hear an English sentence and pick its Turkish meaning. */
-private suspend fun LessonContext.listeningChoice(level: String, used: MutableSet<String>, title: String): Boolean? {
-    val item = content.listeningAt(level).filter { it.en !in used }.randomOrNull() ?: return null
-    used.add(item.en)
-    val options = (item.wrong.take(2) + item.tr).shuffled()
-    if (options.size < 3) return null
-    val answer = askChoice("$title · Dinle", options, Lang.TR) {
-        tr("Dinle.", interruptible = true)
-        say(item.en, Lang.EN, 0.9f, interruptible = true)
-        gap(300)
-        say(item.en, Lang.EN, 0.9f, interruptible = true)
-        tr("Ne demek?", interruptible = true)
+/** Hear an English sentence twice, then a Turkish meaning: right or not? */
+private suspend fun LessonContext.listeningQuestion(level: String, used: MutableSet<String>): Answer? {
+    val item = content.listeningAt(level).filter { "l:" + it.en !in used }.randomOrNull() ?: return null
+    used.add("l:" + item.en)
+    val meaning = if (item.wrong.isEmpty() || Random.nextBoolean()) item.tr else item.wrong.random()
+    val isTrue = meaning == item.tr
+    clearInput()
+    show("Dinle", "")
+    tr("Dinle.", interruptible = true)
+    say(item.en, Lang.EN, 0.9f, interruptible = true)
+    gap(400)
+    say(item.en, Lang.EN, 0.9f, interruptible = true)
+    show("Dinle", "= $meaning ?")
+    tr("Anlamı: $meaning. Doğru mu?", interruptible = true)
+    val (correct, said) = judge(isTrue) {
+        say(item.en, Lang.EN, 0.8f)
+        tr("Anlamı: $meaning. Doğru mu?")
     }
-    val correct = answer is Choice.Picked && options[answer.index] == item.tr
-    shortFeedback(correct, item.tr)
-    return correct
+    return Answer(correct, said)
 }
 
-/** "Which sentence is correct?" on a topic of this level not asked yet. */
-private suspend fun LessonContext.grammarChoice(level: String, usedTopics: MutableSet<String>, title: String): Boolean? {
+/** Is this sentence correct English? A topic of this level not asked yet, right or wrong half the time. */
+private suspend fun LessonContext.sentenceQuestion(level: String, used: MutableSet<String>): Answer? {
     val atLevel = content.topics.filter { it.lv == level }
-    val topic = atLevel.filter { it.id !in usedTopics }.randomOrNull() ?: atLevel.randomOrNull() ?: return null
-    usedTopics.add(topic.id)
-    val (correct, right) = correctSentenceQuestion(topic, "$title · Gramer") ?: return null
-    if (correct) {
-        tr("Doğru.")
-    } else {
-        tr("Doğrusu:")
-        say(right.s, Lang.EN, 0.9f)
+    val topic = atLevel.filter { "t:" + it.id !in used }.randomOrNull() ?: atLevel.randomOrNull() ?: return null
+    used.add("t:" + topic.id)
+    val wantOk = Random.nextBoolean()
+    val items = content.itemsFor(topic.id).filter { "s:" + it.s !in used }
+    val item = items.filter { it.ok == wantOk }.randomOrNull() ?: items.randomOrNull() ?: return null
+    used.add("s:" + item.s)
+    clearInput()
+    show("Doğru mu?", item.s)
+    say(item.s, Lang.EN, 0.9f, interruptible = true)
+    tr("Doğru mu?", interruptible = true)
+    val (correct, said) = judge(item.ok) {
+        say(item.s, Lang.EN, 0.8f)
+        tr("Doğru mu?")
     }
-    return correct
-}
-
-private suspend fun LessonContext.shortFeedback(correct: Boolean, answer: String) {
-    if (correct) tr("Doğru.") else tr("Doğrusu: $answer.")
+    return Answer(correct, said)
 }
