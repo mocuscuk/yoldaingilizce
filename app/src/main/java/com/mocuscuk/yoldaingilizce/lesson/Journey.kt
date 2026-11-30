@@ -82,6 +82,9 @@ suspend fun LessonContext.journey(greet: Boolean = true) {
         wordTopic(store.value.wordTopic)?.let { tr("Kelime konusu: ${it.tr}.") }
     }
     seedSkillScores()
+    // Monday, or the first drive after it: last week's report and this week's focus.
+    if (store.value.placementDone && store.value.placement == null) weeklyReport()
+    val focus = weeklyFocus()
     val blocks = journeyBlocks()
     val history = mutableListOf<Skill>()
     val restUntil = mutableMapOf<Skill, Int>()
@@ -114,7 +117,7 @@ suspend fun LessonContext.journey(greet: Boolean = true) {
             gap(3_000)
             continue
         }
-        val scores = Skill.entries.associateWith { SkillScores.score(store.value.skillRecent, it) }
+        val scores = TripPlan.withFocus(Skill.entries.associateWith { SkillScores.score(store.value.skillRecent, it) }, focus)
         val skills = ready.map { it.skill }
         val firstPick = !weakestDone
         weakestDone = true
@@ -124,7 +127,8 @@ suspend fun LessonContext.journey(greet: Boolean = true) {
         } else {
             TripPlan.next(skills, scores, history)
         } ?: skills.first()
-        if (firstPick && scores[skill] != null) tr("Şimdi en çok zorlandığın alan: ${skillName(skill.name)}.")
+        if (firstPick && skill == focus) tr("Şimdi bu haftanın odağı: ${skillName(skill.name)}.")
+        else if (firstPick && scores[skill] != null) tr("Şimdi en çok zorlandığın alan: ${skillName(skill.name)}.")
         val block = ready.first { it.skill == skill }
         playBlock(skill, history, restUntil) { block.run(this) }
         if (history.size == 3) tr("Yolculuk bitince bitir de, ya da ekrandaki bitir tuşuna bas, özetini söyleyeyim.")

@@ -46,6 +46,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -104,6 +105,14 @@ fun HomeScreen(
     val app = App.instance
     val progress by app.progress.state.collectAsStateWithLifecycle()
     val memory by app.memory.state.collectAsStateWithLifecycle()
+    val reports by app.reports.state.collectAsStateWithLifecycle()
+    var monthly by rememberSaveable { mutableStateOf(false) }
+    // Work this week's progress out again whenever a trip was saved.
+    LaunchedEffect(memory.trips.size, memory.trips.lastOrNull()?.minutes) { app.refreshReports() }
+    if (monthly) {
+        MonthlyReportScreen(onBack = { monthly = false })
+        return
+    }
     var uid by remember { mutableStateOf<String?>(null) }
     LaunchedEffect(Unit) { uid = app.ai.uid() }
 
@@ -120,6 +129,7 @@ fun HomeScreen(
     ) {
         Header(progress)
         StatsCard(progress)
+        ProgressCard(reports) { monthly = true }
         PlayerCard(nowTitle, nowSubtitle, isPlaying, onPrevious, onPlayPause, onNext, onEndTrip)
         JourneyHero(journey, progress) { onStart(journey.mediaId) }
         ErrorBookCard(memory) { onStart(Lessons.ERRORS) }

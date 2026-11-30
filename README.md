@@ -42,6 +42,7 @@ dersi arabaya binince telefondaki **Oynat** tuşuyla başlat, sonra telefonu bı
 - **Kelime konusu:** İş İngilizcesi, Seyahat ya da Günlük konuşma. Android Auto'da **Kelime konusu** klasöründen ya da telefondan seçilir. Yeni kelimeler o konudan gelir (her konu için 30 kelime içinde gelir, bitince yapay zeka yenilerini üretir). Sohbet de o konuda olur.
 - **Hata defteri:** Sohbette düzeltilen cümleler deftere yazılır ve sonraki yolculuklarda sürerken tekrar sorulur: ya Türkçesini duyup İngilizcesini söylersin, ya da cümleyi duyup doğru mu yanlış mı diye cevaplarsın. Bildikçe aralar açılır (1, 3, 7, 21 gün), beş kez doğru bilinen cümle öğrenilmiş sayılır. Yolculuk modu her turun başında vadesi gelen en fazla 3 cümleyi sorar; **Hata defterim** modu hepsini sorar. Yanlış not edilmiş bir cümle için "sil" demen yeterli. İnternetsiz çalışır.
 - **Yolculuk özeti:** "Bitir" deyince ya da Android Auto ekranındaki **Bitir** tuşuna basınca bu yolculukta kaç kelime çalıştığını, kaç yenisini öğrendiğini, gramer sonucunu ve kaç günlük serin olduğunu söyler. Araba özetten önce kapanırsa, bir sonraki yolculuğun başında kısaca söyler.
+- **Gelişim raporları:** XP ve seri motivasyon için kalır, ama başarı beş beceride ayrı ölçülür: **kelime** (bir hafta ya da daha sonra tekrar sorulan kelimeyi hatırlama), **gramer** (ilk kez görülen cümlelerde doğru), **dinleme** (konuşma sorularında doğru), **konuşma** (Türkçeden İngilizceye kurulan cümlelerde doğru) ve **iletişim** (senaryoda hedefe ulaşma). Haftalık sonuçlar telefonda saklanır (`reports.json`). Telefondaki **Gelişim** kartı her beceri için bu haftayı geçen haftayla karşılaştırır, artış ▲ düşüş ▼ ile gösterilir. Haftanın ilk yolculuğunda (pazartesi ya da ondan sonraki ilk sürüş) yaklaşık 1 dakikalık **sesli haftalık rapor** gelir: ne kadar çalıştın, en çok neyi ilerlettin, en zayıf alanın ne ve bu hafta neye odaklanıyoruz. Odak beceri o hafta yolculukta daha sık çıkar. İleri tuşu raporu geçer; Android Auto'daki **Haftalık rapor** ile istediğin zaman tekrar dinlersin. Kartın altındaki **Aylık rapor** bu ayı geçen ayla karşılaştıran sade bir özet açar (çalışılan gün, dakika, yeni kelime, senaryo, beceri oranları, son haftalar ve öneri). Bir beceride yeterli cevap yoksa oran yerine — görünür.
 
 Uygulama yapay zeka olmadan da çalışır (130 kelime ve 120 gramer sorusu içinde gelir).
 
@@ -63,7 +64,7 @@ Android Auto, Play Store dışından yüklenen medya uygulamalarını varsayıla
 4. Araba bağlıyken Android Auto'daki uygulama listesinde **Yolda İngilizce**'yi göreceksin.
    Gerekirse Android Auto ayarlarında "Başlatıcıyı özelleştir" bölümünden ekle.
 
-Sesli başlatma: "Hey Google, Yolda İngilizce'de gramer çal" ya da "kelime çal", "seviye testi çal", "sohbet çal", "senaryo çal", "seyahat çal", "özet çal".
+Sesli başlatma: "Hey Google, Yolda İngilizce'de gramer çal" ya da "kelime çal", "seviye testi çal", "sohbet çal", "senaryo çal", "seyahat çal", "özet çal", "rapor çal".
 
 ### 3. Yapay zekayı bağla (Firebase, bir kere yapılır)
 

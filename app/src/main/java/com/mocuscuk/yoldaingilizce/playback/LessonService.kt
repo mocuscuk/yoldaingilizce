@@ -143,6 +143,7 @@ class LessonService : MediaLibraryService(), LessonPlayer.Listener {
             trip = app.trip,
             memory = app.memory,
             events = app.events,
+            reports = app.reports,
             ear = ear,
             scope = scope,
             onDisplay = { title, subtitle -> player.display(title, subtitle) },
