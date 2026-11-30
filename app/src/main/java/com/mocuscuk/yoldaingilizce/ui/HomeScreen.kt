@@ -6,6 +6,7 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -61,6 +62,8 @@ import com.mocuscuk.yoldaingilizce.data.WORD_TOPICS
 import com.mocuscuk.yoldaingilizce.lesson.Lessons
 import com.mocuscuk.yoldaingilizce.lesson.tripLines
 import com.mocuscuk.yoldaingilizce.playback.Catalog
+import com.mocuscuk.yoldaingilizce.playback.ModeStyle
+import com.mocuscuk.yoldaingilizce.playback.ModeStyles
 
 private val PauseIcon: ImageVector = materialIcon(name = "Filled.Pause") {
     materialPath {
@@ -69,16 +72,13 @@ private val PauseIcon: ImageVector = materialIcon(name = "Filled.Pause") {
     }
 }
 
-private fun emojiFor(id: String): String = when (id) {
-    Lessons.JOURNEY -> "🚗"
-    Lessons.CHAT -> "💬"
-    Lessons.VOCAB -> "📚"
-    Lessons.REVIEW -> "🔁"
-    Lessons.GRAMMAR -> "📈"
-    Lessons.PLACEMENT -> "🎯"
-    Lessons.SUMMARY -> "📝"
-    else -> "▶️"
-}
+private const val XP_PER_LEVEL = 100
+
+private fun styleOf(id: String): ModeStyle = ModeStyles.of(id)
+
+private fun ModeStyle.brush(): Brush = Brush.linearGradient(listOf(Color(from), Color(to)))
+
+private fun gradient(vararg colors: Long): Brush = Brush.linearGradient(colors.map { Color(it) })
 
 /**
  * The phone screen: progress at a glance, a player for testing at home, the main
@@ -109,6 +109,7 @@ fun HomeScreen(
     Column(
         modifier = Modifier
             .fillMaxSize()
+            .background(Brush.verticalGradient(listOf(Color(0xFF2B1B63), Color(0xFF140D26), Color(0xFF140D26))))
             .verticalScroll(rememberScrollState())
             .padding(horizontal = 16.dp, vertical = 20.dp),
         verticalArrangement = Arrangement.spacedBy(16.dp),
@@ -118,7 +119,7 @@ fun HomeScreen(
         PlayerCard(nowTitle, nowSubtitle, isPlaying, onPrevious, onPlayPause, onNext, onEndTrip)
         JourneyHero(journey, progress) { onStart(journey.mediaId) }
 
-        SectionTitle("Diğer modlar")
+        SectionTitle("🎮 Oyun modları")
         others.chunked(2).forEach { pair ->
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp), modifier = Modifier.fillMaxWidth()) {
                 pair.forEach { item ->
@@ -132,7 +133,7 @@ fun HomeScreen(
             }
         }
 
-        SectionTitle("Ayarlar")
+        SectionTitle("⚙️ Ayarlar")
         SettingsCard(progress, micAllowed, onVoiceEnabled)
 
         AiCard(configured = app.ai.configured, uid = uid)
@@ -143,9 +144,9 @@ fun HomeScreen(
 private fun Header(p: Progress) {
     Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.fillMaxWidth()) {
         Column(Modifier.weight(1f)) {
-            Text("Yolda İngilizce", fontSize = 26.sp, fontWeight = FontWeight.Bold)
+            Text("Merhaba! 👋", fontSize = 30.sp, fontWeight = FontWeight.Black)
             Text(
-                "Direksiyondan, sesle öğren",
+                "Yolda İngilizce · bugün hangi görevi yapıyoruz?",
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
@@ -153,13 +154,35 @@ private fun Header(p: Progress) {
         Box(
             modifier = Modifier
                 .clip(CircleShape)
-                .background(MaterialTheme.colorScheme.primaryContainer)
+                .background(gradient(0xFFFFD84D, 0xFFFF9F1C))
                 .padding(horizontal = 14.dp, vertical = 8.dp),
         ) {
             Text(
-                if (p.placementDone) p.level else "Seviye ?",
-                fontWeight = FontWeight.Bold,
-                color = MaterialTheme.colorScheme.onPrimaryContainer,
+                if (p.placementDone) "🏅 ${p.level}" else "🏅 ?",
+                fontWeight = FontWeight.Black,
+                color = Color(0xFF3A2400),
+            )
+        }
+    }
+}
+
+/** A thick rounded progress bar filled with a gradient. */
+@Composable
+private fun GameBar(fraction: Float, fill: Brush, height: Int = 12) {
+    Box(
+        Modifier
+            .fillMaxWidth()
+            .height(height.dp)
+            .clip(CircleShape)
+            .background(MaterialTheme.colorScheme.surfaceContainerHighest),
+    ) {
+        if (fraction > 0f) {
+            Box(
+                Modifier
+                    .fillMaxWidth(fraction.coerceIn(0.04f, 1f))
+                    .fillMaxHeight()
+                    .clip(CircleShape)
+                    .background(fill),
             )
         }
     }
@@ -173,10 +196,25 @@ private fun StatsCard(p: Progress) {
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer),
     ) {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
+            Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                val level = p.xp / XP_PER_LEVEL + 1
+                val inLevel = p.xp % XP_PER_LEVEL
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text("⚡ Oyuncu seviyesi $level", fontWeight = FontWeight.ExtraBold, fontSize = 17.sp, modifier = Modifier.weight(1f))
+                    Text("$inLevel / $XP_PER_LEVEL XP", style = MaterialTheme.typography.labelLarge, color = Accent.xp)
+                }
+                GameBar(inLevel.toFloat() / XP_PER_LEVEL, gradient(0xFFFFD84D, 0xFFFF7A1A))
+                Text(
+                    "Sonraki seviyeye ${XP_PER_LEVEL - inLevel} XP kaldı",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
-                StatTile("🔥", "${p.streakDays}", "günlük seri", Accent.streak, Modifier.weight(1f))
-                StatTile("⭐", "${p.xp}", "XP", MaterialTheme.colorScheme.primary, Modifier.weight(1f))
-                StatTile("🧠", "${p.seenWords}", "kelime çalıştın", Accent.known, Modifier.weight(1f))
+                StatTile("🔥", "${p.streakDays}", "gün seri", gradient(0xFFFF8A3D, 0xFFFF3D5A), Modifier.weight(1f))
+                StatTile("⭐", "${p.xp}", "toplam XP", gradient(0xFF9B6BFF, 0xFF5B3DF5), Modifier.weight(1f))
+                StatTile("🧠", "${p.seenWords}", "kelime", gradient(0xFF2BD99A, 0xFF0E9AA7), Modifier.weight(1f))
             }
 
             Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
@@ -184,11 +222,10 @@ private fun StatsCard(p: Progress) {
                     "Kelimeler",
                     if (p.learnedWords > 0) "${p.seenWords} çalışıldı · ${p.learnedWords} kalıcı" else "${p.seenWords} çalışıldı",
                 )
-                LinearProgressIndicator(
-                    progress = { if (p.seenWords == 0) 0f else p.learnedWords.toFloat() / p.seenWords },
-                    modifier = Modifier.fillMaxWidth().height(6.dp).clip(CircleShape),
-                    color = Accent.known,
-                    trackColor = MaterialTheme.colorScheme.surfaceContainerHighest,
+                GameBar(
+                    if (p.seenWords == 0) 0f else p.learnedWords.toFloat() / p.seenWords,
+                    gradient(0xFF2BD99A, 0xFF0E9AA7),
+                    height = 8,
                 )
             }
 
@@ -221,17 +258,17 @@ private fun StatsCard(p: Progress) {
 }
 
 @Composable
-private fun StatTile(emoji: String, value: String, label: String, tint: Color, modifier: Modifier) {
+private fun StatTile(emoji: String, value: String, label: String, fill: Brush, modifier: Modifier) {
     Column(
         modifier = modifier
-            .clip(MaterialTheme.shapes.small)
-            .background(MaterialTheme.colorScheme.surfaceContainerHigh)
+            .clip(MaterialTheme.shapes.medium)
+            .background(fill)
             .padding(vertical = 12.dp, horizontal = 8.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
-        Text(emoji, fontSize = 18.sp)
-        Text(value, fontSize = 22.sp, fontWeight = FontWeight.Bold, color = tint, maxLines = 1)
-        Text(label, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        Text(emoji, fontSize = 22.sp)
+        Text(value, fontSize = 24.sp, fontWeight = FontWeight.Black, color = Color.White, maxLines = 1)
+        Text(label, style = MaterialTheme.typography.labelMedium, color = Color.White.copy(alpha = 0.9f))
     }
 }
 
@@ -267,7 +304,7 @@ private fun PlayerCard(
                 Text(
                     if (isPlaying) "ŞİMDİ ÇALIYOR" else "OYNATICI",
                     style = MaterialTheme.typography.labelSmall,
-                    color = MaterialTheme.colorScheme.primary,
+                    color = Accent.xp,
                     letterSpacing = 1.2.sp,
                 )
                 Text(
@@ -293,7 +330,14 @@ private fun PlayerCard(
             ) {
                 ControlButton("Bilmiyorum", Icons.Filled.Close, Accent.unknown, onPrevious)
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                    FilledIconButton(onClick = onPlayPause, modifier = Modifier.size(76.dp)) {
+                    FilledIconButton(
+                        onClick = onPlayPause,
+                        modifier = Modifier.size(80.dp),
+                        colors = IconButtonDefaults.filledIconButtonColors(
+                            containerColor = Accent.xp,
+                            contentColor = Color(0xFF3A2400),
+                        ),
+                    ) {
                         Icon(
                             if (isPlaying) PauseIcon else Icons.Filled.PlayArrow,
                             contentDescription = if (isPlaying) "Duraklat" else "Oynat",
@@ -320,8 +364,8 @@ private fun ControlButton(label: String, icon: ImageVector, tint: Color, onClick
             onClick = onClick,
             modifier = Modifier.size(60.dp),
             colors = IconButtonDefaults.filledTonalIconButtonColors(
-                containerColor = tint.copy(alpha = 0.16f),
-                contentColor = tint,
+                containerColor = tint,
+                contentColor = Color.White,
             ),
         ) {
             Icon(icon, contentDescription = label, modifier = Modifier.size(28.dp))
@@ -334,41 +378,55 @@ private fun ControlButton(label: String, icon: ImageVector, tint: Color, onClick
 @Composable
 private fun JourneyHero(item: MediaItem, p: Progress, onClick: () -> Unit) {
     val topic = WORD_TOPICS.firstOrNull { it.id == p.wordTopic }?.tr ?: "Karışık kelimeler"
+    val style = styleOf(item.mediaId)
     Card(
         onClick = onClick,
         modifier = Modifier.fillMaxWidth(),
         shape = MaterialTheme.shapes.large,
         colors = CardDefaults.cardColors(containerColor = Color.Transparent),
     ) {
-        Row(
-            verticalAlignment = Alignment.CenterVertically,
+        Column(
             modifier = Modifier
                 .fillMaxWidth()
-                .background(
-                    Brush.linearGradient(listOf(Color(0xFF3B4FB0), Color(0xFF2A7F86))),
-                )
+                .background(style.brush())
                 .padding(20.dp),
+            verticalArrangement = Arrangement.spacedBy(14.dp),
         ) {
-            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                Text("${emojiFor(item.mediaId)}  ÖNERİLEN", style = MaterialTheme.typography.labelSmall, color = Color.White.copy(alpha = 0.8f), letterSpacing = 1.2.sp)
-                Text(
-                    item.mediaMetadata.title?.toString().orEmpty(),
-                    fontSize = 24.sp,
-                    fontWeight = FontWeight.Bold,
-                    color = Color.White,
-                )
-                Text(
-                    "${item.mediaMetadata.artist ?: ""} · $topic",
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = Color.White.copy(alpha = 0.85f),
-                )
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                    Text("⭐ GÜNÜN GÖREVİ", style = MaterialTheme.typography.labelSmall, color = Color.White.copy(alpha = 0.9f), letterSpacing = 1.2.sp)
+                    Text(
+                        item.mediaMetadata.title?.toString().orEmpty(),
+                        fontSize = 26.sp,
+                        fontWeight = FontWeight.Black,
+                        color = Color.White,
+                    )
+                    Text(
+                        "${item.mediaMetadata.artist ?: ""} · $topic",
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = Color.White.copy(alpha = 0.9f),
+                    )
+                }
+                Spacer(Modifier.width(12.dp))
+                Box(
+                    contentAlignment = Alignment.Center,
+                    modifier = Modifier.size(64.dp).clip(CircleShape).background(Color.White.copy(alpha = 0.22f)),
+                ) {
+                    Text(style.emoji, fontSize = 34.sp)
+                }
             }
-            Spacer(Modifier.width(12.dp))
-            Box(
-                contentAlignment = Alignment.Center,
-                modifier = Modifier.size(56.dp).clip(CircleShape).background(Color.White),
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.Center,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clip(CircleShape)
+                    .background(Color.White)
+                    .padding(vertical = 12.dp),
             ) {
-                Icon(Icons.Filled.PlayArrow, contentDescription = "Başlat", tint = Color(0xFF26346B), modifier = Modifier.size(32.dp))
+                Icon(Icons.Filled.PlayArrow, contentDescription = null, tint = Color(style.to), modifier = Modifier.size(24.dp))
+                Spacer(Modifier.width(6.dp))
+                Text("Hadi başla!", fontWeight = FontWeight.ExtraBold, fontSize = 17.sp, color = Color(style.to))
             }
         }
     }
@@ -376,29 +434,53 @@ private fun JourneyHero(item: MediaItem, p: Progress, onClick: () -> Unit) {
 
 @Composable
 private fun ModeCard(item: MediaItem, highlight: Boolean, modifier: Modifier, onClick: () -> Unit) {
+    val style = styleOf(item.mediaId)
     Card(
         onClick = onClick,
-        modifier = modifier.heightIn(min = 128.dp),
-        colors = CardDefaults.cardColors(
-            containerColor = if (highlight) MaterialTheme.colorScheme.secondaryContainer
-            else MaterialTheme.colorScheme.surfaceContainer,
-        ),
+        modifier = modifier,
+        colors = CardDefaults.cardColors(containerColor = Color.Transparent),
     ) {
-        Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-            Box(
-                contentAlignment = Alignment.Center,
-                modifier = Modifier
-                    .size(40.dp)
-                    .clip(MaterialTheme.shapes.small)
-                    .background(MaterialTheme.colorScheme.surfaceContainerHighest),
-            ) {
-                Text(emojiFor(item.mediaId), fontSize = 20.sp)
+        Column(
+            Modifier
+                .fillMaxWidth()
+                .heightIn(min = 150.dp)
+                .background(style.brush())
+                .padding(14.dp),
+            verticalArrangement = Arrangement.spacedBy(6.dp),
+        ) {
+            Row(verticalAlignment = Alignment.Top) {
+                Box(
+                    contentAlignment = Alignment.Center,
+                    modifier = Modifier
+                        .size(48.dp)
+                        .clip(MaterialTheme.shapes.small)
+                        .background(Color.White.copy(alpha = 0.22f)),
+                ) {
+                    Text(style.emoji, fontSize = 26.sp)
+                }
+                Spacer(Modifier.weight(1f))
+                if (highlight) {
+                    Text(
+                        "ÖNCE BU",
+                        fontSize = 10.sp,
+                        fontWeight = FontWeight.Black,
+                        color = Color(0xFF3A2400),
+                        modifier = Modifier.clip(CircleShape).background(Accent.xp).padding(horizontal = 8.dp, vertical = 3.dp),
+                    )
+                }
             }
-            Text(item.mediaMetadata.title?.toString().orEmpty(), fontWeight = FontWeight.SemiBold, fontSize = 16.sp)
             Text(
-                if (highlight) "Önce bunu yap · ${item.mediaMetadata.artist ?: ""}" else item.mediaMetadata.artist?.toString().orEmpty(),
+                item.mediaMetadata.title?.toString().orEmpty(),
+                fontWeight = FontWeight.ExtraBold,
+                fontSize = 16.sp,
+                color = Color.White,
+                maxLines = 2,
+                overflow = TextOverflow.Ellipsis,
+            )
+            Text(
+                item.mediaMetadata.artist?.toString().orEmpty(),
                 style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                color = Color.White.copy(alpha = 0.88f),
                 maxLines = 2,
                 overflow = TextOverflow.Ellipsis,
             )
@@ -410,8 +492,8 @@ private fun ModeCard(item: MediaItem, highlight: Boolean, modifier: Modifier, on
 private fun SectionTitle(text: String) {
     Text(
         text,
-        style = MaterialTheme.typography.titleMedium,
-        fontWeight = FontWeight.SemiBold,
+        style = MaterialTheme.typography.titleLarge,
+        fontWeight = FontWeight.ExtraBold,
         modifier = Modifier.padding(top = 4.dp),
     )
 }

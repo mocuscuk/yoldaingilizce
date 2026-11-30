@@ -290,12 +290,21 @@ class LessonService : MediaLibraryService(), LessonPlayer.Listener {
             return Futures.immediateFuture(SessionResult(SessionResult.RESULT_ERROR_NOT_SUPPORTED))
         }
 
+        /** Ask Android Auto to show the lessons as a grid of big colourful tiles. */
+        private val gridParams = LibraryParams.Builder()
+            .setExtras(Bundle().apply {
+                putBoolean("android.media.browse.CONTENT_STYLE_SUPPORTED", true)
+                putInt("android.media.browse.CONTENT_STYLE_BROWSABLE_HINT", 2)
+                putInt("android.media.browse.CONTENT_STYLE_PLAYABLE_HINT", 2)
+            })
+            .build()
+
         override fun onGetLibraryRoot(
             session: MediaLibrarySession,
             browser: MediaSession.ControllerInfo,
             params: LibraryParams?,
         ): ListenableFuture<LibraryResult<MediaItem>> =
-            Futures.immediateFuture(LibraryResult.ofItem(Catalog.root, params))
+            Futures.immediateFuture(LibraryResult.ofItem(Catalog.root, gridParams))
 
         override fun onGetChildren(
             session: MediaLibrarySession,

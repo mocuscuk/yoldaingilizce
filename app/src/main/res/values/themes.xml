@@ -1,4 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.YoldaIngilizce" parent="android:Theme.Material.NoActionBar" />
+    <!-- Android Auto takes the accent colours (progress bar, highlights) from these. -->
+    <style name="Theme.YoldaIngilizce" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">#7C4DFF</item>
+        <item name="android:colorPrimaryDark">#4A1FB8</item>
+        <item name="android:colorAccent">#FFC83D</item>
+        <item name="android:windowBackground">#140D26</item>
+        <item name="android:statusBarColor">#140D26</item>
+        <item name="android:navigationBarColor">#0E0A1A</item>
+    </style>
 </resources>
