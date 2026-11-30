@@ -26,7 +26,7 @@ class App : Application() {
         migrateGrammarTopic()
     }
 
-    /** Progress saved before the ladder had 60 topics holds only an index: store the topic id. */
+    /** Progress saved before topics had ids in progress holds only an index: store the topic id. */
     private fun migrateGrammarTopic() {
         val p = progress.value
         if (p.grammarTopicId.isNotEmpty()) return
