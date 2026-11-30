@@ -5,6 +5,7 @@ import com.mocuscuk.yoldaingilizce.audio.Lang
 import com.mocuscuk.yoldaingilizce.audio.VoiceCommands
 import com.mocuscuk.yoldaingilizce.data.BuildItem
 import com.mocuscuk.yoldaingilizce.data.GrammarTopic
+import com.mocuscuk.yoldaingilizce.data.Skill
 import com.mocuscuk.yoldaingilizce.data.Word
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.launch
@@ -147,6 +148,7 @@ suspend fun LessonContext.buildRound(count: Int = 4, fetchIfEmpty: Boolean = fal
         val result = buildOne(topic, item) ?: continue
         done++
         trip.built(result)
+        log(Skill.SPEAKING, "build", item.en, result, topic.id)
         if (result) {
             right++
             store.addXp(12)

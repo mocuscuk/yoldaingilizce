@@ -4,6 +4,7 @@ import com.mocuscuk.yoldaingilizce.audio.Lang
 import com.mocuscuk.yoldaingilizce.data.Dialogue
 import com.mocuscuk.yoldaingilizce.data.LEVELS
 import com.mocuscuk.yoldaingilizce.data.Progress
+import com.mocuscuk.yoldaingilizce.data.Skill
 import com.mocuscuk.yoldaingilizce.data.levelIndex
 import kotlinx.coroutines.launch
 
@@ -112,6 +113,7 @@ private suspend fun LessonContext.playDialogue(d: Dialogue, again: Boolean) {
         }
         val correct = (answer == Input.NEXT && q.ok) || (answer == Input.PREV && !q.ok)
         trip.listening(correct)
+        log(Skill.LISTENING, "listening", q.s, correct, d.id)
         if (correct) {
             right++
             store.addXp(10)

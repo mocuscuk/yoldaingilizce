@@ -1,8 +1,6 @@
 package com.mocuscuk.yoldaingilizce.lesson
 
-import com.mocuscuk.yoldaingilizce.data.ProgressStore
 import com.mocuscuk.yoldaingilizce.data.wordTopic
-import kotlinx.coroutines.launch
 
 /** The things you can start from the car or the phone. */
 object Lessons {
@@ -83,75 +81,5 @@ suspend fun LessonContext.pickTopic(id: String) {
     } else {
         show("Konu", topic.tr)
         tr("Konu: ${topic.tr}. Yeni kelimeler bu konudan gelecek.")
-    }
-}
-
-/**
- * The commute mode: placement test on the first drive, then words and
- * grammar take turns until you stop, with a listening dialogue every second round.
- */
-suspend fun LessonContext.journey(greet: Boolean = true) {
-    if (!store.value.placementDone) {
-        tr(if (store.value.placement == null) "Merhaba! Önce seviyeni belirleyelim." else "Merhaba!")
-        placementTest()
-    } else if (store.value.placement != null) {
-        tr("Merhaba! Yarım kalan seviye testini bitirelim.")
-        placementTest()
-    } else if (greet) {
-        tr("Merhaba! Yolculuk modu başlıyor. ${store.value.streakDays} günlük serin var.")
-        lastTripRecap()
-        wordTopic(store.value.wordTopic)?.let { tr("Kelime konusu: ${it.tr}.") }
-    }
-    var round = 0
-    while (true) {
-        prefetch()
-        // Mistakes from earlier conversations that are due, a few at a time.
-        if (errorReview(max = 3, standalone = false) > 0) gap(800)
-        vocabRound(size = 12, newWords = 5)
-        gap(800)
-        grammarRound(questions = 8)
-        gap(800)
-        // Short Turkish to English sentences on the same topic, taking turns with listening.
-        if (round % 2 == 1 && canBuild()) {
-            buildRound(count = 3)
-            gap(800)
-        }
-        round++
-        if (round % 2 == 1) {
-            listeningRound(dialogues = 1)
-            gap(800)
-        }
-        if (round % 2 == 0) {
-            val p = store.value
-            tr("Kısa bir özet: ${p.xp} puanın var ve şimdiye kadar ${p.seenWords} kelime çalıştın.")
-            if (round == 2) tr("Yolculuk bitince bitir de, ya da ekrandaki bitir tuşuna bas, özetini söyleyeyim.")
-        }
-    }
-}
-
-/** When the last drive ended without its summary (car turned off), say it briefly now. */
-private suspend fun LessonContext.lastTripRecap() {
-    val last = store.value.lastTrip ?: return
-    if (last.spoken || last.empty || ProgressStore.today() - last.day > 2) return
-    tr("Geçen yolculuktan kısa bir not.")
-    tripLines(last).take(2).forEach { tr(it.replace("Bu yolculukta", "Geçen yolculukta")) }
-    store.update { it.copy(lastTrip = last.copy(spoken = true)) }
-}
-
-/** Fetches more AI content in the background while there is signal. */
-private fun LessonContext.prefetch() {
-    if (!ai.configured) return
-    scope.launch {
-        quietly {
-            val p = store.value
-            val topic = wordTopic(p.wordTopic)
-            if (topic != null && topicNeedsWords()) {
-                content.expandWords(ai, p.level, count = 25, topic = topic)
-            } else {
-                levelNeedingWords()?.let { content.expandWords(ai, it) }
-            }
-        }
-        quietly { prefetchGrammar() }
-        quietly { prefetchBuild() }
     }
 }

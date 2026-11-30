@@ -1,6 +1,9 @@
 package com.mocuscuk.yoldaingilizce.lesson
 
+import com.mocuscuk.yoldaingilizce.data.Progress
 import com.mocuscuk.yoldaingilizce.data.ProgressStore
+import com.mocuscuk.yoldaingilizce.data.Skill
+import com.mocuscuk.yoldaingilizce.data.SkillScores
 import com.mocuscuk.yoldaingilizce.data.TripSummary
 
 /** End of the drive: what you did on this trip and your daily streak, read aloud. */
@@ -14,6 +17,8 @@ suspend fun LessonContext.tripSummary() {
         tr("Bu yolculukta henüz ders yapmadık.")
     } else {
         tripLines(t).forEach { tr(it) }
+        timeLine(t)?.let { tr(it) }
+        weakLine(p)?.let { tr(it) }
         if (p.seenWords > 0) {
             tr(
                 if (p.learnedWords > 0) "Toplamda ${p.seenWords} kelime çalıştın, ${p.learnedWords} tanesi artık kalıcı."
@@ -38,6 +43,25 @@ fun tripLines(t: TripSummary): List<String> = buildList {
     if (t.newErrors > 0) add("Hata defterine ${t.newErrors} yeni cümle yazdım, sonra tekrar soracağım.")
     if (t.errorReview > 0) add("Hata defterinden ${t.errorReview} soruda ${t.errorRight} doğru.")
     if (t.xp > 0) add("${t.xp} puan kazandın.")
+}
+
+/** "Zamanın en çok kelimeye gitti: kelime 4 dakika, gramer 2 dakika, dinleme bir dakikadan az." */
+fun timeLine(t: TripSummary): String? {
+    val parts = t.seconds.filter { it.value >= 20 }.entries.sortedByDescending { it.value }
+    if (parts.isEmpty()) return null
+    val list = parts.joinToString(", ") { (kind, s) ->
+        "${skillName(kind)} " + if (s < 60) "bir dakikadan az" else "${(s + 30) / 60} dakika"
+    }
+    return if (parts.size == 1) "Bu yolculukta zamanın $list." else "Zaman dağılımı: $list."
+}
+
+/** Names the weakest skill, which the journey gives more room. */
+private fun weakLine(p: Progress): String? {
+    val scores = Skill.entries.mapNotNull { s -> SkillScores.score(p.skillRecent, s)?.let { s to it } }
+    if (scores.size < 2) return null
+    val (weak, score) = scores.minBy { it.second }
+    if (score >= 0.8) return null
+    return "Şu an en çok zorlandığın alan ${skillName(weak.name)}. Yolculukta ona daha sık yer veriyorum."
 }
 
 private fun streakLine(days: Int, activeToday: Boolean): String? = when {

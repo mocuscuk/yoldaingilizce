@@ -215,6 +215,10 @@ data class Progress(
     val buildAsked: List<Int> = emptyList(),
     /** The last finished trip, shown on the phone. */
     val lastTrip: TripSummary? = null,
+    /** Recent right/wrong answers per skill (Skill name), at most [SkillScores.KEEP] each. Drives the journey plan. */
+    val skillRecent: Map<String, List<Boolean>> = emptyMap(),
+    /** True once [skillRecent] was filled from the event log (answers from before the scores existed). */
+    val skillSeeded: Boolean = false,
 ) {
     /** Grammar level for display; old saves had one level for both. */
     val grammarLevelOrWord: String get() = grammarLevel.ifEmpty { level }
@@ -263,6 +267,8 @@ data class TripSummary(
     val errorReview: Int = 0,
     val errorRight: Int = 0,
     val xp: Int = 0,
+    /** Seconds spent per journey block kind (a Skill name, or "ERRORS" for the error notebook). */
+    val seconds: Map<String, Int> = emptyMap(),
     /** False when the trip ended without the spoken summary (e.g. the car was turned off). */
     val spoken: Boolean = false,
 ) {
