@@ -103,6 +103,25 @@ data class PlacementState(
     val used: List<String> = emptyList(),
 )
 
+/** One line of a listening dialogue. [who] is 0 or 1, the two speakers get different voices. */
+@Serializable
+data class DialogueLine(val who: Int = 0, val t: String)
+
+/** A true/false statement about a dialogue. [at] is the line that holds the answer. */
+@Serializable
+data class DialogueQuestion(val s: String, val ok: Boolean, val at: Int = -1, val why: String = "")
+
+/** A short spoken dialogue with comprehension questions, for the listening mode. */
+@Serializable
+data class Dialogue(
+    val id: String,
+    val lv: String,
+    /** Short Turkish title of the situation, said before the dialogue. */
+    val tr: String,
+    val lines: List<DialogueLine>,
+    val qs: List<DialogueQuestion>,
+)
+
 /** Leitner box for one word. due is an epoch day. */
 @Serializable
 data class WordState(
@@ -160,6 +179,17 @@ data class Progress(
      * to clear them. The ladder mixes in questions from these topics until they are cleared.
      */
     val grammarReview: Map<String, Int> = emptyMap(),
+    /** Listening level, moved by the listening mode; empty means start from the word level. */
+    val listeningLevel: String = "",
+    /** Dialogue ids already played, oldest first. */
+    val listeningHeard: List<String> = emptyList(),
+    /** Scores (percent right) of the last dialogues at the current listening level, oldest first. */
+    val listeningRecent: List<Int> = emptyList(),
+    /** Dialogues answered poorly, played again later. */
+    val listeningRetry: List<String> = emptyList(),
+    val listeningAnswered: Int = 0,
+    val listeningCorrect: Int = 0,
+    val listeningHintDone: Boolean = false,
     val grammarAnswered: Int = 0,
     val grammarCorrect: Int = 0,
     val xp: Int = 0,
@@ -176,6 +206,9 @@ data class Progress(
 ) {
     /** Grammar level for display; old saves had one level for both. */
     val grammarLevelOrWord: String get() = grammarLevel.ifEmpty { level }
+
+    /** Listening level; until the listening mode has been used it follows the word level. */
+    val listeningLevelOrWord: String get() = listeningLevel.ifEmpty { level }
 
     val learnedWords: Int get() = words.values.count { it.box >= 3 }
 
@@ -207,6 +240,8 @@ data class TripSummary(
     val grammar: Int = 0,
     val grammarRight: Int = 0,
     val chatTurns: Int = 0,
+    val listening: Int = 0,
+    val listeningRight: Int = 0,
     /** Mistakes written into the error notebook on this trip. */
     val newErrors: Int = 0,
     /** Error notebook sentences asked again, and how many of them were right. */
@@ -216,5 +251,5 @@ data class TripSummary(
     /** False when the trip ended without the spoken summary (e.g. the car was turned off). */
     val spoken: Boolean = false,
 ) {
-    val empty: Boolean get() = words == 0 && grammar == 0 && chatTurns == 0 && errorReview == 0
+    val empty: Boolean get() = words == 0 && grammar == 0 && chatTurns == 0 && errorReview == 0 && listening == 0
 }
