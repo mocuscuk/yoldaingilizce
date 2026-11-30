@@ -7,6 +7,7 @@ import com.mocuscuk.yoldaingilizce.data.EventLog
 import com.mocuscuk.yoldaingilizce.data.MemoryStore
 import com.mocuscuk.yoldaingilizce.data.Migrations
 import com.mocuscuk.yoldaingilizce.data.ProgressStore
+import com.mocuscuk.yoldaingilizce.data.StudentSummary
 import com.mocuscuk.yoldaingilizce.data.TripTracker
 
 class App : Application() {
@@ -34,6 +35,7 @@ class App : Application() {
         memory = MemoryStore(filesDir)
         events = EventLog(filesDir)
         trip = TripTracker(progress, memory)
+        ai.learner = { StudentSummary.build(progress.value, memory.value, content.topics).toPayload() }
         migrateGrammarTopic()
         migrateGrammarStreak()
         runCatching { Migrations.run(filesDir, progress, memory) }
