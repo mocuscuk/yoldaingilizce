@@ -236,3 +236,9 @@ fun LessonContext.topicNeedsWords(min: Int = 15): Boolean {
     if (p.wordTopic.isEmpty()) return false
     return content.allWords().count { it.tp == p.wordTopic && it.w !in p.words } < min
 }
+
+/** Studied words whose review is due today or earlier. */
+fun LessonContext.dueWordCount(): Int {
+    val today = ProgressStore.today()
+    return store.value.words.values.count { it.due <= today }
+}

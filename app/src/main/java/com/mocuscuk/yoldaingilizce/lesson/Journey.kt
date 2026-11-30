@@ -1,0 +1,206 @@
+package com.mocuscuk.yoldaingilizce.lesson
+
+import android.os.SystemClock
+import com.mocuscuk.yoldaingilizce.data.ProgressStore
+import com.mocuscuk.yoldaingilizce.data.Skill
+import com.mocuscuk.yoldaingilizce.data.SkillScores
+import com.mocuscuk.yoldaingilizce.data.TripPlan
+import com.mocuscuk.yoldaingilizce.data.wordTopic
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import java.time.YearMonth
+
+/** Time kind of the error notebook blocks in [com.mocuscuk.yoldaingilizce.data.TripSummary.seconds]. */
+const val ERRORS_KIND = "ERRORS"
+
+/** A block shorter than this did nothing (no words, no sentences ready): it sits out a few blocks. */
+private const val EMPTY_BLOCK_MS = 5_000L
+
+/** How many blocks an empty block sits out before it is tried again. */
+private const val COOLDOWN = 3
+
+/** Due words at the start of a trip that get their own review block first. */
+private const val DUE_WORDS_FIRST = 5
+
+/**
+ * One short piece of the journey, about two to four minutes, for one skill.
+ * [available] says if it can run now; [run] plays it.
+ */
+class JourneyBlock(
+    val skill: Skill,
+    val available: LessonContext.() -> Boolean = { true },
+    val run: suspend LessonContext.() -> Unit,
+)
+
+/**
+ * The blocks the journey picks from, one per skill.
+ * A new mode becomes part of the journey by adding its block here with the skill it trains;
+ * its answers count towards that skill when it calls [LessonContext.log] with it.
+ */
+fun journeyBlocks(): List<JourneyBlock> = listOf(
+    JourneyBlock(Skill.VOCAB) { vocabRound(size = 8, newWords = 3) },
+    JourneyBlock(Skill.GRAMMAR) { grammarRound(questions = 5) },
+    JourneyBlock(Skill.LISTENING) { listeningRound(dialogues = 1) },
+    JourneyBlock(Skill.SPEAKING, available = { canBuild() || store.value.seenWords >= 5 }) {
+        if (canBuild()) buildRound(count = 3) else speakWordsRound(size = 6)
+    },
+    // A short role play; needs the AI and the microphone.
+    JourneyBlock(Skill.COMMUNICATION, available = { ai.configured && voiceOn }) { scenario(short = true) },
+)
+
+/** Turkish name of a skill (or of the error notebook), for the spoken summary. */
+fun skillName(kind: String): String = when (kind) {
+    Skill.VOCAB.name -> "kelime"
+    Skill.GRAMMAR.name -> "gramer"
+    Skill.LISTENING.name -> "dinleme"
+    Skill.SPEAKING.name -> "Türkçeden İngilizceye konuşma"
+    Skill.COMMUNICATION.name -> "iletişim"
+    ERRORS_KIND -> "hata defteri"
+    else -> kind.lowercase()
+}
+
+/**
+ * The commute mode: placement test on the first drive, then short blocks until you stop.
+ * Each block is a few minutes, so stopping after five minutes still covers what matters most:
+ *  1. Error notebook sentences that are due.
+ *  2. Due word reviews, when there are several (once per trip, at the start).
+ *  3. The weakest skill.
+ * After that the next block is drawn by chance, weak skills more often, every skill now and then.
+ * Every answer is saved as it is given, so stopping at any moment loses nothing.
+ */
+suspend fun LessonContext.journey(greet: Boolean = true) {
+    if (!store.value.placementDone) {
+        tr(if (store.value.placement == null) "Merhaba! Önce seviyeni belirleyelim." else "Merhaba!")
+        placementTest()
+    } else if (store.value.placement != null) {
+        tr("Merhaba! Yarım kalan seviye testini bitirelim.")
+        placementTest()
+    } else if (greet) {
+        tr("Merhaba! Yolculuk modu başlıyor. ${store.value.streakDays} günlük serin var.")
+        lastTripRecap()
+        wordTopic(store.value.wordTopic)?.let { tr("Kelime konusu: ${it.tr}.") }
+    }
+    seedSkillScores()
+    val blocks = journeyBlocks()
+    val history = mutableListOf<Skill>()
+    val restUntil = mutableMapOf<Skill, Int>()
+    var errorsLast = false
+    var dueWordsChecked = false
+    var weakestDone = false
+    while (true) {
+        prefetch()
+        // 1. Due error notebook sentences, a few at a time, between the other blocks.
+        if (!errorsLast && memory.dueErrors(1).isNotEmpty()) {
+            errorsLast = true
+            timed(ERRORS_KIND) { errorReview(max = 4, standalone = false) }
+            gap(800)
+            continue
+        }
+        errorsLast = false
+        // 2. Many due words at the start of the trip: review them before anything new.
+        if (!dueWordsChecked) {
+            dueWordsChecked = true
+            if (dueWordCount() >= DUE_WORDS_FIRST) {
+                playBlock(Skill.VOCAB, history, restUntil) { vocabRound(size = 8, newWords = 0) }
+                continue
+            }
+        }
+        // 3. The weakest skill first, then a weighted draw.
+        val ready = blocks.filter { (restUntil[it.skill] ?: 0) <= history.size && it.available(this) }
+        if (ready.isEmpty()) {
+            // Nothing can run right now (should not happen): wait a moment and try again.
+            restUntil.clear()
+            gap(3_000)
+            continue
+        }
+        val scores = Skill.entries.associateWith { SkillScores.score(store.value.skillRecent, it) }
+        val skills = ready.map { it.skill }
+        val firstPick = !weakestDone
+        weakestDone = true
+        val skill = if (firstPick) {
+            // After the due word review, the weakest of the other skills.
+            TripPlan.weakest(skills.filter { it !in history }.ifEmpty { skills }, scores)
+        } else {
+            TripPlan.next(skills, scores, history)
+        } ?: skills.first()
+        if (firstPick && scores[skill] != null) tr("Şimdi en çok zorlandığın alan: ${skillName(skill.name)}.")
+        val block = ready.first { it.skill == skill }
+        playBlock(skill, history, restUntil) { block.run(this) }
+        if (history.size == 3) tr("Yolculuk bitince bitir de, ya da ekrandaki bitir tuşuna bas, özetini söyleyeyim.")
+    }
+}
+
+/** Plays one skill block, notes it in [history], and rests it a few blocks when it had nothing to play. */
+private suspend inline fun LessonContext.playBlock(
+    skill: Skill,
+    history: MutableList<Skill>,
+    restUntil: MutableMap<Skill, Int>,
+    block: () -> Unit,
+) {
+    val ms = timed(skill.name, block)
+    history.add(skill)
+    if (ms < EMPTY_BLOCK_MS) restUntil[skill] = history.size + COOLDOWN
+    gap(800)
+}
+
+/**
+ * Runs one block and adds its time to the trip, also when the lesson is stopped in the
+ * middle (the trip is saved again then). Returns how long it took.
+ */
+private suspend inline fun LessonContext.timed(kind: String, block: () -> Unit): Long {
+    val start = SystemClock.elapsedRealtime()
+    try {
+        block()
+    } finally {
+        val ms = SystemClock.elapsedRealtime() - start
+        trip.addTime(kind, (ms / 1000).toInt())
+        trip.save()
+    }
+    return SystemClock.elapsedRealtime() - start
+}
+
+/** The first time: fills the skill scores from answers logged before they existed. */
+private suspend fun LessonContext.seedSkillScores() {
+    if (store.value.skillSeeded) return
+    val now = YearMonth.now()
+    val old = runCatching {
+        withContext(Dispatchers.IO) { events.read(now.minusMonths(1)) + events.read(now) }
+    }.getOrDefault(emptyList())
+    val seeded = SkillScores.fromEvents(old.sortedBy { it.t })
+    store.update { p ->
+        // Answers given since then (none, usually) go after the old ones.
+        var merged = seeded
+        for ((skill, list) in p.skillRecent) {
+            merged = merged + (skill to (merged[skill].orEmpty() + list).takeLast(SkillScores.KEEP))
+        }
+        p.copy(skillRecent = merged, skillSeeded = true)
+    }
+}
+
+/** When the last drive ended without its summary (car turned off), say it briefly now. */
+private suspend fun LessonContext.lastTripRecap() {
+    val last = store.value.lastTrip ?: return
+    if (last.spoken || last.empty || ProgressStore.today() - last.day > 2) return
+    tr("Geçen yolculuktan kısa bir not.")
+    tripLines(last).take(2).forEach { tr(it.replace("Bu yolculukta", "Geçen yolculukta")) }
+    store.update { it.copy(lastTrip = last.copy(spoken = true)) }
+}
+
+/** Fetches more AI content in the background while there is signal. */
+private fun LessonContext.prefetch() {
+    if (!ai.configured) return
+    scope.launch {
+        quietly {
+            val p = store.value
+            val topic = wordTopic(p.wordTopic)
+            if (topic != null && topicNeedsWords()) {
+                content.expandWords(ai, p.level, count = 25, topic = topic)
+            } else {
+                levelNeedingWords()?.let { content.expandWords(ai, it) }
+            }
+        }
+        quietly { prefetchGrammar() }
+        quietly { prefetchBuild() }
+    }
+}

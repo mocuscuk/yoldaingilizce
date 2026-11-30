@@ -69,6 +69,14 @@ class TripTracker(private val store: ProgressStore, private val memory: MemorySt
         it.copy(errorReview = it.errorReview + 1, errorRight = it.errorRight + if (correct) 1 else 0)
     }
 
+    /** Time spent on one journey block, added up per kind for the end of trip summary. */
+    @Synchronized
+    fun addTime(kind: String, seconds: Int) {
+        if (seconds <= 0) return
+        if (startedAt == 0L) return // nothing answered yet: no trip to add to
+        record { it.copy(seconds = it.seconds + (kind to (it.seconds[kind] ?: 0) + seconds)) }
+    }
+
     /** Ends the trip after its summary was spoken. Returns that summary. */
     @Synchronized
     fun finish(spoken: Boolean): TripSummary {

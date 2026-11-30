@@ -13,6 +13,7 @@ import com.mocuscuk.yoldaingilizce.data.LearningEvent
 import com.mocuscuk.yoldaingilizce.data.MemoryStore
 import com.mocuscuk.yoldaingilizce.data.ProgressStore
 import com.mocuscuk.yoldaingilizce.data.Skill
+import com.mocuscuk.yoldaingilizce.data.SkillScores
 import com.mocuscuk.yoldaingilizce.data.TripTracker
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
@@ -103,6 +104,9 @@ class LessonContext(
     /** Writes one answer to the event log. Never fails. */
     fun log(skill: Skill, kind: String, item: String, ok: Boolean?, topic: String = "") {
         runCatching { events.log(LearningEvent(System.currentTimeMillis(), skill, kind, item.take(300), ok, topic)) }
+        if (ok != null && SkillScores.counts(kind)) {
+            runCatching { store.update { it.copy(skillRecent = SkillScores.add(it.skillRecent, skill, ok)) } }
+        }
     }
 
     fun show(title: String, subtitle: String) = onDisplay(title, subtitle)
