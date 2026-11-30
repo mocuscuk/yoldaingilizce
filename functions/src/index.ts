@@ -53,6 +53,38 @@ const ChatTurn = z.object({
     .describe("Two to four English words naming the rule behind the correction, like past simple; empty when fixed is empty"),
 });
 
+const ScenarioTurn = z.object({
+  fixed: z
+    .string()
+    .describe("The learner's last sentence rewritten as natural, correct English; empty if it was already fine"),
+  note: z.string().describe("One short Turkish sentence explaining the main correction; empty when fixed is empty"),
+  tr: z.string().describe("Natural Turkish meaning of the fixed sentence; empty when fixed is empty"),
+  rule: z
+    .string()
+    .describe("Two to four English words naming the rule behind the correction, like past simple; empty when fixed is empty"),
+  reply: z.string().describe("Your next spoken line in character, in English, one or two short sentences"),
+  hint: z
+    .string()
+    .describe("One short English sentence the learner could say next to move toward the goal, at their level"),
+  goalMet: z.boolean().describe("true when the learner has now fully reached the goal of the scene"),
+  unclear: z.boolean().describe("true when the learner's last line makes no sense, probably a speech recognition error"),
+});
+
+const ScenarioEnd = z.object({
+  reached: z.boolean().describe("true if the learner reached the goal of the scene"),
+  feedback: z
+    .string()
+    .describe("One or two short, warm Turkish sentences: whether the goal was reached and what went well"),
+  tips: z
+    .array(
+      z.object({
+        fixed: z.string().describe("A correct English sentence the learner should remember"),
+        note: z.string().describe("One short Turkish sentence explaining it"),
+      }),
+    )
+    .describe("At most two of the most useful corrections; empty if there were none"),
+});
+
 const SYSTEM =
   "You write content for a Turkish adult learning English by listening while driving. " +
   "Everything will be read aloud by text-to-speech, so avoid symbols, brackets, abbreviations " +
@@ -88,6 +120,10 @@ export const tutor = onCall(
         return { json: JSON.stringify(await grammar(client, data)) };
       case "chat":
         return { json: JSON.stringify(await chat(client, data)) };
+      case "scenario":
+        return { json: JSON.stringify(await scenario(client, data)) };
+      case "scenario_end":
+        return { json: JSON.stringify(await scenarioEnd(client, data)) };
       default:
         throw new HttpsError("invalid-argument", "Unknown task.");
     }
@@ -188,6 +224,98 @@ async function chat(client: Anthropic, data: Record<string, unknown>) {
       : `Start the conversation: greet the learner in one short sentence and ask one easy question. ` +
         `Leave "fixed", "note", "tr" and "rule" empty.`);
   return ask(client, prompt, ChatTurn);
+}
+
+type Turn = { who: "Learner" | "Partner"; text: string };
+
+function turns(value: unknown, max: number): Turn[] {
+  return Array.isArray(value)
+    ? value
+        .slice(-max)
+        .map((t) => (t ?? {}) as Record<string, unknown>)
+        .map((t): Turn => ({ who: t.who === "learner" ? "Learner" : "Partner", text: text(t.text, 400) }))
+        .filter((t) => t.text)
+    : [];
+}
+
+function scene(data: Record<string, unknown>) {
+  const role = text(data.role, 200);
+  const setting = text(data.setting, 300);
+  const goal = text(data.goal, 200);
+  if (!role || !goal) throw new HttpsError("invalid-argument", "Scenario needs a role and a goal.");
+  return { role, setting, goal };
+}
+
+async function scenario(client: Anthropic, data: Record<string, unknown>) {
+  const lv = level(data.level);
+  const { role, setting, goal } = scene(data);
+  const history = turns(data.history, 20);
+  const done = Math.max(0, Number(data.turns) || 0);
+  const max = Math.max(2, Math.min(12, Number(data.maxTurns) || 8));
+  const transcript = history.length
+    ? history.map((t) => `${t.who === "Learner" ? "Learner" : "You"}: ${t.text}`).join("\n")
+    : "(The scene has not started yet.)";
+  const lastIsLearner = history.length > 0 && history[history.length - 1].who === "Learner";
+  const focus = Array.isArray(data.focus)
+    ? data.focus.map((f) => text(f, 200)).filter(Boolean).slice(0, 3)
+    : [];
+  const grammarTopic = text(data.grammar, 100);
+  const memory =
+    (focus.length
+      ? `Earlier the learner made mistakes that were corrected to: ${focus.map((f) => `"${f}"`).join("; ")}. ` +
+        `When it fits the scene, say things that give them a chance to use these correct forms, ` +
+        `but never mention the old mistakes. `
+      : "") +
+    (grammarTopic ? `They are studying "${grammarTopic}"; invite it now and then if it fits. ` : "");
+  const left = max - done;
+  const pacing =
+    left <= 1
+      ? `This is the learner's last turn: whatever happened, close the scene politely in your reply. `
+      : `The learner has about ${left} more turns, so move the scene along and do not drag it out. `;
+  const prompt =
+    `Role play for a Turkish adult learning English at CEFR level ${lv}. They are driving, so everything is ` +
+    `spoken: never ask them to look at, read or write anything.\n` +
+    `You play: ${role}. Situation: ${setting}\n` +
+    `The learner's goal (they know it): ${goal}.\n` +
+    `Stay in character. Use simple words for level ${lv}, at most two short sentences per reply, and usually ` +
+    `end with a question or a prompt so the learner knows what to say. Be realistic but helpful: let them reach ` +
+    `the goal when they ask clearly, add at most one small complication. ` +
+    pacing +
+    memory +
+    `\n\nScene so far:\n${transcript}\n\n` +
+    (lastIsLearner
+      ? `The learner's last line comes from speech recognition, so ignore missing punctuation, capital letters ` +
+        `and obvious recognition mistakes. If it makes no sense at all, set "unclear" to true, leave the four ` +
+        `correction fields empty and ask them in character to say it again. Otherwise, if it has a real grammar ` +
+        `or word choice mistake, put the natural correct version in "fixed", explain the main point in one short ` +
+        `Turkish sentence in "note", give the Turkish meaning of the fixed sentence in "tr" and name the rule in ` +
+        `two to four English words in "rule"; if it is fine leave those four empty. Set "goalMet" to true only ` +
+        `when the whole goal is now reached; then close the scene warmly in "reply" without a new question. ` +
+        `Then write your reply and a "hint": one short sentence the learner could say next.`
+      : `Start the scene in character with one or two short sentences that make the situation clear and invite ` +
+        `the learner to speak. Leave the four correction fields empty, goalMet and unclear false, and give a "hint": ` +
+        `one short sentence the learner could say first.`);
+  return ask(client, prompt, ScenarioTurn);
+}
+
+async function scenarioEnd(client: Anthropic, data: Record<string, unknown>) {
+  const lv = level(data.level);
+  const { role, setting, goal } = scene(data);
+  const history = turns(data.history, 24);
+  const fixes = Array.isArray(data.fixes) ? data.fixes.map((f) => text(f, 200)).filter(Boolean).slice(0, 8) : [];
+  const transcript = history.map((t) => `${t.who}: ${t.text}`).join("\n") || "(nothing was said)";
+  const prompt =
+    `A Turkish adult at CEFR level ${lv} just did a spoken English role play while driving. ` +
+    `The partner played ${role}. Situation: ${setting} The learner's goal: ${goal}.\n\n` +
+    `Transcript (the learner's lines come from speech recognition):\n${transcript}\n\n` +
+    (fixes.length
+      ? `Corrections already given during the scene: ${fixes.map((f) => `"${f}"`).join("; ")}.\n`
+      : `No corrections were needed during the scene.\n`) +
+    `Say in "reached" whether the goal was reached. Write "feedback" in Turkish, one or two short warm sentences ` +
+    `to be spoken aloud: say clearly if the goal was reached, and one thing that went well. In "tips" pick at most ` +
+    `two of the most useful corrections from the list above (fixed sentence and a short Turkish note); ` +
+    `if the list is empty, give at most one natural sentence that would have been useful in this scene.`;
+  return ask(client, prompt, ScenarioEnd);
 }
 
 async function ask<T extends z.ZodType>(client: Anthropic, prompt: string, schema: T): Promise<z.infer<T>> {

@@ -14,6 +14,9 @@ object Lessons {
     /** Plays the current grammar topic's explanation, then asks questions. */
     const val GRAMMAR_EXPLAIN = "grammar_explain"
     const val CHAT = "chat"
+    /** A role play that fits the level; "scenario:<id>" plays that one. */
+    const val SCENARIO = "scenario"
+    const val SCENARIO_PREFIX = "scenario:"
     /** Mistakes from the conversation, asked again. */
     const val ERRORS = "errors"
     const val SUMMARY = "summary"
@@ -36,6 +39,9 @@ object Lessons {
                 id == GRAMMAR -> ctx.grammarRound(questions = 15)
                 id == GRAMMAR_EXPLAIN -> ctx.grammarRound(questions = 15, explain = true)
                 id == CHAT -> if (!ctx.chat()) ctx.journey(greet = false)
+                id == SCENARIO -> if (!ctx.scenario()) ctx.journey(greet = false)
+                id.startsWith(SCENARIO_PREFIX) ->
+                    if (!ctx.scenario(id.removePrefix(SCENARIO_PREFIX))) ctx.journey(greet = false)
                 id == ERRORS -> ctx.errorReview(max = 15)
                 else -> ctx.journey()
             }
@@ -54,6 +60,7 @@ object Lessons {
             listOf("günlük", "daily").any { it in q } -> TOPIC_PREFIX + "daily"
             listOf("karışık", "mixed").any { it in q } -> TOPIC_PREFIX + TOPIC_ALL
             listOf("hata", "defter", "mistake").any { it in q } -> ERRORS
+            listOf("senaryo", "rol ", "role play", "roleplay", "scenario", "otel", "restoran").any { it in q } -> SCENARIO
             listOf("sohbet", "konuş", "chat", "conversation", "talk").any { it in q } -> CHAT
             listOf("özet", "summary", "bitir").any { it in q } -> SUMMARY
             listOf("seviye", "test", "level", "placement").any { it in q } -> PLACEMENT
@@ -105,6 +112,11 @@ suspend fun LessonContext.journey(greet: Boolean = true) {
         grammarRound(questions = 8)
         gap(800)
         round++
+        // Now and then a short role play, when the AI and the microphone are there.
+        if (round % 3 == 0 && ai.configured && voiceOn) {
+            scenario(short = true)
+            gap(800)
+        }
         if (round % 2 == 0) {
             val p = store.value
             tr("Kısa bir özet: ${p.xp} puanın var ve şimdiye kadar ${p.seenWords} kelime çalıştın.")

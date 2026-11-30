@@ -12,7 +12,7 @@ data class LearningEvent(
     /** Epoch millis. */
     val t: Long,
     val skill: Skill,
-    /** "word", "grammar", "chat_turn", "chat_fix", "error_recall", "error_judge". */
+    /** "word", "grammar", "chat_turn", "scenario_turn", "scenario", "chat_fix", "error_recall", "error_judge". */
     val kind: String,
     /** The word, the sentence or the topic id. */
     val item: String,
@@ -62,6 +62,8 @@ data class MemoryState(
     val grammarRecent: List<String> = emptyList(),
     /** The last trips, oldest first. */
     val trips: List<TripSummary> = emptyList(),
+    /** Role play scenarios played, by scenario id. */
+    val scenarios: Map<String, ScenarioResult> = emptyMap(),
 ) {
     val openErrors: Int get() = errors.count { !it.mastered }
     val masteredErrors: Int get() = errors.count { it.mastered }

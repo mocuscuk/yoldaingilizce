@@ -207,6 +207,9 @@ data class TripSummary(
     val grammar: Int = 0,
     val grammarRight: Int = 0,
     val chatTurns: Int = 0,
+    /** Role play scenarios finished on this trip, and how many reached their goal. */
+    val scenarios: Int = 0,
+    val scenariosReached: Int = 0,
     /** Mistakes written into the error notebook on this trip. */
     val newErrors: Int = 0,
     /** Error notebook sentences asked again, and how many of them were right. */
@@ -216,5 +219,5 @@ data class TripSummary(
     /** False when the trip ended without the spoken summary (e.g. the car was turned off). */
     val spoken: Boolean = false,
 ) {
-    val empty: Boolean get() = words == 0 && grammar == 0 && chatTurns == 0 && errorReview == 0
+    val empty: Boolean get() = words == 0 && grammar == 0 && chatTurns == 0 && errorReview == 0 && scenarios == 0
 }
