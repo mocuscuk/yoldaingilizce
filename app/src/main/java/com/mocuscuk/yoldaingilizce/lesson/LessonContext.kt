@@ -24,6 +24,9 @@ import kotlinx.coroutines.flow.merge
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withTimeoutOrNull
 
+/** Turkish speech rate (1.0 = engine default). */
+private const val TR_RATE = 1.2f
+
 /**
  * What the driver can "say": with the steering wheel buttons (NEXT, PREV)
  * or by voice ("biliyorum", "bilmiyorum", "tekrar").
@@ -83,7 +86,15 @@ class LessonContext(
     /** True when voice answers can be used right now. */
     val voiceOn: Boolean get() = ear != null && store.value.voice && ear.available
 
-    private fun rate(factor: Float): Float = (if (store.value.slow) 0.75f else 1.0f) * factor
+    /**
+     * Speech rate. The "slow speech" setting only slows English, which the
+     * listener is learning. Turkish instructions are spoken a bit faster than
+     * normal, since the default Turkish voice sounds sluggish.
+     */
+    private fun rate(lang: Lang, factor: Float): Float = when (lang) {
+        Lang.TR -> TR_RATE * factor
+        else -> (if (store.value.slow) 0.75f else 1.0f) * factor
+    }
 
     /**
      * Speaks text. If paused in the middle, it says the sentence again on resume.
@@ -97,7 +108,7 @@ class LessonContext(
             if (interruptible && input.value != null) return
             val done = if (interruptible) {
                 coroutineScope {
-                    val speech = async { speaker.speak(text, lang, rate(factor)) }
+                    val speech = async { speaker.speak(text, lang, rate(lang, factor)) }
                     val watcher = launch {
                         input.first { it != null }
                         speaker.stop()
@@ -107,7 +118,7 @@ class LessonContext(
                     r
                 }
             } else {
-                speaker.speak(text, lang, rate(factor))
+                speaker.speak(text, lang, rate(lang, factor))
             }
             if (ended.value) throw EndTrip()
             if (done) return
