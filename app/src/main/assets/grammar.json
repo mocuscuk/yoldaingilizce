@@ -51,6 +51,48 @@
    ]
   },
   {
+   "id": "word_order",
+   "title": "Basic word order",
+   "tr": "Temel cümle düzeni: özne, fiil, nesne",
+   "lv": "A1",
+   "tip": "İngilizcede sıra özne, fiil, nesnedir: I drink tea. Sıfat isimden önce gelir: a red car.",
+   "intro": [
+    {
+     "t": "Bu konuda İngilizce cümlenin temel düzenini öğreniyoruz. Türkçeyle en büyük fark burada."
+    },
+    {
+     "t": "Türkçede fiil sona gelir: ben çay içerim. İngilizcede ise sıra özne, fiil, nesnedir."
+    },
+    {
+     "t": "I drink tea. She reads the newspaper. We love our children.",
+     "en": true
+    },
+    {
+     "t": "Yer ve zaman bilgisi genelde cümlenin sonuna gelir. Önce yer, sonra zaman."
+    },
+    {
+     "t": "I work in Ankara. We met at the station yesterday.",
+     "en": true
+    },
+    {
+     "t": "Sıfatlar isimden önce gelir, Türkçedeki gibi: kırmızı araba, a red car."
+    },
+    {
+     "t": "a big house, an old friend, a fast car.",
+     "en": true
+    },
+    {
+     "t": "Ama to be ile sıfat fiilden sonra da gelebilir: The car is red."
+    },
+    {
+     "t": "Türklerin sık hatası, fiili sona koymak: 'I tea drink' ya da 'I every day coffee drink'. Doğrusu I drink coffee every day."
+    },
+    {
+     "t": "Bir de sıfatı isimden sonra koymak: 'a car red' yanlış, doğrusu a red car. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
    "id": "possessive_adj",
    "title": "Possessive adjectives and 's",
    "tr": "İyelik: my, your, his ve 's",
@@ -359,6 +401,44 @@
    ]
   },
   {
+   "id": "like_ing",
+   "title": "Like, love, hate + -ing",
+   "tr": "Sevmek ve nefret etmek: like, love, hate",
+   "lv": "A1",
+   "tip": "Like, love, hate, enjoy ve don't mind'dan sonra fiil genelde -ing alır: I like swimming.",
+   "intro": [
+    {
+     "t": "Bu konuda sevdiğimiz ve sevmediğimiz şeyleri söylemeyi öğreniyoruz."
+    },
+    {
+     "t": "Like sevmek, love çok sevmek, hate nefret etmek, don't like sevmemek demektir."
+    },
+    {
+     "t": "Bu fiillerden sonra bir eylem gelirse, fiil genelde -ing alır."
+    },
+    {
+     "t": "I like swimming. She loves cooking. They hate waiting.",
+     "en": true
+    },
+    {
+     "t": "Bir isimle de kullanılır: I like coffee. He loves football."
+    },
+    {
+     "t": "Like ve love'dan sonra to da kullanılabilir: I like to swim. Ama enjoy'dan sonra sadece -ing gelir."
+    },
+    {
+     "t": "I enjoy reading. Not: I enjoy to read.",
+     "en": true
+    },
+    {
+     "t": "Don't mind ise 'sorun değil, rahatsız olmam' demektir: I don't mind driving."
+    },
+    {
+     "t": "Sık hatalar: fiili yalın bırakmak, 'I like swim' gibi. Ya da he ve she ile -s'yi unutmak: 'She like dancing' yanlış, doğrusu she likes dancing. Şimdi dinle."
+    }
+   ]
+  },
+  {
    "id": "question_words",
    "title": "Question words",
    "tr": "Soru kelimeleri: what, where, when, who, how",
@@ -535,6 +615,45 @@
    ]
   },
   {
+   "id": "want_would_like",
+   "title": "Want and would like",
+   "tr": "İstemek: want ve would like",
+   "lv": "A1",
+   "tip": "İstemek için want ya da daha kibar would like. Fiilden önce to gelir: I'd like to go.",
+   "intro": [
+    {
+     "t": "Bu konuda bir şey istemeyi öğreniyoruz. İki yolu var: want ve would like."
+    },
+    {
+     "t": "Want 'istemek' demektir. Biraz doğrudandır, arkadaşlar arasında rahatça kullanılır."
+    },
+    {
+     "t": "I want a coffee. She wants a new phone.",
+     "en": true
+    },
+    {
+     "t": "Would like aynı anlama gelir ama daha kibardır. Restoranda, otelde, işte bunu kullan. Genelde kısalır: I'd like."
+    },
+    {
+     "t": "I'd like a table for two, please. Would you like some tea?",
+     "en": true
+    },
+    {
+     "t": "Bir eylem istiyorsan, ardından to ve yalın fiil gelir."
+    },
+    {
+     "t": "I want to go home. I'd like to book a room.",
+     "en": true
+    },
+    {
+     "t": "Teklif ederken Would you like ile soru sorulur: Would you like to come with us?"
+    },
+    {
+     "t": "Sık hatalar: to'yu unutmak, 'I want go' gibi. Ya da would like ile -s eklemek: 'she would likes' yanlış. Bir de 'I would like' yerine 'I like' demek anlamı değiştirir: I like coffee, genel olarak severim demektir. Şimdi dinle."
+    }
+   ]
+  },
+  {
    "id": "imperatives",
    "title": "Imperatives and let's",
    "tr": "Emir cümleleri ve let's",
@@ -574,6 +693,43 @@
     },
     {
      "t": "Sık hatalar: 'Not touch' ya da 'No park here' demek. Doğrusu don't touch ve don't park here. Bir de 'Let's to go' yanlıştır, to gelmez. Şimdi dinle."
+    }
+   ]
+  },
+  {
+   "id": "conjunctions_basic",
+   "title": "And, but, or, because, so",
+   "tr": "Bağlaçlar: and, but, or, because, so",
+   "lv": "A1",
+   "tip": "And ve, but ama, or veya, because çünkü, so bu yüzden. Because sebebi, so sonucu söyler.",
+   "intro": [
+    {
+     "t": "Bu konuda cümleleri birbirine bağlayan temel kelimeleri öğreniyoruz."
+    },
+    {
+     "t": "And 've' demektir, iki benzer şeyi bağlar: I have a brother and a sister."
+    },
+    {
+     "t": "But 'ama' demektir, zıt bir şey söyler: The car is old but it is fast."
+    },
+    {
+     "t": "Or 'veya, ya da' demektir, seçenek sunar: Do you want tea or coffee?"
+    },
+    {
+     "t": "Because 'çünkü' demektir ve sebebi anlatır. So ise 'bu yüzden' demektir ve sonucu anlatır."
+    },
+    {
+     "t": "I'm tired because I worked late. I worked late, so I'm tired.",
+     "en": true
+    },
+    {
+     "t": "İki cümle aynı anlamı taşıyor, ama because'dan sonra sebep, so'dan sonra sonuç gelir."
+    },
+    {
+     "t": "Olumsuz cümlelerde 've' anlamında genelde or kullanılır: I don't drink tea or coffee."
+    },
+    {
+     "t": "Sık hata, because ile so'yu karıştırmak: 'It was raining, because I took an umbrella' yanlış, doğrusu so I took an umbrella. Bir de because ile so'yu birlikte kullanmak: 'Because I was ill, so I stayed home' yanlıştır. Şimdi dinle."
     }
    ]
   },
@@ -712,6 +868,45 @@
    ]
   },
   {
+   "id": "simple_vs_continuous",
+   "title": "Present simple or present continuous",
+   "tr": "Geniş zaman mı şimdiki zaman mı",
+   "lv": "A2",
+   "tip": "Alışkanlık ve genel gerçek için geniş zaman: I work in a bank. Şu an olan için şimdiki zaman: I'm working now.",
+   "intro": [
+    {
+     "t": "Bu konuda en çok karışan iki zamanı karşılaştırıyoruz: geniş zaman ve şimdiki zaman."
+    },
+    {
+     "t": "Geniş zaman, yani present simple, alışkanlıklar, düzenli olarak yaptığımız şeyler ve genel gerçekler içindir."
+    },
+    {
+     "t": "I usually drive to work. She works in a hospital. Water boils at a hundred degrees.",
+     "en": true
+    },
+    {
+     "t": "Şimdiki zaman, yani present continuous, şu anda olan ya da bu aralar geçici olarak süren şeyler içindir."
+    },
+    {
+     "t": "I'm driving now, I'll call you later. She's working from home this week.",
+     "en": true
+    },
+    {
+     "t": "İpucu kelimeler yardımcı olur. Always, usually, every day, on Mondays geniş zamanla gelir. Now, at the moment, today, this week şimdiki zamanla gelir."
+    },
+    {
+     "t": "I usually take the bus, but today I'm taking a taxi.",
+     "en": true
+    },
+    {
+     "t": "Know, like, want, need, understand, believe gibi durum fiilleri şimdiki zamanda kullanılmaz: I understand now, not I am understanding now."
+    },
+    {
+     "t": "Türkçede 'her gün işe gidiyorum' dediğimiz için Türkler sık sık 'I am going to work every day' der. Doğrusu I go to work every day. Şimdi dinle."
+    }
+   ]
+  },
+  {
    "id": "object_pronouns",
    "title": "Object and possessive pronouns",
    "tr": "Nesne zamirleri ve mine, yours",
@@ -747,6 +942,44 @@
     },
     {
      "t": "Türklerin sık yaptığı hata, nesne yerine özne zamiri kullanmak: 'He called I' ya da 'between you and I'. Doğrusu he called me ve between you and me. Şimdi dinle."
+    }
+   ]
+  },
+  {
+   "id": "reflexive_pronouns",
+   "title": "Reflexive pronouns",
+   "tr": "Dönüşlü zamirler: myself, yourself",
+   "lv": "A2",
+   "tip": "Kendim myself, kendin yourself, kendisi himself ya da herself, kendimiz ourselves, kendileri themselves.",
+   "intro": [
+    {
+     "t": "Bu konuda Türkçedeki 'kendim, kendin, kendisi' anlamına gelen dönüşlü zamirleri öğreniyoruz."
+    },
+    {
+     "t": "I, myself olur. You, yourself. He, himself. She, herself. It, itself. We, ourselves. Siz için yourselves, they için themselves."
+    },
+    {
+     "t": "Özne ile nesne aynı kişiyse kullanılır."
+    },
+    {
+     "t": "I cut myself. She looked at herself in the mirror. Enjoy yourselves!",
+     "en": true
+    },
+    {
+     "t": "By ile birlikte 'tek başına, kendi kendine' anlamı verir."
+    },
+    {
+     "t": "I live by myself. He fixed the car by himself.",
+     "en": true
+    },
+    {
+     "t": "Vurgu için de kullanılır: I made this cake myself. Yani başkası değil, ben yaptım."
+    },
+    {
+     "t": "Dikkat: bazı fiillerle İngilizcede dönüşlü zamir kullanılmaz. Wash, dress, shave, relax, feel gibi. 'I washed myself' mümkün ama genelde sadece I had a shower ya da I got dressed denir. 'I feel myself tired' yanlış, doğrusu I feel tired."
+    },
+    {
+     "t": "Sık hatalar: hisself ya da theirselves demek. Bunlar yanlıştır, doğrusu himself ve themselves. Şimdi dinle."
     }
    ]
   },
@@ -1120,6 +1353,85 @@
    ]
   },
   {
+   "id": "requests_permission",
+   "title": "Requests and permission",
+   "tr": "Rica ve izin: Can you, Could you, May I",
+   "lv": "A2",
+   "tip": "Rica için Can you ya da daha kibar Could you. İzin için Can I, Could I ya da May I. Ardından yalın fiil gelir.",
+   "intro": [
+    {
+     "t": "Bu konuda kibarca rica etmeyi ve izin istemeyi öğreniyoruz."
+    },
+    {
+     "t": "Birinden bir şey yapmasını rica ederken Can you ya da daha kibar olan Could you kullanılır."
+    },
+    {
+     "t": "Can you help me? Could you open the window, please?",
+     "en": true
+    },
+    {
+     "t": "Çok kibar olmak için Would you mind ve -ing kullanılır: Would you mind closing the door?"
+    },
+    {
+     "t": "Kendin için izin isterken Can I, daha kibar Could I, en resmi olarak May I kullanılır."
+    },
+    {
+     "t": "Can I sit here? Could I use your phone? May I come in?",
+     "en": true
+    },
+    {
+     "t": "Bu kelimelerden sonra fiil yalın gelir, to kullanılmaz. Could burada geçmiş anlamı taşımaz, sadece daha kibardır."
+    },
+    {
+     "t": "Cevap verirken: Sure, of course, no problem. Ya da reddederken: I'm sorry, but..."
+    },
+    {
+     "t": "Sık hatalar: 'Could you to help me' ya da 'Can you helping me' demek. Bir de Would you mind'dan sonra yalın fiil kullanmak: 'Would you mind open the door' yanlış, doğrusu opening. Şimdi dinle."
+    }
+   ]
+  },
+  {
+   "id": "prepositions_movement",
+   "title": "Prepositions of movement",
+   "tr": "Hareket edatları: to, into, out of, across",
+   "lv": "A2",
+   "tip": "Yöne doğru to, içine into, dışına out of, karşıya across, içinden through, boyunca along.",
+   "intro": [
+    {
+     "t": "Bu konuda hareket bildiren edatları öğreniyoruz. Yol tarifinde ve araba kullanırken çok işe yarar."
+    },
+    {
+     "t": "To, bir yere doğru gitmek demektir: I go to work by car. We flew to London."
+    },
+    {
+     "t": "Into içine girmek, out of ise dışına çıkmak demektir."
+    },
+    {
+     "t": "She got into the car. He got out of the taxi.",
+     "en": true
+    },
+    {
+     "t": "Across karşıdan karşıya, through bir şeyin içinden geçerek, along ise boyunca demektir."
+    },
+    {
+     "t": "Walk across the bridge. Drive through the tunnel. We walked along the beach.",
+     "en": true
+    },
+    {
+     "t": "Up yukarı, down aşağı, past ise yanından geçip gitmek: Go past the bank and turn left."
+    },
+    {
+     "t": "Dikkat: home ile to kullanılmaz. 'I'm going to home' yanlış, doğrusu I'm going home."
+    },
+    {
+     "t": "Arrive ile de to kullanılmaz. Şehir ve ülkeler için arrive in, binalar ve noktalar için arrive at denir: We arrived in Istanbul. We arrived at the airport."
+    },
+    {
+     "t": "Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
    "id": "past_continuous",
    "title": "Past continuous",
    "tr": "Geçmişte süren olay: was doing",
@@ -1365,6 +1677,44 @@
    ]
   },
   {
+   "id": "modals_ability_past",
+   "title": "Could, was able to, managed to",
+   "tr": "Geçmişte yapabilmek: could, was able to",
+   "lv": "B1",
+   "tip": "Geçmişteki genel yetenek için could. Belirli bir olayda başarmak için was able to ya da managed to.",
+   "intro": [
+    {
+     "t": "Bu konuda geçmişte bir şeyi yapabildiğimizi anlatmayı öğreniyoruz."
+    },
+    {
+     "t": "Geçmişte genel bir yetenekten bahsederken could kullanılır."
+    },
+    {
+     "t": "When I was young, I could run very fast. She could read when she was four.",
+     "en": true
+    },
+    {
+     "t": "Ama belirli bir olayda, zorluğa rağmen bir şeyi başardığını söylerken could pek kullanılmaz. Bunun yerine was able to ya da managed to denir."
+    },
+    {
+     "t": "The road was closed, but we were able to find another way. After three hours, I managed to fix the car.",
+     "en": true
+    },
+    {
+     "t": "Managed to, 'zor da olsa başardım' anlamını daha güçlü verir."
+    },
+    {
+     "t": "Olumsuzda ise couldn't her iki durumda da kullanılabilir: I couldn't find my keys this morning."
+    },
+    {
+     "t": "Be able to, can'in olmadığı zamanlarda da işe yarar: I will be able to help you tomorrow. I have been able to save some money."
+    },
+    {
+     "t": "Sık hatalar: tek bir başarı için could kullanmak, 'I could catch the last bus' gibi. Daha doğal olan I managed to catch the last bus. Bir de managed'den sonra to'yu unutmak. Şimdi dinle."
+    }
+   ]
+  },
+  {
    "id": "perfect_vs_past",
    "title": "Present perfect or past simple",
    "tr": "Present perfect mi past simple mı",
@@ -1525,6 +1875,48 @@
     },
     {
      "t": "Sık hata, if kısmında will kullanmak ya da he ve she ile -s'yi unutmak. Şimdi dinle."
+    }
+   ]
+  },
+  {
+   "id": "unless_in_case",
+   "title": "Unless, in case, as long as",
+   "tr": "Unless, in case, as long as",
+   "lv": "B1",
+   "tip": "Unless 'eğer ... değilse', in case 'ihtimaline karşı', as long as 'olduğu sürece'. Ardından gelecek anlamında geniş zaman gelir.",
+   "intro": [
+    {
+     "t": "Bu konuda if'e benzeyen ama farklı anlam taşıyan üç bağlacı öğreniyoruz."
+    },
+    {
+     "t": "Unless, 'eğer ... değilse' demektir. Yani if not."
+    },
+    {
+     "t": "I'll go unless it rains. Yani yağmur yağmazsa giderim. You can't park here unless you have a permit.",
+     "en": true
+    },
+    {
+     "t": "Unless zaten olumsuz bir anlam taşır, yanına not gelmez."
+    },
+    {
+     "t": "In case, 'ihtimaline karşı, belki diye' demektir. Bir şeyi önceden, tedbir olarak yaparız."
+    },
+    {
+     "t": "Take an umbrella in case it rains. I'll write down the address in case I forget it.",
+     "en": true
+    },
+    {
+     "t": "As long as ya da provided that, 'olduğu sürece, şartıyla' demektir."
+    },
+    {
+     "t": "You can borrow my car as long as you drive carefully.",
+     "en": true
+    },
+    {
+     "t": "Bu bağlaçlardan sonra da, if'teki gibi, gelecek anlamında will kullanılmaz, geniş zaman gelir. 'In case it will rain' yanlış, doğrusu in case it rains."
+    },
+    {
+     "t": "In case ile if'i karıştırma. Take an umbrella if it rains, yağarsa al demektir. In case it rains ise şimdiden al, belki yağar demektir. Şimdi dinle."
     }
    ]
   },
@@ -1734,6 +2126,45 @@
    ]
   },
   {
+   "id": "verb_preposition",
+   "title": "Verbs with prepositions",
+   "tr": "Edat alan fiiller: wait for, listen to",
+   "lv": "B1",
+   "tip": "Bazı fiiller belli bir edatla kullanılır: wait for, listen to, depend on, look at, think about.",
+   "intro": [
+    {
+     "t": "Bu konuda belli bir edatla birlikte kullanılan fiilleri öğreniyoruz. Türkçede ekle söylediğimiz şey İngilizcede ayrı bir edatla söylenir ve hangi edatın geleceğini ezberlemek gerekir."
+    },
+    {
+     "t": "Wait for beklemek, listen to dinlemek, look at bakmak, look for aramak."
+    },
+    {
+     "t": "I'm waiting for the bus. She is listening to the radio.",
+     "en": true
+    },
+    {
+     "t": "Depend on bağlı olmak, think about düşünmek, talk to ya da talk about, belong to ait olmak, ask for istemek, pay for ödemek."
+    },
+    {
+     "t": "It depends on the weather. Who does this car belong to? I paid for the tickets.",
+     "en": true
+    },
+    {
+     "t": "Bazı fiiller ise edat almaz, Türkçede ek almasına rağmen. Mesela discuss, enter, call, marry."
+    },
+    {
+     "t": "We discussed the problem. Not: discussed about. She married a doctor. Not: married with.",
+     "en": true
+    },
+    {
+     "t": "Bir de soru cümlesinde edat sona gider: What are you looking at? Who are you waiting for?"
+    },
+    {
+     "t": "En sık hatalar: 'I'm waiting the bus', 'listen me', 'it depends of'. Doğrusu waiting for, listen to me, depends on. Şimdi dinle."
+    }
+   ]
+  },
+  {
    "id": "relative_clauses",
    "title": "Relative clauses",
    "tr": "İlgi cümleleri: who, which, that",
@@ -1818,6 +2249,47 @@
     },
     {
      "t": "Bu fiilleri ezberlemek en iyisi. Şimdi dinle."
+    }
+   ]
+  },
+  {
+   "id": "purpose_clauses",
+   "title": "To, in order to, so that",
+   "tr": "Amaç bildirme: to, in order to, so that",
+   "lv": "B1",
+   "tip": "Amaç için to ya da in order to ve yalın fiil: I came to see you. Özne değişirse so that: so that you can rest.",
+   "intro": [
+    {
+     "t": "Bu konuda bir şeyi neden yaptığımızı, yani amacı söylemeyi öğreniyoruz. Türkçedeki '-mek için' yapısı."
+    },
+    {
+     "t": "En basit yol to ve yalın fiil kullanmak."
+    },
+    {
+     "t": "I went to the bank to get some money. She's learning English to find a better job.",
+     "en": true
+    },
+    {
+     "t": "Daha resmi olarak in order to kullanılır: We left early in order to avoid the traffic."
+    },
+    {
+     "t": "Olumsuz amaç için in order not to ya da so as not to: I wrote it down so as not to forget."
+    },
+    {
+     "t": "Amaçta başka bir özne ya da can, could gibi bir modal varsa so that kullanılır."
+    },
+    {
+     "t": "I'll leave the door open so that you can come in. Speak louder so that everyone can hear.",
+     "en": true
+    },
+    {
+     "t": "Türklerin en sık hatası, '-mek için' yapısını 'for' ile kurmak: 'I came here for see you' ya da 'for to see' yanlıştır. Doğrusu I came here to see you."
+    },
+    {
+     "t": "For ise bir isimle kullanılır: I went out for a walk. We stopped for lunch."
+    },
+    {
+     "t": "Şimdi cümleleri dinle."
     }
    ]
   },
@@ -1940,6 +2412,87 @@
    ]
   },
   {
+   "id": "both_either_neither",
+   "title": "Both, either, neither",
+   "tr": "Both, either, neither: ikisi de, ikisinden biri, hiçbiri",
+   "lv": "B1",
+   "tip": "Both ikisi de, either ikisinden biri, neither ikisi de değil. Both ... and, either ... or, neither ... nor.",
+   "intro": [
+    {
+     "t": "Bu konuda iki şeyden bahsederken kullanılan both, either ve neither kelimelerini öğreniyoruz."
+    },
+    {
+     "t": "Both 'ikisi de' demektir ve fiil çoğul olur."
+    },
+    {
+     "t": "Both my brothers live in Izmir. Both of them are doctors.",
+     "en": true
+    },
+    {
+     "t": "Either 'ikisinden biri, hangisi olsa' demektir. Neither ise 'ikisi de değil' demektir. Bu ikisinden sonra isim tekil olur."
+    },
+    {
+     "t": "You can take either road. Neither answer is correct.",
+     "en": true
+    },
+    {
+     "t": "Kalıp olarak da kullanılır: both ... and, either ... or, neither ... nor."
+    },
+    {
+     "t": "Both Ali and Ayşe came. You can pay either by cash or by card. Neither my wife nor I smoke.",
+     "en": true
+    },
+    {
+     "t": "Dikkat: neither zaten olumsuzdur, yanına not gelmez. 'Neither of them didn't come' yanlış, doğrusu neither of them came."
+    },
+    {
+     "t": "Olumsuz cümlede 'ben de değil' demek için either kullanılır: I don't like it either. Olumlu cümlede ise too: I like it too."
+    },
+    {
+     "t": "Sık hata, both ... or demek. Both ile and, either ile or, neither ile nor gelir. Şimdi dinle."
+    }
+   ]
+  },
+  {
+   "id": "although_however",
+   "title": "Although, however, even though",
+   "tr": "Zıtlık: although, however, even though",
+   "lv": "B1",
+   "tip": "Although ve even though iki cümleyi bağlar: Although it rained, we went out. However yeni cümleye başlar: It rained. However, we went out.",
+   "intro": [
+    {
+     "t": "Bu konuda zıtlık bildiren bağlaçları öğreniyoruz. Türkçedeki 'rağmen', 'yine de', 'ama' anlamında."
+    },
+    {
+     "t": "Although, '-mesine rağmen' demektir ve bir cümleyi diğerine bağlar."
+    },
+    {
+     "t": "Although it was raining, we went to the beach. I like him although he talks too much.",
+     "en": true
+    },
+    {
+     "t": "Even though aynı anlamı daha güçlü verir: Even though I was tired, I finished the report."
+    },
+    {
+     "t": "However ise 'ancak, yine de' demektir ve genelde yeni bir cümlenin başına gelir, ardından virgül konur."
+    },
+    {
+     "t": "The hotel was expensive. However, the food was excellent.",
+     "en": true
+    },
+    {
+     "t": "Önemli bir kural: although ile but aynı cümlede kullanılmaz. Türkçede 'yağmur yağmasına rağmen ama' demediğimiz gibi."
+    },
+    {
+     "t": "Although he is rich, he is not happy. Not: although he is rich, but he is not happy.",
+     "en": true
+    },
+    {
+     "t": "Bir de however'ı iki cümleyi virgülle bağlamak için kullanmak yanlıştır. 'I was tired, however I went out' yerine I was tired. However, I went out, ya da daha basiti I was tired, but I went out. Şimdi dinle."
+    }
+   ]
+  },
+  {
    "id": "past_perfect",
    "title": "Past perfect",
    "tr": "Miş'li geçmiş: had ve üçüncü hal",
@@ -1974,6 +2527,165 @@
     },
     {
      "t": "Sık hatalar: had yerine have kullanmak, 'they have finished before we arrived' gibi. Ya da üçüncü hal yerine yalın fiil: 'had already leave' yanlış, doğrusu had already left. Şimdi dinle."
+    }
+   ]
+  },
+  {
+   "id": "past_perfect_continuous",
+   "title": "Past perfect continuous",
+   "tr": "Geçmişte süregelen: had been doing",
+   "lv": "B2",
+   "tip": "Geçmişteki bir andan önce bir süredir devam eden eylem: had been ve -ing. I had been waiting for an hour when he arrived.",
+   "intro": [
+    {
+     "t": "Bu konuda past perfect continuous'ı öğreniyoruz. Geçmişteki bir ana kadar bir süredir devam etmiş eylemleri anlatır."
+    },
+    {
+     "t": "Yapı: had been ve fiilin -ing hali. Her özneyle aynıdır."
+    },
+    {
+     "t": "I had been waiting for an hour when the bus finally came. She had been working there for ten years before she left.",
+     "en": true
+    },
+    {
+     "t": "Türkçede 'bir saattir bekliyordum' gibi düşünebilirsin. Geçmişteki bir an referans alınır ve ondan öncesindeki süre vurgulanır."
+    },
+    {
+     "t": "Geçmişte görünen bir sonucun sebebini açıklarken de kullanılır."
+    },
+    {
+     "t": "His eyes were red because he had been crying. The road was wet. It had been raining.",
+     "en": true
+    },
+    {
+     "t": "Past perfect simple ile farkı: simple sonucu ve tamamlanmışlığı vurgular, continuous ise süreyi."
+    },
+    {
+     "t": "I had read the book. I had been reading for two hours.",
+     "en": true
+    },
+    {
+     "t": "Know, like, own gibi durum fiilleri bu zamanda kullanılmaz: I had known him for years, not had been knowing."
+    },
+    {
+     "t": "Sık hatalar: been'i unutmak, 'I had waiting' gibi. Ya da have been kullanmak. Şimdi dinle."
+    }
+   ]
+  },
+  {
+   "id": "would_past_habits",
+   "title": "Would and used to for the past",
+   "tr": "Geçmiş alışkanlıklar: would ve used to",
+   "lv": "B2",
+   "tip": "Geçmişte tekrarlanan eylemler için would de kullanılır: Every summer we would go to the village. Durumlar için sadece used to.",
+   "intro": [
+    {
+     "t": "Bu konuda geçmişteki alışkanlıkları anlatmanın iki yolunu karşılaştırıyoruz: used to ve would."
+    },
+    {
+     "t": "Geçmişte tekrar tekrar yaptığımız eylemler için ikisi de kullanılabilir."
+    },
+    {
+     "t": "When I was a child, we used to visit my grandparents every summer. We would swim in the river and play all day.",
+     "en": true
+    },
+    {
+     "t": "Would, anlatımı daha hikaye gibi ve nostaljik yapar. Genelde önce used to ile başlanır, sonra would ile devam edilir."
+    },
+    {
+     "t": "Ama bir fark var: durumlar için, yani be, have, live, like, know gibi fiillerle would kullanılmaz. Sadece used to kullanılır."
+    },
+    {
+     "t": "I used to have long hair. Not: I would have long hair. We used to live in Bursa.",
+     "en": true
+    },
+    {
+     "t": "Bir de tek seferlik olaylar için ikisi de kullanılmaz, past simple gerekir: I went to Paris in 2010."
+    },
+    {
+     "t": "Would, bu anlamda genelde 'd şeklinde kısalır: We'd play outside until dark."
+    },
+    {
+     "t": "Sık hata: durum fiiliyle would kullanmak, 'I would be very shy as a child' gibi. Doğrusu I used to be very shy. Şimdi dinle."
+    }
+   ]
+  },
+  {
+   "id": "articles_advanced",
+   "title": "Articles: the or no article",
+   "tr": "İleri tanımlıklar: the mı, hiç mi",
+   "lv": "B2",
+   "tip": "Genel anlamda çoğul ve sayılamayan isimlerle the kullanılmaz: I love music. Belirli olanla the gelir: the music in this film.",
+   "intro": [
+    {
+     "t": "Bu konuda tanımlıkların daha ileri kullanımını öğreniyoruz: ne zaman the gelir, ne zaman hiçbir şey gelmez."
+    },
+    {
+     "t": "Genel anlamda konuşurken, çoğul ve sayılamayan isimlerle the kullanılmaz."
+    },
+    {
+     "t": "I love music. Dogs are loyal animals. Money doesn't bring happiness.",
+     "en": true
+    },
+    {
+     "t": "Türkçede 'müziği severim' derken belirli bir müzik kastetmeyiz. Bu yüzden 'I love the music' genel anlam için yanlıştır."
+    },
+    {
+     "t": "Belirli bir şeyden bahsederken ise the gelir: The music in this restaurant is too loud."
+    },
+    {
+     "t": "Kurumlar amacına uygun kullanılınca the almaz: go to school, go to bed, be in hospital, go to work, be in prison."
+    },
+    {
+     "t": "My son goes to school by bus. Ama: I went to the school to talk to his teacher.",
+     "en": true
+    },
+    {
+     "t": "Öğünler, sporlar ve dillerle de the kullanılmaz: have breakfast, play tennis, speak English."
+    },
+    {
+     "t": "Nehirler, denizler, okyanuslar ve bazı ülke isimleri the alır: the Black Sea, the Danube, the United States, the Netherlands. Ama tekil ülke ve şehir isimleri almaz: Turkey, Ankara."
+    },
+    {
+     "t": "Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "quantifiers_advanced",
+   "title": "Each, every, all, none, most",
+   "tr": "Miktar: each, every, all, none, most of",
+   "lv": "B2",
+   "tip": "Each ve every ile isim ve fiil tekil: every day, each person has. All, most, none of ile belirli grup için of the: most of the people.",
+   "intro": [
+    {
+     "t": "Bu konuda miktar bildiren daha ileri kelimeleri öğreniyoruz."
+    },
+    {
+     "t": "Every ve each 'her' demektir. İkisinden de sonra isim tekil, fiil de tekil olur."
+    },
+    {
+     "t": "Every student has a book. Each room has a balcony.",
+     "en": true
+    },
+    {
+     "t": "Every, grubu bir bütün olarak görür. Each ise tek tek her birini vurgular ve iki şey için de kullanılabilir: She had a bag in each hand."
+    },
+    {
+     "t": "All, most, some ve none, belirli bir grupla kullanılırken of the alır."
+    },
+    {
+     "t": "Most people like music. Most of the people in my office are young. None of my friends smoke.",
+     "en": true
+    },
+    {
+     "t": "Genel konuşurken of kullanılmaz: Most people, not most of people."
+    },
+    {
+     "t": "None of'tan sonra fiil tekil ya da çoğul olabilir, ikisi de kabul edilir. Ama none zaten olumsuzdur, yanına not gelmez."
+    },
+    {
+     "t": "Sık hatalar: every ile çoğul isim, 'every days' gibi. Ya da 'most of people' demek. Doğrusu every day ve most people. Şimdi dinle."
     }
    ]
   },
@@ -2062,6 +2774,44 @@
    ]
   },
   {
+   "id": "had_better_supposed_to",
+   "title": "Had better and be supposed to",
+   "tr": "Had better ve be supposed to",
+   "lv": "B2",
+   "tip": "Had better: yapsan iyi olur, yoksa sorun çıkar. Be supposed to: yapman bekleniyor, kural ya da plan böyle.",
+   "intro": [
+    {
+     "t": "Bu konuda iki önemli kalıbı öğreniyoruz: had better ve be supposed to."
+    },
+    {
+     "t": "Had better, 'yapsan iyi olur, yoksa kötü bir şey olur' demektir. Should'dan daha güçlü bir uyarıdır."
+    },
+    {
+     "t": "You'd better leave now, or you'll miss the train. We'd better not be late.",
+     "en": true
+    },
+    {
+     "t": "Had'e rağmen geçmiş anlamı yoktur, şimdi ve gelecek için kullanılır. Ardından yalın fiil gelir, to gelmez. Olumsuzu had better not."
+    },
+    {
+     "t": "Be supposed to ise 'yapması bekleniyor, kurala ya da plana göre böyle olmalı' demektir."
+    },
+    {
+     "t": "You're supposed to wear a seat belt. The train is supposed to arrive at six.",
+     "en": true
+    },
+    {
+     "t": "Geçmişte was supposed to, beklenen ama olmayan şeyi anlatır: He was supposed to call me, but he didn't."
+    },
+    {
+     "t": "Sık hatalar: had better'dan sonra to kullanmak, 'you'd better to go' gibi. Ya da olumsuzu yanlış kurmak: 'you hadn't better' yerine you'd better not denir."
+    },
+    {
+     "t": "Supposed'un sonundaki d sesi konuşmada pek duyulmaz ama yazarken unutulmamalı. Şimdi dinle."
+    }
+   ]
+  },
+  {
    "id": "causative",
    "title": "Have something done",
    "tr": "Yaptırmak: have something done",
@@ -2096,6 +2846,126 @@
     },
     {
      "t": "Sık hatalar: sırayı karıştırmak, 'I had repaired my car' gibi. Bu, arabayı kendin tamir ettin demektir. Ya da üçüncü hal yerine yalın fiil kullanmak: 'I had my car repair' yanlış. Şimdi dinle."
+    }
+   ]
+  },
+  {
+   "id": "passive_advanced",
+   "title": "Passive with modals and continuous",
+   "tr": "İleri edilgen: must be done, is being repaired",
+   "lv": "B2",
+   "tip": "Modalla edilgen: must be done, can be used. Süren edilgen: is being repaired. Present perfect edilgen: has been sold.",
+   "intro": [
+    {
+     "t": "Bu konuda edilgen yapının daha ileri biçimlerini öğreniyoruz."
+    },
+    {
+     "t": "Modal fiillerle edilgen: modal, ardından be, ardından üçüncü hal."
+    },
+    {
+     "t": "The form must be signed. This room can be used for meetings. The work should be finished by Friday.",
+     "en": true
+    },
+    {
+     "t": "Şimdiki zamanda süren edilgen: is ya da are, being, üçüncü hal. Şu anda yapılmakta olan bir iş için."
+    },
+    {
+     "t": "My car is being repaired at the moment. The road is being widened.",
+     "en": true
+    },
+    {
+     "t": "Geçmişte süren edilgen: was being ve üçüncü hal: The house was being painted when we arrived."
+    },
+    {
+     "t": "Present perfect edilgen: has been ya da have been, ve üçüncü hal: The tickets have been sold. Your order has been shipped."
+    },
+    {
+     "t": "Geçmişe yönelik modallarla: should have been done, must have been stolen."
+    },
+    {
+     "t": "The letter should have been sent yesterday.",
+     "en": true
+    },
+    {
+     "t": "Sık hatalar: being'i unutmak, 'my car is repairing' gibi. Bu, arabanın bir şeyi tamir ettiği anlamına gelir. Doğrusu my car is being repaired. Şimdi dinle."
+    }
+   ]
+  },
+  {
+   "id": "passive_reporting",
+   "title": "It is said that, he is believed to",
+   "tr": "Aktarma edilgeni: It is said that...",
+   "lv": "B2",
+   "tip": "Genel görüş için It is said that ya da He is said to be. Geçmiş için to have ve üçüncü hal: He is believed to have left.",
+   "intro": [
+    {
+     "t": "Bu konuda haberlerde ve resmi dilde çok kullanılan bir yapıyı öğreniyoruz. Türkçedeki 'söyleniyor ki', '... olduğuna inanılıyor' gibi."
+    },
+    {
+     "t": "Birinci yol: It is, ardından say, believe, think, report, expect gibi bir fiilin üçüncü hali, ardından that."
+    },
+    {
+     "t": "It is said that the hotel is haunted. It is believed that the thief escaped by car.",
+     "en": true
+    },
+    {
+     "t": "İkinci yol: kişi ya da şeyle başlamak, ardından is said to ve yalın fiil."
+    },
+    {
+     "t": "The hotel is said to be haunted. He is believed to live in Spain.",
+     "en": true
+    },
+    {
+     "t": "Olay geçmişte olduysa to have ve üçüncü hal kullanılır."
+    },
+    {
+     "t": "The thief is believed to have escaped by car. She is said to have earned millions.",
+     "en": true
+    },
+    {
+     "t": "Sık hatalar: ikinci yapıda that kullanmak, 'He is said that he is rich' gibi. Doğrusu he is said to be rich, ya da it is said that he is rich."
+    },
+    {
+     "t": "Bir de geçmiş olay için to have'i unutmak: 'He is thought to leave yesterday' yanlış, doğrusu he is thought to have left yesterday. Şimdi dinle."
+    }
+   ]
+  },
+  {
+   "id": "verb_ing_to_meaning",
+   "title": "Remember, stop, try: -ing or to",
+   "tr": "Anlamı değişen fiiller: remember, stop, try",
+   "lv": "B2",
+   "tip": "Remember doing: yaptığını hatırlamak. Remember to do: yapmayı unutmamak. Stop doing: bırakmak. Stop to do: yapmak için durmak.",
+   "intro": [
+    {
+     "t": "Bu konuda ardından -ing ya da to gelebilen, ama anlamı değişen fiilleri öğreniyoruz."
+    },
+    {
+     "t": "Remember ve forget: -ing ile geçmişte yapılan bir şeyi hatırlamak demektir. To ile yapılması gereken bir şeyi hatırlamak, yani unutmamak demektir."
+    },
+    {
+     "t": "I remember meeting him in 2010. Remember to lock the door. I'll never forget seeing the sea for the first time. Don't forget to call me.",
+     "en": true
+    },
+    {
+     "t": "Stop: -ing ile bir şeyi bırakmak. To ile bir şeyi yapmak için durmak."
+    },
+    {
+     "t": "He stopped smoking last year. We stopped to buy some water.",
+     "en": true
+    },
+    {
+     "t": "Try: to ile bir şeyi yapmaya çalışmak, zor bir şey. -ing ile bir çözüm denemek, işe yarar mı diye."
+    },
+    {
+     "t": "I tried to open the window, but it was stuck. Try turning it off and on again.",
+     "en": true
+    },
+    {
+     "t": "Regret: -ing ile yaptığına pişman olmak. To ile kötü bir haber verirken: We regret to inform you that..."
+    },
+    {
+     "t": "Bu fiillerde anlam tamamen değiştiği için dikkatli dinle. Şimdi cümleleri değerlendir."
     }
    ]
   },
@@ -2179,6 +3049,48 @@
    ]
   },
   {
+   "id": "reporting_verbs",
+   "title": "Reporting verbs",
+   "tr": "Aktarma fiilleri: suggest, advise, refuse",
+   "lv": "B2",
+   "tip": "Advise, tell, ask + kişi + to. Agree, refuse, promise + to. Suggest, deny, admit + -ing. Suggest ile kişi + to kullanılmaz.",
+   "intro": [
+    {
+     "t": "Bu konuda said ve told yerine kullanılan, anlamı daha net aktaran fiilleri öğreniyoruz. Her birinin kendine ait bir kalıbı var."
+    },
+    {
+     "t": "Advise, tell, ask, remind, warn: kişi ve to ile kullanılır."
+    },
+    {
+     "t": "The doctor advised me to rest. She reminded me to buy milk. He warned us not to swim there.",
+     "en": true
+    },
+    {
+     "t": "Agree, refuse, promise, offer, threaten: doğrudan to ile kullanılır."
+    },
+    {
+     "t": "He refused to pay. She promised to call. They offered to help.",
+     "en": true
+    },
+    {
+     "t": "Suggest, deny, admit, recommend: -ing ile ya da that ile kullanılır."
+    },
+    {
+     "t": "He suggested going by train. She denied taking the money. He admitted making a mistake.",
+     "en": true
+    },
+    {
+     "t": "Apologise for, accuse of, insist on gibi edatlı olanlar da -ing alır: He apologised for being late."
+    },
+    {
+     "t": "En sık hata, suggest'i advise gibi kullanmak: 'He suggested me to go' yanlıştır. Doğrusu he suggested going ya da he suggested that I go."
+    },
+    {
+     "t": "Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
    "id": "wish",
    "title": "Wish",
    "tr": "Wish ile dilek ve pişmanlık",
@@ -2217,6 +3129,48 @@
    ]
   },
   {
+   "id": "relative_advanced",
+   "title": "Advanced relative clauses",
+   "tr": "İleri ilgi cümleleri: whom, which, preposition",
+   "lv": "B2",
+   "tip": "Resmi dilde edat başa gelebilir: the man to whom I spoke. Bütün bir cümleyi işaret etmek için virgül ve which: He was late, which annoyed me.",
+   "intro": [
+    {
+     "t": "Bu konuda ilgi cümlelerinin daha ileri kullanımlarını öğreniyoruz."
+    },
+    {
+     "t": "Whom, who'nun nesne halidir ve resmi dilde, özellikle edattan sonra kullanılır."
+    },
+    {
+     "t": "The man to whom I spoke was very helpful. Günlük dilde: The man I spoke to was very helpful.",
+     "en": true
+    },
+    {
+     "t": "Edat ilgi cümlesinin başına ya da sonuna gelebilir. Ama başa gelirse who ya da that kullanılmaz, whom ya da which gelir."
+    },
+    {
+     "t": "The company for which I work. Ya da: The company I work for. Not: for that I work.",
+     "en": true
+    },
+    {
+     "t": "Virgül ve which ile bütün bir cümleye atıf yapılabilir."
+    },
+    {
+     "t": "He arrived two hours late, which made everyone angry. She passed all her exams, which surprised me.",
+     "en": true
+    },
+    {
+     "t": "Burada that kullanılmaz. 'He was late, that annoyed me' yanlıştır."
+    },
+    {
+     "t": "Miktarla da kullanılır: I have two brothers, both of whom live abroad. We saw five houses, none of which we liked."
+    },
+    {
+     "t": "Sık hata: 'both of them' demek. İlgi cümlesinde both of whom ya da some of which kullanılır. Şimdi dinle."
+    }
+   ]
+  },
+  {
    "id": "future_continuous_perfect",
    "title": "Future continuous and future perfect",
    "tr": "Gelecekte süren ve bitmiş olaylar",
@@ -2251,6 +3205,44 @@
     },
     {
      "t": "Sık hatalar: be ya da have'i unutmak, 'I will driving' ya da 'I will finished' gibi. Şimdi dinle."
+    }
+   ]
+  },
+  {
+   "id": "future_in_past",
+   "title": "Future in the past",
+   "tr": "Geçmişte gelecek: was going to, would",
+   "lv": "B2",
+   "tip": "Geçmişte yapılan ama gerçekleşmeyen plan için was going to: I was going to call you, but I forgot. Geçmişten bakınca gelecek: would.",
+   "intro": [
+    {
+     "t": "Bu konuda geçmişteki bir andan geleceğe bakmayı öğreniyoruz."
+    },
+    {
+     "t": "Was ya da were going to, geçmişte yaptığımız bir planı anlatır. Çoğu zaman o plan gerçekleşmemiştir."
+    },
+    {
+     "t": "I was going to call you, but I forgot. We were going to buy a house, but prices went up.",
+     "en": true
+    },
+    {
+     "t": "Türkçedeki 'arayacaktım ama unuttum' yapısının tam karşılığıdır. Bunu 'I will call you but I forgot' diye söylemek yanlıştır."
+    },
+    {
+     "t": "Would, geçmişteki bir andan bakınca geleceği anlatır. Özellikle aktarma ve düşünce cümlelerinde."
+    },
+    {
+     "t": "I knew she would be late. He said he would help us. I never thought I would live abroad.",
+     "en": true
+    },
+    {
+     "t": "Was about to ise 'tam yapmak üzereydim' demektir: I was about to leave when the phone rang."
+    },
+    {
+     "t": "Sık hatalar: geçmiş cümlede will kullanmak, 'I thought it will rain' gibi. Doğrusu I thought it would rain."
+    },
+    {
+     "t": "Bir de was going to'dan sonra yalın fiil yerine geçmiş hal kullanmak: 'I was going to called' yanlış. Şimdi dinle."
     }
    ]
   },
@@ -2297,6 +3289,265 @@
    ]
   },
   {
+   "id": "comparatives_advanced",
+   "title": "Advanced comparisons",
+   "tr": "İleri karşılaştırma: the more, the better",
+   "lv": "B2",
+   "tip": "The more ... the more: ne kadar ... o kadar. Güçlendirmek için much, far, a lot: much better. Azaltmak için a bit, slightly.",
+   "intro": [
+    {
+     "t": "Bu konuda karşılaştırmanın daha ileri kalıplarını öğreniyoruz."
+    },
+    {
+     "t": "The ve karşılaştırma iki kez kullanılırsa, 'ne kadar ... o kadar' anlamı çıkar."
+    },
+    {
+     "t": "The more you practise, the better you get. The sooner, the better. The older he gets, the quieter he becomes.",
+     "en": true
+    },
+    {
+     "t": "Karşılaştırmayı güçlendirmek için much, far, a lot ya da even kullanılır. Very kullanılmaz."
+    },
+    {
+     "t": "This car is much faster. The new office is far bigger. Today is even colder than yesterday.",
+     "en": true
+    },
+    {
+     "t": "'Very better' yanlıştır, doğrusu much better."
+    },
+    {
+     "t": "Farkı azaltmak için a bit, a little ya da slightly: The train is slightly more expensive."
+    },
+    {
+     "t": "Giderek artan bir durum için karşılaştırma iki kez tekrarlanır: It's getting colder and colder. Prices are getting more and more expensive."
+    },
+    {
+     "t": "Sık hatalar: the more yapısında the'yı unutmak, ya da 'more and more expensiver' demek. Şimdi dinle."
+    }
+   ]
+  },
+  {
+   "id": "despite_in_spite",
+   "title": "Despite and in spite of",
+   "tr": "Despite ve in spite of: -e rağmen",
+   "lv": "B2",
+   "tip": "Despite ve in spite of'tan sonra isim ya da -ing gelir: despite the rain, despite being tired. Cümle için the fact that.",
+   "intro": [
+    {
+     "t": "Bu konuda 'rağmen' anlamındaki despite ve in spite of yapılarını öğreniyoruz."
+    },
+    {
+     "t": "Although'dan farkı şu: although'dan sonra tam bir cümle, yani özne ve fiil gelir. Despite ve in spite of'tan sonra ise isim ya da -ing gelir."
+    },
+    {
+     "t": "Although it rained, we played. Despite the rain, we played. In spite of the rain, we played.",
+     "en": true
+    },
+    {
+     "t": "Fiil kullanmak istersen -ing kullanılır."
+    },
+    {
+     "t": "Despite being tired, she went to the gym. In spite of having little money, they were happy.",
+     "en": true
+    },
+    {
+     "t": "Tam bir cümle eklemek istersen the fact that kullanılır: Despite the fact that it was late, we went out."
+    },
+    {
+     "t": "Dikkat: despite'tan sonra of gelmez. 'Despite of the rain' yanlıştır. In spite of'ta ise of mutlaka gelir."
+    },
+    {
+     "t": "Bir de despite'tan sonra doğrudan cümle kurmak sık bir hatadır: 'Despite it was raining' yanlış."
+    },
+    {
+     "t": "Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "modal_perfect_continuous",
+   "title": "Must have been doing",
+   "tr": "Geçmişte süren tahmin: must have been doing",
+   "lv": "C1",
+   "tip": "Geçmişte süren bir eylem hakkında tahmin: modal + have been + -ing. She must have been sleeping.",
+   "intro": [
+    {
+     "t": "Bu konuda geçmişte devam etmekte olan bir eylem hakkında tahmin yürütmeyi ve eleştiri yapmayı öğreniyoruz."
+    },
+    {
+     "t": "Yapı: modal, ardından have been, ardından fiilin -ing hali."
+    },
+    {
+     "t": "She didn't answer the phone. She must have been sleeping.",
+     "en": true
+    },
+    {
+     "t": "Yani o sırada uyuyor olmalıydı. Must have slept dersek bitmiş bir eylemi anlatırız, must have been sleeping ise o anda süren bir eylemi."
+    },
+    {
+     "t": "Might have been ve could have been ise olasılık bildirir."
+    },
+    {
+     "t": "He might have been driving when you called. They could have been joking.",
+     "en": true
+    },
+    {
+     "t": "Can't have been, 'olamaz' demektir: You can't have been listening. I explained it twice."
+    },
+    {
+     "t": "Should have been doing, yapıyor olman gerekirdi anlamında eleştiridir: You should have been watching the road, not your phone."
+    },
+    {
+     "t": "Sık hatalar: been'i unutmak, 'she must have sleeping' gibi. Ya da have yerine has kullanmak: 'he must has been working' yanlıştır. Şimdi dinle."
+    }
+   ]
+  },
+  {
+   "id": "future_forms_advanced",
+   "title": "Be to, be due to, be on the point of",
+   "tr": "İleri gelecek: be to, be due to, be about to",
+   "lv": "C1",
+   "tip": "Resmi plan için be to: The president is to visit Ankara. Beklenen zaman için be due to. Tam üzere için be about to ya da be on the point of.",
+   "intro": [
+    {
+     "t": "Bu konuda geleceği anlatan daha resmi ve ileri kalıpları öğreniyoruz. Özellikle haberlerde sık duyarsın."
+    },
+    {
+     "t": "Be to, resmi bir planı ya da düzenlemeyi anlatır."
+    },
+    {
+     "t": "The prime minister is to visit Germany next week. You are to report to the manager at nine.",
+     "en": true
+    },
+    {
+     "t": "Be due to, bir şeyin belirli bir zamanda olmasının beklendiğini anlatır."
+    },
+    {
+     "t": "The train is due to arrive at six. The baby is due in May.",
+     "en": true
+    },
+    {
+     "t": "Be about to ve be on the point of, bir şeyin hemen olmak üzere olduğunu anlatır. Be about to'dan sonra yalın fiil, on the point of'tan sonra -ing gelir."
+    },
+    {
+     "t": "Hurry up, the film is about to start. The company is on the point of closing.",
+     "en": true
+    },
+    {
+     "t": "Be likely to ve be bound to da tahmin bildirir. Bound to, neredeyse kesin demektir: It's bound to rain, it always does in April."
+    },
+    {
+     "t": "Sık hatalar: be about to'dan sonra -ing, on the point of'tan sonra yalın fiil kullanmak. Şimdi dinle."
+    }
+   ]
+  },
+  {
+   "id": "need_modal",
+   "title": "Needn't have and didn't need to",
+   "tr": "Needn't have ve didn't need to",
+   "lv": "C1",
+   "tip": "Needn't have done: yaptın ama gerek yokmuş. Didn't need to do: gerek yoktu, genelde yapmadın.",
+   "intro": [
+    {
+     "t": "Bu konuda gereklilik bildiren need'in ince farklarını öğreniyoruz."
+    },
+    {
+     "t": "Needn't have ve üçüncü hal: bir şeyi yaptın ama sonradan gereksiz olduğu anlaşıldı. Türkçede 'boşuna yapmışım' gibi."
+    },
+    {
+     "t": "I needn't have taken an umbrella. It didn't rain. You needn't have cooked, we've already eaten.",
+     "en": true
+    },
+    {
+     "t": "Didn't need to ise sadece o zaman gerekli olmadığını söyler. Genelde o şeyi yapmadın demektir."
+    },
+    {
+     "t": "I didn't need to take an umbrella, so I left it at home.",
+     "en": true
+    },
+    {
+     "t": "Need, modal gibi de kullanılabilir. Olumsuzda needn't ve yalın fiil: You needn't come tomorrow. Bu, you don't need to come ile aynı anlamdadır."
+    },
+    {
+     "t": "Need'in diğer bir kullanımı: need ve -ing, edilgen anlam taşır. The car needs washing, yani yıkanması gerekiyor."
+    },
+    {
+     "t": "Sık hatalar: 'You needn't to come' demek. Modal olarak kullanılınca to gelmez. Ya da 'I needn't had' demek, doğrusu I needn't have. Şimdi dinle."
+    }
+   ]
+  },
+  {
+   "id": "emphasis_do",
+   "title": "Emphatic do and other emphasis",
+   "tr": "Vurgu: I do like it, the very, itself",
+   "lv": "C1",
+   "tip": "Olumlu cümlede vurgu için do, does, did ve yalın fiil: I do like it. She did call you.",
+   "intro": [
+    {
+     "t": "Bu konuda bir şeyi vurgulamanın yollarını öğreniyoruz."
+    },
+    {
+     "t": "Olumlu bir cümlede fiili vurgulamak için do, does ya da did eklenir ve fiil yalın kalır. Özellikle karşı çıkarken ya da şaşkınlık bildirirken."
+    },
+    {
+     "t": "I do like your new car. She did call you, I saw her. He does work hard, you know.",
+     "en": true
+    },
+    {
+     "t": "Konuşurken do kelimesi vurgulu söylenir."
+    },
+    {
+     "t": "Emir cümlelerinde do, rica ya da daveti daha sıcak yapar: Do sit down. Do come again."
+    },
+    {
+     "t": "Dönüşlü zamirler de vurgu için kullanılır: The manager herself called me. The building itself is beautiful."
+    },
+    {
+     "t": "The very, 'tam da, ta kendisi' demektir: This is the very book I was looking for. At the very end of the film."
+    },
+    {
+     "t": "Sık hatalar: vurgulu do'dan sonra fiili çekimli bırakmak, 'she does works' ya da 'he did called' gibi. Doğrusu she does work, he did call. Şimdi dinle."
+    }
+   ]
+  },
+  {
+   "id": "ellipsis_substitution",
+   "title": "So do I, I hope so, I think not",
+   "tr": "Kısaltma: So do I, Neither do I, I hope so",
+   "lv": "C1",
+   "tip": "Ben de için olumluda So do I, olumsuzda Neither do I. Tekrar etmemek için so: I hope so, I think so. Olumsuz: I hope not.",
+   "intro": [
+    {
+     "t": "Bu konuda tekrar etmemek için kullanılan kısa yapıları öğreniyoruz."
+    },
+    {
+     "t": "'Ben de' demek için olumlu cümleye so, olumsuz cümleye neither ya da nor ile cevap verilir. Ardından yardımcı fiil ve özne gelir, yani devrik düzen."
+    },
+    {
+     "t": "I love coffee. So do I. I can't swim. Neither can I. She was tired. So was I.",
+     "en": true
+    },
+    {
+     "t": "Yardımcı fiil cümlenin zamanına uyar: do, did, have, can, will."
+    },
+    {
+     "t": "'Ben öyle değilim' demek için: I love coffee. I don't. I can't swim. I can."
+    },
+    {
+     "t": "So, bir cümlenin yerine geçebilir: Is it going to rain? I hope so. I think so. I'm afraid so."
+    },
+    {
+     "t": "Olumsuzu için not kullanılır: I hope not. I'm afraid not. Think ile genelde I don't think so denir."
+    },
+    {
+     "t": "Sık hatalar: 'Me too' yerine 'so I do' gibi yanlış sıra kullanmak, ya da olumsuza 'me neither' yerine 'me too' demek. Bir de 'I hope it' yanlıştır, doğrusu I hope so."
+    },
+    {
+     "t": "Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
    "id": "inversion",
    "title": "Inversion after negative adverbs",
    "tr": "Devrik yapı",
@@ -2332,6 +3583,48 @@
     },
     {
      "t": "Sık hata, kelimeyi başa alıp devrik yapıyı unutmak: 'Rarely I go to the cinema' yanlıştır, doğrusu rarely do I go."
+    },
+    {
+     "t": "Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "inversion_conditionals",
+   "title": "Inverted conditionals",
+   "tr": "Devrik koşul: Had I known, Should you need",
+   "lv": "C1",
+   "tip": "If yerine devrik yapı: Should you need help = If you need help. Were I you = If I were you. Had I known = If I had known.",
+   "intro": [
+    {
+     "t": "Bu konuda if kullanmadan, devrik yapıyla kurulan resmi koşul cümlelerini öğreniyoruz."
+    },
+    {
+     "t": "Birinci tip koşulda should başa gelir. Bu, olasılığın düşük olduğunu ve kibarlığı gösterir."
+    },
+    {
+     "t": "Should you need any help, please call me. Yani if you need any help.",
+     "en": true
+    },
+    {
+     "t": "İkinci tip koşulda were başa gelir."
+    },
+    {
+     "t": "Were I you, I would accept the offer. Were she to resign, the company would suffer.",
+     "en": true
+    },
+    {
+     "t": "Üçüncü tip koşulda had başa gelir."
+    },
+    {
+     "t": "Had I known about the traffic, I would have left earlier. Had they asked me, I would have helped.",
+     "en": true
+    },
+    {
+     "t": "Bu yapılarda if kullanılmaz. 'If had I known' yanlıştır."
+    },
+    {
+     "t": "Olumsuzda not, özneden sonra gelir ve kısaltma yapılmaz: Had we not left early, we would have missed the flight. 'Hadn't we left' yanlıştır."
     },
     {
      "t": "Şimdi cümleleri dinle."
@@ -2378,6 +3671,43 @@
    ]
   },
   {
+   "id": "it_worth_no_use",
+   "title": "It's worth, it's no use, there's no point",
+   "tr": "It's worth doing, it's no use, there's no point",
+   "lv": "C1",
+   "tip": "It's worth, it's no use, there's no point in, can't help, can't stand ve feel like'tan sonra fiil -ing alır.",
+   "intro": [
+    {
+     "t": "Bu konuda ardından -ing gelen bazı sabit kalıpları öğreniyoruz."
+    },
+    {
+     "t": "It's worth, 'değer' demektir: The museum is worth visiting. It's worth trying."
+    },
+    {
+     "t": "It's no use ve there's no point in, 'faydası yok, anlamı yok' demektir."
+    },
+    {
+     "t": "It's no use complaining. There's no point in waiting, he won't come.",
+     "en": true
+    },
+    {
+     "t": "Can't help, 'elimde değil, kendimi tutamıyorum' demektir: I can't help laughing when I see him."
+    },
+    {
+     "t": "Can't stand, 'katlanamıyorum' demektir: I can't stand waiting in queues."
+    },
+    {
+     "t": "Feel like, 'canım istiyor' demektir: I don't feel like cooking tonight."
+    },
+    {
+     "t": "Have difficulty ya da have trouble da -ing alır: I had trouble finding a parking space."
+    },
+    {
+     "t": "Türklerin sık hatası, bu kalıplardan sonra to kullanmak: 'It's worth to see' ya da 'I feel like to sleep' yanlıştır. Doğrusu worth seeing ve feel like sleeping. Şimdi dinle."
+    }
+   ]
+  },
+  {
    "id": "mixed_conditional",
    "title": "Mixed conditionals",
    "tr": "Karma koşul cümleleri",
@@ -2412,6 +3742,44 @@
     },
     {
      "t": "Bu yapılar zordur, acele etme. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "hypothetical_suppose",
+   "title": "Suppose, imagine, what if",
+   "tr": "Varsayım: suppose, imagine, what if",
+   "lv": "C1",
+   "tip": "Hayali durumlar için suppose, supposing, imagine ve what if ile past simple: Suppose you lost your job, what would you do?",
+   "intro": [
+    {
+     "t": "Bu konuda varsayım yapmanın if dışındaki yollarını öğreniyoruz."
+    },
+    {
+     "t": "Suppose, supposing ve imagine, 'diyelim ki, farz et ki' demektir."
+    },
+    {
+     "t": "Gerçekçi bir olasılıktan bahsederken geniş zaman kullanılır: Suppose it rains tomorrow, what will we do?"
+    },
+    {
+     "t": "Hayali ya da düşük ihtimalli bir durum için past simple ve ana cümlede would kullanılır."
+    },
+    {
+     "t": "Suppose you won a million dollars, what would you do? Imagine you lived in Paris.",
+     "en": true
+    },
+    {
+     "t": "Geçmişle ilgili hayaller için past perfect ve would have: Supposing he had seen us, what would have happened?"
+    },
+    {
+     "t": "What if, 'ya ... olursa, ya ... olsaydı' demektir ve aynı kurala uyar."
+    },
+    {
+     "t": "What if the car breaks down? What if we missed the plane? What if I had said yes?",
+     "en": true
+    },
+    {
+     "t": "Sık hata: hayali bir durum için suppose'dan sonra will ya da would kullanmak. 'Suppose you would lose' yanlış, doğrusu suppose you lost. Şimdi dinle."
     }
    ]
   },
@@ -2458,6 +3826,148 @@
    ]
   },
   {
+   "id": "subjunctive",
+   "title": "The subjunctive",
+   "tr": "İstek kipi: I suggest that he be",
+   "lv": "C1",
+   "tip": "Suggest, insist, recommend, demand ve it's essential that'ten sonra resmi dilde fiilin yalın hali: I suggest that he leave.",
+   "intro": [
+    {
+     "t": "Bu konuda resmi İngilizcede kullanılan istek kipini, yani subjunctive'i öğreniyoruz."
+    },
+    {
+     "t": "Suggest, recommend, insist, demand, require gibi fiillerden ve it's essential, it's important, it's vital that gibi ifadelerden sonra, that cümlesinde fiil yalın haliyle gelir."
+    },
+    {
+     "t": "I suggest that he take a break. It's essential that she be here on time. The doctor recommended that my father stop smoking.",
+     "en": true
+    },
+    {
+     "t": "Dikkat: he, she ve it ile bile fiil -s almaz. Be fiili de is değil, be olarak kalır."
+    },
+    {
+     "t": "Olumsuzda sadece not eklenir, do kullanılmaz: It's important that he not be late."
+    },
+    {
+     "t": "İngiliz İngilizcesinde bunun yerine should de kullanılır: I suggest that he should take a break."
+    },
+    {
+     "t": "Bu yapı resmi yazışmalarda ve toplantılarda sık geçer."
+    },
+    {
+     "t": "Günlük İngiliz İngilizcesinde 'I suggest that he takes' de duyulur, ama resmi dilde he take tercih edilir. Kesin hatalar ise 'I suggest him to take' gibi kişi ve to kullanmak, ya da that'ten sonra to veya will eklemektir. Şimdi dinle."
+    }
+   ]
+  },
+  {
+   "id": "concession_clauses",
+   "title": "However hard, no matter how, much as",
+   "tr": "Ne kadar ... olursa olsun: however, no matter, much as",
+   "lv": "C1",
+   "tip": "However, no matter how, whatever ve much as ile zıtlık: However hard I try, I can't do it. Ardından normal cümle düzeni gelir.",
+   "intro": [
+    {
+     "t": "Bu konuda 'ne kadar ... olursa olsun' anlamını veren ileri yapıları öğreniyoruz."
+    },
+    {
+     "t": "However ve sıfat ya da zarf: However hard I try, I can't remember his name. However expensive it is, I'll buy it."
+    },
+    {
+     "t": "No matter how, what, where, who aynı anlamı verir: No matter how tired I am, I always cook dinner. No matter what you say, I won't change my mind."
+    },
+    {
+     "t": "Whatever, wherever, whoever de kullanılır: Whatever happens, call me. Wherever you go, I'll find you."
+    },
+    {
+     "t": "Bu yapılardan sonra normal cümle düzeni gelir, soru düzeni değil. 'However hard do I try' yanlıştır."
+    },
+    {
+     "t": "Gelecek anlamında will kullanılmaz: Whatever happens, not whatever will happen."
+    },
+    {
+     "t": "Much as, 'ne kadar ... sevsem de' anlamında resmi bir yapıdır: Much as I like him, I can't trust him."
+    },
+    {
+     "t": "Sık hata: however'dan sonra sıfatı unutmak ya da yerini değiştirmek: 'However I try hard' yerine however hard I try. Şimdi dinle."
+    }
+   ]
+  },
+  {
+   "id": "advanced_linkers",
+   "title": "Whereas, provided that, given that",
+   "tr": "İleri bağlaçlar: whereas, given that, provided that",
+   "lv": "C1",
+   "tip": "Whereas karşıtlık, given that göz önüne alınca, provided that şartıyla, as a result sonuç, moreover ek bilgi bildirir.",
+   "intro": [
+    {
+     "t": "Bu konuda resmi konuşma ve yazıda kullanılan ileri bağlaçları öğreniyoruz."
+    },
+    {
+     "t": "Whereas ve while, iki şeyi karşılaştırırken karşıtlık bildirir: I prefer the sea, whereas my wife prefers the mountains."
+    },
+    {
+     "t": "Given that, 'göz önüne alınırsa, ... olduğu düşünülürse' demektir: Given that it's your first time, you did very well."
+    },
+    {
+     "t": "Provided that ve providing, 'şartıyla' demektir: You can borrow the car provided that you return it tonight."
+    },
+    {
+     "t": "Sonuç bildirmek için as a result, consequently ve therefore kullanılır. Bunlar genelde yeni bir cümleye başlar."
+    },
+    {
+     "t": "The flight was cancelled. As a result, we had to stay another night.",
+     "en": true
+    },
+    {
+     "t": "Ek bilgi için moreover, furthermore ve in addition: The hotel was cheap. Moreover, it was close to the beach."
+    },
+    {
+     "t": "Dikkat: therefore ve moreover iki cümleyi virgülle bağlamaz. Yeni bir cümleye ya da noktalı virgülden sonra gelir."
+    },
+    {
+     "t": "Sık hatalar: 'provided that you will return' demek, burada da will kullanılmaz. Ya da 'whereas' ile 'but'u aynı cümlede kullanmak. Şimdi dinle."
+    }
+   ]
+  },
+  {
+   "id": "comparison_advanced",
+   "title": "Nowhere near, by far, twice as",
+   "tr": "İleri kıyaslama: by far, nowhere near, twice as",
+   "lv": "C1",
+   "tip": "By far en üstünlüğü güçlendirir: by far the best. Nowhere near as: hiç de o kadar değil. Twice as ... as: iki kat.",
+   "intro": [
+    {
+     "t": "Bu konuda karşılaştırmanın en ileri kalıplarını öğreniyoruz."
+    },
+    {
+     "t": "By far, en üstünlüğü güçlendirir: This is by far the best restaurant in town. She is by far the most experienced."
+    },
+    {
+     "t": "Nowhere near as ... as ya da not nearly as ... as, 'hiç de o kadar değil' demektir."
+    },
+    {
+     "t": "The sequel was nowhere near as good as the first film.",
+     "en": true
+    },
+    {
+     "t": "Kat bildiren yapılar: twice as, three times as, half as. Ardından sıfatın yalın hali ve as gelir."
+    },
+    {
+     "t": "This flat is twice as big as our old one. The bus is half as expensive as the train.",
+     "en": true
+    },
+    {
+     "t": "Kat ile -er de kullanılabilir: three times bigger. Ama twice ile genelde twice as big as denir."
+    },
+    {
+     "t": "Nothing like as, considerably, marginally gibi ifadeler de kullanılır: The new model is considerably faster."
+    },
+    {
+     "t": "Sık hatalar: 'twice bigger than' yerine twice as big as demek gerekir. Ya da by far'ı karşılaştırma olmadan kullanmak: 'He is by far good' yanlıştır, doğrusu by far the best. Şimdi dinle."
+    }
+   ]
+  },
+  {
    "id": "participle_clauses",
    "title": "Participle clauses",
    "tr": "Ortaç yapıları: Having finished, ...",
@@ -2493,6 +4003,44 @@
     },
     {
      "t": "Bir de edilgen ve etken anlamı karıştırmak sık görülür: 'Making in Italy, these shoes are expensive' yanlış, doğrusu made in Italy. Şimdi dinle."
+    }
+   ]
+  },
+  {
+   "id": "reduced_relatives",
+   "title": "Reduced relative clauses",
+   "tr": "Kısaltılmış ilgi cümleleri: the man sitting there",
+   "lv": "C1",
+   "tip": "Who is sitting yerine sitting, which was made yerine made: The man sitting there is my boss. Cars made in Japan.",
+   "intro": [
+    {
+     "t": "Bu konuda ilgi cümlelerini kısaltmayı öğreniyoruz. Bu, Türkçedeki 'orada oturan adam', 'Japonya'da yapılan arabalar' yapısına çok benzer."
+    },
+    {
+     "t": "Etken anlamda, who ya da which ve to be fiili atılır, fiilin -ing hali kalır."
+    },
+    {
+     "t": "The man who is sitting by the window is my boss. Kısaltınca: The man sitting by the window is my boss.",
+     "en": true
+    },
+    {
+     "t": "Edilgen anlamda, üçüncü hal kalır."
+    },
+    {
+     "t": "Cars which are made in Germany are expensive. Kısaltınca: Cars made in Germany are expensive.",
+     "en": true
+    },
+    {
+     "t": "Geçmişte bile -ing kullanılabilir: I saw a woman carrying a huge bag."
+    },
+    {
+     "t": "Bazen to'lu yapı da kullanılır: He was the first person to arrive. The last man to leave the office."
+    },
+    {
+     "t": "Sık hatalar: etken ve edilgeni karıştırmak, 'the letter writing by my father' gibi. Mektup kendisi yazmıyor, yazılıyor; doğrusu the letter written by my father."
+    },
+    {
+     "t": "Ya da kısaltırken be fiilini bırakmak: 'the man is standing there is my uncle' yanlıştır. Şimdi dinle."
     }
    ]
   }
@@ -9217,6 +10765,4486 @@
    "ok": false,
    "fix": "Having missed the bus, I took a taxi to work.",
    "why": "İki kısmın öznesi aynı olmalı; otobüsü kaçıran taksi değil."
+  },
+  {
+   "topic": "word_order",
+   "s": "I drink tea after dinner.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "word_order",
+   "s": "I every day the bus take.",
+   "ok": false,
+   "fix": "I take the bus every day.",
+   "why": "Sıra özne, fiil, nesnedir; zaman sona gelir."
+  },
+  {
+   "topic": "word_order",
+   "s": "She speaks English very well.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "word_order",
+   "s": "He has a car black.",
+   "ok": false,
+   "fix": "He has a black car.",
+   "why": "Sıfat isimden önce gelir."
+  },
+  {
+   "topic": "word_order",
+   "s": "We visited my parents last weekend.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "word_order",
+   "s": "My brother football likes.",
+   "ok": false,
+   "fix": "My brother likes football.",
+   "why": "Fiil özneden hemen sonra gelir."
+  },
+  {
+   "topic": "word_order",
+   "s": "They live in a small village.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "word_order",
+   "s": "I yesterday saw him.",
+   "ok": false,
+   "fix": "I saw him yesterday.",
+   "why": "Zaman ifadesi genelde cümlenin sonuna gelir."
+  },
+  {
+   "topic": "word_order",
+   "s": "The new office is very big.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "word_order",
+   "s": "She bought a dress beautiful.",
+   "ok": false,
+   "fix": "She bought a beautiful dress.",
+   "why": "Sıfat isimden önce gelir."
+  },
+  {
+   "topic": "word_order",
+   "s": "I read the news on my phone.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "word_order",
+   "s": "My wife in a hospital works.",
+   "ok": false,
+   "fix": "My wife works in a hospital.",
+   "why": "Fiil özneden sonra, yer bilgisi sona gelir."
+  },
+  {
+   "topic": "word_order",
+   "s": "We have a big garden.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "word_order",
+   "s": "He at seven o'clock gets up.",
+   "ok": false,
+   "fix": "He gets up at seven o'clock.",
+   "why": "Saat bilgisi fiilden sonra gelir."
+  },
+  {
+   "topic": "word_order",
+   "s": "My son plays the guitar.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "word_order",
+   "s": "I my keys lost.",
+   "ok": false,
+   "fix": "I lost my keys.",
+   "why": "Fiil nesneden önce gelir."
+  },
+  {
+   "topic": "like_ing",
+   "s": "I love listening to music in the car.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "like_ing",
+   "s": "She likes cook for her family.",
+   "ok": false,
+   "fix": "She likes cooking for her family.",
+   "why": "Like'tan sonra fiil -ing alır."
+  },
+  {
+   "topic": "like_ing",
+   "s": "We enjoy walking by the sea.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "like_ing",
+   "s": "I enjoy to drive at night.",
+   "ok": false,
+   "fix": "I enjoy driving at night.",
+   "why": "Enjoy'dan sonra sadece -ing gelir."
+  },
+  {
+   "topic": "like_ing",
+   "s": "My father hates flying.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "like_ing",
+   "s": "He like playing football.",
+   "ok": false,
+   "fix": "He likes playing football.",
+   "why": "He ile like -s alır."
+  },
+  {
+   "topic": "like_ing",
+   "s": "Do you like dancing?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "like_ing",
+   "s": "I don't mind waiting.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "like_ing",
+   "s": "They love travel.",
+   "ok": false,
+   "fix": "They love travelling.",
+   "why": "Love'dan sonra fiil -ing alır."
+  },
+  {
+   "topic": "like_ing",
+   "s": "My kids hate getting up early.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "like_ing",
+   "s": "Does she like swimming?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "like_ing",
+   "s": "I hate wash the dishes.",
+   "ok": false,
+   "fix": "I hate washing the dishes.",
+   "why": "Hate'ten sonra fiil -ing alır."
+  },
+  {
+   "topic": "like_ing",
+   "s": "I like to read before bed.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "like_ing",
+   "s": "She doesn't likes running.",
+   "ok": false,
+   "fix": "She doesn't like running.",
+   "why": "Doesn't'tan sonra like yalın kalır."
+  },
+  {
+   "topic": "like_ing",
+   "s": "We love having breakfast outside.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "like_ing",
+   "s": "I don't mind to help you.",
+   "ok": false,
+   "fix": "I don't mind helping you.",
+   "why": "Don't mind'dan sonra fiil -ing alır."
+  },
+  {
+   "topic": "want_would_like",
+   "s": "I'd like a glass of water, please.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "want_would_like",
+   "s": "I want go home now.",
+   "ok": false,
+   "fix": "I want to go home now.",
+   "why": "Want'tan sonra 'to' gelir."
+  },
+  {
+   "topic": "want_would_like",
+   "s": "Would you like a cup of tea?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "want_would_like",
+   "s": "She would likes to see the manager.",
+   "ok": false,
+   "fix": "She would like to see the manager.",
+   "why": "Would'dan sonra like yalın kalır."
+  },
+  {
+   "topic": "want_would_like",
+   "s": "We want to buy a new car.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "want_would_like",
+   "s": "Would you like come with us?",
+   "ok": false,
+   "fix": "Would you like to come with us?",
+   "why": "Would like'tan sonra 'to' gelir."
+  },
+  {
+   "topic": "want_would_like",
+   "s": "He wants a bigger office.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "want_would_like",
+   "s": "I'd like to book a table for four.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "want_would_like",
+   "s": "My son want a dog.",
+   "ok": false,
+   "fix": "My son wants a dog.",
+   "why": "He ile want -s alır."
+  },
+  {
+   "topic": "want_would_like",
+   "s": "What would you like to drink?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "want_would_like",
+   "s": "Do you want to watch a film tonight?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "want_would_like",
+   "s": "I would like to speaking to Mr Smith.",
+   "ok": false,
+   "fix": "I would like to speak to Mr Smith.",
+   "why": "To'dan sonra fiil yalın kalır."
+  },
+  {
+   "topic": "want_would_like",
+   "s": "She doesn't want to work on Sunday.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "want_would_like",
+   "s": "Would you like a sandwich?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "want_would_like",
+   "s": "I'd like that you call me.",
+   "ok": false,
+   "fix": "I'd like you to call me.",
+   "why": "Would like + kişi + to + fiil kullanılır."
+  },
+  {
+   "topic": "want_would_like",
+   "s": "They want to live near the sea.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "conjunctions_basic",
+   "s": "I like tea and coffee.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "conjunctions_basic",
+   "s": "It was cold, because I wore a coat.",
+   "ok": false,
+   "fix": "It was cold, so I wore a coat.",
+   "why": "Sonuç bildirirken 'so' kullanılır."
+  },
+  {
+   "topic": "conjunctions_basic",
+   "s": "The hotel was nice but expensive.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "conjunctions_basic",
+   "s": "I stayed at home so I was ill.",
+   "ok": false,
+   "fix": "I stayed at home because I was ill.",
+   "why": "Sebep bildirirken 'because' kullanılır."
+  },
+  {
+   "topic": "conjunctions_basic",
+   "s": "Would you like rice or potatoes?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "conjunctions_basic",
+   "s": "Because the road was closed, so we were late.",
+   "ok": false,
+   "fix": "Because the road was closed, we were late.",
+   "why": "Because ve so aynı cümlede birlikte kullanılmaz."
+  },
+  {
+   "topic": "conjunctions_basic",
+   "s": "He is late because there is a lot of traffic.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "conjunctions_basic",
+   "s": "I don't eat meat and fish.",
+   "ok": false,
+   "fix": "I don't eat meat or fish.",
+   "why": "Olumsuz cümlede 've' anlamında 'or' kullanılır."
+  },
+  {
+   "topic": "conjunctions_basic",
+   "s": "I was hungry, so I made a sandwich.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "conjunctions_basic",
+   "s": "She is tired but happy.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "conjunctions_basic",
+   "s": "The film was long, but it was good.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "conjunctions_basic",
+   "s": "I called you but you didn't answer.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "conjunctions_basic",
+   "s": "We can take the bus or a taxi.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "conjunctions_basic",
+   "s": "I'm learning English because I need it for work.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "conjunctions_basic",
+   "s": "It was sunny, because we went to the beach.",
+   "ok": false,
+   "fix": "It was sunny, so we went to the beach.",
+   "why": "Sonuç bildirirken 'so' kullanılır."
+  },
+  {
+   "topic": "conjunctions_basic",
+   "s": "My phone was dead, so I couldn't call you.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "simple_vs_continuous",
+   "s": "I usually walk to work, but today I'm driving.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "simple_vs_continuous",
+   "s": "I am going to the gym every Monday.",
+   "ok": false,
+   "fix": "I go to the gym every Monday.",
+   "why": "Alışkanlık için geniş zaman kullanılır."
+  },
+  {
+   "topic": "simple_vs_continuous",
+   "s": "Look! The children are playing in the snow.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "simple_vs_continuous",
+   "s": "She works now, she can't talk.",
+   "ok": false,
+   "fix": "She's working now, she can't talk.",
+   "why": "Şu an olan için şimdiki zaman kullanılır."
+  },
+  {
+   "topic": "simple_vs_continuous",
+   "s": "Water freezes at zero degrees.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "simple_vs_continuous",
+   "s": "I am needing a new phone.",
+   "ok": false,
+   "fix": "I need a new phone.",
+   "why": "Need gibi durum fiilleri şimdiki zamanda kullanılmaz."
+  },
+  {
+   "topic": "simple_vs_continuous",
+   "s": "My brother is staying with us this week.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "simple_vs_continuous",
+   "s": "What do you do? I'm a teacher.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "simple_vs_continuous",
+   "s": "What are you doing? I'm cooking dinner.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "simple_vs_continuous",
+   "s": "He is always taking the bus to work.",
+   "ok": false,
+   "fix": "He always takes the bus to work.",
+   "why": "Düzenli alışkanlık için geniş zaman kullanılır."
+  },
+  {
+   "topic": "simple_vs_continuous",
+   "s": "It's raining again today.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "simple_vs_continuous",
+   "s": "Do you understand me now?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "simple_vs_continuous",
+   "s": "Listen! Somebody sings next door.",
+   "ok": false,
+   "fix": "Listen! Somebody is singing next door.",
+   "why": "Şu an olan için şimdiki zaman kullanılır."
+  },
+  {
+   "topic": "simple_vs_continuous",
+   "s": "The shop opens at nine every day.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "simple_vs_continuous",
+   "s": "I'm not understanding this word.",
+   "ok": false,
+   "fix": "I don't understand this word.",
+   "why": "Understand şimdiki zamanda kullanılmaz."
+  },
+  {
+   "topic": "simple_vs_continuous",
+   "s": "We're watching a great series at the moment.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "requests_permission",
+   "s": "Could you pass me the salt, please?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "requests_permission",
+   "s": "Can you to call me later?",
+   "ok": false,
+   "fix": "Can you call me later?",
+   "why": "Can'den sonra 'to' gelmez."
+  },
+  {
+   "topic": "requests_permission",
+   "s": "May I ask a question?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "requests_permission",
+   "s": "Would you mind open the window?",
+   "ok": false,
+   "fix": "Would you mind opening the window?",
+   "why": "Would you mind'dan sonra fiil -ing alır."
+  },
+  {
+   "topic": "requests_permission",
+   "s": "Can I pay by card?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "requests_permission",
+   "s": "Could you speaking more slowly?",
+   "ok": false,
+   "fix": "Could you speak more slowly?",
+   "why": "Could'dan sonra fiil yalın kalır."
+  },
+  {
+   "topic": "requests_permission",
+   "s": "Could I leave a bit early today?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "requests_permission",
+   "s": "Would you mind waiting a moment?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "requests_permission",
+   "s": "May I to use your bathroom?",
+   "ok": false,
+   "fix": "May I use your bathroom?",
+   "why": "May'den sonra 'to' gelmez."
+  },
+  {
+   "topic": "requests_permission",
+   "s": "Can you turn the music down, please?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "requests_permission",
+   "s": "Do you can help me?",
+   "ok": false,
+   "fix": "Can you help me?",
+   "why": "Can ile soruda 'do' kullanılmaz."
+  },
+  {
+   "topic": "requests_permission",
+   "s": "Could I have the bill, please?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "requests_permission",
+   "s": "Would you mind if I opened the window?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "requests_permission",
+   "s": "Can I borrow your pen?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "requests_permission",
+   "s": "Could you to send me the file?",
+   "ok": false,
+   "fix": "Could you send me the file?",
+   "why": "Could'dan sonra 'to' gelmez."
+  },
+  {
+   "topic": "requests_permission",
+   "s": "Can you tell me the way to the station?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reflexive_pronouns",
+   "s": "I made this table myself.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reflexive_pronouns",
+   "s": "He hurt hisself playing football.",
+   "ok": false,
+   "fix": "He hurt himself playing football.",
+   "why": "Doğru biçim 'himself' olur."
+  },
+  {
+   "topic": "reflexive_pronouns",
+   "s": "Help yourself to some cake.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reflexive_pronouns",
+   "s": "They did all the work theirselves.",
+   "ok": false,
+   "fix": "They did all the work themselves.",
+   "why": "Doğru biçim 'themselves' olur."
+  },
+  {
+   "topic": "reflexive_pronouns",
+   "s": "She lives by herself.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reflexive_pronouns",
+   "s": "I feel myself very tired today.",
+   "ok": false,
+   "fix": "I feel very tired today.",
+   "why": "Feel fiiliyle dönüşlü zamir kullanılmaz."
+  },
+  {
+   "topic": "reflexive_pronouns",
+   "s": "Did you enjoy yourselves at the party?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reflexive_pronouns",
+   "s": "We painted the house ourselves.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reflexive_pronouns",
+   "s": "The door closes by itself.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reflexive_pronouns",
+   "s": "She taught herself to play the piano.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reflexive_pronouns",
+   "s": "He looked at him in the mirror.",
+   "ok": false,
+   "fix": "He looked at himself in the mirror.",
+   "why": "Özne ve nesne aynı kişiyse dönüşlü zamir kullanılır."
+  },
+  {
+   "topic": "reflexive_pronouns",
+   "s": "I cut me while cooking.",
+   "ok": false,
+   "fix": "I cut myself while cooking.",
+   "why": "Özne ve nesne aynıysa 'myself' kullanılır."
+  },
+  {
+   "topic": "reflexive_pronouns",
+   "s": "Be careful, don't burn yourself.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reflexive_pronouns",
+   "s": "Please make yourself at home.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reflexive_pronouns",
+   "s": "My son can dress himself now.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reflexive_pronouns",
+   "s": "She blamed herself for the accident.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "prepositions_movement",
+   "s": "We drove through a long tunnel.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "prepositions_movement",
+   "s": "I'm going to home now.",
+   "ok": false,
+   "fix": "I'm going home now.",
+   "why": "Home ile 'to' kullanılmaz."
+  },
+  {
+   "topic": "prepositions_movement",
+   "s": "She got out of the car and ran inside.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "prepositions_movement",
+   "s": "We arrived to Ankara at midnight.",
+   "ok": false,
+   "fix": "We arrived in Ankara at midnight.",
+   "why": "Şehirlerle 'arrive in' kullanılır."
+  },
+  {
+   "topic": "prepositions_movement",
+   "s": "Walk across the street at the lights.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "prepositions_movement",
+   "s": "We drove across the tunnel.",
+   "ok": false,
+   "fix": "We drove through the tunnel.",
+   "why": "Tünelin içinden geçmek için 'through' kullanılır."
+  },
+  {
+   "topic": "prepositions_movement",
+   "s": "Go past the petrol station and turn right.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "prepositions_movement",
+   "s": "We walked along the river.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "prepositions_movement",
+   "s": "The cat ran up the tree.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "prepositions_movement",
+   "s": "I arrived at the office at eight.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "prepositions_movement",
+   "s": "They went to the shopping centre.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "prepositions_movement",
+   "s": "She came out the room.",
+   "ok": false,
+   "fix": "She came out of the room.",
+   "why": "Dışına hareket için 'out of' kullanılır."
+  },
+  {
+   "topic": "prepositions_movement",
+   "s": "The train goes through three cities.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "prepositions_movement",
+   "s": "Get in the car, we're late!",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "prepositions_movement",
+   "s": "We arrived at Germany on Monday.",
+   "ok": false,
+   "fix": "We arrived in Germany on Monday.",
+   "why": "Ülkelerle 'arrive in' kullanılır."
+  },
+  {
+   "topic": "prepositions_movement",
+   "s": "He fell down the stairs.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modals_ability_past",
+   "s": "When I was a child, I could swim very well.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modals_ability_past",
+   "s": "I managed find a parking space.",
+   "ok": false,
+   "fix": "I managed to find a parking space.",
+   "why": "Managed'den sonra 'to' gelir."
+  },
+  {
+   "topic": "modals_ability_past",
+   "s": "We were able to finish the project on time.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modals_ability_past",
+   "s": "I will can help you next week.",
+   "ok": false,
+   "fix": "I will be able to help you next week.",
+   "why": "Will'den sonra can değil 'be able to' kullanılır."
+  },
+  {
+   "topic": "modals_ability_past",
+   "s": "She couldn't sleep because of the noise.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modals_ability_past",
+   "s": "He was able to answering all the questions.",
+   "ok": false,
+   "fix": "He was able to answer all the questions.",
+   "why": "Able to'dan sonra fiil yalın kalır."
+  },
+  {
+   "topic": "modals_ability_past",
+   "s": "After two hours, we managed to start the engine.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modals_ability_past",
+   "s": "I haven't been able to call him yet.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modals_ability_past",
+   "s": "They was able to save the dog.",
+   "ok": false,
+   "fix": "They were able to save the dog.",
+   "why": "They ile 'were' kullanılır."
+  },
+  {
+   "topic": "modals_ability_past",
+   "s": "My grandmother could speak three languages.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modals_ability_past",
+   "s": "I couldn't find my glasses this morning.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modals_ability_past",
+   "s": "I'd like to can play the piano.",
+   "ok": false,
+   "fix": "I'd like to be able to play the piano.",
+   "why": "To'dan sonra can değil 'be able to' gelir."
+  },
+  {
+   "topic": "modals_ability_past",
+   "s": "Were you able to get tickets?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modals_ability_past",
+   "s": "She managed to pass the exam despite being ill.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modals_ability_past",
+   "s": "He didn't managed to open the door.",
+   "ok": false,
+   "fix": "He didn't manage to open the door.",
+   "why": "Didn't'ten sonra fiil yalın kalır."
+  },
+  {
+   "topic": "modals_ability_past",
+   "s": "Will you be able to come to the meeting?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verb_preposition",
+   "s": "I'm waiting for my wife.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verb_preposition",
+   "s": "Please listen me.",
+   "ok": false,
+   "fix": "Please listen to me.",
+   "why": "Listen fiili 'to' ile kullanılır."
+  },
+  {
+   "topic": "verb_preposition",
+   "s": "It depends on the price.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verb_preposition",
+   "s": "We discussed about the plan.",
+   "ok": false,
+   "fix": "We discussed the plan.",
+   "why": "Discuss fiili edat almaz."
+  },
+  {
+   "topic": "verb_preposition",
+   "s": "Who does this umbrella belong to?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verb_preposition",
+   "s": "She married with a pilot.",
+   "ok": false,
+   "fix": "She married a pilot.",
+   "why": "Marry fiili edat almaz."
+  },
+  {
+   "topic": "verb_preposition",
+   "s": "I'm thinking about changing my job.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verb_preposition",
+   "s": "It depends of the traffic.",
+   "ok": false,
+   "fix": "It depends on the traffic.",
+   "why": "Depend fiili 'on' ile kullanılır."
+  },
+  {
+   "topic": "verb_preposition",
+   "s": "Can I talk to you for a minute?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verb_preposition",
+   "s": "He paid the dinner.",
+   "ok": false,
+   "fix": "He paid for the dinner.",
+   "why": "Bir şeyin parasını ödemek 'pay for' olur."
+  },
+  {
+   "topic": "verb_preposition",
+   "s": "What are you looking at?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verb_preposition",
+   "s": "We entered into the building.",
+   "ok": false,
+   "fix": "We entered the building.",
+   "why": "Enter fiili edat almaz."
+  },
+  {
+   "topic": "verb_preposition",
+   "s": "I asked for the bill.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verb_preposition",
+   "s": "She is waiting the taxi outside.",
+   "ok": false,
+   "fix": "She is waiting for the taxi outside.",
+   "why": "Wait fiili 'for' ile kullanılır."
+  },
+  {
+   "topic": "verb_preposition",
+   "s": "I agree with you completely.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verb_preposition",
+   "s": "Don't worry about the money.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "purpose_clauses",
+   "s": "I called him to ask about the meeting.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "purpose_clauses",
+   "s": "I went to the shop for buy some bread.",
+   "ok": false,
+   "fix": "I went to the shop to buy some bread.",
+   "why": "Amaç için 'to' ve yalın fiil kullanılır."
+  },
+  {
+   "topic": "purpose_clauses",
+   "s": "We stopped for a coffee.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "purpose_clauses",
+   "s": "She saved money for to buy a car.",
+   "ok": false,
+   "fix": "She saved money to buy a car.",
+   "why": "Amaç için sadece 'to' kullanılır."
+  },
+  {
+   "topic": "purpose_clauses",
+   "s": "He left early in order to catch the train.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "purpose_clauses",
+   "s": "Speak slowly so that the children can understand.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "purpose_clauses",
+   "s": "I took a taxi in order not to be late.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "purpose_clauses",
+   "s": "I came here for see you.",
+   "ok": false,
+   "fix": "I came here to see you.",
+   "why": "Amaç için 'to' ve yalın fiil kullanılır."
+  },
+  {
+   "topic": "purpose_clauses",
+   "s": "We whispered so that we didn't wake the baby.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "purpose_clauses",
+   "s": "She is studying hard to pass the exam.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "purpose_clauses",
+   "s": "I set an alarm so as not to oversleep.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "purpose_clauses",
+   "s": "I'll write it down so that I don't forget.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "purpose_clauses",
+   "s": "He went to the doctor for getting some medicine.",
+   "ok": false,
+   "fix": "He went to the doctor to get some medicine.",
+   "why": "Amaç için 'to' ve yalın fiil kullanılır."
+  },
+  {
+   "topic": "purpose_clauses",
+   "s": "We went out for a walk after dinner.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "purpose_clauses",
+   "s": "I turned the music down so that you could sleep.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "purpose_clauses",
+   "s": "They moved to Izmir in order to be near the sea.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "both_either_neither",
+   "s": "Both my parents are retired.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "both_either_neither",
+   "s": "Both Ali or Mehmet were late.",
+   "ok": false,
+   "fix": "Both Ali and Mehmet were late.",
+   "why": "Both ile 'and' kullanılır."
+  },
+  {
+   "topic": "both_either_neither",
+   "s": "You can sit in either chair.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "both_either_neither",
+   "s": "Neither of them didn't call me.",
+   "ok": false,
+   "fix": "Neither of them called me.",
+   "why": "Neither zaten olumsuzdur, 'not' eklenmez."
+  },
+  {
+   "topic": "both_either_neither",
+   "s": "Neither my wife nor I like horror films.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "both_either_neither",
+   "s": "I don't eat meat, and my sister doesn't too.",
+   "ok": false,
+   "fix": "I don't eat meat, and my sister doesn't either.",
+   "why": "Olumsuz cümlede 'too' değil 'either' kullanılır."
+  },
+  {
+   "topic": "both_either_neither",
+   "s": "We can go either today or tomorrow.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "both_either_neither",
+   "s": "Both of the hotels are near the beach.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "both_either_neither",
+   "s": "You can either walk or to take the bus.",
+   "ok": false,
+   "fix": "You can either walk or take the bus.",
+   "why": "Either ... or ile iki fiil de yalın kalır."
+  },
+  {
+   "topic": "both_either_neither",
+   "s": "Neither restaurant was open.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "both_either_neither",
+   "s": "I can't swim and I can't dive either.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "both_either_neither",
+   "s": "Neither of my children likes vegetables.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "both_either_neither",
+   "s": "Both the cars is very old.",
+   "ok": false,
+   "fix": "Both the cars are very old.",
+   "why": "Both ile fiil çoğul olur."
+  },
+  {
+   "topic": "both_either_neither",
+   "s": "She speaks both English and German.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "both_either_neither",
+   "s": "Neither the bus or the train was on time.",
+   "ok": false,
+   "fix": "Neither the bus nor the train was on time.",
+   "why": "Neither ile 'nor' kullanılır."
+  },
+  {
+   "topic": "both_either_neither",
+   "s": "Would you like tea or coffee? Either is fine.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "although_however",
+   "s": "Although it was late, we decided to go out.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "although_however",
+   "s": "Although I was tired, but I went to work.",
+   "ok": false,
+   "fix": "Although I was tired, I went to work.",
+   "why": "Although ile 'but' birlikte kullanılmaz."
+  },
+  {
+   "topic": "although_however",
+   "s": "The flat is small. However, it is very cheap.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "although_however",
+   "s": "Even though he studied hard, he failed the test.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "although_however",
+   "s": "Even though she is ill, but she came to the meeting.",
+   "ok": false,
+   "fix": "Even though she is ill, she came to the meeting.",
+   "why": "Even though ile 'but' birlikte kullanılmaz."
+  },
+  {
+   "topic": "although_however",
+   "s": "I enjoyed the trip, although the weather was bad.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "although_however",
+   "s": "The car is old. However, it runs well.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "although_however",
+   "s": "Although the traffic was bad, we arrived on time.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "although_however",
+   "s": "He is very rich. Although, he isn't happy.",
+   "ok": false,
+   "fix": "He is very rich. However, he isn't happy.",
+   "why": "Yeni cümleye 'However' ile başlanır."
+  },
+  {
+   "topic": "although_however",
+   "s": "Even though I don't like coffee, I drink it at work.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "although_however",
+   "s": "She passed the exam although she didn't study much.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "although_however",
+   "s": "We wanted to go. However, it was too expensive.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "although_however",
+   "s": "Although of the rain, we played football.",
+   "ok": false,
+   "fix": "Although it rained, we played football.",
+   "why": "Although'dan sonra özne ve fiil gelir."
+  },
+  {
+   "topic": "although_however",
+   "s": "I called him twice. However, he didn't answer.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "although_however",
+   "s": "Although it is cheap, but the quality is good.",
+   "ok": false,
+   "fix": "Although it is cheap, the quality is good.",
+   "why": "Although ile 'but' birlikte kullanılmaz."
+  },
+  {
+   "topic": "although_however",
+   "s": "Even though it was snowing, the roads were open.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "unless_in_case",
+   "s": "I'll call you unless I'm too busy.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "unless_in_case",
+   "s": "Unless you don't hurry, we'll miss the plane.",
+   "ok": false,
+   "fix": "Unless you hurry, we'll miss the plane.",
+   "why": "Unless zaten olumsuzdur, 'don't' eklenmez."
+  },
+  {
+   "topic": "unless_in_case",
+   "s": "Take some water in case you get thirsty.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "unless_in_case",
+   "s": "Take a jacket in case it will get cold.",
+   "ok": false,
+   "fix": "Take a jacket in case it gets cold.",
+   "why": "In case'ten sonra 'will' kullanılmaz."
+  },
+  {
+   "topic": "unless_in_case",
+   "s": "You can stay as long as you want.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "unless_in_case",
+   "s": "I won't go unless you come with me.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "unless_in_case",
+   "s": "You can use my phone as long as you will be careful.",
+   "ok": false,
+   "fix": "You can use my phone as long as you are careful.",
+   "why": "As long as'ten sonra 'will' kullanılmaz."
+  },
+  {
+   "topic": "unless_in_case",
+   "s": "I always keep some cash in case my card doesn't work.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "unless_in_case",
+   "s": "We'll have the party outside unless it rains.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "unless_in_case",
+   "s": "I'll give you my number in case you need help.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "unless_in_case",
+   "s": "Unless he will call, I'll go alone.",
+   "ok": false,
+   "fix": "Unless he calls, I'll go alone.",
+   "why": "Unless'ten sonra 'will' kullanılmaz."
+  },
+  {
+   "topic": "unless_in_case",
+   "s": "You can come provided that you bring some food.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "unless_in_case",
+   "s": "Don't call me unless it's urgent.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "unless_in_case",
+   "s": "I'll be fine as long as I get some sleep.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "unless_in_case",
+   "s": "She took her passport in case she needed it.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "unless_in_case",
+   "s": "The machine won't work unless you press this button.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "past_perfect_continuous",
+   "s": "We had been driving for six hours when we stopped.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "past_perfect_continuous",
+   "s": "She was tired because she had been work all day.",
+   "ok": false,
+   "fix": "She was tired because she had been working all day.",
+   "why": "Had been'den sonra fiil -ing alır."
+  },
+  {
+   "topic": "past_perfect_continuous",
+   "s": "The ground was wet. It had been raining.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "past_perfect_continuous",
+   "s": "I had waiting for twenty minutes when he called.",
+   "ok": false,
+   "fix": "I had been waiting for twenty minutes when he called.",
+   "why": "Süre vurgusu için 'had been' ve -ing kullanılır."
+  },
+  {
+   "topic": "past_perfect_continuous",
+   "s": "How long had you been living there before you moved?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "past_perfect_continuous",
+   "s": "He had been knowing her for years.",
+   "ok": false,
+   "fix": "He had known her for years.",
+   "why": "Know gibi durum fiilleri -ing almaz."
+  },
+  {
+   "topic": "past_perfect_continuous",
+   "s": "They had been arguing, so the room was quiet.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "past_perfect_continuous",
+   "s": "Her eyes were red because she had been crying.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "past_perfect_continuous",
+   "s": "When I arrived, they have been playing for an hour.",
+   "ok": false,
+   "fix": "When I arrived, they had been playing for an hour.",
+   "why": "Geçmişteki bir andan önce 'had been' kullanılır."
+  },
+  {
+   "topic": "past_perfect_continuous",
+   "s": "I had been learning German before I started English.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "past_perfect_continuous",
+   "s": "The engine was hot because it had been running all morning.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "past_perfect_continuous",
+   "s": "She had being studying all night.",
+   "ok": false,
+   "fix": "She had been studying all night.",
+   "why": "Doğru yapı 'had been' olur."
+  },
+  {
+   "topic": "past_perfect_continuous",
+   "s": "We had been planning the trip for months.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "past_perfect_continuous",
+   "s": "He was out of breath because he had been running.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "past_perfect_continuous",
+   "s": "How long had she been working there when she got promoted?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "past_perfect_continuous",
+   "s": "I had been sleeping for an hour when the phone rang.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "would_past_habits",
+   "s": "Every Sunday my father would cook breakfast for us.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "would_past_habits",
+   "s": "When I was young, I would have a red bike.",
+   "ok": false,
+   "fix": "When I was young, I used to have a red bike.",
+   "why": "Have gibi durum fiilleriyle 'would' değil 'used to' kullanılır."
+  },
+  {
+   "topic": "would_past_habits",
+   "s": "We used to live in a small flat near the station.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "would_past_habits",
+   "s": "My grandmother would tell us stories every night.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "would_past_habits",
+   "s": "I would be very thin when I was a teenager.",
+   "ok": false,
+   "fix": "I used to be very thin when I was a teenager.",
+   "why": "Be fiiliyle 'used to' kullanılır."
+  },
+  {
+   "topic": "would_past_habits",
+   "s": "In summer we'd sleep on the balcony.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "would_past_habits",
+   "s": "He would know all his neighbours.",
+   "ok": false,
+   "fix": "He used to know all his neighbours.",
+   "why": "Know durum fiilidir, 'used to' kullanılır."
+  },
+  {
+   "topic": "would_past_habits",
+   "s": "Did you use to play football at school?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "would_past_habits",
+   "s": "We would walk to school every morning.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "would_past_habits",
+   "s": "She used to like jazz, but now she prefers rock.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "would_past_habits",
+   "s": "My parents would live in Germany.",
+   "ok": false,
+   "fix": "My parents used to live in Germany.",
+   "why": "Live ile geçmiş durum için 'used to' kullanılır."
+  },
+  {
+   "topic": "would_past_habits",
+   "s": "Every evening, my dad would read the newspaper.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "would_past_habits",
+   "s": "There used to be a cinema on this street.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "would_past_habits",
+   "s": "There would be a park here.",
+   "ok": false,
+   "fix": "There used to be a park here.",
+   "why": "Var olma durumu için 'used to' kullanılır."
+  },
+  {
+   "topic": "would_past_habits",
+   "s": "As students, we would stay up all night talking.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "would_past_habits",
+   "s": "I didn't use to drink coffee.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "articles_advanced",
+   "s": "Life is too short to worry.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "articles_advanced",
+   "s": "I don't like the coffee in general.",
+   "ok": false,
+   "fix": "I don't like coffee in general.",
+   "why": "Genel anlamda sayılamayan isimle 'the' kullanılmaz."
+  },
+  {
+   "topic": "articles_advanced",
+   "s": "The coffee in this cafe is excellent.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "articles_advanced",
+   "s": "My daughter goes to the school by bus.",
+   "ok": false,
+   "fix": "My daughter goes to school by bus.",
+   "why": "Kurum amacına uygun kullanılınca 'the' almaz."
+  },
+  {
+   "topic": "articles_advanced",
+   "s": "We had lunch at one o'clock.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "articles_advanced",
+   "s": "He plays the tennis every weekend.",
+   "ok": false,
+   "fix": "He plays tennis every weekend.",
+   "why": "Sporlarla 'the' kullanılmaz."
+  },
+  {
+   "topic": "articles_advanced",
+   "s": "The Black Sea is very cold in spring.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "articles_advanced",
+   "s": "She lives in the Turkey.",
+   "ok": false,
+   "fix": "She lives in Turkey.",
+   "why": "Tekil ülke isimleri 'the' almaz."
+  },
+  {
+   "topic": "articles_advanced",
+   "s": "Cats are independent animals.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "articles_advanced",
+   "s": "The dogs are loyal animals.",
+   "ok": false,
+   "fix": "Dogs are loyal animals.",
+   "why": "Genel anlamda çoğul isimle 'the' kullanılmaz."
+  },
+  {
+   "topic": "articles_advanced",
+   "s": "We crossed the Danube by boat.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "articles_advanced",
+   "s": "I'm going to bed. Good night.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "articles_advanced",
+   "s": "They moved to the United States in 2015.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "articles_advanced",
+   "s": "She speaks the English very well.",
+   "ok": false,
+   "fix": "She speaks English very well.",
+   "why": "Dillerle 'the' kullanılmaz."
+  },
+  {
+   "topic": "articles_advanced",
+   "s": "The information you gave me was useful.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "articles_advanced",
+   "s": "My uncle is in the hospital, he's very ill.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "quantifiers_advanced",
+   "s": "Every room in the hotel has a sea view.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "quantifiers_advanced",
+   "s": "I check my email every days.",
+   "ok": false,
+   "fix": "I check my email every day.",
+   "why": "Every'den sonra isim tekil olur."
+  },
+  {
+   "topic": "quantifiers_advanced",
+   "s": "Most of the people at the party were students.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "quantifiers_advanced",
+   "s": "Most of people prefer summer.",
+   "ok": false,
+   "fix": "Most people prefer summer.",
+   "why": "Genel anlamda 'most of' değil 'most' kullanılır."
+  },
+  {
+   "topic": "quantifiers_advanced",
+   "s": "Each child received a small gift.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "quantifiers_advanced",
+   "s": "None of my friends didn't come.",
+   "ok": false,
+   "fix": "None of my friends came.",
+   "why": "None zaten olumsuzdur, 'not' eklenmez."
+  },
+  {
+   "topic": "quantifiers_advanced",
+   "s": "All of the tickets were sold in an hour.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "quantifiers_advanced",
+   "s": "Every employees must wear a badge.",
+   "ok": false,
+   "fix": "Every employee must wear a badge.",
+   "why": "Every'den sonra isim tekil olur."
+  },
+  {
+   "topic": "quantifiers_advanced",
+   "s": "She had a phone in each hand.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "quantifiers_advanced",
+   "s": "Each of the rooms have a TV.",
+   "ok": false,
+   "fix": "Each of the rooms has a TV.",
+   "why": "Each of ile fiil tekil olur."
+  },
+  {
+   "topic": "quantifiers_advanced",
+   "s": "Most cars today have air conditioning.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "quantifiers_advanced",
+   "s": "None of the shops were open.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "quantifiers_advanced",
+   "s": "All the children are playing outside.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "quantifiers_advanced",
+   "s": "Every one of my colleagues was at the meeting.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "quantifiers_advanced",
+   "s": "Some of the questions were very difficult.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "quantifiers_advanced",
+   "s": "Almost every people in the town knows him.",
+   "ok": false,
+   "fix": "Almost everyone in the town knows him.",
+   "why": "Every ile 'people' kullanılmaz; 'everyone' denir."
+  },
+  {
+   "topic": "had_better_supposed_to",
+   "s": "You'd better take an umbrella.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "had_better_supposed_to",
+   "s": "You'd better to call your mother.",
+   "ok": false,
+   "fix": "You'd better call your mother.",
+   "why": "Had better'dan sonra 'to' gelmez."
+  },
+  {
+   "topic": "had_better_supposed_to",
+   "s": "We're supposed to be at the airport by six.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "had_better_supposed_to",
+   "s": "You hadn't better be late.",
+   "ok": false,
+   "fix": "You'd better not be late.",
+   "why": "Olumsuz yapı 'had better not' olur."
+  },
+  {
+   "topic": "had_better_supposed_to",
+   "s": "He was supposed to send the report yesterday.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "had_better_supposed_to",
+   "s": "You are suppose to knock before you enter.",
+   "ok": false,
+   "fix": "You are supposed to knock before you enter.",
+   "why": "Doğru biçim 'supposed to' olur."
+  },
+  {
+   "topic": "had_better_supposed_to",
+   "s": "We'd better leave now before the traffic gets bad.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "had_better_supposed_to",
+   "s": "This medicine is supposed to help you sleep.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "had_better_supposed_to",
+   "s": "You had better slowing down here.",
+   "ok": false,
+   "fix": "You had better slow down here.",
+   "why": "Had better'dan sonra fiil yalın kalır."
+  },
+  {
+   "topic": "had_better_supposed_to",
+   "s": "What time are we supposed to arrive?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "had_better_supposed_to",
+   "s": "She'd better not forget her passport.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "had_better_supposed_to",
+   "s": "The film was supposed to start at eight.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "had_better_supposed_to",
+   "s": "You're not supposed to park here.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "had_better_supposed_to",
+   "s": "You'd better not to drive tonight.",
+   "ok": false,
+   "fix": "You'd better not drive tonight.",
+   "why": "Had better not'tan sonra 'to' gelmez."
+  },
+  {
+   "topic": "had_better_supposed_to",
+   "s": "They were supposed to fix the road last month.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "had_better_supposed_to",
+   "s": "You'd better check the tyres before the trip.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_advanced",
+   "s": "The documents must be signed by the manager.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_advanced",
+   "s": "My car is repairing at the moment.",
+   "ok": false,
+   "fix": "My car is being repaired at the moment.",
+   "why": "Süren edilgen için 'is being' ve üçüncü hal gerekir."
+  },
+  {
+   "topic": "passive_advanced",
+   "s": "The bridge is being rebuilt.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_advanced",
+   "s": "This problem can solved easily.",
+   "ok": false,
+   "fix": "This problem can be solved easily.",
+   "why": "Modalla edilgen için 'be' gerekir."
+  },
+  {
+   "topic": "passive_advanced",
+   "s": "Your package has been delivered.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_advanced",
+   "s": "The room was being cleaned when I arrived.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_advanced",
+   "s": "The report should have been sent last week.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_advanced",
+   "s": "The new hospital will be open next year.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_advanced",
+   "s": "The windows have been clean.",
+   "ok": false,
+   "fix": "The windows have been cleaned.",
+   "why": "Edilgen yapıda üçüncü hal gelir."
+  },
+  {
+   "topic": "passive_advanced",
+   "s": "All phones must be switched off during the exam.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_advanced",
+   "s": "The house is being build by a local company.",
+   "ok": false,
+   "fix": "The house is being built by a local company.",
+   "why": "Being'den sonra üçüncü hal gelir: built."
+  },
+  {
+   "topic": "passive_advanced",
+   "s": "I think my wallet must have been stolen.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_advanced",
+   "s": "This medicine shouldn't be taken on an empty stomach.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_advanced",
+   "s": "The match has being cancelled.",
+   "ok": false,
+   "fix": "The match has been cancelled.",
+   "why": "Present perfect edilgen 'has been' ile kurulur."
+  },
+  {
+   "topic": "passive_advanced",
+   "s": "The results are being checked right now.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_advanced",
+   "s": "The car might be fixed by tomorrow.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_reporting",
+   "s": "It is said that the new mayor is very honest.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_reporting",
+   "s": "He is said that he is very rich.",
+   "ok": false,
+   "fix": "He is said to be very rich.",
+   "why": "Kişiyle başlayan yapıda 'to be' kullanılır."
+  },
+  {
+   "topic": "passive_reporting",
+   "s": "The castle is believed to be eight hundred years old.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_reporting",
+   "s": "The driver is thought to lose control yesterday.",
+   "ok": false,
+   "fix": "The driver is thought to have lost control yesterday.",
+   "why": "Geçmiş olay için 'to have' ve üçüncü hal gerekir."
+  },
+  {
+   "topic": "passive_reporting",
+   "s": "It is expected that prices will rise.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_reporting",
+   "s": "The company is reported to have lost millions.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_reporting",
+   "s": "It is believed that the fire started in the kitchen.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_reporting",
+   "s": "She is known to be a very good doctor.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_reporting",
+   "s": "It is said to the restaurant is very good.",
+   "ok": false,
+   "fix": "It is said that the restaurant is very good.",
+   "why": "It is said yapısında 'that' kullanılır."
+  },
+  {
+   "topic": "passive_reporting",
+   "s": "The suspect is believed to have left the country.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_reporting",
+   "s": "The new bridge is expected to open in May.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_reporting",
+   "s": "He is considered to be the best player in the team.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_reporting",
+   "s": "The painting is thought to be worth a fortune.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_reporting",
+   "s": "The thieves are believed to escaping by car.",
+   "ok": false,
+   "fix": "The thieves are believed to have escaped by car.",
+   "why": "Geçmiş olay için 'to have' ve üçüncü hal gerekir."
+  },
+  {
+   "topic": "passive_reporting",
+   "s": "It was reported that two people were injured.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_reporting",
+   "s": "This area is said to be dangerous at night.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verb_ing_to_meaning",
+   "s": "I remember visiting this town as a child.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verb_ing_to_meaning",
+   "s": "Remember locking the door when you leave.",
+   "ok": false,
+   "fix": "Remember to lock the door when you leave.",
+   "why": "Yapılacak bir şey için 'remember to' kullanılır."
+  },
+  {
+   "topic": "verb_ing_to_meaning",
+   "s": "We stopped to have lunch on the way.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verb_ing_to_meaning",
+   "s": "He stopped to smoke ten years ago, he never smokes now.",
+   "ok": false,
+   "fix": "He stopped smoking ten years ago, he never smokes now.",
+   "why": "Bırakmak anlamında 'stop' ve -ing kullanılır."
+  },
+  {
+   "topic": "verb_ing_to_meaning",
+   "s": "Try restarting the computer.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verb_ing_to_meaning",
+   "s": "Don't forget buying some bread.",
+   "ok": false,
+   "fix": "Don't forget to buy some bread.",
+   "why": "Yapılacak bir şey için 'forget to' kullanılır."
+  },
+  {
+   "topic": "verb_ing_to_meaning",
+   "s": "I tried to lift the box, but it was too heavy.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verb_ing_to_meaning",
+   "s": "I'll never forget meeting my wife.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verb_ing_to_meaning",
+   "s": "I regret not studying harder at school.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verb_ing_to_meaning",
+   "s": "She stopped talking when I came in.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verb_ing_to_meaning",
+   "s": "Did you remember to call the bank?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verb_ing_to_meaning",
+   "s": "I don't remember to say that.",
+   "ok": false,
+   "fix": "I don't remember saying that.",
+   "why": "Geçmişte yapılan bir şey için 'remember' ve -ing kullanılır."
+  },
+  {
+   "topic": "verb_ing_to_meaning",
+   "s": "We regret to inform you that the flight is cancelled.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verb_ing_to_meaning",
+   "s": "If you can't sleep, try drinking warm milk.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verb_ing_to_meaning",
+   "s": "He forgot to turn off the lights.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verb_ing_to_meaning",
+   "s": "I stopped buying a coffee on the way to work.",
+   "ok": false,
+   "fix": "I stopped to buy a coffee on the way to work.",
+   "why": "Bir şey yapmak için durmak 'stop to' olur."
+  },
+  {
+   "topic": "reporting_verbs",
+   "s": "My doctor advised me to drink more water.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reporting_verbs",
+   "s": "She suggested me to take a taxi.",
+   "ok": false,
+   "fix": "She suggested taking a taxi.",
+   "why": "Suggest ile 'kişi + to' kullanılmaz."
+  },
+  {
+   "topic": "reporting_verbs",
+   "s": "He refused to sign the contract.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reporting_verbs",
+   "s": "He denied to break the window.",
+   "ok": false,
+   "fix": "He denied breaking the window.",
+   "why": "Deny'dan sonra fiil -ing alır."
+  },
+  {
+   "topic": "reporting_verbs",
+   "s": "They offered to drive us home.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reporting_verbs",
+   "s": "She promised calling me every day.",
+   "ok": false,
+   "fix": "She promised to call me every day.",
+   "why": "Promise'tan sonra 'to' gelir."
+  },
+  {
+   "topic": "reporting_verbs",
+   "s": "He apologised for being late.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reporting_verbs",
+   "s": "The police warned us not to drive in the storm.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reporting_verbs",
+   "s": "She admitted making a mistake.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reporting_verbs",
+   "s": "He agreed lending me his car.",
+   "ok": false,
+   "fix": "He agreed to lend me his car.",
+   "why": "Agree'den sonra 'to' gelir."
+  },
+  {
+   "topic": "reporting_verbs",
+   "s": "My boss reminded me to send the report.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reporting_verbs",
+   "s": "They accused him of stealing the money.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reporting_verbs",
+   "s": "I suggest that we leave early.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reporting_verbs",
+   "s": "She insisted to pay for dinner.",
+   "ok": false,
+   "fix": "She insisted on paying for dinner.",
+   "why": "Insist 'on' ve -ing ile kullanılır."
+  },
+  {
+   "topic": "reporting_verbs",
+   "s": "He threatened to call the police.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reporting_verbs",
+   "s": "The guide recommended visiting the old town.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "relative_advanced",
+   "s": "The person to whom you should write is the manager.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "relative_advanced",
+   "s": "The house in that we live is very old.",
+   "ok": false,
+   "fix": "The house in which we live is very old.",
+   "why": "Edattan sonra 'that' değil 'which' kullanılır."
+  },
+  {
+   "topic": "relative_advanced",
+   "s": "He forgot my birthday, which really upset me.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "relative_advanced",
+   "s": "She arrived on time, that surprised everyone.",
+   "ok": false,
+   "fix": "She arrived on time, which surprised everyone.",
+   "why": "Bütün cümleye atıf için 'which' kullanılır."
+  },
+  {
+   "topic": "relative_advanced",
+   "s": "I have three sisters, all of whom are teachers.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "relative_advanced",
+   "s": "We visited ten hotels, none of them we liked.",
+   "ok": false,
+   "fix": "We visited ten hotels, none of which we liked.",
+   "why": "İlgi cümlesinde 'none of which' kullanılır."
+  },
+  {
+   "topic": "relative_advanced",
+   "s": "The colleague I work with is very friendly.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "relative_advanced",
+   "s": "The man with who I spoke was very kind.",
+   "ok": false,
+   "fix": "The man with whom I spoke was very kind.",
+   "why": "Edattan sonra 'whom' kullanılır."
+  },
+  {
+   "topic": "relative_advanced",
+   "s": "The project, which started last year, is almost finished.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "relative_advanced",
+   "s": "He has two cars, both of which are electric.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "relative_advanced",
+   "s": "This is the reason why I left the company.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "relative_advanced",
+   "s": "I met two people, one of whom works at the bank.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "relative_advanced",
+   "s": "The film, that I watched yesterday, was great.",
+   "ok": false,
+   "fix": "The film, which I watched yesterday, was great.",
+   "why": "Virgüllü ilgi cümlesinde 'that' kullanılmaz."
+  },
+  {
+   "topic": "relative_advanced",
+   "s": "I'll never forget the day when we met.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "relative_advanced",
+   "s": "The hotel we stayed at was next to the beach.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "relative_advanced",
+   "s": "The students, most of whom were tired, went home early.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "future_in_past",
+   "s": "I was going to call you, but my phone died.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "future_in_past",
+   "s": "I thought you will like this film.",
+   "ok": false,
+   "fix": "I thought you would like this film.",
+   "why": "Geçmişten bakınca gelecek için 'would' kullanılır."
+  },
+  {
+   "topic": "future_in_past",
+   "s": "We were about to leave when it started to rain.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "future_in_past",
+   "s": "She was going to visited us, but she got ill.",
+   "ok": false,
+   "fix": "She was going to visit us, but she got ill.",
+   "why": "Going to'dan sonra fiil yalın kalır."
+  },
+  {
+   "topic": "future_in_past",
+   "s": "I knew he would say that.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "future_in_past",
+   "s": "I will tell you yesterday, but I forgot.",
+   "ok": false,
+   "fix": "I was going to tell you yesterday, but I forgot.",
+   "why": "Gerçekleşmeyen geçmiş plan için 'was going to' kullanılır."
+  },
+  {
+   "topic": "future_in_past",
+   "s": "Ten years ago, I never imagined I would become a teacher.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "future_in_past",
+   "s": "They were going to get married in June.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "future_in_past",
+   "s": "He promised that he will help me.",
+   "ok": false,
+   "fix": "He promised that he would help me.",
+   "why": "Geçmiş aktarımda 'will', 'would' olur."
+  },
+  {
+   "topic": "future_in_past",
+   "s": "I was just about to call you.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "future_in_past",
+   "s": "We hoped the weather would be better.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "future_in_past",
+   "s": "I was going to buy that car, but it was sold.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "future_in_past",
+   "s": "She didn't know that she would never see him again.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "future_in_past",
+   "s": "I was about to leaving when you called.",
+   "ok": false,
+   "fix": "I was about to leave when you called.",
+   "why": "About to'dan sonra fiil yalın kalır."
+  },
+  {
+   "topic": "future_in_past",
+   "s": "Were you going to say something?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "future_in_past",
+   "s": "Everyone thought the team would win.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "comparatives_advanced",
+   "s": "The more I learn, the more I want to learn.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "comparatives_advanced",
+   "s": "This hotel is very better than the last one.",
+   "ok": false,
+   "fix": "This hotel is much better than the last one.",
+   "why": "Karşılaştırmayı güçlendirmek için 'much' kullanılır."
+  },
+  {
+   "topic": "comparatives_advanced",
+   "s": "The traffic is getting worse and worse.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "comparatives_advanced",
+   "s": "More you sleep, the better you feel.",
+   "ok": false,
+   "fix": "The more you sleep, the better you feel.",
+   "why": "Kalıp 'the more ... the better' şeklindedir."
+  },
+  {
+   "topic": "comparatives_advanced",
+   "s": "Her new job is far more interesting.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "comparatives_advanced",
+   "s": "The train is slightly cheaper than the bus.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "comparatives_advanced",
+   "s": "It's getting more and more hot.",
+   "ok": false,
+   "fix": "It's getting hotter and hotter.",
+   "why": "Kısa sıfatlarda '-er and -er' kullanılır."
+  },
+  {
+   "topic": "comparatives_advanced",
+   "s": "The sooner we leave, the earlier we'll arrive.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "comparatives_advanced",
+   "s": "This exam was a lot easier than I expected.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "comparatives_advanced",
+   "s": "The older I get, the more I appreciate my parents.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "comparatives_advanced",
+   "s": "Today is even colder than yesterday.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "comparatives_advanced",
+   "s": "The bigger the car, the more expensive the insurance.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "comparatives_advanced",
+   "s": "Prices are becoming more and more expensiver.",
+   "ok": false,
+   "fix": "Prices are becoming more and more expensive.",
+   "why": "Uzun sıfatta 'more and more' ve sıfatın yalın hali gelir."
+  },
+  {
+   "topic": "comparatives_advanced",
+   "s": "He is a bit taller than his brother.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "comparatives_advanced",
+   "s": "The more fast you drive, the more dangerous it is.",
+   "ok": false,
+   "fix": "The faster you drive, the more dangerous it is.",
+   "why": "Kısa sıfat -er alır: the faster."
+  },
+  {
+   "topic": "comparatives_advanced",
+   "s": "My English is much better now.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "despite_in_spite",
+   "s": "Despite the traffic, we arrived on time.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "despite_in_spite",
+   "s": "Despite of the weather, the match went ahead.",
+   "ok": false,
+   "fix": "Despite the weather, the match went ahead.",
+   "why": "Despite'tan sonra 'of' gelmez."
+  },
+  {
+   "topic": "despite_in_spite",
+   "s": "In spite of feeling ill, she went to work.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "despite_in_spite",
+   "s": "Despite it was late, they kept working.",
+   "ok": false,
+   "fix": "Despite the fact that it was late, they kept working.",
+   "why": "Despite'tan sonra cümle için 'the fact that' gerekir."
+  },
+  {
+   "topic": "despite_in_spite",
+   "s": "She got the job despite having no experience.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "despite_in_spite",
+   "s": "In spite the noise, I fell asleep.",
+   "ok": false,
+   "fix": "In spite of the noise, I fell asleep.",
+   "why": "In spite'tan sonra 'of' gelir."
+  },
+  {
+   "topic": "despite_in_spite",
+   "s": "Despite being rich, he lives in a small flat.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "despite_in_spite",
+   "s": "Although the rain, we went for a walk.",
+   "ok": false,
+   "fix": "Despite the rain, we went for a walk.",
+   "why": "İsimle 'although' değil 'despite' kullanılır."
+  },
+  {
+   "topic": "despite_in_spite",
+   "s": "In spite of the fact that he was tired, he drove all night.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "despite_in_spite",
+   "s": "Despite his age, he still runs every day.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "despite_in_spite",
+   "s": "Despite to be the favourite, they lost.",
+   "ok": false,
+   "fix": "Despite being the favourite, they lost.",
+   "why": "Despite'tan sonra fiil -ing alır."
+  },
+  {
+   "topic": "despite_in_spite",
+   "s": "We enjoyed the holiday in spite of the bad weather.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "despite_in_spite",
+   "s": "Despite studying hard, he failed.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "despite_in_spite",
+   "s": "The flight left on time despite the snow.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "despite_in_spite",
+   "s": "In spite of she is young, she is very wise.",
+   "ok": false,
+   "fix": "In spite of being young, she is very wise.",
+   "why": "In spite of'tan sonra isim ya da -ing gelir."
+  },
+  {
+   "topic": "despite_in_spite",
+   "s": "Despite the high price, the tickets sold out quickly.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modal_perfect_continuous",
+   "s": "He must have been working late, the lights were on.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modal_perfect_continuous",
+   "s": "She must have sleeping when I called.",
+   "ok": false,
+   "fix": "She must have been sleeping when I called.",
+   "why": "Süren eylem için 'have been' ve -ing gerekir."
+  },
+  {
+   "topic": "modal_perfect_continuous",
+   "s": "You can't have been paying attention.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modal_perfect_continuous",
+   "s": "They might have been waiting for hours.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modal_perfect_continuous",
+   "s": "He must has been driving too fast.",
+   "ok": false,
+   "fix": "He must have been driving too fast.",
+   "why": "Modal'dan sonra her zaman 'have' gelir."
+  },
+  {
+   "topic": "modal_perfect_continuous",
+   "s": "You should have been watching the road.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modal_perfect_continuous",
+   "s": "I could have been working in London now, but I stayed here.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modal_perfect_continuous",
+   "s": "She might have been to joke.",
+   "ok": false,
+   "fix": "She might have been joking.",
+   "why": "Have been'den sonra fiil -ing alır."
+  },
+  {
+   "topic": "modal_perfect_continuous",
+   "s": "The ground is wet, so it must have been raining.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modal_perfect_continuous",
+   "s": "He can't have been telling the truth.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modal_perfect_continuous",
+   "s": "They must have been having a party, it was so loud.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modal_perfect_continuous",
+   "s": "You should had been studying instead of playing.",
+   "ok": false,
+   "fix": "You should have been studying instead of playing.",
+   "why": "Should'dan sonra 'have' gelir."
+  },
+  {
+   "topic": "modal_perfect_continuous",
+   "s": "She looked tired. She must have been working all night.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modal_perfect_continuous",
+   "s": "I might have been dreaming, but I heard a noise.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modal_perfect_continuous",
+   "s": "He couldn't have been sleeping, I heard him talking.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modal_perfect_continuous",
+   "s": "They must been arguing again.",
+   "ok": false,
+   "fix": "They must have been arguing again.",
+   "why": "Must'tan sonra 'have been' gelir."
+  },
+  {
+   "topic": "future_forms_advanced",
+   "s": "The new law is to come into force in January.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "future_forms_advanced",
+   "s": "The film is about to starting.",
+   "ok": false,
+   "fix": "The film is about to start.",
+   "why": "About to'dan sonra fiil yalın kalır."
+  },
+  {
+   "topic": "future_forms_advanced",
+   "s": "The flight is due to land at ten thirty.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "future_forms_advanced",
+   "s": "The company is on the point of close.",
+   "ok": false,
+   "fix": "The company is on the point of closing.",
+   "why": "On the point of'tan sonra fiil -ing alır."
+  },
+  {
+   "topic": "future_forms_advanced",
+   "s": "You are to wait here until your name is called.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "future_forms_advanced",
+   "s": "Don't worry, he's bound to call you back.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "future_forms_advanced",
+   "s": "The report is due on Friday.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "future_forms_advanced",
+   "s": "She is likely to win the election.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "future_forms_advanced",
+   "s": "The minister is to visiting the factory tomorrow.",
+   "ok": false,
+   "fix": "The minister is to visit the factory tomorrow.",
+   "why": "Be to'dan sonra fiil yalın kalır."
+  },
+  {
+   "topic": "future_forms_advanced",
+   "s": "We were just about to leave when you arrived.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "future_forms_advanced",
+   "s": "The bridge is due to be finished next year.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "future_forms_advanced",
+   "s": "Prices are bound rise again.",
+   "ok": false,
+   "fix": "Prices are bound to rise again.",
+   "why": "Bound'dan sonra 'to' gelir."
+  },
+  {
+   "topic": "future_forms_advanced",
+   "s": "I was on the point of giving up when I found the answer.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "future_forms_advanced",
+   "s": "The train is due arrive at six.",
+   "ok": false,
+   "fix": "The train is due to arrive at six.",
+   "why": "Due'dan sonra 'to' gelir."
+  },
+  {
+   "topic": "future_forms_advanced",
+   "s": "The two leaders are to meet in Geneva.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "future_forms_advanced",
+   "s": "It's likely to be very busy this weekend.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "need_modal",
+   "s": "I needn't have bought so much food, nobody came.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "need_modal",
+   "s": "You needn't to worry about it.",
+   "ok": false,
+   "fix": "You needn't worry about it.",
+   "why": "Modal needn't'tan sonra 'to' gelmez."
+  },
+  {
+   "topic": "need_modal",
+   "s": "We didn't need to take a taxi because Ali drove us.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "need_modal",
+   "s": "I needn't had hurried, the train was late.",
+   "ok": false,
+   "fix": "I needn't have hurried, the train was late.",
+   "why": "Needn't'tan sonra 'have' gelir."
+  },
+  {
+   "topic": "need_modal",
+   "s": "The garden needs watering.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "need_modal",
+   "s": "You don't need to bring anything.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "need_modal",
+   "s": "The windows need cleaning.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "need_modal",
+   "s": "She needn't have called, I already knew.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "need_modal",
+   "s": "You needn't coming tomorrow.",
+   "ok": false,
+   "fix": "You needn't come tomorrow.",
+   "why": "Needn't'tan sonra fiil yalın kalır."
+  },
+  {
+   "topic": "need_modal",
+   "s": "Do I need to book in advance?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "need_modal",
+   "s": "We needn't have left so early.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "need_modal",
+   "s": "This shirt needs to iron.",
+   "ok": false,
+   "fix": "This shirt needs ironing.",
+   "why": "Edilgen anlam için 'needs' ve -ing kullanılır."
+  },
+  {
+   "topic": "need_modal",
+   "s": "He didn't need to work yesterday, so he stayed in bed.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "need_modal",
+   "s": "You needn't have paid, it was free.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "need_modal",
+   "s": "She didn't needed to change trains.",
+   "ok": false,
+   "fix": "She didn't need to change trains.",
+   "why": "Didn't'ten sonra fiil yalın kalır."
+  },
+  {
+   "topic": "need_modal",
+   "s": "The car needs servicing before the trip.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "emphasis_do",
+   "s": "I do understand your problem.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "emphasis_do",
+   "s": "She did called you yesterday.",
+   "ok": false,
+   "fix": "She did call you yesterday.",
+   "why": "Vurgulu 'did'den sonra fiil yalın kalır."
+  },
+  {
+   "topic": "emphasis_do",
+   "s": "Do come in and have a seat.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "emphasis_do",
+   "s": "He does works hard, believe me.",
+   "ok": false,
+   "fix": "He does work hard, believe me.",
+   "why": "Vurgulu 'does'tan sonra fiil yalın kalır."
+  },
+  {
+   "topic": "emphasis_do",
+   "s": "The director himself answered the phone.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "emphasis_do",
+   "s": "This is the very thing I needed.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "emphasis_do",
+   "s": "I did locked the door, I'm sure.",
+   "ok": false,
+   "fix": "I did lock the door, I'm sure.",
+   "why": "Vurgulu 'did'den sonra fiil yalın kalır."
+  },
+  {
+   "topic": "emphasis_do",
+   "s": "We do hope you'll join us.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "emphasis_do",
+   "s": "The hotel itself was lovely, but the beach was dirty.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "emphasis_do",
+   "s": "You do look tired today.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "emphasis_do",
+   "s": "She does to speak French, but not very well.",
+   "ok": false,
+   "fix": "She does speak French, but not very well.",
+   "why": "Vurgulu 'does'tan sonra 'to' gelmez."
+  },
+  {
+   "topic": "emphasis_do",
+   "s": "At the very beginning, I didn't like him.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "emphasis_do",
+   "s": "I did tell you about the meeting.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "emphasis_do",
+   "s": "The president herself opened the bridge.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "emphasis_do",
+   "s": "Do be careful on the motorway.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "emphasis_do",
+   "s": "They do lives near here.",
+   "ok": false,
+   "fix": "They do live near here.",
+   "why": "Vurgulu 'do'dan sonra fiil yalın kalır."
+  },
+  {
+   "topic": "ellipsis_substitution",
+   "s": "I'm hungry. So am I.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "ellipsis_substitution",
+   "s": "I don't like horror films. So do I.",
+   "ok": false,
+   "fix": "I don't like horror films. Neither do I.",
+   "why": "Olumsuz cümleye 'neither' ile katılınır."
+  },
+  {
+   "topic": "ellipsis_substitution",
+   "s": "She went to the concert, and so did her husband.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "ellipsis_substitution",
+   "s": "I can't drive. Neither I can.",
+   "ok": false,
+   "fix": "I can't drive. Neither can I.",
+   "why": "Neither'dan sonra yardımcı fiil özneden önce gelir."
+  },
+  {
+   "topic": "ellipsis_substitution",
+   "s": "Will it be sunny tomorrow? I hope so.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "ellipsis_substitution",
+   "s": "Is the shop open? I'm afraid not.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "ellipsis_substitution",
+   "s": "I have been to Paris. So I have.",
+   "ok": false,
+   "fix": "I have been to Paris. So have I.",
+   "why": "So'dan sonra yardımcı fiil özneden önce gelir."
+  },
+  {
+   "topic": "ellipsis_substitution",
+   "s": "Are they coming? I don't think so.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "ellipsis_substitution",
+   "s": "I hope it.",
+   "ok": false,
+   "fix": "I hope so.",
+   "why": "Bir cümlenin yerine 'so' kullanılır."
+  },
+  {
+   "topic": "ellipsis_substitution",
+   "s": "He wasn't at the meeting, and neither was I.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "ellipsis_substitution",
+   "s": "I love this song. Oh, I don't.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "ellipsis_substitution",
+   "s": "My wife likes tea, and so does my son.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "ellipsis_substitution",
+   "s": "I didn't see the match. Neither didn't I.",
+   "ok": false,
+   "fix": "I didn't see the match. Neither did I.",
+   "why": "Neither zaten olumsuzdur, 'didn't' kullanılmaz."
+  },
+  {
+   "topic": "ellipsis_substitution",
+   "s": "Has the plane landed? I think so.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "ellipsis_substitution",
+   "s": "We can't come, and nor can our children.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "ellipsis_substitution",
+   "s": "She works on Saturdays, and so do I.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "inversion_conditionals",
+   "s": "Should you have any questions, please contact us.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "inversion_conditionals",
+   "s": "If had I known, I would have called you.",
+   "ok": false,
+   "fix": "Had I known, I would have called you.",
+   "why": "Devrik yapıda 'if' kullanılmaz."
+  },
+  {
+   "topic": "inversion_conditionals",
+   "s": "Were I in your position, I would resign.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "inversion_conditionals",
+   "s": "Had we left earlier, we would have caught the train.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "inversion_conditionals",
+   "s": "Hadn't she helped me, I would have failed.",
+   "ok": false,
+   "fix": "Had she not helped me, I would have failed.",
+   "why": "Devrik olumsuzda 'had ... not' kullanılır, kısaltma yapılmaz."
+  },
+  {
+   "topic": "inversion_conditionals",
+   "s": "Should the train be late, we will take a taxi.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "inversion_conditionals",
+   "s": "Were I to win the lottery, I would travel the world.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "inversion_conditionals",
+   "s": "I had known the truth, I would have told you.",
+   "ok": false,
+   "fix": "Had I known the truth, I would have told you.",
+   "why": "Devrik yapıda 'had' özneden önce gelir."
+  },
+  {
+   "topic": "inversion_conditionals",
+   "s": "Had it not been for your help, we would have lost.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "inversion_conditionals",
+   "s": "Should you will need anything, just ask.",
+   "ok": false,
+   "fix": "Should you need anything, just ask.",
+   "why": "Should'dan sonra fiil yalın kalır."
+  },
+  {
+   "topic": "inversion_conditionals",
+   "s": "Were it not for the rain, we would go to the beach.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "inversion_conditionals",
+   "s": "Was I rich, I would buy a house by the sea.",
+   "ok": false,
+   "fix": "Were I rich, I would buy a house by the sea.",
+   "why": "Devrik ikinci tip koşulda 'were' kullanılır."
+  },
+  {
+   "topic": "inversion_conditionals",
+   "s": "Had they asked, I would have explained everything.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "inversion_conditionals",
+   "s": "Should anyone call, tell them I'm in a meeting.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "inversion_conditionals",
+   "s": "Had he not missed the penalty, they would have won.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "inversion_conditionals",
+   "s": "Were you to ask her, she would probably agree.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "it_worth_no_use",
+   "s": "This film is worth watching.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "it_worth_no_use",
+   "s": "It's no use to call him now.",
+   "ok": false,
+   "fix": "It's no use calling him now.",
+   "why": "It's no use'dan sonra fiil -ing alır."
+  },
+  {
+   "topic": "it_worth_no_use",
+   "s": "There's no point in arguing about it.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "it_worth_no_use",
+   "s": "I don't feel like to go out tonight.",
+   "ok": false,
+   "fix": "I don't feel like going out tonight.",
+   "why": "Feel like'tan sonra fiil -ing alır."
+  },
+  {
+   "topic": "it_worth_no_use",
+   "s": "I can't help worrying about my son.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "it_worth_no_use",
+   "s": "We had difficulty to find a hotel.",
+   "ok": false,
+   "fix": "We had difficulty finding a hotel.",
+   "why": "Have difficulty'den sonra fiil -ing alır."
+  },
+  {
+   "topic": "it_worth_no_use",
+   "s": "We had trouble finding the hotel.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "it_worth_no_use",
+   "s": "Is it worth to buy the expensive one?",
+   "ok": false,
+   "fix": "Is it worth buying the expensive one?",
+   "why": "Worth'ten sonra fiil -ing alır."
+  },
+  {
+   "topic": "it_worth_no_use",
+   "s": "It's no use crying over spilt milk.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "it_worth_no_use",
+   "s": "I couldn't help smiling.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "it_worth_no_use",
+   "s": "There's no point to wait any longer.",
+   "ok": false,
+   "fix": "There's no point in waiting any longer.",
+   "why": "There's no point in ve -ing kullanılır."
+  },
+  {
+   "topic": "it_worth_no_use",
+   "s": "Do you feel like having a pizza?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "it_worth_no_use",
+   "s": "He had difficulty understanding the accent.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "it_worth_no_use",
+   "s": "The old town is definitely worth seeing.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "it_worth_no_use",
+   "s": "I can't help to think about it.",
+   "ok": false,
+   "fix": "I can't help thinking about it.",
+   "why": "Can't help'ten sonra fiil -ing alır."
+  },
+  {
+   "topic": "it_worth_no_use",
+   "s": "It's not worth repairing this old phone.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "hypothetical_suppose",
+   "s": "Suppose you lost your wallet, what would you do?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "hypothetical_suppose",
+   "s": "Imagine you would live on an island.",
+   "ok": false,
+   "fix": "Imagine you lived on an island.",
+   "why": "Hayali durumda 'would' değil past simple kullanılır."
+  },
+  {
+   "topic": "hypothetical_suppose",
+   "s": "What if it rains on the day of the wedding?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "hypothetical_suppose",
+   "s": "Supposing he had called, what would you have said?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "hypothetical_suppose",
+   "s": "What if we would miss the flight?",
+   "ok": false,
+   "fix": "What if we missed the flight?",
+   "why": "What if'ten sonra 'would' kullanılmaz."
+  },
+  {
+   "topic": "hypothetical_suppose",
+   "s": "Suppose the shop is closed, where will we go?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "hypothetical_suppose",
+   "s": "Imagine you could speak ten languages.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "hypothetical_suppose",
+   "s": "Supposing you won the lottery, what will you buy?",
+   "ok": false,
+   "fix": "Supposing you won the lottery, what would you buy?",
+   "why": "Hayali durumun sonucu için 'would' kullanılır."
+  },
+  {
+   "topic": "hypothetical_suppose",
+   "s": "What if I had taken that job in Berlin?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "hypothetical_suppose",
+   "s": "Suppose nobody comes to the party.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "hypothetical_suppose",
+   "s": "What if the car broke down in the middle of nowhere?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "hypothetical_suppose",
+   "s": "Suppose you will be the boss, what would you change?",
+   "ok": false,
+   "fix": "Suppose you were the boss, what would you change?",
+   "why": "Suppose'dan sonra hayali durum için past simple gelir."
+  },
+  {
+   "topic": "hypothetical_suppose",
+   "s": "Imagine we had never met.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "hypothetical_suppose",
+   "s": "What if she says no?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "hypothetical_suppose",
+   "s": "Supposing they hadn't found us, what would have happened?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "hypothetical_suppose",
+   "s": "What if he would have told the truth?",
+   "ok": false,
+   "fix": "What if he had told the truth?",
+   "why": "Geçmişe yönelik varsayımda past perfect kullanılır."
+  },
+  {
+   "topic": "subjunctive",
+   "s": "The doctor recommended that she rest for a week.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "subjunctive",
+   "s": "It's essential that everyone to be on time.",
+   "ok": false,
+   "fix": "It's essential that everyone be on time.",
+   "why": "That'ten sonra 'to' gelmez; fiil yalın kalır."
+  },
+  {
+   "topic": "subjunctive",
+   "s": "I suggest that he apply for the job.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "subjunctive",
+   "s": "The manager insisted that he doesn't leave early.",
+   "ok": false,
+   "fix": "The manager insisted that he not leave early.",
+   "why": "Olumsuzda sadece 'not' eklenir, 'do' kullanılmaz."
+  },
+  {
+   "topic": "subjunctive",
+   "s": "It is vital that the report be finished today.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "subjunctive",
+   "s": "They demanded that the company pay compensation.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "subjunctive",
+   "s": "The doctor suggested me to rest.",
+   "ok": false,
+   "fix": "The doctor suggested that I rest.",
+   "why": "Suggest ile 'kişi + to' kullanılmaz."
+  },
+  {
+   "topic": "subjunctive",
+   "s": "It's important that he understand the risks.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "subjunctive",
+   "s": "We suggest that you should book early.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "subjunctive",
+   "s": "The law requires that every driver have insurance.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "subjunctive",
+   "s": "It is necessary that he will sign the form.",
+   "ok": false,
+   "fix": "It is necessary that he sign the form.",
+   "why": "That'ten sonra 'will' kullanılmaz; fiil yalın kalır."
+  },
+  {
+   "topic": "subjunctive",
+   "s": "She asked that we be quiet during the ceremony.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "subjunctive",
+   "s": "I insist that you stay for dinner.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "subjunctive",
+   "s": "I propose that we to postpone the meeting.",
+   "ok": false,
+   "fix": "I propose that we postpone the meeting.",
+   "why": "That'ten sonra 'to' gelmez."
+  },
+  {
+   "topic": "subjunctive",
+   "s": "The committee proposed that the meeting be postponed.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "subjunctive",
+   "s": "It's crucial that nobody find out.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "concession_clauses",
+   "s": "However hard I try, I can't lose weight.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "concession_clauses",
+   "s": "No matter how much does it cost, I want it.",
+   "ok": false,
+   "fix": "No matter how much it costs, I want it.",
+   "why": "No matter how'dan sonra normal cümle düzeni gelir."
+  },
+  {
+   "topic": "concession_clauses",
+   "s": "Whatever happens, don't panic.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "concession_clauses",
+   "s": "Much as I love my job, I need a holiday.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "concession_clauses",
+   "s": "However I work hard, I never finish on time.",
+   "ok": false,
+   "fix": "However hard I work, I never finish on time.",
+   "why": "Sıfat ya da zarf 'however'dan hemen sonra gelir."
+  },
+  {
+   "topic": "concession_clauses",
+   "s": "No matter what you do, do it well.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "concession_clauses",
+   "s": "Wherever you go, take your passport with you.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "concession_clauses",
+   "s": "Whatever will happen, I'll support you.",
+   "ok": false,
+   "fix": "Whatever happens, I'll support you.",
+   "why": "Whatever'dan sonra gelecek anlamında 'will' kullanılmaz."
+  },
+  {
+   "topic": "concession_clauses",
+   "s": "No matter how late it is, call me.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "concession_clauses",
+   "s": "However tired she was, she always helped her children.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "concession_clauses",
+   "s": "Whoever calls, tell them I'm busy.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "concession_clauses",
+   "s": "Much as I would like to help, I can't.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "concession_clauses",
+   "s": "No matter where are you, I'll find you.",
+   "ok": false,
+   "fix": "No matter where you are, I'll find you.",
+   "why": "No matter where'den sonra normal cümle düzeni gelir."
+  },
+  {
+   "topic": "concession_clauses",
+   "s": "However difficult it seems, don't give up.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "concession_clauses",
+   "s": "No matter who you ask, the answer is the same.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "concession_clauses",
+   "s": "However much is the price, it's worth it.",
+   "ok": false,
+   "fix": "However much the price is, it's worth it.",
+   "why": "However much'tan sonra normal cümle düzeni gelir."
+  },
+  {
+   "topic": "advanced_linkers",
+   "s": "My brother loves football, whereas I prefer basketball.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "advanced_linkers",
+   "s": "You can go provided that you will be back by ten.",
+   "ok": false,
+   "fix": "You can go provided that you are back by ten.",
+   "why": "Provided that'tan sonra 'will' kullanılmaz."
+  },
+  {
+   "topic": "advanced_linkers",
+   "s": "Given that it was raining, the turnout was good.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "advanced_linkers",
+   "s": "The roads were icy. As a result, many schools closed.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "advanced_linkers",
+   "s": "The flat is cheap. Moreover, it's close to my office.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "advanced_linkers",
+   "s": "She is tall, whereas but her sister is short.",
+   "ok": false,
+   "fix": "She is tall, whereas her sister is short.",
+   "why": "Whereas ile 'but' birlikte kullanılmaz."
+  },
+  {
+   "topic": "advanced_linkers",
+   "s": "He didn't study. Therefore, he failed the exam.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "advanced_linkers",
+   "s": "Given that he is new, he is doing very well.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "advanced_linkers",
+   "s": "I'll lend you the money providing you pay it back next month.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "advanced_linkers",
+   "s": "Prices rose sharply. Consequently, sales fell.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "advanced_linkers",
+   "s": "Whereas the first film was boring, the second was brilliant.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "advanced_linkers",
+   "s": "The job pays well. Furthermore, the hours are flexible.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "advanced_linkers",
+   "s": "Given the weather was bad, we stayed in.",
+   "ok": false,
+   "fix": "Given that the weather was bad, we stayed in.",
+   "why": "Cümle ile birlikte 'given that' kullanılır."
+  },
+  {
+   "topic": "advanced_linkers",
+   "s": "In addition to the salary, you get a company car.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "advanced_linkers",
+   "s": "In addition to pay well, the job is interesting.",
+   "ok": false,
+   "fix": "In addition to paying well, the job is interesting.",
+   "why": "In addition to'dan sonra fiil -ing alır."
+  },
+  {
+   "topic": "advanced_linkers",
+   "s": "You can stay here as long as you keep it tidy.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "comparison_advanced",
+   "s": "This is by far the hardest exam I've ever taken.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "comparison_advanced",
+   "s": "My new car is twice as faster as the old one.",
+   "ok": false,
+   "fix": "My new car is twice as fast as the old one.",
+   "why": "Twice as ... as arasında sıfat yalın kalır."
+  },
+  {
+   "topic": "comparison_advanced",
+   "s": "The film was nowhere near as good as the book.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "comparison_advanced",
+   "s": "He is by far good player in the team.",
+   "ok": false,
+   "fix": "He is by far the best player in the team.",
+   "why": "By far en üstünlükle kullanılır."
+  },
+  {
+   "topic": "comparison_advanced",
+   "s": "Our house is half as big as theirs.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "comparison_advanced",
+   "s": "The new version is considerably faster.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "comparison_advanced",
+   "s": "This hotel is three times as expensive as the one we stayed in.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "comparison_advanced",
+   "s": "The exam was nowhere near as difficult than I feared.",
+   "ok": false,
+   "fix": "The exam was nowhere near as difficult as I feared.",
+   "why": "Nowhere near as ... as kalıbında 'than' kullanılmaz."
+  },
+  {
+   "topic": "comparison_advanced",
+   "s": "She earns twice as much as I do.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "comparison_advanced",
+   "s": "It's not nearly as cold as last winter.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "comparison_advanced",
+   "s": "This is by far the most beautiful city I've visited.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "comparison_advanced",
+   "s": "The train is half as expensive than the plane.",
+   "ok": false,
+   "fix": "The train is half as expensive as the plane.",
+   "why": "Half as ... as kalıbında 'than' kullanılmaz."
+  },
+  {
+   "topic": "comparison_advanced",
+   "s": "The second test was marginally easier.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "comparison_advanced",
+   "s": "He works twice as hard as his brother.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "comparison_advanced",
+   "s": "This road is nothing like as busy as the motorway.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "comparison_advanced",
+   "s": "She is by far more talented.",
+   "ok": false,
+   "fix": "She is far more talented.",
+   "why": "Karşılaştırmayı güçlendirmek için 'far' kullanılır; 'by far' en üstünlükle gelir."
+  },
+  {
+   "topic": "reduced_relatives",
+   "s": "The woman talking to my wife is our neighbour.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reduced_relatives",
+   "s": "The phones making in China are cheap.",
+   "ok": false,
+   "fix": "The phones made in China are cheap.",
+   "why": "Edilgen anlam için üçüncü hal kullanılır."
+  },
+  {
+   "topic": "reduced_relatives",
+   "s": "Anyone wanting to join should call me.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reduced_relatives",
+   "s": "The man is standing at the door is my uncle.",
+   "ok": false,
+   "fix": "The man standing at the door is my uncle.",
+   "why": "Kısaltmada 'is' atılır."
+  },
+  {
+   "topic": "reduced_relatives",
+   "s": "The book written by her grandfather became famous.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reduced_relatives",
+   "s": "She was the first person to finish the test.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reduced_relatives",
+   "s": "The car parked outside belongs to my boss.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reduced_relatives",
+   "s": "Students wanted to join the trip must sign here.",
+   "ok": false,
+   "fix": "Students wanting to join the trip must sign here.",
+   "why": "Etken anlam için -ing kullanılır."
+  },
+  {
+   "topic": "reduced_relatives",
+   "s": "I saw a man carrying a huge box.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reduced_relatives",
+   "s": "The bridge built in 1950 is still in use.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reduced_relatives",
+   "s": "The people living next door are very noisy.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reduced_relatives",
+   "s": "The documents sending yesterday arrived today.",
+   "ok": false,
+   "fix": "The documents sent yesterday arrived today.",
+   "why": "Edilgen anlam için üçüncü hal kullanılır."
+  },
+  {
+   "topic": "reduced_relatives",
+   "s": "He was the last one to leave the party.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reduced_relatives",
+   "s": "Goods bought online can be returned within 14 days.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reduced_relatives",
+   "s": "The keys finding under the sofa were mine.",
+   "ok": false,
+   "fix": "The keys found under the sofa were mine.",
+   "why": "Edilgen anlam için üçüncü hal kullanılır."
+  },
+  {
+   "topic": "reduced_relatives",
+   "s": "Most of the food served at the wedding was delicious.",
+   "ok": true,
+   "fix": "",
+   "why": ""
   }
  ]
 }

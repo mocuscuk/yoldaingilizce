@@ -44,7 +44,7 @@ data class GrammarTopic(
 data class IntroLine(val t: String, val en: Boolean = false)
 
 /**
- * The grammar ladder before it grew to 60 topics. Old progress files saved only the
+ * The grammar ladder before it grew past 30 topics. Old progress files saved only the
  * position in this list, so it is used once to find the topic by id.
  */
 val LEGACY_GRAMMAR_ORDER = listOf(
