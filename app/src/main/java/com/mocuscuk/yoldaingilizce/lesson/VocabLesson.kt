@@ -15,14 +15,38 @@ private val INTERVALS = longArrayOf(0, 1, 3, 7, 14, 30, 60)
  * Next = "I knew it", Previous = "I didn't know it". Silence = not sure.
  */
 suspend fun LessonContext.vocabRound(size: Int = 15, newWords: Int = 6) {
-    val queue = buildQueue(size, newWords).toMutableList()
+    wordRound(buildQueue(size, newWords), title = "Kelime turu", empty = "Şu an tekrar edilecek kelime yok.")
+}
+
+/**
+ * Reviews only words already studied, whatever their due date: words you knew
+ * at least once come first, weakest box and longest-waiting first. No new words.
+ */
+suspend fun LessonContext.reviewRound(size: Int = 20) {
+    wordRound(
+        reviewQueue(size),
+        title = "Kelime tekrarı",
+        empty = "Henüz tekrar edilecek kelime yok. Önce kelime turuyla birkaç kelime çalış.",
+        done = "Kelime tekrarı bitti. %d kelime tekrar ettin.",
+        doneKnown = "Kelime tekrarı bitti. %d kelime tekrar ettin, %d tanesini bildin.",
+    )
+}
+
+private suspend fun LessonContext.wordRound(
+    words: List<Word>,
+    title: String,
+    empty: String,
+    done: String = "Kelime turu bitti. %d kelime çalıştın.",
+    doneKnown: String = "Kelime turu bitti. %d kelime çalıştın, %d tanesini bildin.",
+) {
+    val queue = words.toMutableList()
     if (queue.isEmpty()) {
-        tr("Şu an tekrar edilecek kelime yok.")
+        tr(empty)
         return
     }
     val total = queue.size
-    show("Kelime turu", "$total kelime")
-    tr("Kelime turu. ${queue.size} kelime.")
+    show(title, "$total kelime")
+    tr("$title. ${queue.size} kelime.")
     if (store.value.seenWords < 20) {
         tr("Kelimeyi biliyorsan ileri, bilmiyorsan geri tuşuna bas.")
     }
@@ -56,7 +80,7 @@ suspend fun LessonContext.vocabRound(size: Int = 15, newWords: Int = 6) {
         }
     }
     store.markActiveToday()
-    tr(if (known > 0) "Kelime turu bitti. $total kelime çalıştın, $known tanesini bildin." else "Kelime turu bitti. $total kelime çalıştın.")
+    tr(if (known > 0) doneKnown.format(total, known) else done.format(total))
 }
 
 private suspend fun LessonContext.askWord(word: Word, promptHint: Boolean): Input? {
@@ -142,6 +166,15 @@ private fun LessonContext.buildQueue(size: Int, newWords: Int): List<Word> {
         if (n.hasNext()) out.add(n.next())
     }
     return out
+}
+
+/** Studied words for a review session: ones you knew first, then the rest; weakest and oldest first. */
+private fun LessonContext.reviewQueue(size: Int): List<Word> {
+    val byWord = content.allWords().associateBy { it.w }
+    return store.value.words.entries
+        .sortedWith(compareBy({ if (it.value.right > 0) 0 else 1 }, { it.value.box }, { it.value.due }))
+        .mapNotNull { byWord[it.key] }
+        .take(size)
 }
 
 /** Unseen words to teach next, in order. */

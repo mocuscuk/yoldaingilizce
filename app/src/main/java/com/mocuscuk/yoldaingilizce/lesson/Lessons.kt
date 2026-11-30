@@ -9,6 +9,7 @@ object Lessons {
     const val JOURNEY = "journey"
     const val PLACEMENT = "placement"
     const val VOCAB = "vocab"
+    const val REVIEW = "review"
     const val GRAMMAR = "grammar"
     const val CHAT = "chat"
     const val SUMMARY = "summary"
@@ -27,6 +28,7 @@ object Lessons {
                 }
                 id == PLACEMENT -> ctx.placementTest()
                 id == VOCAB -> ctx.vocabRound(size = 25, newWords = 10)
+                id == REVIEW -> ctx.reviewRound(size = 20)
                 id == GRAMMAR -> ctx.grammarRound(questions = 15)
                 id == CHAT -> if (!ctx.chat()) ctx.journey(greet = false)
                 else -> ctx.journey()
@@ -48,6 +50,7 @@ object Lessons {
             listOf("sohbet", "konuş", "chat", "conversation", "talk").any { it in q } -> CHAT
             listOf("özet", "summary", "bitir").any { it in q } -> SUMMARY
             listOf("seviye", "test", "level", "placement").any { it in q } -> PLACEMENT
+            listOf("tekrar", "review", "öğrendi", "learned").any { it in q } -> REVIEW
             listOf("kelime", "word", "vocab").any { it in q } -> VOCAB
             listOf("gramer", "grammar", "dilbilgisi").any { it in q } -> GRAMMAR
             else -> JOURNEY

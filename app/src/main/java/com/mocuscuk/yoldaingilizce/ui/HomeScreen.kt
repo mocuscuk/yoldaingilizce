@@ -73,6 +73,7 @@ private fun emojiFor(id: String): String = when (id) {
     Lessons.JOURNEY -> "🚗"
     Lessons.CHAT -> "💬"
     Lessons.VOCAB -> "📚"
+    Lessons.REVIEW -> "🔁"
     Lessons.GRAMMAR -> "📈"
     Lessons.PLACEMENT -> "🎯"
     Lessons.SUMMARY -> "📝"
