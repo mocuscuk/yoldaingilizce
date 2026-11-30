@@ -54,13 +54,13 @@ suspend fun LessonContext.errorReview(max: Int = 10, standalone: Boolean = true)
             val recall = entry.tr.isNotBlank() && entry.box % 2 == 0
             val result = if (recall) recallQuestion(entry, hint = asked == 1) else judgeQuestion(entry, hint = asked == 1)
             when (result) {
-                Answer.DELETED -> {
+                ReviewAnswer.DELETED -> {
                     memory.removeError(entry.id)
                     tr("Tamam, bu cümleyi defterden sildim.")
                 }
-                Answer.NONE -> memory.gradeError(entry.id, null)
-                Answer.RIGHT, Answer.WRONG -> {
-                    val ok = result == Answer.RIGHT
+                ReviewAnswer.NONE -> memory.gradeError(entry.id, null)
+                ReviewAnswer.RIGHT, ReviewAnswer.WRONG -> {
+                    val ok = result == ReviewAnswer.RIGHT
                     memory.gradeError(entry.id, ok)
                     trip.errorReviewed(ok)
                     log(if (recall) Skill.SPEAKING else Skill.GRAMMAR, if (recall) "error_recall" else "error_judge", entry.fixed, ok, entry.rule)
@@ -86,10 +86,10 @@ suspend fun LessonContext.errorReview(max: Int = 10, standalone: Boolean = true)
     return asked
 }
 
-private enum class Answer { RIGHT, WRONG, NONE, DELETED }
+private enum class ReviewAnswer { RIGHT, WRONG, NONE, DELETED }
 
 /** "Say it in English." */
-private suspend fun LessonContext.recallQuestion(entry: ErrorEntry, hint: Boolean): Answer {
+private suspend fun LessonContext.recallQuestion(entry: ErrorEntry, hint: Boolean): ReviewAnswer {
     clearInput()
     show("İngilizcesi ne?", entry.tr)
     tr(if (hint) "Bu cümleyi İngilizce söyle." else "İngilizce söyle.")
@@ -101,18 +101,18 @@ private suspend fun LessonContext.recallQuestion(entry: ErrorEntry, hint: Boolea
                 show("Sen", heard.text)
                 heardRight = closeEnough(heard.text, entry.fixed, entry.said)
             }
-            is Heard.Button -> if (heard.input == Input.DELETE) return Answer.DELETED
+            is Heard.Button -> if (heard.input == Input.DELETE) return ReviewAnswer.DELETED
             Heard.Silence -> Unit
         }
     } else {
         // Time to say it aloud; any button goes straight to the answer.
-        if (awaitButton(THINK_MS) == Input.DELETE) return Answer.DELETED
+        if (awaitInput(THINK_MS) == Input.DELETE) return ReviewAnswer.DELETED
     }
     show("Doğrusu", entry.fixed)
     if (heardRight) {
         tr("Doğru!")
         say(entry.fixed, Lang.EN, 0.9f)
-        return Answer.RIGHT
+        return ReviewAnswer.RIGHT
     }
     tr("Doğrusu:")
     say(entry.fixed, Lang.EN, 0.9f)
@@ -129,19 +129,19 @@ private suspend fun LessonContext.recallQuestion(entry: ErrorEntry, hint: Boolea
         tr("Doğru söyledin mi?")
     }
     return when (answer) {
-        Input.NEXT -> Answer.RIGHT
+        Input.NEXT -> ReviewAnswer.RIGHT
         Input.PREV -> {
             if (entry.note.isNotBlank()) tr(entry.note)
             say(entry.fixed, Lang.EN, 0.8f)
-            Answer.WRONG
+            ReviewAnswer.WRONG
         }
-        Input.DELETE -> Answer.DELETED
-        else -> Answer.NONE
+        Input.DELETE -> ReviewAnswer.DELETED
+        else -> ReviewAnswer.NONE
     }
 }
 
 /** "Is it correct?" with the old wrong sentence or its correction, half and half. */
-private suspend fun LessonContext.judgeQuestion(entry: ErrorEntry, hint: Boolean): Answer {
+private suspend fun LessonContext.judgeQuestion(entry: ErrorEntry, hint: Boolean): ReviewAnswer {
     val showWrong = !ErrorBook.same(entry.said, entry.fixed) && Random.nextBoolean()
     val sentence = if (showWrong) entry.said else entry.fixed
     clearInput()
@@ -152,11 +152,11 @@ private suspend fun LessonContext.judgeQuestion(entry: ErrorEntry, hint: Boolean
         say(sentence, Lang.EN, 0.8f)
         tr("Doğru mu?")
     }
-    if (answer == Input.DELETE) return Answer.DELETED
+    if (answer == Input.DELETE) return ReviewAnswer.DELETED
     if (answer != Input.NEXT && answer != Input.PREV) {
         tr("Cevap gelmedi. Doğrusu:")
         say(entry.fixed, Lang.EN, 0.9f)
-        return Answer.NONE
+        return ReviewAnswer.NONE
     }
     val correct = (answer == Input.NEXT) == !showWrong
     show("Doğrusu", entry.fixed)
@@ -171,7 +171,7 @@ private suspend fun LessonContext.judgeQuestion(entry: ErrorEntry, hint: Boolean
         say(entry.fixed, Lang.EN, 0.9f)
         if (entry.note.isNotBlank()) tr(entry.note)
     }
-    return if (correct) Answer.RIGHT else Answer.WRONG
+    return if (correct) ReviewAnswer.RIGHT else ReviewAnswer.WRONG
 }
 
 /**
