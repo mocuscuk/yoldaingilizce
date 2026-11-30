@@ -62,6 +62,28 @@ const BuildBatch = z.object({
   ),
 });
 
+const DialogueBatch = z.object({
+  dialogues: z.array(
+    z.object({
+      tr: z.string().describe("Short Turkish title of the situation, 2 to 4 words"),
+      lines: z.array(
+        z.object({
+          who: z.number().int().describe("Speaker: 0 or 1"),
+          t: z.string().describe("What this speaker says"),
+        }),
+      ),
+      qs: z.array(
+        z.object({
+          s: z.string().describe("An English statement about the dialogue"),
+          ok: z.boolean().describe("true if the statement is true according to the dialogue"),
+          at: z.number().int().describe("0-based index of the line that shows the answer"),
+          why: z.string().describe("One short Turkish sentence giving the correct fact from the dialogue"),
+        }),
+      ),
+    }),
+  ),
+});
+
 const BuildCheck = z.object({
   ok: z.boolean().describe("true if the learner's English says the same thing correctly"),
   fixed: z
@@ -69,6 +91,25 @@ const BuildCheck = z.object({
     .describe("The learner's sentence corrected (as close to their words as possible); empty when ok is true"),
   note: z.string().describe("One short Turkish sentence on the main mistake; empty when ok is true"),
 });
+
+const DialogueCheck = z.object({
+  answers: z.array(
+    z.object({
+      dialogue: z.number().int().describe("0-based dialogue number"),
+      question: z.number().int().describe("0-based statement number"),
+      answer: z.enum(["true", "false", "unclear"]),
+    }),
+  ),
+});
+
+/** Rough length of a listening dialogue at each level, about 30 to 60 seconds of speech. */
+const DIALOGUE_WORDS: Record<(typeof LEVELS)[number], string> = {
+  A1: "50 to 80 words, very short and simple sentences",
+  A2: "70 to 100 words, short everyday sentences",
+  B1: "100 to 140 words, natural everyday English",
+  B2: "120 to 170 words, natural speech with some idioms and longer turns",
+  C1: "140 to 190 words, fully natural, fast-moving speech with idioms, opinions and implied meaning",
+};
 
 const SYSTEM =
   "You write content for a Turkish adult learning English by listening while driving. " +
@@ -80,7 +121,7 @@ export const tutor = onCall(
     region: "europe-west1",
     secrets: [ANTHROPIC_API_KEY],
     maxInstances: 2,
-    timeoutSeconds: 120,
+    timeoutSeconds: 300,
     memory: "512MiB",
   },
   async (request) => {
@@ -107,6 +148,8 @@ export const tutor = onCall(
         return { json: JSON.stringify(await sentences(client, data)) };
       case "check":
         return { json: JSON.stringify(await check(client, data)) };
+      case "listening":
+        return { json: JSON.stringify(await listening(client, data)) };
       case "chat":
         return { json: JSON.stringify(await chat(client, data)) };
       default:
@@ -203,6 +246,53 @@ async function check(client: Anthropic, data: Record<string, unknown>) {
     `corrected, staying as close to their words as possible, in "fixed", and explain the main mistake in one ` +
     `short, simple Turkish sentence in "note". If it is right, set ok to true and leave fixed and note empty.`;
   return ask(client, prompt, BuildCheck);
+}
+
+/**
+ * Writes listening dialogues, then has a second, independent pass answer every statement
+ * from the dialogue alone. Only dialogues where every answer matches are returned.
+ */
+async function listening(client: Anthropic, data: Record<string, unknown>) {
+  const lv = level(data.level);
+  const n = count(data.count, 4);
+  const avoid = Array.isArray(data.avoid)
+    ? data.avoid.filter((t): t is string => typeof t === "string").slice(-60).map((t) => t.slice(0, 60))
+    : [];
+  const prompt =
+    `Write ${n} different two-person English dialogues for listening practice at CEFR level ${lv}. ` +
+    `Each is ${DIALOGUE_WORDS[lv]} in total, 6 to 12 lines, speakers alternate between 0 and 1. ` +
+    `Situations an adult meets at work, while travelling, shopping, at home, with friends or on the phone. ` +
+    `Never use names that need spelling, numbers written as digits, symbols or anything that only makes sense on screen; ` +
+    `write numbers and times as words. ` +
+    (avoid.length ? `Choose situations different from these Turkish titles: ${avoid.join(", ")}. ` : "") +
+    `For each dialogue give tr (a 2 to 4 word Turkish title), lines, and qs: exactly 4 short English statements ` +
+    `about details in the dialogue, 2 true and 2 false, in mixed order, each clearly answerable from one line ` +
+    `(give its 0-based index in at). False statements must change one detail heard in the dialogue (a time, place, ` +
+    `person, reason or opinion), never something that was simply not mentioned. ` +
+    `why is one short Turkish sentence stating the correct fact.`;
+  const batch = await ask(client, prompt, DialogueBatch);
+  const dialogues = batch.dialogues.slice(0, n);
+  if (dialogues.length === 0) return { dialogues: [] };
+
+  const transcript = dialogues
+    .map((d, i) => {
+      const lines = d.lines.map((l) => `${l.who === 1 ? "B" : "A"}: ${l.t}`).join("\n");
+      const qs = d.qs.map((q, k) => `  ${k}. ${q.s}`).join("\n");
+      return `Dialogue ${i}:\n${lines}\nStatements:\n${qs}`;
+    })
+    .join("\n\n");
+  const check = await ask(
+    client,
+    `For each statement below, answer only from what is said in its dialogue: "true", "false", or "unclear" ` +
+      `if the dialogue does not settle it or it could be read both ways.\n\n${transcript}`,
+    DialogueCheck,
+  );
+  const verdict = new Map(check.answers.map((a) => [`${a.dialogue}:${a.question}`, a.answer]));
+  const kept = dialogues.filter((d, i) =>
+    d.qs.every((q, k) => verdict.get(`${i}:${k}`) === (q.ok ? "true" : "false")),
+  );
+  logger.info("Listening dialogues", { level: lv, written: dialogues.length, kept: kept.length });
+  return { dialogues: kept };
 }
 
 async function chat(client: Anthropic, data: Record<string, unknown>) {

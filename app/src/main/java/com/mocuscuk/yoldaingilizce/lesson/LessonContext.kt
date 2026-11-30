@@ -123,8 +123,9 @@ class LessonContext(
     /**
      * Speaks text. If paused in the middle, it says the sentence again on resume.
      * When [interruptible], a button press cuts it short (the press stays queued).
+     * [pitch] changes the voice, so the two people in a dialogue sound different.
      */
-    suspend fun say(text: String, lang: Lang = Lang.EN, factor: Float = 1f, interruptible: Boolean = false) {
+    suspend fun say(text: String, lang: Lang = Lang.EN, factor: Float = 1f, interruptible: Boolean = false, pitch: Float = 1f) {
         while (true) {
             if (ended.value) throw EndTrip()
             paused.first { !it }
@@ -132,7 +133,7 @@ class LessonContext(
             if (interruptible && input.value != null) return
             val done = if (interruptible) {
                 coroutineScope {
-                    val speech = async { speaker.speak(text, lang, rate(lang, factor)) }
+                    val speech = async { speaker.speak(text, lang, rate(lang, factor), pitch) }
                     val watcher = launch {
                         input.first { it != null }
                         speaker.stop()
@@ -142,7 +143,7 @@ class LessonContext(
                     r
                 }
             } else {
-                speaker.speak(text, lang, rate(lang, factor))
+                speaker.speak(text, lang, rate(lang, factor), pitch)
             }
             if (ended.value) throw EndTrip()
             if (done) return

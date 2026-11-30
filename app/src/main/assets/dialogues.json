@@ -1,0 +1,1727 @@
+[
+ {
+  "id": "a1_cafe",
+  "lv": "A1",
+  "tr": "Kafede sipariş",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Hello. What would you like?"
+   },
+   {
+    "who": 1,
+    "t": "Hi. A coffee, please."
+   },
+   {
+    "who": 0,
+    "t": "Small or large?"
+   },
+   {
+    "who": 1,
+    "t": "Large, please. With milk."
+   },
+   {
+    "who": 0,
+    "t": "Anything to eat?"
+   },
+   {
+    "who": 1,
+    "t": "Yes. A cheese sandwich, please."
+   },
+   {
+    "who": 0,
+    "t": "Sorry, we don't have cheese today. We have chicken."
+   },
+   {
+    "who": 1,
+    "t": "OK, chicken is fine. How much is it?"
+   },
+   {
+    "who": 0,
+    "t": "Seven pounds, please."
+   },
+   {
+    "who": 1,
+    "t": "Here you are. Thank you."
+   }
+  ],
+  "qs": [
+   {
+    "s": "The man wants a small coffee.",
+    "ok": false,
+    "at": 3,
+    "why": "Büyük boy kahve istiyor: large, please."
+   },
+   {
+    "s": "He wants milk in his coffee.",
+    "ok": true,
+    "at": 3,
+    "why": "With milk diyor, yani sütlü istiyor."
+   },
+   {
+    "s": "The cafe has cheese sandwiches today.",
+    "ok": false,
+    "at": 6,
+    "why": "Bugün peynir yok, sadece tavuk var."
+   },
+   {
+    "s": "He pays seven pounds.",
+    "ok": true,
+    "at": 8,
+    "why": "Seven pounds, yani yedi sterlin."
+   }
+  ]
+ },
+ {
+  "id": "a1_family",
+  "lv": "A1",
+  "tr": "Aile hakkında",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Is this a photo of your family?"
+   },
+   {
+    "who": 1,
+    "t": "Yes, it is. This is my wife, Anna."
+   },
+   {
+    "who": 0,
+    "t": "She looks nice. Who is the boy?"
+   },
+   {
+    "who": 1,
+    "t": "That is my son, Tom. He is eight."
+   },
+   {
+    "who": 0,
+    "t": "And the little girl?"
+   },
+   {
+    "who": 1,
+    "t": "That is my daughter, Lily. She is five."
+   },
+   {
+    "who": 0,
+    "t": "Do you have a dog?"
+   },
+   {
+    "who": 1,
+    "t": "No, we don't. We have a cat. Her name is Snow."
+   },
+   {
+    "who": 0,
+    "t": "A white cat?"
+   },
+   {
+    "who": 1,
+    "t": "Yes, she is all white."
+   }
+  ],
+  "qs": [
+   {
+    "s": "His wife's name is Anna.",
+    "ok": true,
+    "at": 1,
+    "why": "This is my wife, Anna diyor."
+   },
+   {
+    "s": "His son is five years old.",
+    "ok": false,
+    "at": 3,
+    "why": "Oğlu Tom sekiz yaşında. Beş yaşında olan kızı Lily."
+   },
+   {
+    "s": "The family has a dog.",
+    "ok": false,
+    "at": 7,
+    "why": "Köpekleri yok, bir kedileri var."
+   },
+   {
+    "s": "The cat is white.",
+    "ok": true,
+    "at": 9,
+    "why": "Kedi bembeyaz: she is all white."
+   }
+  ]
+ },
+ {
+  "id": "a1_bus",
+  "lv": "A1",
+  "tr": "Otobüs durağında",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Excuse me. Does this bus go to the station?"
+   },
+   {
+    "who": 1,
+    "t": "No, it doesn't. You need bus number twelve."
+   },
+   {
+    "who": 0,
+    "t": "Number twelve. Where is the stop?"
+   },
+   {
+    "who": 1,
+    "t": "It is on the other side of the street."
+   },
+   {
+    "who": 0,
+    "t": "How often does it come?"
+   },
+   {
+    "who": 1,
+    "t": "Every ten minutes."
+   },
+   {
+    "who": 0,
+    "t": "And how long is the trip?"
+   },
+   {
+    "who": 1,
+    "t": "About fifteen minutes."
+   },
+   {
+    "who": 0,
+    "t": "Great. Thank you very much."
+   },
+   {
+    "who": 1,
+    "t": "You're welcome."
+   }
+  ],
+  "qs": [
+   {
+    "s": "This bus goes to the station.",
+    "ok": false,
+    "at": 1,
+    "why": "Bu otobüs istasyona gitmiyor, on iki numara gerekiyor."
+   },
+   {
+    "s": "The stop for bus twelve is on the other side of the street.",
+    "ok": true,
+    "at": 3,
+    "why": "Durak caddenin karşı tarafında."
+   },
+   {
+    "s": "Bus twelve comes every ten minutes.",
+    "ok": true,
+    "at": 5,
+    "why": "Every ten minutes, yani on dakikada bir."
+   },
+   {
+    "s": "The trip takes about one hour.",
+    "ok": false,
+    "at": 7,
+    "why": "Yolculuk yaklaşık on beş dakika sürüyor."
+   }
+  ]
+ },
+ {
+  "id": "a1_weekend",
+  "lv": "A1",
+  "tr": "Hafta sonu planı",
+  "lines": [
+   {
+    "who": 0,
+    "t": "What do you do on Saturdays?"
+   },
+   {
+    "who": 1,
+    "t": "I get up late. Then I go to the park with my friends."
+   },
+   {
+    "who": 0,
+    "t": "Do you play football there?"
+   },
+   {
+    "who": 1,
+    "t": "No, we play tennis. What about you?"
+   },
+   {
+    "who": 0,
+    "t": "I work on Saturdays. I work in a shop."
+   },
+   {
+    "who": 1,
+    "t": "Oh. And on Sundays?"
+   },
+   {
+    "who": 0,
+    "t": "On Sundays I visit my mother. She cooks lunch for me."
+   },
+   {
+    "who": 1,
+    "t": "That's nice. Does she live near you?"
+   },
+   {
+    "who": 0,
+    "t": "Yes, she lives in the next street."
+   }
+  ],
+  "qs": [
+   {
+    "s": "She gets up early on Saturdays.",
+    "ok": false,
+    "at": 1,
+    "why": "Cumartesi geç kalkıyor: I get up late."
+   },
+   {
+    "s": "They play tennis in the park.",
+    "ok": true,
+    "at": 3,
+    "why": "Futbol değil, tenis oynuyorlar."
+   },
+   {
+    "s": "The man works in a shop on Saturdays.",
+    "ok": true,
+    "at": 4,
+    "why": "Cumartesi bir dükkânda çalışıyor."
+   },
+   {
+    "s": "His mother lives in another city.",
+    "ok": false,
+    "at": 8,
+    "why": "Annesi yan sokakta oturuyor."
+   }
+  ]
+ },
+ {
+  "id": "a1_hotel",
+  "lv": "A1",
+  "tr": "Otelde oda",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Good evening. Can I help you?"
+   },
+   {
+    "who": 1,
+    "t": "Good evening. I have a room for two nights. My name is Ali Demir."
+   },
+   {
+    "who": 0,
+    "t": "Yes, Mr Demir. Room two hundred and five. Here is your key."
+   },
+   {
+    "who": 1,
+    "t": "Thank you. What time is breakfast?"
+   },
+   {
+    "who": 0,
+    "t": "From seven to ten, in the restaurant."
+   },
+   {
+    "who": 1,
+    "t": "Is there wifi in the room?"
+   },
+   {
+    "who": 0,
+    "t": "Yes, it is free. The password is on the card."
+   },
+   {
+    "who": 1,
+    "t": "Great. Where is the lift?"
+   },
+   {
+    "who": 0,
+    "t": "It is on your left."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Ali has a room for two nights.",
+    "ok": true,
+    "at": 1,
+    "why": "Two nights, yani iki gece."
+   },
+   {
+    "s": "His room is number two hundred and five.",
+    "ok": true,
+    "at": 2,
+    "why": "Oda numarası iki yüz beş."
+   },
+   {
+    "s": "Breakfast is from eight to eleven.",
+    "ok": false,
+    "at": 4,
+    "why": "Kahvaltı yediden ona kadar."
+   },
+   {
+    "s": "The wifi is not free.",
+    "ok": false,
+    "at": 6,
+    "why": "Wifi ücretsiz: it is free."
+   }
+  ]
+ },
+ {
+  "id": "a2_doctor",
+  "lv": "A2",
+  "tr": "Doktordan randevu",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Good morning, Green Street Medical Centre."
+   },
+   {
+    "who": 1,
+    "t": "Hello. I'd like to see a doctor, please. I have a bad cold."
+   },
+   {
+    "who": 0,
+    "t": "Can I have your name, please?"
+   },
+   {
+    "who": 1,
+    "t": "It's Mark Brown."
+   },
+   {
+    "who": 0,
+    "t": "Thank you. Dr Patel is free tomorrow at half past nine."
+   },
+   {
+    "who": 1,
+    "t": "Sorry, I start work at nine. Is there anything in the afternoon?"
+   },
+   {
+    "who": 0,
+    "t": "Yes, there is one at four fifteen."
+   },
+   {
+    "who": 1,
+    "t": "Perfect. I'll take that one."
+   },
+   {
+    "who": 0,
+    "t": "OK. Please come ten minutes early. And drink lots of water."
+   },
+   {
+    "who": 1,
+    "t": "I will. Thanks for your help."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Mark has a bad cold.",
+    "ok": true,
+    "at": 1,
+    "why": "I have a bad cold diyor, yani kötü bir soğuk algınlığı var."
+   },
+   {
+    "s": "He takes the appointment at half past nine.",
+    "ok": false,
+    "at": 5,
+    "why": "Dokuzda işe başladığı için sabah randevusunu almıyor."
+   },
+   {
+    "s": "His appointment is at four fifteen.",
+    "ok": true,
+    "at": 7,
+    "why": "Öğleden sonra dördü çeyrek geçe randevusunu alıyor."
+   },
+   {
+    "s": "He must come thirty minutes early.",
+    "ok": false,
+    "at": 8,
+    "why": "On dakika erken gelmesi gerekiyor."
+   }
+  ]
+ },
+ {
+  "id": "a2_flat",
+  "lv": "A2",
+  "tr": "Yeni ev",
+  "lines": [
+   {
+    "who": 0,
+    "t": "So, how is your new flat?"
+   },
+   {
+    "who": 1,
+    "t": "I love it. It's bigger than my old one and it has a balcony."
+   },
+   {
+    "who": 0,
+    "t": "Is it far from your office?"
+   },
+   {
+    "who": 1,
+    "t": "Not really. It takes twenty minutes by bike."
+   },
+   {
+    "who": 0,
+    "t": "By bike? Don't you drive to work anymore?"
+   },
+   {
+    "who": 1,
+    "t": "No, there isn't any parking near the office, so I sold my car last month."
+   },
+   {
+    "who": 0,
+    "t": "And what about the neighbours?"
+   },
+   {
+    "who": 1,
+    "t": "They're friendly. The woman next door brought me a cake when I moved in."
+   },
+   {
+    "who": 0,
+    "t": "That's lovely. When can I come and see it?"
+   },
+   {
+    "who": 1,
+    "t": "Come on Friday evening. I'll cook dinner."
+   }
+  ],
+  "qs": [
+   {
+    "s": "The new flat is smaller than the old one.",
+    "ok": false,
+    "at": 1,
+    "why": "Yeni ev eskisinden daha büyük."
+   },
+   {
+    "s": "She goes to work by bike now.",
+    "ok": true,
+    "at": 3,
+    "why": "İşe bisikletle yirmi dakikada gidiyor."
+   },
+   {
+    "s": "She sold her car because it was too old.",
+    "ok": false,
+    "at": 5,
+    "why": "Arabayı, ofisin yakınında park yeri olmadığı için sattı."
+   },
+   {
+    "s": "Her friend is coming for dinner on Friday.",
+    "ok": true,
+    "at": 9,
+    "why": "Cuma akşamı gel, yemek yapacağım diyor."
+   }
+  ]
+ },
+ {
+  "id": "a2_shop",
+  "lv": "A2",
+  "tr": "Mağazada iade",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Hi. Can I help you?"
+   },
+   {
+    "who": 1,
+    "t": "Yes, please. I bought this jumper here on Monday, but it's too small."
+   },
+   {
+    "who": 0,
+    "t": "Do you have the receipt?"
+   },
+   {
+    "who": 1,
+    "t": "Yes, here it is."
+   },
+   {
+    "who": 0,
+    "t": "Would you like a bigger size or your money back?"
+   },
+   {
+    "who": 1,
+    "t": "A bigger size, please. Do you have it in medium?"
+   },
+   {
+    "who": 0,
+    "t": "Let me check. Sorry, we only have medium in blue, not in red."
+   },
+   {
+    "who": 1,
+    "t": "Hmm. Blue is OK, I think. Can I try it on?"
+   },
+   {
+    "who": 0,
+    "t": "Of course. The changing rooms are at the back."
+   }
+  ],
+  "qs": [
+   {
+    "s": "She bought the jumper on Monday.",
+    "ok": true,
+    "at": 1,
+    "why": "Kazağı pazartesi almış."
+   },
+   {
+    "s": "The jumper is too big.",
+    "ok": false,
+    "at": 1,
+    "why": "Kazak çok küçük: too small."
+   },
+   {
+    "s": "She wants her money back.",
+    "ok": false,
+    "at": 5,
+    "why": "Parasını değil, daha büyük bir beden istiyor."
+   },
+   {
+    "s": "She decides to try the blue jumper.",
+    "ok": true,
+    "at": 7,
+    "why": "Mavi olur diyor ve denemek istiyor."
+   }
+  ]
+ },
+ {
+  "id": "a2_holiday",
+  "lv": "A2",
+  "tr": "Tatil dönüşü",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Welcome back! How was your holiday?"
+   },
+   {
+    "who": 1,
+    "t": "Wonderful, thanks. We went to Spain for a week."
+   },
+   {
+    "who": 0,
+    "t": "Lucky you. Was the weather good?"
+   },
+   {
+    "who": 1,
+    "t": "It was very hot, about thirty-five degrees, so we swam every day."
+   },
+   {
+    "who": 0,
+    "t": "Did you stay in a hotel?"
+   },
+   {
+    "who": 1,
+    "t": "No, we rented a small house near the beach. It was cheaper."
+   },
+   {
+    "who": 0,
+    "t": "And the food?"
+   },
+   {
+    "who": 1,
+    "t": "Delicious. But my husband was ill for two days. I think it was the fish."
+   },
+   {
+    "who": 0,
+    "t": "Oh no. Is he better now?"
+   },
+   {
+    "who": 1,
+    "t": "Yes, he's fine now."
+   }
+  ],
+  "qs": [
+   {
+    "s": "They were in Spain for two weeks.",
+    "ok": false,
+    "at": 1,
+    "why": "İspanya'da bir hafta kaldılar."
+   },
+   {
+    "s": "The weather was very hot.",
+    "ok": true,
+    "at": 3,
+    "why": "Hava çok sıcaktı, otuz beş derece."
+   },
+   {
+    "s": "They stayed in a hotel near the beach.",
+    "ok": false,
+    "at": 5,
+    "why": "Otelde değil, sahile yakın küçük bir evde kaldılar."
+   },
+   {
+    "s": "Her husband was ill for two days.",
+    "ok": true,
+    "at": 7,
+    "why": "Kocası iki gün hastaydı, galiba balıktan."
+   }
+  ]
+ },
+ {
+  "id": "a2_meeting",
+  "lv": "A2",
+  "tr": "Toplantı saati",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Hi Sarah, it's Ben. Are you coming to the meeting this afternoon?"
+   },
+   {
+    "who": 1,
+    "t": "Yes, it's at two, isn't it?"
+   },
+   {
+    "who": 0,
+    "t": "It was, but they moved it to three thirty."
+   },
+   {
+    "who": 1,
+    "t": "Oh, good. That gives me more time to finish the report."
+   },
+   {
+    "who": 0,
+    "t": "Which room is it in?"
+   },
+   {
+    "who": 1,
+    "t": "I think it's room four, on the second floor."
+   },
+   {
+    "who": 0,
+    "t": "Actually, room four is closed today. We're in room six."
+   },
+   {
+    "who": 1,
+    "t": "OK, room six at three thirty. Should I bring anything?"
+   },
+   {
+    "who": 0,
+    "t": "Just your laptop. I'll bring coffee for everyone."
+   }
+  ],
+  "qs": [
+   {
+    "s": "The meeting is now at three thirty.",
+    "ok": true,
+    "at": 2,
+    "why": "Toplantı üç buçuğa alındı."
+   },
+   {
+    "s": "Sarah is happy because she has more time for the report.",
+    "ok": true,
+    "at": 3,
+    "why": "Raporu bitirmek için daha çok zamanı oluyor."
+   },
+   {
+    "s": "The meeting is in room four.",
+    "ok": false,
+    "at": 6,
+    "why": "Dört numaralı oda bugün kapalı, toplantı altı numarada."
+   },
+   {
+    "s": "Sarah must bring coffee.",
+    "ok": false,
+    "at": 8,
+    "why": "Kahveyi Ben getirecek, Sarah sadece dizüstü bilgisayarını getirecek."
+   }
+  ]
+ },
+ {
+  "id": "b1_interview",
+  "lv": "B1",
+  "tr": "İş görüşmesi",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Thanks for coming in today. Could you tell me a bit about your current job?"
+   },
+   {
+    "who": 1,
+    "t": "Sure. I've worked as a sales assistant at a phone shop for three years. I deal with customers and I also train new staff."
+   },
+   {
+    "who": 0,
+    "t": "And why do you want to leave?"
+   },
+   {
+    "who": 1,
+    "t": "I enjoy it, but I'd like more responsibility. This position includes managing a small team, which really interests me."
+   },
+   {
+    "who": 0,
+    "t": "The job involves some travel. Is that a problem?"
+   },
+   {
+    "who": 1,
+    "t": "Not at all. I don't have children yet, so travelling is easy for me."
+   },
+   {
+    "who": 0,
+    "t": "Good. The working hours are nine to six, but sometimes we work on Saturdays during busy periods."
+   },
+   {
+    "who": 1,
+    "t": "That's fine, as long as I get a day off in the week instead."
+   },
+   {
+    "who": 0,
+    "t": "Yes, that's how it works here. We'll let you know our decision by Thursday."
+   }
+  ],
+  "qs": [
+   {
+    "s": "He has worked at the phone shop for three years.",
+    "ok": true,
+    "at": 1,
+    "why": "Üç yıldır telefon mağazasında çalışıyor."
+   },
+   {
+    "s": "He wants to leave because he doesn't like his job.",
+    "ok": false,
+    "at": 3,
+    "why": "İşini seviyor ama daha fazla sorumluluk istiyor."
+   },
+   {
+    "s": "Travelling is a problem for him because of his children.",
+    "ok": false,
+    "at": 5,
+    "why": "Henüz çocuğu yok, bu yüzden seyahat onun için kolay."
+   },
+   {
+    "s": "They will tell him their decision by Thursday.",
+    "ok": true,
+    "at": 8,
+    "why": "Kararı perşembeye kadar bildirecekler."
+   }
+  ]
+ },
+ {
+  "id": "b1_car",
+  "lv": "B1",
+  "tr": "Araba servisi",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Hello, Kent Garage. How can I help?"
+   },
+   {
+    "who": 1,
+    "t": "Hi. My car is making a strange noise when I brake, especially on the motorway."
+   },
+   {
+    "who": 0,
+    "t": "How long has it been doing that?"
+   },
+   {
+    "who": 1,
+    "t": "About a week. At first it was quiet, but it's getting louder."
+   },
+   {
+    "who": 0,
+    "t": "It's probably the brakes. You shouldn't drive it too much until we check it. Can you bring it in tomorrow morning?"
+   },
+   {
+    "who": 1,
+    "t": "Tomorrow is difficult. I need the car to get to work. What about Saturday?"
+   },
+   {
+    "who": 0,
+    "t": "We're closed on Saturdays, I'm afraid. But if you leave it with us at eight tomorrow, we can lend you a car for the day."
+   },
+   {
+    "who": 1,
+    "t": "Oh, that would be great. Roughly how much will it cost?"
+   },
+   {
+    "who": 0,
+    "t": "If it's just the brake pads, around ninety pounds. I'll call you before we do any other work."
+   }
+  ],
+  "qs": [
+   {
+    "s": "The noise happens when the driver brakes.",
+    "ok": true,
+    "at": 1,
+    "why": "Fren yapınca garip bir ses geliyor."
+   },
+   {
+    "s": "The noise is getting quieter.",
+    "ok": false,
+    "at": 3,
+    "why": "Ses gittikçe yükseliyor: it's getting louder."
+   },
+   {
+    "s": "The garage is open on Saturdays.",
+    "ok": false,
+    "at": 6,
+    "why": "Cumartesi kapalılar."
+   },
+   {
+    "s": "The garage will give him a car to use for the day.",
+    "ok": true,
+    "at": 6,
+    "why": "Arabayı bırakırsa ona gün boyu bir araba verecekler."
+   }
+  ]
+ },
+ {
+  "id": "b1_neighbour",
+  "lv": "B1",
+  "tr": "Gürültülü komşu",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Hi, sorry to bother you. I live in the flat below."
+   },
+   {
+    "who": 1,
+    "t": "Oh, hello. Is everything all right?"
+   },
+   {
+    "who": 0,
+    "t": "Well, it's a bit awkward. Your music has been quite loud the last few nights, and I have to get up at five for work."
+   },
+   {
+    "who": 1,
+    "t": "I'm so sorry, I had no idea you could hear it. My brother is staying with me and he plays the guitar in the evenings."
+   },
+   {
+    "who": 0,
+    "t": "I don't mind during the day. It's just after ten that it's a problem."
+   },
+   {
+    "who": 1,
+    "t": "That's completely fair. I'll ask him to stop by nine thirty. He's only here until Sunday anyway."
+   },
+   {
+    "who": 0,
+    "t": "Thanks, I really appreciate it. I didn't want to complain to the building manager."
+   },
+   {
+    "who": 1,
+    "t": "No, you did the right thing talking to me. Let me know if it happens again."
+   }
+  ],
+  "qs": [
+   {
+    "s": "The man lives in the flat above.",
+    "ok": false,
+    "at": 0,
+    "why": "Alt kattaki dairede oturuyor: the flat below."
+   },
+   {
+    "s": "The music is from the woman's brother playing the guitar.",
+    "ok": true,
+    "at": 3,
+    "why": "Ses, gitar çalan erkek kardeşinden geliyor."
+   },
+   {
+    "s": "The man doesn't want any music at all, even during the day.",
+    "ok": false,
+    "at": 4,
+    "why": "Gündüz sorun değil, sadece saat ondan sonra sorun oluyor."
+   },
+   {
+    "s": "The brother is leaving on Sunday.",
+    "ok": true,
+    "at": 5,
+    "why": "Kardeşi zaten pazara kadar kalacak."
+   }
+  ]
+ },
+ {
+  "id": "b1_restaurant",
+  "lv": "B1",
+  "tr": "Restoran rezervasyonu",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Good afternoon, Rosa's Kitchen."
+   },
+   {
+    "who": 1,
+    "t": "Hi, I'd like to book a table for Friday evening, please. For six people."
+   },
+   {
+    "who": 0,
+    "t": "What time were you thinking of?"
+   },
+   {
+    "who": 1,
+    "t": "Around eight, if possible."
+   },
+   {
+    "who": 0,
+    "t": "Eight is fully booked, I'm afraid. I can do seven or nine fifteen."
+   },
+   {
+    "who": 1,
+    "t": "Let's say seven, then. One of our group is vegetarian. Is that OK?"
+   },
+   {
+    "who": 0,
+    "t": "No problem. About half of our menu is vegetarian. Is it a special occasion?"
+   },
+   {
+    "who": 1,
+    "t": "Yes, it's my sister's birthday, actually."
+   },
+   {
+    "who": 0,
+    "t": "Lovely. If you like, we can bring out a small cake at the end, free of charge."
+   },
+   {
+    "who": 1,
+    "t": "Oh, she'd love that. The booking is under the name Kaya."
+   }
+  ],
+  "qs": [
+   {
+    "s": "The table is for six people.",
+    "ok": true,
+    "at": 1,
+    "why": "Altı kişilik masa istiyor."
+   },
+   {
+    "s": "The booking is for eight o'clock.",
+    "ok": false,
+    "at": 5,
+    "why": "Sekiz dolu, saat yedide anlaşıyorlar."
+   },
+   {
+    "s": "The restaurant has no vegetarian food.",
+    "ok": false,
+    "at": 6,
+    "why": "Menünün yaklaşık yarısı vejetaryen."
+   },
+   {
+    "s": "The restaurant will bring a cake without charging for it.",
+    "ok": true,
+    "at": 8,
+    "why": "Küçük bir pastayı ücretsiz getirecekler."
+   }
+  ]
+ },
+ {
+  "id": "b1_gym",
+  "lv": "B1",
+  "tr": "Spor salonu üyeliği",
+  "lines": [
+   {
+    "who": 0,
+    "t": "I'm thinking of joining a gym. Do you still go to the one on Park Road?"
+   },
+   {
+    "who": 1,
+    "t": "I did, but I cancelled my membership in the summer. It was always too crowded after work."
+   },
+   {
+    "who": 0,
+    "t": "Really? So where do you exercise now?"
+   },
+   {
+    "who": 1,
+    "t": "I run in the mornings before work, and on weekends I go swimming at the sports centre."
+   },
+   {
+    "who": 0,
+    "t": "Isn't it hard to get up so early?"
+   },
+   {
+    "who": 1,
+    "t": "It was for the first two weeks, but now I actually feel more awake at work."
+   },
+   {
+    "who": 0,
+    "t": "Maybe I should try that. Gym memberships are so expensive."
+   },
+   {
+    "who": 1,
+    "t": "Why don't you join me on Saturday? The pool is cheap and it's quiet before ten."
+   },
+   {
+    "who": 0,
+    "t": "Sounds good. Text me the time."
+   }
+  ],
+  "qs": [
+   {
+    "s": "She still goes to the gym on Park Road.",
+    "ok": false,
+    "at": 1,
+    "why": "Yaz aylarında üyeliğini iptal etti."
+   },
+   {
+    "s": "The gym was too crowded after work.",
+    "ok": true,
+    "at": 1,
+    "why": "İş çıkışı spor salonu hep çok kalabalıktı."
+   },
+   {
+    "s": "Getting up early was easy from the first day.",
+    "ok": false,
+    "at": 5,
+    "why": "İlk iki hafta zordu."
+   },
+   {
+    "s": "She invites him to go swimming on Saturday.",
+    "ok": true,
+    "at": 7,
+    "why": "Cumartesi havuza birlikte gitmeyi teklif ediyor."
+   }
+  ]
+ },
+ {
+  "id": "b2_remote",
+  "lv": "B2",
+  "tr": "Evden çalışma",
+  "lines": [
+   {
+    "who": 0,
+    "t": "So the company has finally agreed to let us work from home two days a week."
+   },
+   {
+    "who": 1,
+    "t": "About time. I've been asking for that since the pandemic. Which days?"
+   },
+   {
+    "who": 0,
+    "t": "That's the catch. Management wants everyone in the office on Mondays and Thursdays, so the home days have to be chosen from the other three."
+   },
+   {
+    "who": 1,
+    "t": "That seems reasonable. Mondays are full of meetings anyway."
+   },
+   {
+    "who": 0,
+    "t": "True, but I was hoping for Fridays at home, and apparently only half the team can have Friday, otherwise the office would be empty."
+   },
+   {
+    "who": 1,
+    "t": "Ah, so it'll be first come, first served?"
+   },
+   {
+    "who": 0,
+    "t": "No, they're going to rotate it every month, which is fairer, I suppose."
+   },
+   {
+    "who": 1,
+    "t": "Honestly, I'd rather have Tuesday and Wednesday. My commute on Fridays is the easiest of the week, so I don't mind coming in."
+   },
+   {
+    "who": 0,
+    "t": "Then you should tell Laura. If enough people feel the same, maybe I'll get my Fridays after all."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Everyone has to be in the office on Mondays and Thursdays.",
+    "ok": true,
+    "at": 2,
+    "why": "Pazartesi ve perşembe herkes ofiste olmalı."
+   },
+   {
+    "s": "Fridays at home will be given to whoever asks first.",
+    "ok": false,
+    "at": 6,
+    "why": "İlk gelen alır değil, her ay dönüşümlü olacak."
+   },
+   {
+    "s": "The woman prefers to work from home on Tuesday and Wednesday.",
+    "ok": true,
+    "at": 7,
+    "why": "Salı ve çarşambayı tercih ediyor."
+   },
+   {
+    "s": "The woman's commute is worst on Fridays.",
+    "ok": false,
+    "at": 7,
+    "why": "Cuma günü yolu haftanın en kolayı."
+   }
+  ]
+ },
+ {
+  "id": "b2_flight",
+  "lv": "B2",
+  "tr": "İptal edilen uçuş",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Next, please. How can I help you?"
+   },
+   {
+    "who": 1,
+    "t": "My flight to Istanbul has been cancelled, and I have an important meeting there tomorrow at ten."
+   },
+   {
+    "who": 0,
+    "t": "I'm very sorry about that. The technical problem affected all our evening flights. The earliest seat I can offer is on the six fifty tomorrow morning."
+   },
+   {
+    "who": 1,
+    "t": "What time does it land?"
+   },
+   {
+    "who": 0,
+    "t": "Ten forty local time."
+   },
+   {
+    "who": 1,
+    "t": "That's too late. Is there anything with another airline tonight?"
+   },
+   {
+    "who": 0,
+    "t": "Let me look. There's a partner flight via Munich, leaving at nine tonight and arriving at two in the morning. It's a short connection, though, only fifty minutes."
+   },
+   {
+    "who": 1,
+    "t": "I'll take the risk. Will my bag be transferred automatically?"
+   },
+   {
+    "who": 0,
+    "t": "Yes, it'll be checked through to Istanbul. And since the cancellation was our fault, you're entitled to a meal voucher while you wait."
+   }
+  ],
+  "qs": [
+   {
+    "s": "The flight was cancelled because of bad weather.",
+    "ok": false,
+    "at": 2,
+    "why": "Hava yüzünden değil, teknik bir sorun yüzünden iptal edildi."
+   },
+   {
+    "s": "The morning flight would arrive after his meeting starts.",
+    "ok": true,
+    "at": 4,
+    "why": "Sabah uçuşu on kırkta iniyor, toplantı ise saat onda."
+   },
+   {
+    "s": "The flight via Munich has a connection of fifty minutes.",
+    "ok": true,
+    "at": 6,
+    "why": "Aktarma süresi sadece elli dakika."
+   },
+   {
+    "s": "He must collect his bag in Munich.",
+    "ok": false,
+    "at": 8,
+    "why": "Bavulu otomatik olarak İstanbul'a aktarılacak."
+   }
+  ]
+ },
+ {
+  "id": "b2_project",
+  "lv": "B2",
+  "tr": "Geciken proje",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Have you got a minute? It's about the website project."
+   },
+   {
+    "who": 1,
+    "t": "Sure. I take it there's a problem?"
+   },
+   {
+    "who": 0,
+    "t": "I'm afraid so. The designer we hired has been off sick for two weeks, and we're behind schedule. There's no way we'll launch on the first of March."
+   },
+   {
+    "who": 1,
+    "t": "How far behind are we, realistically?"
+   },
+   {
+    "who": 0,
+    "t": "About three weeks. We could bring in a freelancer, but that would push us over budget by roughly fifteen percent."
+   },
+   {
+    "who": 1,
+    "t": "And the alternative?"
+   },
+   {
+    "who": 0,
+    "t": "We launch on time with a simpler version, just the main pages, and add the online shop a month later."
+   },
+   {
+    "who": 1,
+    "t": "I prefer that. The client cares more about the date than the shop, because of their spring campaign. But let's run it past them before we decide."
+   },
+   {
+    "who": 0,
+    "t": "I'll set up a call with them this afternoon."
+   }
+  ],
+  "qs": [
+   {
+    "s": "The designer has been ill for two weeks.",
+    "ok": true,
+    "at": 2,
+    "why": "Tasarımcı iki haftadır hasta."
+   },
+   {
+    "s": "Hiring a freelancer would not cost any extra money.",
+    "ok": false,
+    "at": 4,
+    "why": "Serbest çalışan tutmak bütçeyi yaklaşık yüzde on beş aşar."
+   },
+   {
+    "s": "The simpler version would launch without the online shop.",
+    "ok": true,
+    "at": 6,
+    "why": "Basit sürümde online mağaza bir ay sonra eklenecek."
+   },
+   {
+    "s": "The manager decides without asking the client.",
+    "ok": false,
+    "at": 7,
+    "why": "Karar vermeden önce müşteriye danışmak istiyor."
+   }
+  ]
+ },
+ {
+  "id": "b2_rent",
+  "lv": "B2",
+  "tr": "Ev sahibiyle kira",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Hi, it's Daniel from flat three. I got your letter about the rent."
+   },
+   {
+    "who": 1,
+    "t": "Hello, Daniel. Yes, I'm afraid it's going up by eight percent from April. My costs have risen a lot this year."
+   },
+   {
+    "who": 0,
+    "t": "I understand, but eight percent is quite a jump. I've always paid on time, and I fixed the kitchen tap myself last winter."
+   },
+   {
+    "who": 1,
+    "t": "I know, you've been a great tenant. What did you have in mind?"
+   },
+   {
+    "who": 0,
+    "t": "Would you consider five percent if I signed a two year contract instead of one?"
+   },
+   {
+    "who": 1,
+    "t": "Hmm. A longer contract would save me the trouble of finding someone new. Let's say six percent and two years, and I'll replace the old washing machine."
+   },
+   {
+    "who": 0,
+    "t": "That sounds fair. Could you send me the new contract by email?"
+   },
+   {
+    "who": 1,
+    "t": "I'll send it by the end of the week."
+   }
+  ],
+  "qs": [
+   {
+    "s": "The landlord first wants to raise the rent by eight percent.",
+    "ok": true,
+    "at": 1,
+    "why": "Kirayı başta yüzde sekiz artırmak istiyor."
+   },
+   {
+    "s": "Daniel has sometimes paid the rent late.",
+    "ok": false,
+    "at": 2,
+    "why": "Daniel kirayı her zaman zamanında ödemiş."
+   },
+   {
+    "s": "They agree on five percent.",
+    "ok": false,
+    "at": 5,
+    "why": "Yüzde altı ve iki yıllık sözleşmede anlaşıyorlar."
+   },
+   {
+    "s": "The landlord will replace the washing machine.",
+    "ok": true,
+    "at": 5,
+    "why": "Ev sahibi eski çamaşır makinesini değiştirecek."
+   }
+  ]
+ },
+ {
+  "id": "b2_hobby",
+  "lv": "B2",
+  "tr": "Yeni bir hobi",
+  "lines": [
+   {
+    "who": 0,
+    "t": "You seem much more relaxed lately. What's your secret?"
+   },
+   {
+    "who": 1,
+    "t": "Believe it or not, pottery. I started a class at the community centre in September."
+   },
+   {
+    "who": 0,
+    "t": "Pottery? I never pictured you as the artistic type."
+   },
+   {
+    "who": 1,
+    "t": "Neither did I. My doctor suggested I find something to switch off from work, and a colleague had a spare place in her class."
+   },
+   {
+    "who": 0,
+    "t": "Is it difficult?"
+   },
+   {
+    "who": 1,
+    "t": "Much harder than it looks. For the first month, everything I made collapsed. But that's the point, really. You can't think about emails when you're covered in clay."
+   },
+   {
+    "who": 0,
+    "t": "Do you get to keep what you make?"
+   },
+   {
+    "who": 1,
+    "t": "Yes, once it's been fired in the kiln. I've made a few bowls, although they're a bit uneven. My mother uses one for her keys."
+   },
+   {
+    "who": 0,
+    "t": "I might come along. My stress levels could do with it."
+   }
+  ],
+  "qs": [
+   {
+    "s": "She started the pottery class in September.",
+    "ok": true,
+    "at": 1,
+    "why": "Çömlek kursuna eylülde başladı."
+   },
+   {
+    "s": "Her colleague suggested pottery to help with stress.",
+    "ok": false,
+    "at": 3,
+    "why": "Bir şey bulmasını doktoru önerdi, meslektaşının ise kursta boş yeri vardı."
+   },
+   {
+    "s": "Pottery was easy for her from the beginning.",
+    "ok": false,
+    "at": 5,
+    "why": "İlk ay yaptığı her şey çöktü, göründüğünden çok daha zor."
+   },
+   {
+    "s": "Her mother keeps her keys in one of the bowls.",
+    "ok": true,
+    "at": 7,
+    "why": "Annesi kaselerden birini anahtarları için kullanıyor."
+   }
+  ]
+ },
+ {
+  "id": "c1_feedback",
+  "lv": "C1",
+  "tr": "Performans değerlendirmesi",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Before we look at the numbers, how do you feel the year has gone overall?"
+   },
+   {
+    "who": 1,
+    "t": "Mixed, to be honest. The supplier negotiations went better than I'd expected, but I'm not proud of how the Leeds launch turned out."
+   },
+   {
+    "who": 0,
+    "t": "I'm glad you raised that, because it was on my list too. What do you think went wrong?"
+   },
+   {
+    "who": 1,
+    "t": "Mostly, I underestimated how long the local team needed to get up to speed. I kept assuming silence meant everything was fine."
+   },
+   {
+    "who": 0,
+    "t": "That's a fair assessment. For what it's worth, the client didn't hold it against us. They've actually renewed for another two years."
+   },
+   {
+    "who": 1,
+    "t": "Really? I hadn't heard that. That's a relief."
+   },
+   {
+    "who": 0,
+    "t": "It is. Looking ahead, I'd like you to take on the Manchester office as well, but I'm conscious you're already stretched."
+   },
+   {
+    "who": 1,
+    "t": "I'd be keen, provided I could hand over the weekly reporting to someone else. That alone takes up most of my Fridays."
+   },
+   {
+    "who": 0,
+    "t": "Let's make that a condition, then. I'll speak to finance about who could absorb it."
+   }
+  ],
+  "qs": [
+   {
+    "s": "He thinks the supplier negotiations went badly.",
+    "ok": false,
+    "at": 1,
+    "why": "Tedarikçi görüşmeleri beklediğinden iyi geçti, kötü geçen Leeds lansmanıydı."
+   },
+   {
+    "s": "He admits he misread the local team's silence as a sign that things were fine.",
+    "ok": true,
+    "at": 3,
+    "why": "Sessizliği her şeyin yolunda olduğu sandığını kabul ediyor."
+   },
+   {
+    "s": "The client ended the contract after the problems in Leeds.",
+    "ok": false,
+    "at": 4,
+    "why": "Müşteri sözleşmeyi iki yıl daha uzattı."
+   },
+   {
+    "s": "He will take on Manchester only if someone else does the weekly reporting.",
+    "ok": true,
+    "at": 7,
+    "why": "Haftalık raporlamayı başkasına devretmesi şartıyla kabul ediyor."
+   }
+  ]
+ },
+ {
+  "id": "c1_podcast",
+  "lv": "C1",
+  "tr": "Uyku üzerine söyleşi",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Today I'm joined by a sleep researcher. You've argued that the eight hours rule is a bit of a myth. Is that right?"
+   },
+   {
+    "who": 1,
+    "t": "Not a myth exactly, more an oversimplification. Most adults need somewhere between seven and nine hours, but the consistency of your sleep seems to matter at least as much as the total."
+   },
+   {
+    "who": 0,
+    "t": "So catching up at the weekend doesn't work?"
+   },
+   {
+    "who": 1,
+    "t": "It helps a little, but sleeping in until noon on Sunday effectively gives your body jet lag, which is partly why Monday mornings feel so brutal."
+   },
+   {
+    "who": 0,
+    "t": "What about the advice to avoid screens before bed?"
+   },
+   {
+    "who": 1,
+    "t": "The evidence there is weaker than people assume. The light itself has a modest effect. What keeps people awake is usually the content, an exciting game, or work email, rather than the screen as such."
+   },
+   {
+    "who": 0,
+    "t": "If listeners take away one thing, what should it be?"
+   },
+   {
+    "who": 1,
+    "t": "Get up at roughly the same time every day, including weekends. Bedtime tends to sort itself out once your waking time is fixed."
+   }
+  ],
+  "qs": [
+   {
+    "s": "The researcher says the total number of hours is the only thing that matters.",
+    "ok": false,
+    "at": 1,
+    "why": "Uykunun düzenliliği en az toplam süre kadar önemli diyor."
+   },
+   {
+    "s": "Sleeping very late on Sunday can make Monday morning harder.",
+    "ok": true,
+    "at": 3,
+    "why": "Pazar öğlene kadar uyumak vücutta jet lag etkisi yapıyor."
+   },
+   {
+    "s": "According to her, the light from screens is the main reason people can't sleep.",
+    "ok": false,
+    "at": 5,
+    "why": "Işığın etkisi sınırlı, asıl sorun içerik: heyecanlı bir oyun ya da iş e-postası."
+   },
+   {
+    "s": "Her main advice is to wake up at about the same time every day.",
+    "ok": true,
+    "at": 7,
+    "why": "Her gün, hafta sonu dahil, aynı saatte kalkmayı öneriyor."
+   }
+  ]
+ },
+ {
+  "id": "c1_negotiation",
+  "lv": "C1",
+  "tr": "Tedarikçiyle pazarlık",
+  "lines": [
+   {
+    "who": 0,
+    "t": "We've looked at your proposal, and while we'd like to continue working together, the twelve percent increase is going to be very hard to justify internally."
+   },
+   {
+    "who": 1,
+    "t": "I appreciate your frankness. Our raw material costs have gone up by nearly twenty percent, so we're already absorbing a good share of it."
+   },
+   {
+    "who": 0,
+    "t": "I don't doubt that. But two of your competitors have approached us with lower quotes, and my director will inevitably ask why we didn't take them."
+   },
+   {
+    "who": 1,
+    "t": "That's understandable. Bear in mind, though, that our delivery record is close to perfect. A cheaper supplier who misses deadlines would cost you more in the long run."
+   },
+   {
+    "who": 0,
+    "t": "That's a fair point. Would there be any flexibility if we committed to larger orders?"
+   },
+   {
+    "who": 1,
+    "t": "There could be. If you guaranteed a minimum volume for eighteen months, I think we could come down to eight percent."
+   },
+   {
+    "who": 0,
+    "t": "Eight is closer to what I had in mind. Could you put that in writing so I can take it to my director?"
+   },
+   {
+    "who": 1,
+    "t": "Of course. You'll have it by tomorrow."
+   }
+  ],
+  "qs": [
+   {
+    "s": "The supplier's raw material costs have risen by about twenty percent.",
+    "ok": true,
+    "at": 1,
+    "why": "Hammadde maliyetleri neredeyse yüzde yirmi arttı."
+   },
+   {
+    "s": "No other suppliers have offered the company a lower price.",
+    "ok": false,
+    "at": 2,
+    "why": "İki rakip firma daha düşük teklif vermiş."
+   },
+   {
+    "s": "The supplier argues that reliable delivery saves money over time.",
+    "ok": true,
+    "at": 3,
+    "why": "Zamanında teslimatın uzun vadede daha ucuz olduğunu söylüyor."
+   },
+   {
+    "s": "The supplier offers eight percent without any conditions.",
+    "ok": false,
+    "at": 5,
+    "why": "Yüzde sekiz, on sekiz ay boyunca asgari sipariş garantisi şartına bağlı."
+   }
+  ]
+ },
+ {
+  "id": "c1_city",
+  "lv": "C1",
+  "tr": "Şehir trafiği tartışması",
+  "lines": [
+   {
+    "who": 0,
+    "t": "I see the council is going ahead with the plan to close the city centre to private cars on weekdays."
+   },
+   {
+    "who": 1,
+    "t": "About time, if you ask me. The air quality on the high street is appalling, and the buses are always stuck in traffic."
+   },
+   {
+    "who": 0,
+    "t": "I don't disagree in principle, but I worry about the small shops. Plenty of their customers drive in from the villages, where public transport is practically non-existent."
+   },
+   {
+    "who": 1,
+    "t": "That's why they're adding two park and ride sites on the edge of town, with a bus every ten minutes."
+   },
+   {
+    "who": 0,
+    "t": "On paper, yes. But the last time they promised a frequent service, it was quietly cut back within a year because of funding."
+   },
+   {
+    "who": 1,
+    "t": "Fair enough, they don't have a great track record. Still, cities that have done this have generally found that shops end up doing better, because people linger when the streets are pleasant."
+   },
+   {
+    "who": 0,
+    "t": "Maybe. I'd just feel more convinced if it were trialled for six months first rather than introduced permanently from day one."
+   }
+  ],
+  "qs": [
+   {
+    "s": "The plan closes the city centre to private cars at weekends only.",
+    "ok": false,
+    "at": 0,
+    "why": "Plan hafta içi günleri özel araçları kapatıyor."
+   },
+   {
+    "s": "The man is worried about shops whose customers come from villages.",
+    "ok": true,
+    "at": 2,
+    "why": "Müşterileri köylerden arabayla gelen küçük dükkânlar için endişeleniyor."
+   },
+   {
+    "s": "The man trusts the council's promises about frequent buses.",
+    "ok": false,
+    "at": 4,
+    "why": "Geçen sefer sık otobüs sözü bir yıl içinde sessizce azaltılmıştı, güvenmiyor."
+   },
+   {
+    "s": "He would prefer a six month trial before a permanent change.",
+    "ok": true,
+    "at": 6,
+    "why": "Kalıcı uygulamadan önce altı aylık bir deneme istiyor."
+   }
+  ]
+ },
+ {
+  "id": "c1_career",
+  "lv": "C1",
+  "tr": "Kariyer değişikliği",
+  "lines": [
+   {
+    "who": 0,
+    "t": "I heard you're leaving the bank. Is it true you're retraining as a teacher?"
+   },
+   {
+    "who": 1,
+    "t": "It is. I start the course in September. People keep asking whether I've lost my mind, giving up the salary."
+   },
+   {
+    "who": 0,
+    "t": "Well, it's a brave move. What made you decide?"
+   },
+   {
+    "who": 1,
+    "t": "It had been building for a while. I'd been volunteering at a reading club on Saturdays, and I realised it was the highlight of my week, which says a lot about the other five days."
+   },
+   {
+    "who": 0,
+    "t": "How are you managing financially?"
+   },
+   {
+    "who": 1,
+    "t": "We've been saving for two years with this in mind, and my partner's job covers the mortgage. We'll have to cut back on holidays, but that's a price I'm willing to pay."
+   },
+   {
+    "who": 0,
+    "t": "And if you don't enjoy it as much as you expect?"
+   },
+   {
+    "who": 1,
+    "t": "Then at least I'll know. What I couldn't live with is reaching sixty and wondering what might have happened."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Her teacher training course starts in September.",
+    "ok": true,
+    "at": 1,
+    "why": "Kurs eylülde başlıyor."
+   },
+   {
+    "s": "She discovered she liked teaching while volunteering at a reading club.",
+    "ok": true,
+    "at": 3,
+    "why": "Cumartesi okuma kulübündeki gönüllülük haftanın en güzel kısmı olmuş."
+   },
+   {
+    "s": "She decided to change careers suddenly, without saving any money.",
+    "ok": false,
+    "at": 5,
+    "why": "İki yıldır bunun için para biriktiriyorlar."
+   },
+   {
+    "s": "She is afraid of regretting the change if she doesn't enjoy teaching.",
+    "ok": false,
+    "at": 7,
+    "why": "Asıl korktuğu, hiç denemeyip altmış yaşında ne olurdu diye düşünmek."
+   }
+  ]
+ }
+]
