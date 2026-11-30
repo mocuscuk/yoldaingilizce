@@ -40,6 +40,11 @@ class TripTracker(private val store: ProgressStore) {
     }
 
     @Synchronized
+    fun listening(correct: Boolean) = record {
+        it.copy(listening = it.listening + 1, listeningRight = it.listeningRight + if (correct) 1 else 0)
+    }
+
+    @Synchronized
     fun chatTurn() = record { it.copy(chatTurns = it.chatTurns + 1) }
 
     /** Ends the trip after its summary was spoken. Returns that summary. */

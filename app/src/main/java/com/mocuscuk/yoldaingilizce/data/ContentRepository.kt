@@ -16,14 +16,17 @@ class ContentRepository(private val context: Context) {
     private val json = Json { ignoreUnknownKeys = true }
     private val aiWordsFile = File(context.filesDir, "ai_words.json")
     private val aiGrammarFile = File(context.filesDir, "ai_grammar.json")
+    private val aiDialoguesFile = File(context.filesDir, "ai_dialogues.json")
 
     private val seedWords: List<Word> by lazy { readAsset("words.json") }
     private val topicWords: List<Word> by lazy { readAsset("topic_words.json") }
     private val seedGrammar: GrammarFile by lazy { readAsset("grammar.json") }
     private val listening: List<ListenItem> by lazy { readAsset("listening.json") }
+    private val seedDialogues: List<Dialogue> by lazy { readAsset("dialogues.json") }
 
     @Volatile private var aiWords: List<Word> = readFile(aiWordsFile) ?: emptyList()
     @Volatile private var aiGrammar: List<GrammarItem> = readFile(aiGrammarFile) ?: emptyList()
+    @Volatile private var aiDialogues: List<Dialogue> = readFile(aiDialoguesFile) ?: emptyList()
 
     val topics: List<GrammarTopic> get() = seedGrammar.topics
 
@@ -62,6 +65,32 @@ class ContentRepository(private val context: Context) {
 
     /** Listening questions at this level. */
     fun listeningAt(level: String): List<ListenItem> = listening.filter { it.lv == level }
+
+    /** All listening dialogues: the bundled set first, then the checked AI ones. */
+    fun dialogues(): List<Dialogue> = (seedDialogues + aiDialogues).distinctBy { it.id }
+
+    fun dialoguesAt(level: String): List<Dialogue> = dialogues().filter { it.lv == level }
+
+    fun dialogue(id: String): Dialogue? = dialogues().firstOrNull { it.id == id }
+
+    /**
+     * Asks the AI for new dialogues at this level. The server writes them and has a second
+     * pass answer the questions; here they must also pass [DialogueCheck]. Returns how many were added.
+     */
+    suspend fun expandDialogues(ai: AiClient, level: String, count: Int = 3): Int {
+        val existing = dialogues()
+        val titles = existing.filter { it.lv == level }.map { it.tr }
+        val fresh = ai.dialogues(level, count, titles)
+            .mapIndexed { i, d -> d.copy(id = "ai_${level.lowercase()}_${System.currentTimeMillis()}_$i", lv = level) }
+            .filter { DialogueCheck.isValid(it) }
+        val seenTitles = existing.map { it.tr.lowercase() }.toMutableSet()
+        val added = fresh.filter { seenTitles.add(it.tr.lowercase()) }
+        if (added.isNotEmpty()) {
+            aiDialogues = aiDialogues + added
+            writeFile(aiDialoguesFile, aiDialogues)
+        }
+        return added.size
+    }
 
     /** Asks the AI for new words at this level (and theme). Returns how many were added. */
     suspend fun expandWords(ai: AiClient, level: String, count: Int = 30, topic: WordTopic? = null): Int {

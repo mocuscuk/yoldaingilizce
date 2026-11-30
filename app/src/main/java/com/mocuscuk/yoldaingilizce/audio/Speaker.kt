@@ -40,14 +40,15 @@ class Speaker(context: Context) {
         })
     }
 
-    /** Speaks the text. Returns true when it was spoken to the end, false when stopped. */
-    suspend fun speak(text: String, lang: Lang, rate: Float): Boolean {
+    /** Speaks the text ([pitch] 1.0 = normal voice). Returns true when it was spoken to the end, false when stopped. */
+    suspend fun speak(text: String, lang: Lang, rate: Float, pitch: Float = 1f): Boolean {
         if (!ready.await() || text.isBlank()) return false
         val id = UUID.randomUUID().toString()
         val done = CompletableDeferred<Boolean>()
         pending[id] = done
         tts.language = lang.locale
         tts.setSpeechRate(rate)
+        tts.setPitch(pitch)
         if (tts.speak(text, TextToSpeech.QUEUE_FLUSH, null, id) != TextToSpeech.SUCCESS) {
             pending.remove(id)
             return false
