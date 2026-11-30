@@ -3,6 +3,9 @@ package com.mocuscuk.yoldaingilizce
 import android.app.Application
 import com.mocuscuk.yoldaingilizce.ai.AiClient
 import com.mocuscuk.yoldaingilizce.data.ContentRepository
+import com.mocuscuk.yoldaingilizce.data.EventLog
+import com.mocuscuk.yoldaingilizce.data.MemoryStore
+import com.mocuscuk.yoldaingilizce.data.Migrations
 import com.mocuscuk.yoldaingilizce.data.ProgressStore
 import com.mocuscuk.yoldaingilizce.data.TripTracker
 
@@ -15,6 +18,12 @@ class App : Application() {
         private set
     lateinit var trip: TripTracker
         private set
+    /** Error notebook, grammar retry queue and trip history (memory.json). */
+    lateinit var memory: MemoryStore
+        private set
+    /** Every answer, for reports later (events/YYYY-MM.jsonl). */
+    lateinit var events: EventLog
+        private set
 
     override fun onCreate() {
         super.onCreate()
@@ -22,9 +31,12 @@ class App : Application() {
         content = ContentRepository(this)
         progress = ProgressStore(this)
         ai = AiClient(this)
-        trip = TripTracker(progress)
+        memory = MemoryStore(filesDir)
+        events = EventLog(filesDir)
+        trip = TripTracker(progress, memory)
         migrateGrammarTopic()
         migrateGrammarStreak()
+        runCatching { Migrations.run(filesDir, progress, memory) }
     }
 
     /** Progress saved before topics had ids in progress holds only an index: store the topic id. */

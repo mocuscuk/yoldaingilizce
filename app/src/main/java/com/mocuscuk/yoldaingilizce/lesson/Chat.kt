@@ -3,8 +3,13 @@ package com.mocuscuk.yoldaingilizce.lesson
 import com.mocuscuk.yoldaingilizce.ai.AiClient
 import com.mocuscuk.yoldaingilizce.audio.Lang
 import com.mocuscuk.yoldaingilizce.audio.VoiceCommands
+import com.mocuscuk.yoldaingilizce.data.ErrorBook
+import com.mocuscuk.yoldaingilizce.data.Skill
 import com.mocuscuk.yoldaingilizce.data.wordTopic
 import kotlinx.coroutines.CancellationException
+
+/** At most this many mistakes go into the error notebook per conversation (speech recognition can be wrong). */
+private const val MAX_NOTED_PER_CHAT = 5
 
 /**
  * Free conversation with the AI, by voice only. The tutor talks, the learner
@@ -29,6 +34,7 @@ suspend fun LessonContext.chat(): Boolean {
     var reply = askTutor(history)?.reply ?: return true
     var silences = 0
     var turns = 0
+    var noted = 0
     history.add("tutor" to reply)
     while (true) {
         show("Sohbet", reply)
@@ -63,7 +69,12 @@ suspend fun LessonContext.chat(): Boolean {
                 turns++
                 trip.chatTurn()
                 store.addXp(8)
-                if (answer.fixed.isNotBlank() && !sameSentence(answer.fixed, text)) {
+                val corrected = answer.fixed.isNotBlank() && !sameSentence(answer.fixed, text)
+                log(Skill.SPEAKING, "chat_turn", text, ok = !corrected)
+                if (corrected && answer.note.isNotBlank() && noted < MAX_NOTED_PER_CHAT) {
+                    if (noteMistake(answer.rule.ifBlank { "chat" }, answer.tr, text, answer.fixed, answer.note)) noted++
+                }
+                if (corrected) {
                     show("Doğrusu", answer.fixed)
                     tr("Küçük bir düzeltme. Şöyle söyleyebilirsin:")
                     say(answer.fixed, Lang.EN, 0.9f)
@@ -77,6 +88,7 @@ suspend fun LessonContext.chat(): Boolean {
     }
     store.markActiveToday()
     if (turns > 0) tr("Sohbet bitti. $turns kez cevap verdin, eline sağlık!")
+    if (noted > 0) tr(if (noted == 1) "Bir düzeltmeyi hata defterine yazdım, sonraki yolculukta tekrar soracağım." else "$noted düzeltmeyi hata defterine yazdım, sonraki yolculuklarda tekrar soracağım.")
     return true
 }
 
@@ -84,7 +96,13 @@ suspend fun LessonContext.chat(): Boolean {
 private suspend fun LessonContext.askTutor(history: List<Pair<String, String>>): AiClient.ChatReply? {
     show("Sohbet", "Düşünüyor…")
     return try {
-        ai.chat(history, store.value.level, wordTopic(store.value.wordTopic))
+        ai.chat(
+            history,
+            store.value.level,
+            wordTopic(store.value.wordTopic),
+            focus = ErrorBook.focus(memory.value, 3).map { it.fixed },
+            grammar = runCatching { currentTopic().title }.getOrDefault(""),
+        )
     } catch (e: CancellationException) {
         throw e
     } catch (e: Exception) {

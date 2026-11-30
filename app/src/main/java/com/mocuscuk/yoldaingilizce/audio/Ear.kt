@@ -107,11 +107,13 @@ class Ear(context: Context) {
 
 /** Turkish voice answers mapped to the steering wheel meanings. */
 object VoiceCommands {
-    enum class Command { YES, NO, REPEAT, END, EXPLAIN, ONE, TWO, THREE }
+    enum class Command { YES, NO, REPEAT, END, EXPLAIN, ONE, TWO, THREE, DELETE }
 
     private val tr = java.util.Locale.forLanguageTag("tr-TR")
 
     private val end = listOf("bitir", "yolculuk bitti", "bitti", "kapat", "finish", "stop")
+    /** Removes a wrongly noted sentence from the error notebook. Only understood there. */
+    private val delete = listOf("sil", "defterden sil", "kaldır", "delete")
     private val explain = listOf("anlat", "açıkla", "konu anlatımı", "explain")
     private val repeat = listOf("tekrar", "bir daha", "yeniden", "anlamadım", "repeat", "again")
     private val no = listOf("bilmiyorum", "bilmiyom", "bilemedim", "bilmedim", "hayır", "yanlış", "değil", "no", "wrong", "don't know")
@@ -125,13 +127,15 @@ object VoiceCommands {
     /**
      * The first transcript that means something, or null.
      * With [choices], option numbers ("bir", "iki", "üç", 1, 2, 3) are understood too.
+     * With [delete], "sil" is understood too.
      */
-    fun parse(candidates: List<String>, choices: Boolean = false): Command? {
+    fun parse(candidates: List<String>, choices: Boolean = false, delete: Boolean = false): Command? {
         for (raw in candidates) {
             val t = " " + raw.lowercase(tr).replace(Regex("[^\\p{L}\\p{N}' ]"), " ") + " "
             // "No" words first, so that "doğru değil" counts as no.
             when {
                 end.any { " $it " in t } -> return Command.END
+                delete && this.delete.any { " $it " in t } -> return Command.DELETE
                 explain.any { it in t } -> return Command.EXPLAIN
                 repeat.any { it in t } -> return Command.REPEAT
                 choices && three.any { " $it " in t } -> return Command.THREE

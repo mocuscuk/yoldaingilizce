@@ -6,8 +6,10 @@ import android.os.SystemClock
  * Counts what you do during one drive. A trip starts with the first answer and
  * ends with the spoken summary, or by itself after a long break.
  */
-class TripTracker(private val store: ProgressStore) {
+class TripTracker(private val store: ProgressStore, private val memory: MemoryStore? = null) {
     private var startedAt = 0L
+    /** Wall clock time the trip started, its id in the trip history. */
+    private var tripId = 0L
     private var lastActive = 0L
     private var xpAtStart = 0
     private var current = TripSummary()
@@ -19,6 +21,7 @@ class TripTracker(private val store: ProgressStore) {
         if (current.empty) return current
         val minutes = ((lastActive - startedAt) / 60_000).toInt()
         return current.copy(
+            id = tripId,
             day = ProgressStore.today(),
             minutes = minutes.coerceAtLeast(1),
             xp = (store.value.xp - xpAtStart).coerceAtLeast(0),
@@ -42,11 +45,21 @@ class TripTracker(private val store: ProgressStore) {
     @Synchronized
     fun chatTurn() = record { it.copy(chatTurns = it.chatTurns + 1) }
 
+    /** A mistake was written into the error notebook. */
+    @Synchronized
+    fun newError() = record { it.copy(newErrors = it.newErrors + 1) }
+
+    /** An error notebook sentence was asked again. */
+    @Synchronized
+    fun errorReviewed(correct: Boolean) = record {
+        it.copy(errorReview = it.errorReview + 1, errorRight = it.errorRight + if (correct) 1 else 0)
+    }
+
     /** Ends the trip after its summary was spoken. Returns that summary. */
     @Synchronized
     fun finish(spoken: Boolean): TripSummary {
         val trip = snapshot()
-        if (!trip.empty) store.update { it.copy(lastTrip = trip.copy(spoken = spoken)) }
+        if (!trip.empty) keep(trip.copy(spoken = spoken))
         current = TripSummary()
         startedAt = 0
         return trip
@@ -56,7 +69,13 @@ class TripTracker(private val store: ProgressStore) {
     @Synchronized
     fun save() {
         val trip = snapshot()
-        if (!trip.empty) store.update { it.copy(lastTrip = trip.copy(spoken = false)) }
+        if (!trip.empty) keep(trip.copy(spoken = false))
+    }
+
+    /** The last trip for the phone, and the same trip in the trip history. */
+    private fun keep(trip: TripSummary) {
+        store.update { it.copy(lastTrip = trip) }
+        memory?.saveTrip(trip)
     }
 
     private inline fun record(change: (TripSummary) -> TripSummary) {
@@ -64,6 +83,7 @@ class TripTracker(private val store: ProgressStore) {
         val now = SystemClock.elapsedRealtime()
         if (startedAt == 0L) {
             startedAt = now
+            tripId = System.currentTimeMillis()
             xpAtStart = store.value.xp
         }
         lastActive = now
@@ -77,7 +97,7 @@ class TripTracker(private val store: ProgressStore) {
         val old = current
         if (!old.empty) {
             val minutes = ((lastActive - startedAt) / 60_000).toInt().coerceAtLeast(1)
-            store.update { it.copy(lastTrip = old.copy(day = ProgressStore.today(), minutes = minutes, spoken = false)) }
+            keep(old.copy(id = tripId, day = ProgressStore.today(), minutes = minutes, spoken = false))
         }
         current = TripSummary()
         startedAt = 0

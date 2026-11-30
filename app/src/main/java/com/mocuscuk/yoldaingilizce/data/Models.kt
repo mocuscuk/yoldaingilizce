@@ -91,6 +91,8 @@ data class WordState(
 
 @Serializable
 data class Progress(
+    /** Data format, see [Migrations]. 1 in files saved before the field existed. */
+    val schema: Int = 1,
     val placementDone: Boolean = false,
     /** Word level from the placement test. Sets where the word list starts. */
     val level: String = "A1",
@@ -168,6 +170,8 @@ data class Progress(
 /** What happened during one drive. */
 @Serializable
 data class TripSummary(
+    /** Wall clock millis when the trip started; 0 in trips saved before trips had ids. */
+    val id: Long = 0,
     val day: Long = 0,
     val minutes: Int = 0,
     val words: Int = 0,
@@ -176,9 +180,14 @@ data class TripSummary(
     val grammar: Int = 0,
     val grammarRight: Int = 0,
     val chatTurns: Int = 0,
+    /** Mistakes written into the error notebook on this trip. */
+    val newErrors: Int = 0,
+    /** Error notebook sentences asked again, and how many of them were right. */
+    val errorReview: Int = 0,
+    val errorRight: Int = 0,
     val xp: Int = 0,
     /** False when the trip ended without the spoken summary (e.g. the car was turned off). */
     val spoken: Boolean = false,
 ) {
-    val empty: Boolean get() = words == 0 && grammar == 0 && chatTurns == 0
+    val empty: Boolean get() = words == 0 && grammar == 0 && chatTurns == 0 && errorReview == 0
 }
