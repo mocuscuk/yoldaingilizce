@@ -14,6 +14,7 @@ object Lessons {
     /** Plays the current grammar topic's explanation, then asks questions. */
     const val GRAMMAR_EXPLAIN = "grammar_explain"
     const val CHAT = "chat"
+    const val LISTENING = "listening"
     /** A role play that fits the level; "scenario:<id>" plays that one. */
     const val SCENARIO = "scenario"
     const val SCENARIO_PREFIX = "scenario:"
@@ -38,6 +39,7 @@ object Lessons {
                 id == REVIEW -> ctx.reviewRound(size = 20)
                 id == GRAMMAR -> ctx.grammarRound(questions = 15)
                 id == GRAMMAR_EXPLAIN -> ctx.grammarRound(questions = 15, explain = true)
+                id == LISTENING -> ctx.listeningRound(dialogues = 4)
                 id == CHAT -> if (!ctx.chat()) ctx.journey(greet = false)
                 id == SCENARIO -> if (!ctx.scenario()) ctx.journey(greet = false)
                 id.startsWith(SCENARIO_PREFIX) ->
@@ -55,6 +57,7 @@ object Lessons {
     fun fromSearch(query: String?): String {
         val q = " " + query.orEmpty().lowercase(java.util.Locale.forLanguageTag("tr-TR")) + " "
         return when {
+            listOf("dinleme", "dinle ", "listening", "diyalog", "dialogue").any { it in q } -> LISTENING
             listOf("seyahat", "travel", "tatil").any { it in q } -> TOPIC_PREFIX + "travel"
             listOf("iş ingilizce", "business", "ofis", " iş ").any { it in q } -> TOPIC_PREFIX + "business"
             listOf("günlük", "daily").any { it in q } -> TOPIC_PREFIX + "daily"
@@ -88,7 +91,7 @@ suspend fun LessonContext.pickTopic(id: String) {
 
 /**
  * The commute mode: placement test on the first drive, then words and
- * grammar take turns until you stop.
+ * grammar take turns until you stop, with a listening dialogue every second round.
  */
 suspend fun LessonContext.journey(greet: Boolean = true) {
     if (!store.value.placementDone) {
@@ -112,6 +115,10 @@ suspend fun LessonContext.journey(greet: Boolean = true) {
         grammarRound(questions = 8)
         gap(800)
         round++
+        if (round % 2 == 1) {
+            listeningRound(dialogues = 1)
+            gap(800)
+        }
         // Now and then a short role play, when the AI and the microphone are there.
         if (round % 3 == 0 && ai.configured && voiceOn) {
             scenario(short = true)

@@ -17,8 +17,9 @@ data class ModeStyle(val emoji: String, val from: Int, val to: Int)
 object ModeStyles {
     private val styles = mapOf(
         Lessons.JOURNEY to ModeStyle("🚗", 0xFFFF8A3D.toInt(), 0xFFFF3D7F.toInt()),
-        Lessons.SCENARIO to ModeStyle("🎭", 0xFF20C997.toInt(), 0xFF087F5B.toInt()),
-        Catalog.SCENARIOS to ModeStyle("🎬", 0xFF38D9A9.toInt(), 0xFF0CA678.toInt()),
+        Lessons.LISTENING to ModeStyle("🎧", 0xFF12B886.toInt(), 0xFF1098AD.toInt()),
+        Lessons.SCENARIO to ModeStyle("🎭", 0xFF845EF7.toInt(), 0xFF5F3DC4.toInt()),
+        Catalog.SCENARIOS to ModeStyle("🎬", 0xFF9775FA.toInt(), 0xFF7048E8.toInt()),
         Lessons.CHAT to ModeStyle("💬", 0xFF3DA9FF.toInt(), 0xFF6A5CFF.toInt()),
         Lessons.ERRORS to ModeStyle("📝", 0xFFFF6B6B.toInt(), 0xFFC2255C.toInt()),
         Lessons.VOCAB to ModeStyle("📚", 0xFF22C58B.toInt(), 0xFF0E9AA7.toInt()),

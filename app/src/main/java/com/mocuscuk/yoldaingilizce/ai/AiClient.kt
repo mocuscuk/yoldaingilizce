@@ -4,6 +4,7 @@ import android.content.Context
 import com.google.firebase.FirebaseApp
 import com.google.firebase.auth.FirebaseAuth
 import com.google.firebase.functions.FirebaseFunctions
+import com.mocuscuk.yoldaingilizce.data.Dialogue
 import com.mocuscuk.yoldaingilizce.data.GrammarItem
 import com.mocuscuk.yoldaingilizce.data.GrammarTopic
 import com.mocuscuk.yoldaingilizce.data.Scenario
@@ -53,6 +54,25 @@ class AiClient(private val context: Context) {
         )
         return json.decodeFromString<GrammarBatch>(text).items.map {
             GrammarItem(topic = topic.id, s = it.s, ok = it.ok, fix = it.fix, why = it.why)
+        }
+    }
+
+    /**
+     * New listening dialogues at this level. The server only returns the ones whose
+     * answers a second, independent pass agreed with. [avoid] holds titles already in the set.
+     */
+    suspend fun dialogues(level: String, count: Int, avoid: List<String>): List<Dialogue> {
+        val text = call(
+            mapOf(
+                "task" to "listening",
+                "level" to level,
+                "count" to count,
+                "avoid" to avoid.takeLast(60),
+            ),
+            timeoutMs = 240_000,
+        )
+        return json.decodeFromString<DialogueBatch>(text).dialogues.map { d ->
+            Dialogue(id = "", lv = level, tr = d.tr, lines = d.lines, qs = d.qs)
         }
     }
 
@@ -150,6 +170,7 @@ class AiClient(private val context: Context) {
         val result = withTimeout(timeoutMs) {
             FirebaseFunctions.getInstance(REGION)
                 .getHttpsCallable("tutor")
+                .apply { setTimeout(timeoutMs, java.util.concurrent.TimeUnit.MILLISECONDS) }
                 .call(payload)
                 .await()
         }
@@ -201,6 +222,16 @@ class AiClient(private val context: Context) {
 
     @Serializable
     data class Tip(val fixed: String = "", val note: String = "")
+
+    @Serializable
+    private data class DialogueBatch(val dialogues: List<RawDialogue>)
+
+    @Serializable
+    private data class RawDialogue(
+        val tr: String,
+        val lines: List<com.mocuscuk.yoldaingilizce.data.DialogueLine>,
+        val qs: List<com.mocuscuk.yoldaingilizce.data.DialogueQuestion>,
+    )
 
     @Serializable
     private data class WordBatch(val words: List<Word>)

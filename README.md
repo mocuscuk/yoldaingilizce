@@ -36,6 +36,8 @@ dersi arabaya binince telefondaki **Oynat** tuşuyla başlat, sonra telefonu bı
 - **Oyunlaştırma:** XP, günlük seri, öğrenilen kelime sayısı. Telefon ekranında özet olarak görünür.
 - **Yapay zeka (Claude):** Kelime listesi ve gramer soruları bittikçe yenilerini üretir. Üretilenler telefonda saklanır, tünelde de çalışır.
 - **Serbest sohbet:** Yapay zeka İngilizce bir soru sorar, sen İngilizce cevap verirsin. Cümlende hata varsa önce doğrusunu ve kısa bir Türkçe açıklama söyler, sonra sohbete devam eder. "Stop" ya da "bitir" deyince biter. İleri tuşu konuyu değiştirir, geri tuşu son cümleyi tekrarlar. İnternet ve mikrofon gerekir.
+- **Dinleme:** Seviyene uygun 30 ila 60 saniyelik iki kişilik bir İngilizce konuşma dinlersin (iki kişi farklı sesle konuşur), sonra konuşmayla ilgili 3 ila 4 cümle gelir. Doğruysa ileri ya da "doğru", yanlışsa geri ya da "yanlış". Yanlış cevapta konuşmadaki ilgili cümle yeniden okunur; kötü geçen konuşma ileride bir daha gelir. Dinleme seviyesi ayrı takip edilir: üst üste 3 konuşmada en az %75 doğru seviyeyi yükseltir, üst üste 2 konuşmada %50 ve altı düşürür. Uygulamada her seviyeden 5 hazır konuşma var (internetsiz çalışır); bitmeye yakın yapay zeka yenilerini yazar, ikinci bir kontrol cevapları doğrulamazsa konuşma eklenmez. Yolculuk modunda her iki turda bir dinleme bloğu çıkar.
+- **Senaryolu sohbet:** Otelde check-in, restoranda sipariş, iş toplantısı, plan yapma, fikir belirtme gibi A1'den B2'ye 15 gerçek hayat senaryosu. Yapay zeka karşı tarafı oynar, her senaryonun bir hedefi vardır (örneğin "daha sessiz bir odaya geç"). Cevaplar 1-2 cümledir. Takılırsan ileri tuşu ya da "ipucu" demek söyleyebileceğin bir cümleyi verir, geri tuşu son cümleyi tekrarlar. Anlaşılmazsa "tekrar söyler misin" diye sorar. Sonunda hedefe ulaşıp ulaşmadığını ve en önemli 1-2 düzeltmeyi Türkçe söyler; düzeltmeler hata defterine yazılır, önceki hataların da sohbete yansır. Seviyene uygun ve en az oynadığın senaryo seçilir; Android Auto'da **Senaryolar** klasöründen istediğini seçebilirsin. Yolculuk modu da her üç turda bir kısa bir senaryo oynatır. İnternet ve mikrofon gerekir.
 - **Kelime konusu:** İş İngilizcesi, Seyahat ya da Günlük konuşma. Android Auto'da **Kelime konusu** klasöründen ya da telefondan seçilir. Yeni kelimeler o konudan gelir (her konu için 30 kelime içinde gelir, bitince yapay zeka yenilerini üretir). Sohbet de o konuda olur.
 - **Hata defteri:** Sohbette düzeltilen cümleler deftere yazılır ve sonraki yolculuklarda sürerken tekrar sorulur: ya Türkçesini duyup İngilizcesini söylersin, ya da cümleyi duyup doğru mu yanlış mı diye cevaplarsın. Bildikçe aralar açılır (1, 3, 7, 21 gün), beş kez doğru bilinen cümle öğrenilmiş sayılır. Yolculuk modu her turun başında vadesi gelen en fazla 3 cümleyi sorar; **Hata defterim** modu hepsini sorar. Yanlış not edilmiş bir cümle için "sil" demen yeterli. İnternetsiz çalışır.
 - **Yolculuk özeti:** "Bitir" deyince ya da Android Auto ekranındaki **Bitir** tuşuna basınca bu yolculukta kaç kelime çalıştığını, kaç yenisini öğrendiğini, gramer sonucunu ve kaç günlük serin olduğunu söyler. Araba özetten önce kapanırsa, bir sonraki yolculuğun başında kısaca söyler.
@@ -60,7 +62,7 @@ Android Auto, Play Store dışından yüklenen medya uygulamalarını varsayıla
 4. Araba bağlıyken Android Auto'daki uygulama listesinde **Yolda İngilizce**'yi göreceksin.
    Gerekirse Android Auto ayarlarında "Başlatıcıyı özelleştir" bölümünden ekle.
 
-Sesli başlatma: "Hey Google, Yolda İngilizce'de gramer çal" ya da "kelime çal", "seviye testi çal", "sohbet çal", "seyahat çal", "özet çal".
+Sesli başlatma: "Hey Google, Yolda İngilizce'de gramer çal" ya da "kelime çal", "seviye testi çal", "sohbet çal", "senaryo çal", "seyahat çal", "özet çal".
 
 ### 3. Yapay zekayı bağla (Firebase, bir kere yapılır)
 
@@ -85,7 +87,7 @@ firebase deploy --only functions                    # ALLOWED_UIDS sorulunca cih
 ```
 Birden fazla telefon için kimlikleri virgülle ayır. Değer `functions/.env.yoldaingilizce` dosyasında saklanır (bu dosya repoya gitmez).
 
-Fonksiyon kodu değiştiğinde (örneğin sohbet modu eklendiğinde) son satırı yeniden çalıştırman yeterli: `firebase deploy --only functions`.
+Fonksiyon kodu değiştiğinde (örneğin sohbet ya da dinleme modu eklendiğinde) son satırı yeniden çalıştırman yeterli: `firebase deploy --only functions`.
 
 Fonksiyon `europe-west1` bölgesinde çalışır ve `claude-opus-5-5` modelini düşük "effort" ile kullanır.
 Sadece `ALLOWED_UIDS` listesindeki telefonlar çağırabilir, böylece anahtarın başkası tarafından kullanılamaz.

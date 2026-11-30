@@ -252,6 +252,17 @@ private fun StatsCard(p: Progress) {
                 )
             }
 
+            Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                LabelValue(
+                    "Dinleme",
+                    if (p.listeningAnswered > 0) "%${p.listeningCorrect * 100 / p.listeningAnswered} doğru" else "",
+                )
+                Text(
+                    "Seviye ${p.listeningLevelOrWord} · ${p.listeningHeard.size} konuşma dinlendi",
+                    style = MaterialTheme.typography.bodyLarge,
+                )
+            }
+
             p.lastTrip?.takeIf { !it.empty }?.let { trip ->
                 HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
                 Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
