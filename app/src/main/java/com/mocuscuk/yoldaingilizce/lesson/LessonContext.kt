@@ -34,10 +34,9 @@ private const val TR_RATE = 1.2f
 /**
  * What the driver can "say": with the steering wheel buttons (NEXT, PREV)
  * or by voice ("biliyorum", "bilmiyorum", "tekrar", and "anlat" in grammar).
- * ONE, TWO and THREE are spoken option numbers in multiple choice questions.
  * DELETE ("sil") removes a sentence from the error notebook.
  */
-enum class Input { NEXT, PREV, REPEAT, EXPLAIN, ONE, TWO, THREE, DELETE }
+enum class Input { NEXT, PREV, REPEAT, EXPLAIN, DELETE }
 
 /** Thrown when the driver says "bitir": the lesson stops and the trip summary is spoken. */
 class EndTrip : Exception("Trip ended by voice")
@@ -91,17 +90,11 @@ class LessonContext(
         input.value = null
     }
 
-    /** Reads and clears the waiting button press (or voice command), if any. */
-    fun takeInput(): Input? = input.value.also { input.value = null }
-
     /** True when a button press (or voice command) is waiting to be read. */
     val hasPendingInput: Boolean get() = input.value != null
 
     /** When true, saying "anlat" returns [Input.EXPLAIN]. Only grammar questions use it. */
     var acceptExplain: Boolean = false
-
-    /** When true, "bir", "iki", "üç" (or 1, 2, 3) return [Input.ONE], [Input.TWO], [Input.THREE]. */
-    var acceptChoice: Boolean = false
 
     /** When true, saying "sil" returns [Input.DELETE]. Only the error notebook uses it. */
     var acceptDelete: Boolean = false
@@ -216,29 +209,6 @@ class LessonContext(
     }
 
     /**
-     * Waits a moment for a button press only, without opening the microphone.
-     * Used between the options of a multiple choice question. Pausing restarts the wait.
-     */
-    suspend fun awaitButton(timeoutMs: Long): Input? {
-        while (true) {
-            if (ended.value) throw EndTrip()
-            paused.first { !it }
-            val event: Any? = withTimeoutOrNull(timeoutMs) {
-                merge(input.filterNotNull(), paused.filter { it }.map { PauseEvent }, ended.filter { it }.map { EndEvent }).first()
-            }
-            when (event) {
-                null -> return null
-                is Input -> {
-                    input.value = null
-                    return event
-                }
-                EndEvent -> throw EndTrip()
-                else -> continue
-            }
-        }
-    }
-
-    /**
      * Listens for a free sentence (conversation mode). A button press also ends the wait.
      * Pausing (navigation talking) restarts the listening afterwards.
      */
@@ -295,14 +265,11 @@ class LessonContext(
         val e = ear ?: return
         while (true) {
             val heard = e.hear(Lang.TR) ?: return
-            when (VoiceCommands.parse(heard, choices = acceptChoice, delete = acceptDelete)) {
+            when (VoiceCommands.parse(heard, delete = acceptDelete)) {
                 VoiceCommands.Command.YES -> input.value = Input.NEXT
                 VoiceCommands.Command.NO -> input.value = Input.PREV
                 VoiceCommands.Command.REPEAT -> input.value = Input.REPEAT
                 VoiceCommands.Command.END -> ended.value = true
-                VoiceCommands.Command.ONE -> input.value = Input.ONE
-                VoiceCommands.Command.TWO -> input.value = Input.TWO
-                VoiceCommands.Command.THREE -> input.value = Input.THREE
                 VoiceCommands.Command.DELETE -> input.value = Input.DELETE
                 VoiceCommands.Command.EXPLAIN -> {
                     if (!acceptExplain) {
