@@ -107,7 +107,7 @@ class Ear(context: Context) {
 
 /** Turkish voice answers mapped to the steering wheel meanings. */
 object VoiceCommands {
-    enum class Command { YES, NO, REPEAT, END, EXPLAIN }
+    enum class Command { YES, NO, REPEAT, END, EXPLAIN, ONE, TWO, THREE }
 
     private val tr = java.util.Locale.forLanguageTag("tr-TR")
 
@@ -117,15 +117,26 @@ object VoiceCommands {
     private val no = listOf("bilmiyorum", "bilmiyom", "bilemedim", "bilmedim", "hayır", "yanlış", "değil", "no", "wrong", "don't know")
     private val yes = listOf("biliyorum", "biliyom", "bildim", "evet", "doğru", "yes", "correct", "i know")
 
-    /** The first transcript that means something, or null. */
-    fun parse(candidates: List<String>): Command? {
+    /** Option numbers for multiple choice questions, as whole words. */
+    private val one = listOf("1", "bir", "birinci", "birincisi", "birinciyi", "one", "first")
+    private val two = listOf("2", "iki", "ikinci", "ikincisi", "ikinciyi", "two", "second")
+    private val three = listOf("3", "üç", "üc", "uç", "üçüncü", "üçüncüsü", "üçüncüyü", "three", "third")
+
+    /**
+     * The first transcript that means something, or null.
+     * With [choices], option numbers ("bir", "iki", "üç", 1, 2, 3) are understood too.
+     */
+    fun parse(candidates: List<String>, choices: Boolean = false): Command? {
         for (raw in candidates) {
-            val t = " " + raw.lowercase(tr).replace(Regex("[^\\p{L}' ]"), " ") + " "
+            val t = " " + raw.lowercase(tr).replace(Regex("[^\\p{L}\\p{N}' ]"), " ") + " "
             // "No" words first, so that "doğru değil" counts as no.
             when {
                 end.any { " $it " in t } -> return Command.END
                 explain.any { it in t } -> return Command.EXPLAIN
                 repeat.any { it in t } -> return Command.REPEAT
+                choices && three.any { " $it " in t } -> return Command.THREE
+                choices && two.any { " $it " in t } -> return Command.TWO
+                choices && one.any { " $it " in t } -> return Command.ONE
                 no.any { " $it " in t || (it.length > 5 && it in t) } -> return Command.NO
                 yes.any { " $it " in t || (it.length > 5 && it in t) } -> return Command.YES
             }

@@ -1,0 +1,542 @@
+[
+ {
+  "lv": "A1",
+  "en": "I have two sisters.",
+  "tr": "İki kız kardeşim var.",
+  "wrong": [
+   "İki erkek kardeşim var.",
+   "İki kız kardeşi var."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "The shop opens at nine.",
+  "tr": "Dükkân dokuzda açılıyor.",
+  "wrong": [
+   "Dükkân dokuzda kapanıyor.",
+   "Dükkân beşte açılıyor."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "My father works in a hospital.",
+  "tr": "Babam bir hastanede çalışıyor.",
+  "wrong": [
+   "Annem bir hastanede çalışıyor.",
+   "Babam bir okulda çalışıyor."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "It is cold today.",
+  "tr": "Bugün hava soğuk.",
+  "wrong": [
+   "Bugün hava sıcak.",
+   "Dün hava soğuktu."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "We don't eat meat.",
+  "tr": "Biz et yemeyiz.",
+  "wrong": [
+   "Biz et yeriz.",
+   "Onlar et yemez."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Where is the bathroom?",
+  "tr": "Banyo nerede?",
+  "wrong": [
+   "Mutfak nerede?",
+   "Yatak odası nerede?"
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Can you help me, please?",
+  "tr": "Bana yardım edebilir misiniz lütfen?",
+  "wrong": [
+   "Size yardım edebilir miyim lütfen?",
+   "Bana yardım ettiniz mi?"
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "The children are in the garden.",
+  "tr": "Çocuklar bahçede.",
+  "wrong": [
+   "Çocuklar evde.",
+   "Köpekler bahçede."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "I get up at seven every day.",
+  "tr": "Her gün yedide kalkarım.",
+  "wrong": [
+   "Her gün yedide yatarım.",
+   "Bugün yedide kalktım."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Her car is red.",
+  "tr": "Onun arabası kırmızı.",
+  "wrong": [
+   "Benim arabam kırmızı.",
+   "Onun arabası mavi."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "There is a bank near my house.",
+  "tr": "Evimin yakınında bir banka var.",
+  "wrong": [
+   "Evimin yakınında banka yok.",
+   "İş yerimin yakınında bir banka var."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "He is very tired.",
+  "tr": "O çok yorgun.",
+  "wrong": [
+   "O çok aç.",
+   "Ben çok yorgunum."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "I went to the cinema last night.",
+  "tr": "Dün gece sinemaya gittim.",
+  "wrong": [
+   "Bu gece sinemaya gideceğim.",
+   "Dün gece tiyatroya gittim."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "She is cooking dinner now.",
+  "tr": "Şu anda akşam yemeği pişiriyor.",
+  "wrong": [
+   "Şu anda öğle yemeği pişiriyor.",
+   "Her akşam yemek pişirir."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "We are going to visit our grandparents.",
+  "tr": "Büyükannemizle büyükbabamızı ziyaret edeceğiz.",
+  "wrong": [
+   "Büyükannemizle büyükbabamızı ziyaret ettik.",
+   "Büyükannemizle büyükbabamız bizi ziyaret edecek."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "This bag is cheaper than that one.",
+  "tr": "Bu çanta şundan daha ucuz.",
+  "wrong": [
+   "Bu çanta şundan daha pahalı.",
+   "Şu çanta bundan daha ucuz."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "I didn't see your message.",
+  "tr": "Mesajını görmedim.",
+  "wrong": [
+   "Mesajını gördüm.",
+   "Mesajını göndermedim."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "How long does the journey take?",
+  "tr": "Yolculuk ne kadar sürüyor?",
+  "wrong": [
+   "Yolculuk ne zaman başlıyor?",
+   "Yolculuk ne kadar tutuyor?"
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "You should drink more water.",
+  "tr": "Daha fazla su içmelisin.",
+  "wrong": [
+   "Daha az su içmelisin.",
+   "Daha fazla su içebilirsin."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "The meeting was very boring.",
+  "tr": "Toplantı çok sıkıcıydı.",
+  "wrong": [
+   "Toplantı çok ilginçti.",
+   "Toplantı çok uzun sürdü."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "I have to leave early tomorrow.",
+  "tr": "Yarın erken çıkmam gerekiyor.",
+  "wrong": [
+   "Dün erken çıkmam gerekti.",
+   "Yarın erken çıkabilirim."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Could you turn left at the traffic lights?",
+  "tr": "Trafik ışıklarında sola döner misiniz?",
+  "wrong": [
+   "Trafik ışıklarında sağa döner misiniz?",
+   "Trafik ışıklarında durur musunuz?"
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "My brother is taller than me.",
+  "tr": "Erkek kardeşim benden daha uzun.",
+  "wrong": [
+   "Ben erkek kardeşimden daha uzunum.",
+   "Erkek kardeşim benden daha büyük."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Was the hotel far from the beach?",
+  "tr": "Otel plaja uzak mıydı?",
+  "wrong": [
+   "Otel plaja yakın mıydı?",
+   "Otel plaja uzak mı?"
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "I have lived here for ten years.",
+  "tr": "On yıldır burada yaşıyorum.",
+  "wrong": [
+   "On yıl önce burada yaşadım.",
+   "On yıl daha burada yaşayacağım."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "If it rains, we will stay at home.",
+  "tr": "Yağmur yağarsa evde kalacağız.",
+  "wrong": [
+   "Yağmur yağsaydı evde kalırdık.",
+   "Yağmur yağmasa da evde kalacağız."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "The bridge was built in 1990.",
+  "tr": "Köprü 1990'da yapıldı.",
+  "wrong": [
+   "Köprü 1990'da yıkıldı.",
+   "Köprü 1990'dan beri yapılıyor."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "I used to play football at school.",
+  "tr": "Okuldayken futbol oynardım.",
+  "wrong": [
+   "Okulda hâlâ futbol oynuyorum.",
+   "Okulda futbol oynamaya alıştım."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "She hasn't finished her report yet.",
+  "tr": "Raporunu henüz bitirmedi.",
+  "wrong": [
+   "Raporunu çoktan bitirdi.",
+   "Raporunu hiç bitirmeyecek."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "The man who called you is my boss.",
+  "tr": "Seni arayan adam benim patronum.",
+  "wrong": [
+   "Senin aradığın adam benim patronum.",
+   "Patronum seni aramadı."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "I'm thinking of changing my job.",
+  "tr": "İşimi değiştirmeyi düşünüyorum.",
+  "wrong": [
+   "İşimi değiştirdim.",
+   "İşimi değiştirmemi istiyorlar."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "You don't need to bring anything.",
+  "tr": "Bir şey getirmene gerek yok.",
+  "wrong": [
+   "Hiçbir şey getirmemelisin.",
+   "Bir şey getirmeyi unutma."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "We were having lunch when the phone rang.",
+  "tr": "Telefon çaldığında öğle yemeği yiyorduk.",
+  "wrong": [
+   "Telefon çalınca öğle yemeğine gittik.",
+   "Öğle yemeğinden sonra telefon çaldı."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "It's the most beautiful city I've ever seen.",
+  "tr": "Gördüğüm en güzel şehir bu.",
+  "wrong": [
+   "Görmek istediğim en güzel şehir bu.",
+   "Bu şehri daha önce hiç görmedim."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "He asked me where I worked.",
+  "tr": "Bana nerede çalıştığımı sordu.",
+  "wrong": [
+   "Ona nerede çalıştığımı söyledim.",
+   "Bana nerede çalıştığını söyledi."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "I'll call you as soon as I arrive.",
+  "tr": "Varır varmaz seni arayacağım.",
+  "wrong": [
+   "Vardığımda beni ara.",
+   "Varmadan önce seni arayacağım."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "If I had known, I would have told you.",
+  "tr": "Bilseydim sana söylerdim.",
+  "wrong": [
+   "Bilirsem sana söylerim.",
+   "Biliyordum ama sana söylemedim."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "She must have forgotten about the meeting.",
+  "tr": "Toplantıyı unutmuş olmalı.",
+  "wrong": [
+   "Toplantıyı unutmamalı.",
+   "Toplantıyı unutması gerekiyordu."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "By the time we arrived, the film had started.",
+  "tr": "Biz vardığımızda film başlamıştı.",
+  "wrong": [
+   "Biz varınca film başladı.",
+   "Biz varana kadar film başlamayacak."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "I'd rather stay in than go out tonight.",
+  "tr": "Bu akşam dışarı çıkmaktansa evde kalmayı tercih ederim.",
+  "wrong": [
+   "Bu akşam evde kalmaktansa dışarı çıkmayı tercih ederim.",
+   "Bu akşam dışarı çıkmam gerekiyor."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "The report is said to be inaccurate.",
+  "tr": "Raporun hatalı olduğu söyleniyor.",
+  "wrong": [
+   "Raporun doğru olduğu söyleniyor.",
+   "Raporun hatalı olduğunu ben söyledim."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "He denied taking the money.",
+  "tr": "Parayı aldığını inkâr etti.",
+  "wrong": [
+   "Parayı aldığını itiraf etti.",
+   "Parayı almayı reddetti."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Hardly anyone came to the party.",
+  "tr": "Partiye neredeyse kimse gelmedi.",
+  "wrong": [
+   "Partiye neredeyse herkes geldi.",
+   "Partiye zar zor yetiştik."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "I wish I hadn't said that.",
+  "tr": "Keşke bunu söylemeseydim.",
+  "wrong": [
+   "Keşke bunu söyleseydim.",
+   "Bunu söylemediğime sevindim."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Despite the traffic, we arrived on time.",
+  "tr": "Trafiğe rağmen zamanında vardık.",
+  "wrong": [
+   "Trafik yüzünden geç kaldık.",
+   "Trafik olmasaydı zamanında varırdık."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "You'd better check the tyres before the trip.",
+  "tr": "Yolculuktan önce lastikleri kontrol etsen iyi olur.",
+  "wrong": [
+   "Yolculuktan önce lastikleri kontrol ettin mi?",
+   "Yolculuktan sonra lastikleri kontrol edeceğim."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "The car needs to be serviced.",
+  "tr": "Arabanın bakıma girmesi gerekiyor.",
+  "wrong": [
+   "Araba bakımdan yeni çıktı.",
+   "Arabanın bakımı yapılamıyor."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "It was such a long day that I fell asleep straight away.",
+  "tr": "O kadar uzun bir gündü ki hemen uyuyakaldım.",
+  "wrong": [
+   "Gün uzundu ama bir türlü uyuyamadım.",
+   "Bu kadar uzun bir günden sonra uyumak istemedim."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Had I known about the delay, I would have taken the train.",
+  "tr": "Gecikmeyi bilseydim trene binerdim.",
+  "wrong": [
+   "Gecikmeyi bildiğim için trene bindim.",
+   "Gecikme olursa trene binerim."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Not only did he apologise, but he also offered to pay.",
+  "tr": "Sadece özür dilemekle kalmadı, ödemeyi de teklif etti.",
+  "wrong": [
+   "Özür diledi ama ödemeyi reddetti.",
+   "Ödemeyi teklif etmedi, sadece özür diledi."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "It was the manager who made the final decision.",
+  "tr": "Son kararı veren müdürdü.",
+  "wrong": [
+   "Müdür son kararı vermedi.",
+   "Son karar müdüre bırakıldı."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "She is bound to notice the mistake.",
+  "tr": "Hatayı mutlaka fark edecektir.",
+  "wrong": [
+   "Hatayı fark etmesi pek olası değil.",
+   "Hatayı fark etmek zorunda kaldı."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Little did they know what was about to happen.",
+  "tr": "Olmak üzere olan şeyden hiç haberleri yoktu.",
+  "wrong": [
+   "Ne olacağını çok iyi biliyorlardı.",
+   "Olan şey hakkında çok az şey anlattılar."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "The project fell through due to a lack of funding.",
+  "tr": "Proje para yetersizliği yüzünden suya düştü.",
+  "wrong": [
+   "Proje yeterli parayla tamamlandı.",
+   "Proje para bulmak için ertelendi."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "I can't help thinking that we've overlooked something.",
+  "tr": "Bir şeyi gözden kaçırdığımızı düşünmeden edemiyorum.",
+  "wrong": [
+   "Bir şeyi gözden kaçırdığımızı düşünmüyorum.",
+   "Bir şeyi bulmanıza yardım edemem."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Should you need any assistance, just let me know.",
+  "tr": "Yardıma ihtiyacın olursa bana haber ver.",
+  "wrong": [
+   "Yardım alman gerekiyor, bana haber ver.",
+   "Bana yardım etmen gerekiyordu."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "He's not so much lazy as unmotivated.",
+  "tr": "Tembel olmaktan çok isteksiz.",
+  "wrong": [
+   "Hem tembel hem isteksiz.",
+   "Tembel ama çok istekli."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "The new policy is likely to backfire.",
+  "tr": "Yeni politika muhtemelen ters tepecek.",
+  "wrong": [
+   "Yeni politika büyük olasılıkla başarılı olacak.",
+   "Yeni politika geri çekildi."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Whatever happens, don't lose your temper.",
+  "tr": "Ne olursa olsun, sinirlenme.",
+  "wrong": [
+   "Bir şey olursa sinirlenebilirsin.",
+   "Ne olduğunu bilmeden sinirlenme."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "She turned down the offer, much to everyone's surprise.",
+  "tr": "Herkesi çok şaşırtarak teklifi reddetti.",
+  "wrong": [
+   "Herkesi şaşırtarak teklifi kabul etti.",
+   "Teklifi herkes şaşkınlıkla karşıladı."
+  ]
+ }
+]
