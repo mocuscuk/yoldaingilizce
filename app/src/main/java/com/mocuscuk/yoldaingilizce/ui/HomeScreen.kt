@@ -64,6 +64,11 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.media3.common.MediaItem
 import com.mocuscuk.yoldaingilizce.App
 import com.mocuscuk.yoldaingilizce.data.Progress
+import com.mocuscuk.yoldaingilizce.data.AiCredits
+import com.mocuscuk.yoldaingilizce.data.ProgressStore
+import com.mocuscuk.yoldaingilizce.data.aiCreditsLeft
+import com.mocuscuk.yoldaingilizce.data.aiSince
+import com.mocuscuk.yoldaingilizce.data.aiToday
 import com.mocuscuk.yoldaingilizce.data.WORD_TOPICS
 import com.mocuscuk.yoldaingilizce.lesson.Lessons
 import com.mocuscuk.yoldaingilizce.lesson.tripLines
@@ -131,6 +136,7 @@ fun HomeScreen(
     ) {
         Header(progress)
         StatsCard(progress)
+        if (app.ai.configured) CreditsCard(progress)
         ProgressCard(reports) { monthly = true }
         PlayerCard(nowTitle, nowSubtitle, isPlaying, onPrevious, onPlayPause, onNext, onEndTrip)
         JourneyHero(journey, progress) { onStart(journey.mediaId) }
@@ -291,6 +297,49 @@ private fun StatsCard(p: Progress) {
         }
     }
 }
+
+/** Today's AI credits, and what AI cost today, this week and this month. */
+@Composable
+private fun CreditsCard(p: Progress) {
+    val today = ProgressStore.today()
+    val day = p.aiToday(today)
+    val week = p.aiSince(today, 7)
+    val month = p.aiSince(today, 30)
+    val limit = p.aiDailyLimit
+    val left = p.aiCreditsLeft(today)
+    Card(
+        modifier = Modifier.fillMaxWidth(),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer),
+    ) {
+        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text("🪙 Yapay zeka kredisi", fontWeight = FontWeight.ExtraBold, fontSize = 17.sp, modifier = Modifier.weight(1f))
+                Text(
+                    if (limit > 0) "${day.credits} / $limit" else "${day.credits} · sınırsız",
+                    style = MaterialTheme.typography.labelLarge,
+                    color = if (left) Accent.xp else Accent.unknown,
+                )
+            }
+            if (limit > 0) {
+                GameBar(
+                    day.credits.toFloat() / limit,
+                    if (left) gradient(0xFFFFD84D, 0xFFFF7A1A) else gradient(0xFFFF5C7A, 0xFFFF3D5A),
+                    height = 8,
+                )
+            }
+            Text(
+                if (left) "Bugün ${day.calls} istek · ${dollars(day.cost)}"
+                else "Bugünkü kredi bitti: sohbet ve senaryolar yarın açılır, diğer dersler devam eder.",
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+            LabelValue("Son 7 gün", "${week.credits} kredi · ${dollars(week.cost)}")
+            LabelValue("Son 30 gün", "${month.credits} kredi · ${dollars(month.cost)}")
+        }
+    }
+}
+
+private fun dollars(cost: Double): String = "%.2f $".format(java.util.Locale.forLanguageTag("tr-TR"), cost)
 
 @Composable
 private fun StatTile(emoji: String, value: String, label: String, fill: Brush, modifier: Modifier) {
@@ -647,6 +696,28 @@ private fun SettingsCard(p: Progress, micAllowed: Boolean, onVoiceEnabled: () ->
                             selected = p.answerPauseMs == ms,
                             onClick = { progress.update { it.copy(answerPauseMs = ms) } },
                             label = { Text("%.1f sn".format(java.util.Locale.forLanguageTag("tr-TR"), ms / 1000.0)) },
+                        )
+                    }
+                }
+            }
+            HorizontalDivider(Modifier.padding(horizontal = 16.dp), color = MaterialTheme.colorScheme.outlineVariant)
+            Column(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
+                Text("Günlük yapay zeka kredisi", style = MaterialTheme.typography.bodyLarge)
+                Text(
+                    "Sohbet cevabı 1, yeni içerik paketi 4 kredi. Kredi bitince sadece sohbet ve senaryolar durur.",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+                Spacer(Modifier.height(8.dp))
+                Row(
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                    modifier = Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()),
+                ) {
+                    AiCredits.LIMIT_CHOICES.forEach { n ->
+                        FilterChip(
+                            selected = p.aiDailyLimit == n,
+                            onClick = { progress.update { it.copy(aiDailyLimit = n) } },
+                            label = { Text(if (n > 0) "$n" else "Sınırsız") },
                         )
                     }
                 }

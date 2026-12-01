@@ -38,7 +38,12 @@ class ProgressStore(dir: File) {
         }
     }
 
-    fun reset() = update { Progress(slow = it.slow, answerPauseMs = it.answerPauseMs) }
+    fun reset() = update {
+        Progress(slow = it.slow, answerPauseMs = it.answerPauseMs, aiUsage = it.aiUsage, aiDailyLimit = it.aiDailyLimit)
+    }
+
+    /** Counts one AI request of [task] that cost [cost] dollars. */
+    fun addAiUse(task: String, cost: Double) = update { it.addAiUse(task, cost, today()) }
 
     private fun load(): Progress =
         runCatching { if (file.exists()) json.decodeFromString<Progress>(file.readText()) else null }

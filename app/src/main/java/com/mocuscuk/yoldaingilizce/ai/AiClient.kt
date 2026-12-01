@@ -4,6 +4,7 @@ import android.content.Context
 import com.google.firebase.FirebaseApp
 import com.google.firebase.auth.FirebaseAuth
 import com.google.firebase.functions.FirebaseFunctions
+import com.mocuscuk.yoldaingilizce.data.AiCredits
 import com.mocuscuk.yoldaingilizce.data.BuildItem
 import com.mocuscuk.yoldaingilizce.data.Dialogue
 import com.mocuscuk.yoldaingilizce.data.GrammarItem
@@ -28,6 +29,15 @@ class AiClient(private val context: Context) {
      * hard words) sent with every request, so the tutor can tailor its answers. Set by [App].
      */
     @Volatile var learner: (() -> Map<String, Any>?)? = null
+
+    /** Called after every answer with its task and what it cost in dollars. Set by [App]. */
+    @Volatile var onUsage: ((task: String, cost: Double) -> Unit)? = null
+
+    /** False when today's credits are used up: conversation and role play stop. Set by [App]. */
+    @Volatile var creditsLeft: () -> Boolean = { true }
+
+    /** Thrown instead of calling the AI for conversation or role play when today's credits are used up. */
+    class OutOfCredits : Exception("Daily AI credits are used up")
 
     /** False when the APK was built without google-services.json. */
     val configured: Boolean
@@ -204,6 +214,8 @@ class AiClient(private val context: Context) {
 
     private suspend fun call(payload: Map<String, Any>, timeoutMs: Long = 90_000): String {
         check(configured) { "Firebase is not configured" }
+        val task = payload["task"] as? String ?: ""
+        if (task in AiCredits.LIMITED_TASKS && !creditsLeft()) throw OutOfCredits()
         signIn()
         val summary = runCatching { learner?.invoke() }.getOrNull()
         val body = if (summary != null) payload + ("learner" to summary) else payload
@@ -215,6 +227,9 @@ class AiClient(private val context: Context) {
                 .await()
         }
         val data = result.getData() as? Map<*, *> ?: error("Unexpected response")
+        // Older servers do not report the cost: the credits are still counted.
+        val cost = ((data["usage"] as? Map<*, *>)?.get("cost") as? Number)?.toDouble() ?: 0.0
+        runCatching { onUsage?.invoke(task, cost) }
         return data["json"] as? String ?: error("Response has no json field")
     }
 

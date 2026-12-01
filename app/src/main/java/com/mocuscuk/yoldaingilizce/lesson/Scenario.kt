@@ -33,6 +33,10 @@ suspend fun LessonContext.scenario(id: String? = null, short: Boolean = false): 
         if (!short) tr("Senaryolu sohbet için yapay zekanın bağlı olması gerekiyor. Yolculuk moduna geçiyorum.")
         return false
     }
+    if (!ai.creditsLeft()) {
+        if (!short) tr("$OUT_OF_CREDITS Şimdi yolculuk moduyla devam ediyorum.")
+        return false
+    }
     if (!voiceOn) {
         if (!short) tr("Senaryolu sohbet için mikrofon izni gerekiyor. Araba dururken telefonda uygulamayı açıp sesli cevabı aç. Şimdilik yolculuk moduna geçiyorum.")
         return false
@@ -220,6 +224,9 @@ private suspend fun LessonContext.askPartner(
         )
     } catch (e: CancellationException) {
         throw e
+    } catch (e: AiClient.OutOfCredits) {
+        tr("$OUT_OF_CREDITS Senaryoyu burada bırakıyorum.")
+        null
     } catch (e: Exception) {
         android.util.Log.w("Scenario", "partner call failed", e)
         val oldServer = (e as? FirebaseFunctionsException)?.code == FirebaseFunctionsException.Code.INVALID_ARGUMENT
