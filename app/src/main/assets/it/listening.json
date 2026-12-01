@@ -214,5 +214,329 @@
    "Ondan üç tane alıyorum, teşekkürler.",
    "Hiç almıyorum, teşekkürler."
   ]
+ },
+ {
+  "lv": "B1",
+  "en": "Se ho tempo, vengo con voi.",
+  "tr": "Vaktim olursa sizinle gelirim.",
+  "wrong": [
+   "Vaktim yok, sizinle gelmiyorum.",
+   "Vaktim olursa sizinle gelmem."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Quando sono arrivato, il treno era già partito.",
+  "tr": "Vardığımda tren çoktan kalkmıştı.",
+  "wrong": [
+   "Vardığımda tren henüz kalkmamıştı.",
+   "Ben varınca tren kalktı."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Penso che sia una buona idea.",
+  "tr": "Bence iyi bir fikir.",
+  "wrong": [
+   "Bence kötü bir fikir.",
+   "İyi bir fikrim var."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Non riesco a trovare parcheggio.",
+  "tr": "Park yeri bulamıyorum.",
+  "wrong": [
+   "Park yeri buldum.",
+   "Park etmek istemiyorum."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Ci vogliono due ore per arrivare.",
+  "tr": "Varmak iki saat sürüyor.",
+  "wrong": [
+   "İki saat önce vardık.",
+   "Varmak yarım saat sürüyor."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Mi dica, come posso aiutarla?",
+  "tr": "Buyurun, size nasıl yardımcı olabilirim?",
+  "wrong": [
+   "Bana yardım eder misiniz?",
+   "Söyleyin, kime yardım edeyim?"
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Stavo per chiamarti.",
+  "tr": "Tam seni arayacaktım.",
+  "wrong": [
+   "Seni aradım ama açmadın.",
+   "Beni araman gerekiyordu."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Non c'è nessuno in ufficio.",
+  "tr": "Ofiste kimse yok.",
+  "wrong": [
+   "Ofiste herkes var.",
+   "Ofiste bir kişi var."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Glielo dico domani.",
+  "tr": "Ona yarın söylerim.",
+  "wrong": [
+   "Bana yarın söyle.",
+   "Ona dün söyledim."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Si mangia bene in questo ristorante.",
+  "tr": "Bu restoranda iyi yemek yenir.",
+  "wrong": [
+   "Bu restoranda yemek kötü.",
+   "Bu restoranda yemek yemedik."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Anche se piove, usciamo lo stesso.",
+  "tr": "Yağmur yağsa bile yine de çıkıyoruz.",
+  "wrong": [
+   "Yağmur yağdığı için çıkmıyoruz.",
+   "Yağmur yağmazsa çıkarız."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Ho smesso di fumare l'anno scorso.",
+  "tr": "Geçen yıl sigarayı bıraktım.",
+  "wrong": [
+   "Geçen yıl sigaraya başladım.",
+   "Gelecek yıl sigarayı bırakacağım."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Se avessi tempo, verrei con voi.",
+  "tr": "Vaktim olsa sizinle gelirdim.",
+  "wrong": [
+   "Vaktim var, sizinle geliyorum.",
+   "Vaktim olsaydı sizinle gelmezdim."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Se l'avessi saputo, sarei venuto prima.",
+  "tr": "Bilseydim daha erken gelirdim.",
+  "wrong": [
+   "Bildiğim için erken geldim.",
+   "Bilseydim hiç gelmezdim."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Pensavo che fossi già partito.",
+  "tr": "Çoktan gittiğini sanıyordum.",
+  "wrong": [
+   "Henüz gitmediğini biliyordum.",
+   "Yarın gideceğini sanıyordum."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Ha detto che sarebbe arrivato alle nove.",
+  "tr": "Saat dokuzda geleceğini söyledi.",
+  "wrong": [
+   "Saat dokuzda geldiğini söyledi.",
+   "Saat dokuzda gelemeyeceğini söyledi."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Il modulo va firmato entro venerdì.",
+  "tr": "Form cumaya kadar imzalanmalı.",
+  "wrong": [
+   "Form cuma günü imzalandı.",
+   "Formu cuma günü imzalamana gerek yok."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Ho fatto riparare la macchina.",
+  "tr": "Arabayı tamir ettirdim.",
+  "wrong": [
+   "Arabayı kendim tamir ettim.",
+   "Arabayı tamire götüremedim."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Benché fosse stanco, ha finito il lavoro.",
+  "tr": "Yorgun olmasına rağmen işi bitirdi.",
+  "wrong": [
+   "Yorgun olduğu için işi bitiremedi.",
+   "İşi bitirince yoruldu."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Dopo aver mangiato, siamo usciti.",
+  "tr": "Yemek yedikten sonra çıktık.",
+  "wrong": [
+   "Yemek yemeden önce çıktık.",
+   "Çıktıktan sonra yemek yedik."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "È stata lei a dirmelo.",
+  "tr": "Bunu bana söyleyen oydu.",
+  "wrong": [
+   "Bunu ona ben söyledim.",
+   "Bunu bana kimse söylemedi."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Dovevo partire, ma ho perso il treno.",
+  "tr": "Gitmem gerekiyordu ama treni kaçırdım.",
+  "wrong": [
+   "Gitmek zorunda kaldım ve trene yetiştim.",
+   "Gitmek istemedim, treni kaçırdım."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Nonostante la pioggia, la partita è continuata.",
+  "tr": "Yağmura rağmen maç devam etti.",
+  "wrong": [
+   "Yağmur yüzünden maç durdu.",
+   "Yağmur başlayınca maç bitti."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Non ne posso più di questo rumore.",
+  "tr": "Bu gürültüye artık dayanamıyorum.",
+  "wrong": [
+   "Bu gürültüyü hiç duymuyorum.",
+   "Bu gürültü beni rahatsız etmiyor."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Magari fosse vero!",
+  "tr": "Keşke doğru olsa!",
+  "wrong": [
+   "Neyse ki doğru!",
+   "Belki doğrudur."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Parla come se fosse il capo.",
+  "tr": "Sanki patronmuş gibi konuşuyor.",
+  "wrong": [
+   "Patron olduğu için konuşuyor.",
+   "Patronla konuşuyor."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Se avessi accettato, ora vivrei a Milano.",
+  "tr": "Kabul etseydim şimdi Milano'da yaşıyor olurdum.",
+  "wrong": [
+   "Kabul ettim ve şimdi Milano'da yaşıyorum.",
+   "Kabul edersem Milano'ya taşınacağım."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Cerco qualcuno che sappia il tedesco.",
+  "tr": "Almanca bilen birini arıyorum.",
+  "wrong": [
+   "Almanca bilen birini tanıyorum.",
+   "Almanca öğrenmek istiyorum."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Qualunque cosa succeda, chiamami.",
+  "tr": "Ne olursa olsun beni ara.",
+  "wrong": [
+   "Bir şey olmazsa beni arama.",
+   "Bir şey olunca seni ararım."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Non sarà mica arrabbiato?",
+  "tr": "Kızgın değildir herhalde, değil mi?",
+  "wrong": [
+   "Kesinlikle kızgın.",
+   "Hiç kızmaz."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Dante nacque a Firenze.",
+  "tr": "Dante Floransa'da doğdu.",
+  "wrong": [
+   "Dante Floransa'da öldü.",
+   "Dante Floransa'da yaşıyor."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Se l'è presa per niente.",
+  "tr": "Boş yere alındı.",
+  "wrong": [
+   "Hiçbir şey almadı.",
+   "Her şeyi aldı götürdü."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Avrà perso il treno.",
+  "tr": "Treni kaçırmıştır herhalde.",
+  "wrong": [
+   "Treni kaçıracak.",
+   "Trene yetişti."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Il treno proveniente da Napoli è in ritardo.",
+  "tr": "Napoli'den gelen tren gecikmeli.",
+  "wrong": [
+   "Napoli'ye giden tren gecikmeli.",
+   "Napoli'den gelen tren zamanında."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Non me la sento di guidare stanotte.",
+  "tr": "Bu gece araba kullanacak gücü kendimde bulmuyorum.",
+  "wrong": [
+   "Bu gece araba kullanmak istiyorum.",
+   "Bu gece araba kullanmayı unuttum."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Qualora avesse bisogno, mi chiami.",
+  "tr": "İhtiyacınız olursa beni arayın.",
+  "wrong": [
+   "İhtiyacım olduğu için sizi aradım.",
+   "İhtiyacınız yoksa da arayın."
+  ]
  }
 ]

@@ -418,5 +418,365 @@
   "tr": "dönmek",
   "ex": "Torno a casa verso le sette.",
   "lv": "A2"
+ },
+ {
+  "w": "l'esperienza",
+  "tr": "deneyim",
+  "ex": "Ho fatto una bella esperienza all'estero.",
+  "lv": "B1"
+ },
+ {
+  "w": "il motivo",
+  "tr": "sebep",
+  "ex": "Qual è il motivo della tua visita?",
+  "lv": "B1"
+ },
+ {
+  "w": "la scelta",
+  "tr": "seçim, tercih",
+  "ex": "È stata una scelta difficile.",
+  "lv": "B1"
+ },
+ {
+  "w": "il consiglio",
+  "tr": "tavsiye",
+  "ex": "Ti do un consiglio: parti presto.",
+  "lv": "B1"
+ },
+ {
+  "w": "l'abitudine",
+  "tr": "alışkanlık",
+  "ex": "Ho l'abitudine di leggere prima di dormire.",
+  "lv": "B1"
+ },
+ {
+  "w": "il rumore",
+  "tr": "gürültü",
+  "ex": "C'è troppo rumore in questa strada.",
+  "lv": "B1"
+ },
+ {
+  "w": "la sensazione",
+  "tr": "his, duygu",
+  "ex": "Ho la sensazione che pioverà.",
+  "lv": "B1"
+ },
+ {
+  "w": "il risultato",
+  "tr": "sonuç",
+  "ex": "Il risultato dell'esame è arrivato.",
+  "lv": "B1"
+ },
+ {
+  "w": "l'ambiente",
+  "tr": "çevre, ortam",
+  "ex": "Dobbiamo proteggere l'ambiente.",
+  "lv": "B1"
+ },
+ {
+  "w": "la differenza",
+  "tr": "fark",
+  "ex": "Qual è la differenza tra i due modelli?",
+  "lv": "B1"
+ },
+ {
+  "w": "riuscire",
+  "tr": "başarmak, -ebilmek",
+  "ex": "Non riesco a dormire con questo caldo.",
+  "lv": "B1"
+ },
+ {
+  "w": "decidere",
+  "tr": "karar vermek",
+  "ex": "Abbiamo deciso di vendere la macchina.",
+  "lv": "B1"
+ },
+ {
+  "w": "succedere",
+  "tr": "olmak, meydana gelmek",
+  "ex": "Cosa è successo ieri sera?",
+  "lv": "B1"
+ },
+ {
+  "w": "spiegare",
+  "tr": "açıklamak",
+  "ex": "Mi puoi spiegare la strada?",
+  "lv": "B1"
+ },
+ {
+  "w": "risparmiare",
+  "tr": "tasarruf etmek",
+  "ex": "Prendo il treno per risparmiare.",
+  "lv": "B1"
+ },
+ {
+  "w": "preoccuparsi",
+  "tr": "endişelenmek",
+  "ex": "Non preoccuparti, arrivo subito.",
+  "lv": "B1"
+ },
+ {
+  "w": "lamentarsi",
+  "tr": "şikâyet etmek",
+  "ex": "Si lamenta sempre del traffico.",
+  "lv": "B1"
+ },
+ {
+  "w": "evitare",
+  "tr": "kaçınmak",
+  "ex": "Cerco di evitare l'autostrada nel weekend.",
+  "lv": "B1"
+ },
+ {
+  "w": "purtroppo",
+  "tr": "maalesef",
+  "ex": "Purtroppo il negozio è già chiuso.",
+  "lv": "B1"
+ },
+ {
+  "w": "comunque",
+  "tr": "her neyse, yine de",
+  "ex": "Comunque ti chiamo domani.",
+  "lv": "B1"
+ },
+ {
+  "w": "il punto di vista",
+  "tr": "bakış açısı",
+  "ex": "Capisco il tuo punto di vista.",
+  "lv": "B2"
+ },
+ {
+  "w": "la questione",
+  "tr": "mesele",
+  "ex": "È una questione molto delicata.",
+  "lv": "B2"
+ },
+ {
+  "w": "lo sviluppo",
+  "tr": "gelişme",
+  "ex": "Lo sviluppo della città è stato rapido.",
+  "lv": "B2"
+ },
+ {
+  "w": "la crescita",
+  "tr": "büyüme",
+  "ex": "La crescita economica è lenta quest'anno.",
+  "lv": "B2"
+ },
+ {
+  "w": "il vantaggio",
+  "tr": "avantaj",
+  "ex": "Il vantaggio di questo lavoro è l'orario.",
+  "lv": "B2"
+ },
+ {
+  "w": "lo svantaggio",
+  "tr": "dezavantaj",
+  "ex": "Lo svantaggio è che è lontano da casa.",
+  "lv": "B2"
+ },
+ {
+  "w": "la fiducia",
+  "tr": "güven",
+  "ex": "Ho molta fiducia nel mio medico.",
+  "lv": "B2"
+ },
+ {
+  "w": "l'impegno",
+  "tr": "çaba; taahhüt",
+  "ex": "Ringrazio tutti per l'impegno.",
+  "lv": "B2"
+ },
+ {
+  "w": "affrontare",
+  "tr": "yüzleşmek, ele almak",
+  "ex": "Dobbiamo affrontare il problema subito.",
+  "lv": "B2"
+ },
+ {
+  "w": "sostenere",
+  "tr": "desteklemek; savunmak",
+  "ex": "Sostengo la tua decisione.",
+  "lv": "B2"
+ },
+ {
+  "w": "rendersi conto",
+  "tr": "farkına varmak",
+  "ex": "Non mi ero reso conto dell'ora.",
+  "lv": "B2"
+ },
+ {
+  "w": "approfittare",
+  "tr": "fırsattan yararlanmak",
+  "ex": "Approfitto del sole per fare una passeggiata.",
+  "lv": "B2"
+ },
+ {
+  "w": "rinunciare",
+  "tr": "vazgeçmek",
+  "ex": "Non voglio rinunciare alle vacanze.",
+  "lv": "B2"
+ },
+ {
+  "w": "ottenere",
+  "tr": "elde etmek",
+  "ex": "Ha ottenuto un ottimo risultato.",
+  "lv": "B2"
+ },
+ {
+  "w": "aumentare",
+  "tr": "artmak, artırmak",
+  "ex": "I prezzi sono aumentati molto.",
+  "lv": "B2"
+ },
+ {
+  "w": "diminuire",
+  "tr": "azalmak",
+  "ex": "Il traffico diminuisce dopo le otto.",
+  "lv": "B2"
+ },
+ {
+  "w": "ovviamente",
+  "tr": "elbette, tabii ki",
+  "ex": "Ovviamente ti aiuto io.",
+  "lv": "B2"
+ },
+ {
+  "w": "addirittura",
+  "tr": "hatta",
+  "ex": "Ha aspettato addirittura tre ore.",
+  "lv": "B2"
+ },
+ {
+  "w": "altrimenti",
+  "tr": "yoksa, aksi halde",
+  "ex": "Sbrigati, altrimenti perdiamo il treno.",
+  "lv": "B2"
+ },
+ {
+  "w": "ormai",
+  "tr": "artık, nasılsa",
+  "ex": "Ormai è tardi per cambiare idea.",
+  "lv": "B2"
+ },
+ {
+  "w": "il compromesso",
+  "tr": "uzlaşma",
+  "ex": "Alla fine abbiamo trovato un compromesso.",
+  "lv": "C1"
+ },
+ {
+  "w": "la consapevolezza",
+  "tr": "farkındalık",
+  "ex": "Serve più consapevolezza sui rischi.",
+  "lv": "C1"
+ },
+ {
+  "w": "l'ostacolo",
+  "tr": "engel",
+  "ex": "Abbiamo superato molti ostacoli insieme.",
+  "lv": "C1"
+ },
+ {
+  "w": "la sfumatura",
+  "tr": "nüans, ince fark",
+  "ex": "Questa parola ha molte sfumature.",
+  "lv": "C1"
+ },
+ {
+  "w": "il pregiudizio",
+  "tr": "önyargı",
+  "ex": "Bisogna combattere i pregiudizi.",
+  "lv": "C1"
+ },
+ {
+  "w": "la tendenza",
+  "tr": "eğilim",
+  "ex": "C'è una tendenza a lavorare da casa.",
+  "lv": "C1"
+ },
+ {
+  "w": "l'atteggiamento",
+  "tr": "tutum, tavır",
+  "ex": "Il suo atteggiamento è cambiato molto.",
+  "lv": "C1"
+ },
+ {
+  "w": "il rimpianto",
+  "tr": "pişmanlık, özlem",
+  "ex": "Non ho rimpianti per quella scelta.",
+  "lv": "C1"
+ },
+ {
+  "w": "coinvolgere",
+  "tr": "dahil etmek",
+  "ex": "Vogliamo coinvolgere tutti i colleghi.",
+  "lv": "C1"
+ },
+ {
+  "w": "sottolineare",
+  "tr": "vurgulamak",
+  "ex": "Vorrei sottolineare un punto importante.",
+  "lv": "C1"
+ },
+ {
+  "w": "trascurare",
+  "tr": "ihmal etmek",
+  "ex": "Non trascurare la tua salute.",
+  "lv": "C1"
+ },
+ {
+  "w": "ammettere",
+  "tr": "kabul etmek, itiraf etmek",
+  "ex": "Devo ammettere che avevi ragione.",
+  "lv": "C1"
+ },
+ {
+  "w": "illudersi",
+  "tr": "kendini kandırmak, boş umuda kapılmak",
+  "ex": "Non illuderti, non cambierà mai.",
+  "lv": "C1"
+ },
+ {
+  "w": "dare per scontato",
+  "tr": "olağan saymak, hafife almak",
+  "ex": "Non dare per scontato il suo aiuto.",
+  "lv": "C1"
+ },
+ {
+  "w": "fare a meno di",
+  "tr": "-sız idare etmek",
+  "ex": "Non posso fare a meno del caffè.",
+  "lv": "C1"
+ },
+ {
+  "w": "tuttora",
+  "tr": "hâlâ, bugün bile",
+  "ex": "Quella legge è tuttora in vigore.",
+  "lv": "C1"
+ },
+ {
+  "w": "altrettanto",
+  "tr": "aynı şekilde, keza",
+  "ex": "Buona serata! Grazie, altrettanto.",
+  "lv": "C1"
+ },
+ {
+  "w": "pertanto",
+  "tr": "bu nedenle",
+  "ex": "Il negozio è chiuso, pertanto torneremo domani.",
+  "lv": "C1"
+ },
+ {
+  "w": "piuttosto",
+  "tr": "oldukça; daha çok",
+  "ex": "Il film era piuttosto noioso.",
+  "lv": "C1"
+ },
+ {
+  "w": "eventualmente",
+  "tr": "gerekirse, olası durumda",
+  "ex": "Eventualmente ti richiamo io.",
+  "lv": "C1"
  }
 ]
