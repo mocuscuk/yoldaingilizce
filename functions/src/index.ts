@@ -1,5 +1,5 @@
 /**
- * Yolda İngilizce: Claude proxy.
+ * Yolda Öğren: Claude proxy.
  *
  * The app never holds the Claude API key. It calls this function with a
  * Firebase anonymous sign-in, and only phones listed in ALLOWED_UIDS get in.

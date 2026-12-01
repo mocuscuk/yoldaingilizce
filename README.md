@@ -1,6 +1,6 @@
-# Yolda İngilizce
+# Yolda Öğren
 
-Yolda, ekrana bakmadan İngilizce çalışmak için kişisel bir Android uygulaması.
+Yolda Öğren, ekrana bakmadan yabancı dil çalışmak için kişisel bir Android uygulaması.
 Android Auto'da bir müzik uygulaması gibi görünür. Direksiyondaki tuşlarla cevap verirsin:
 
 | Tuş | Anlamı |
@@ -63,10 +63,10 @@ Android Auto, Play Store dışından yüklenen medya uygulamalarını varsayıla
 1. Telefonda **Android Auto ayarları**nı aç.
 2. En alttaki **Sürüm** satırına art arda 10 kez dokun, geliştirici modunu aç.
 3. Sağ üstteki menüden **Geliştirici ayarları**na gir, **Bilinmeyen kaynaklar** seçeneğini aç.
-4. Araba bağlıyken Android Auto'daki uygulama listesinde **Yolda İngilizce**'yi göreceksin.
+4. Araba bağlıyken Android Auto'daki uygulama listesinde **Yolda Öğren**'i göreceksin.
    Gerekirse Android Auto ayarlarında "Başlatıcıyı özelleştir" bölümünden ekle.
 
-Sesli başlatma: "Hey Google, Yolda İngilizce'de gramer çal" ya da "kelime çal", "seviye testi çal", "sohbet çal", "senaryo çal", "seyahat çal", "özet çal", "rapor çal".
+Sesli başlatma: "Hey Google, Yolda Öğren'de gramer çal" ya da "kelime çal", "seviye testi çal", "sohbet çal", "senaryo çal", "seyahat çal", "özet çal", "rapor çal".
 Dil adı söylenirse önce o dile geçer: "İtalyanca çal", "İtalyanca gramer çal", "İngilizce kelime çal".
 
 ### 3. Yapay zekayı bağla (Firebase, bir kere yapılır)

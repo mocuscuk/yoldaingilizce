@@ -35,7 +35,7 @@ class LessonPlayer(
     private var playing = false
     private var active = false
     private var lessonId = Lessons.JOURNEY
-    private var title = "Yolda İngilizce"
+    private var title = "Yolda Öğren"
     private var subtitle = "Başlamak için oynat"
 
     /** Shown on the car screen and in the notification. Call on the main thread. */
@@ -48,7 +48,7 @@ class LessonPlayer(
     fun lessonFinished() {
         active = false
         playing = false
-        title = "Yolda İngilizce"
+        title = "Yolda Öğren"
         subtitle = "Ders bitti. Tekrar başlamak için oynat"
         invalidateState()
     }
@@ -73,7 +73,7 @@ class LessonPlayer(
         val metadata = MediaMetadata.Builder()
             .setTitle(title)
             .setArtist(subtitle)
-            .setAlbumTitle("Yolda İngilizce")
+            .setAlbumTitle("Yolda Öğren")
             .setDisplayTitle(title)
             .setSubtitle(subtitle)
             .setArtworkData(ModeStyles.artwork(lessonId), MediaMetadata.PICTURE_TYPE_FRONT_COVER)
