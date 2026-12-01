@@ -175,7 +175,8 @@ object VoiceCommands {
 
     private val tr = java.util.Locale.forLanguageTag("tr-TR")
 
-    private val end = listOf("bitir", "yolculuk bitti", "bitti", "kapat", "finish", "stop")
+    /** Also stops the placement test midway: the test then asks whether to leave it or end the trip. */
+    private val end = listOf("bitir", "yolculuk bitti", "bitti", "kapat", "çık", "testten çık", "testi bırak", "finish", "stop")
     /** Removes a wrongly noted sentence from the error notebook. Only understood there. */
     private val delete = listOf("sil", "defterden sil", "kaldır", "delete")
     private val explain = listOf("anlat", "açıkla", "konu anlatımı", "explain")
