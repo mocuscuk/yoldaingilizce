@@ -1,5 +1,6 @@
 package com.mocuscuk.yoldaingilizce.playback
 
+import android.net.Uri
 import androidx.media3.common.MediaItem
 import androidx.media3.common.MediaMetadata
 import com.mocuscuk.yoldaingilizce.data.Languages
@@ -14,6 +15,7 @@ object Catalog {
     const val TOPICS = "topics"
     const val SCENARIOS = "scenarios"
     const val LANGUAGES = "languages"
+    private const val PACKAGE = "com.mocuscuk.yoldaingilizce"
 
     private val entries get() = listOf(
         Triple(Lessons.JOURNEY, "Yolculuk modu", "Kelime ve gramer, sırayla"),
@@ -32,9 +34,9 @@ object Catalog {
     )
 
     val root: MediaItem = folder(ROOT, "Yolda Öğren", "")
-    val topicsFolder: MediaItem = folder(TOPICS, "Kelime konusu", "İş, seyahat, günlük konuşma")
-    val scenariosFolder: MediaItem = folder(SCENARIOS, "Senaryolar", "Bir senaryo seç")
-    val languagesFolder: MediaItem = folder(LANGUAGES, "Dil seç", Languages.ALL.joinToString(", ") { it.nameTr })
+    val topicsFolder: MediaItem = folder(TOPICS, "Kelime konusu", "İş, seyahat, günlük konuşma", "ic_tab_topics")
+    val scenariosFolder: MediaItem = folder(SCENARIOS, "Senaryolar", "Bir senaryo seç", "ic_tab_scenarios")
+    val languagesFolder: MediaItem = folder(LANGUAGES, "Dil seç", Languages.ALL.joinToString(", ") { it.nameTr }, "ic_tab_languages")
 
     /** Picking one switches the language being learned and starts the journey. */
     val languages: List<MediaItem> = Languages.ALL.map {
@@ -95,14 +97,22 @@ object Catalog {
 
     fun item(id: String): MediaItem = find(id)?.takeIf { it.mediaMetadata.isPlayable == true } ?: lessons.first()
 
-    private fun folder(id: String, title: String, subtitle: String): MediaItem =
+    /**
+     * Android Auto shows these folders as tabs at the top of the screen and tints their icon
+     * to its theme, so a coloured picture turns into a plain white square. Folders with a
+     * [tabIcon] get a white vector drawable instead, by resource URI.
+     */
+    private fun folder(id: String, title: String, subtitle: String, tabIcon: String? = null): MediaItem =
         MediaItem.Builder()
             .setMediaId(id)
             .setMediaMetadata(
                 MediaMetadata.Builder()
                     .setTitle(title)
                     .setArtist(subtitle)
-                    .setArtworkData(ModeStyles.artwork(id), MediaMetadata.PICTURE_TYPE_FRONT_COVER)
+                    .apply {
+                        if (tabIcon != null) setArtworkUri(Uri.parse("android.resource://$PACKAGE/drawable/$tabIcon"))
+                        else setArtworkData(ModeStyles.artwork(id), MediaMetadata.PICTURE_TYPE_FRONT_COVER)
+                    }
                     .setIsBrowsable(true)
                     .setIsPlayable(false)
                     .setMediaType(MediaMetadata.MEDIA_TYPE_FOLDER_MIXED)
