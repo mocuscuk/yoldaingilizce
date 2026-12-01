@@ -30,6 +30,8 @@ data class WeekStats(
     val days: Int = 0,
     val trips: Int = 0,
     val minutes: Int = 0,
+    /** Days with at least one answer, per language code. */
+    val langDays: Map<String, Int> = emptyMap(),
     /** True once the week was over when it was worked out: it is not worked out again. */
     val final: Boolean = false,
 ) {
@@ -48,6 +50,8 @@ data class MonthStats(
     /** Words answered for the first time this month. */
     val newWords: Int,
     val scenarios: Int,
+    /** Days with at least one answer, per language code. */
+    val langDays: Map<String, Int> = emptyMap(),
 ) {
     fun tally(skill: Skill): SkillTally = skills[skill.name] ?: SkillTally()
     fun rate(skill: Skill): Int? = Reports.rate(skill, tally(skill))
@@ -111,13 +115,13 @@ object Reports {
             var firstWord = false
             val skill: Skill? = when (e.kind) {
                 "word" -> {
-                    val key = e.item.lowercase()
+                    val key = e.lang + ":" + e.item.lowercase()
                     val before = lastWord[key]
                     firstWord = before == null
                     if (e.ok != null) lastWord[key] = day
                     if (before != null && day - before >= DELAY_DAYS) Skill.VOCAB else null
                 }
-                "grammar" -> if (seenGrammar.add(e.item.lowercase().trim())) Skill.GRAMMAR else null
+                "grammar" -> if (seenGrammar.add(e.lang + ":" + e.item.lowercase().trim())) Skill.GRAMMAR else null
                 "listening" -> Skill.LISTENING
                 "build", "error_recall" -> Skill.SPEAKING
                 "scenario" -> Skill.COMMUNICATION
@@ -155,6 +159,7 @@ object Reports {
             days = inWeek.map { dayOf(it.t, zone) }.distinct().size,
             trips = weekTrips.size,
             minutes = weekTrips.sumOf { it.minutes },
+            langDays = langDays(inWeek, zone),
         )
     }
 
@@ -163,6 +168,7 @@ object Reports {
         val until = month.plusMonths(1).atDay(1).toEpochDay()
         var answers = 0
         val days = HashSet<Long>()
+        val inMonth = mutableListOf<LearningEvent>()
         var newWords = 0
         var scenarios = 0
         walk(events, zone) { e, _, firstWord ->
@@ -170,6 +176,7 @@ object Reports {
             if (day < from || day >= until || e.ok == null) return@walk
             answers++
             days.add(day)
+            inMonth += e
             if (e.kind == "word" && firstWord) newWords++
             if (e.kind == "scenario") scenarios++
         }
@@ -183,7 +190,22 @@ object Reports {
             minutes = monthTrips.sumOf { it.minutes },
             newWords = newWords,
             scenarios = scenarios,
+            langDays = langDays(inMonth, zone),
         )
+    }
+
+    /** Days with at least one answer, per language code. */
+    fun langDays(events: List<LearningEvent>, zone: ZoneId): Map<String, Int> =
+        events.groupBy { it.lang }.mapValues { (_, list) -> list.map { dayOf(it.t, zone) }.distinct().size }
+
+    /**
+     * "3 gün İngilizce, 2 gün Yunanca": the languages studied, most days first.
+     * Null when only one language was studied, so reports read as before.
+     */
+    fun languagesSaid(langDays: Map<String, Int>): String? {
+        if (langDays.size < 2) return null
+        return langDays.entries.sortedByDescending { it.value }
+            .joinToString(", ") { (code, d) -> "${times(d)} gün ${Languages.nameOf(code)}" }
     }
 
     /** Adds or replaces a week in the stored list, newest last, keeping [KEEP_WEEKS]. */
@@ -261,6 +283,7 @@ object Reports {
             if (last.minutes > 0) append(" toplam ${last.minutes} dakika")
             append(" çalıştın ve ${last.answers} soruya cevap verdin.")
         }
+        languagesSaid(last.langDays)?.let { lines += "Dillere göre: $it." }
         val rates = Skill.entries.mapNotNull { s -> last.rate(s)?.let { s to it } }
         val prev = Skill.entries.associateWith { before?.rate(it) }
         val mentioned = mutableSetOf<Skill>()
@@ -336,6 +359,7 @@ object Reports {
             add("Bu ay henüz çalışma yok.")
             return@buildList
         }
+        languagesSaid(m.langDays)?.let { add("Bu ay: $it.") }
         if (rates.isEmpty()) {
             add("Ölçüm için biraz daha cevap gerekiyor. Birkaç yolculuk sonra burada başarı oranlarını göreceksin.")
             return@buildList

@@ -27,6 +27,9 @@ object Languages {
 
     fun byCode(code: String): TargetLanguage = ALL.firstOrNull { it.code == code } ?: EN
 
+    /** Turkish name of a language code, for the reports. */
+    fun nameOf(code: String): String = ALL.firstOrNull { it.code == code }?.nameTr ?: code
+
     /** The language being learned right now. Set by [com.mocuscuk.yoldaingilizce.App]. */
     @Volatile var current: TargetLanguage = EN
 

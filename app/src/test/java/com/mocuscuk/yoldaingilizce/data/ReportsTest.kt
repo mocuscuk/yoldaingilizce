@@ -24,6 +24,31 @@ class ReportsTest {
         LearningEvent(at(day), skill, kind, item, ok)
 
     @Test
+    fun weeksCountTheDaysOfEachLanguageAndShareEverythingElse() {
+        val events = listOf(
+            ev(monday, Skill.VOCAB, "word", "door", true),
+            ev(monday.plusDays(1), Skill.VOCAB, "word", "door", true),
+            ev(monday.plusDays(1), Skill.VOCAB, "word", "porta", true).copy(lang = "it"),
+        )
+        val w = Reports.week(events, emptyList(), monday.toEpochDay(), zone)
+        assertEquals(3, w.answers)
+        assertEquals(2, w.days)
+        assertEquals(mapOf("en" to 2, "it" to 1), w.langDays)
+        assertEquals("2 gün İngilizce, bir gün it", Reports.languagesSaid(w.langDays))
+        assertNull(Reports.languagesSaid(mapOf("en" to 4)))
+    }
+
+    @Test
+    fun theSameWordInAnotherLanguageIsANewWord() {
+        val events = listOf(
+            ev(monday.minusDays(10), Skill.VOCAB, "word", "taxi", true),
+            ev(monday, Skill.VOCAB, "word", "taxi", true).copy(lang = "it"),
+        )
+        val m = Reports.measure(events, monday.toEpochDay(), monday.toEpochDay() + 7, zone)
+        assertNull(m[Skill.VOCAB.name])
+    }
+
+    @Test
     fun vocabularyCountsOnlyWordsAskedAgainAWeekLater() {
         val events = listOf(
             ev(monday.minusDays(10), Skill.VOCAB, "word", "apple", true),

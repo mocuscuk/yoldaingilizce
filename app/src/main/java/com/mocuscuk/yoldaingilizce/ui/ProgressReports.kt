@@ -141,7 +141,9 @@ fun ProgressCard(r: ReportState, onMonthly: () -> Unit) {
             }
             Text(
                 if (now == null || now.answers == 0) "Bu hafta henüz cevap yok. Oranlar ilk yolculukla dolmaya başlar."
-                else "Bu hafta ${now.days} gün · ${now.answers} cevap. — işareti: ölçmek için henüz yeterli cevap yok.",
+                else "Bu hafta ${now.days} gün · ${now.answers} cevap" +
+                    (Reports.languagesSaid(now.langDays)?.let { " ($it)" } ?: "") +
+                    ". — işareti: ölçmek için henüz yeterli cevap yok.",
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
