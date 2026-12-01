@@ -110,6 +110,8 @@ fun HomeScreen(
     onEndTrip: () -> Unit,
     onStart: (String) -> Unit,
     onVoiceEnabled: () -> Unit,
+    onBackup: () -> Unit,
+    onRestore: () -> Unit,
 ) {
     val app = App.instance
     val progress by app.progress.state.collectAsStateWithLifecycle()
@@ -159,7 +161,7 @@ fun HomeScreen(
         }
 
         SectionTitle("⚙️ Ayarlar")
-        SettingsCard(progress, micAllowed, onVoiceEnabled, onEndTrip)
+        SettingsCard(progress, micAllowed, onVoiceEnabled, onEndTrip, onBackup, onRestore)
 
         AiCard(configured = app.ai.configured, uid = uid)
     }
@@ -622,9 +624,36 @@ private fun SectionTitle(text: String) {
 }
 
 @Composable
-private fun SettingsCard(p: Progress, micAllowed: Boolean, onVoiceEnabled: () -> Unit, onEndTrip: () -> Unit) {
+private fun SettingsCard(
+    p: Progress,
+    micAllowed: Boolean,
+    onVoiceEnabled: () -> Unit,
+    onEndTrip: () -> Unit,
+    onBackup: () -> Unit,
+    onRestore: () -> Unit,
+) {
     val progress = App.instance.progress
     var askReset by remember { mutableStateOf(false) }
+    var askRestore by remember { mutableStateOf(false) }
+    if (askRestore) {
+        AlertDialog(
+            onDismissRequest = { askRestore = false },
+            title = { Text("Yedekten yüklensin mi?") },
+            text = {
+                Text(
+                    "Seçeceğin yedek dosyası bu telefondaki ilerlemenin yerine geçer: bütün diller, seri, XP, " +
+                        "hata defteri ve raporlar. Yükleme bitince uygulama yeniden açılır."
+                )
+            },
+            confirmButton = {
+                TextButton(onClick = {
+                    askRestore = false
+                    onRestore()
+                }) { Text("Dosya seç") }
+            },
+            dismissButton = { TextButton(onClick = { askRestore = false }) { Text("Vazgeç") } },
+        )
+    }
     if (askReset) {
         StartFromZeroDialog(
             onConfirm = {
@@ -752,6 +781,19 @@ private fun SettingsCard(p: Progress, micAllowed: Boolean, onVoiceEnabled: () ->
                             label = { Text(if (n > 0) "$n" else "Sınırsız") },
                         )
                     }
+                }
+            }
+            HorizontalDivider(Modifier.padding(horizontal = 16.dp), color = MaterialTheme.colorScheme.outlineVariant)
+            Column(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
+                Text("İlerleme yedeği", style = MaterialTheme.typography.bodyLarge)
+                Text(
+                    "Bütün dillerin ilerlemesini tek dosyaya kaydet. Telefon değişince dosyadan yükle.",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    TextButton(onClick = onBackup) { Text("Dosyaya kaydet") }
+                    TextButton(onClick = { askRestore = true }) { Text("Dosyadan yükle") }
                 }
             }
             HorizontalDivider(Modifier.padding(horizontal = 16.dp), color = MaterialTheme.colorScheme.outlineVariant)

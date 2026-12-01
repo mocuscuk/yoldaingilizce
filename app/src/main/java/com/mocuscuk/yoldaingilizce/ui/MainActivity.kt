@@ -2,11 +2,15 @@ package com.mocuscuk.yoldaingilizce.ui
 
 import android.Manifest
 import android.content.ComponentName
+import android.content.Intent
+import android.net.Uri
 import android.content.pm.PackageManager
 import android.os.Build
 import android.os.Bundle
+import android.widget.Toast
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.material3.Surface
 import androidx.compose.ui.Modifier
@@ -22,9 +26,11 @@ import androidx.media3.session.SessionToken
 import com.google.common.util.concurrent.ListenableFuture
 import com.google.common.util.concurrent.MoreExecutors
 import com.mocuscuk.yoldaingilizce.App
+import com.mocuscuk.yoldaingilizce.data.Backup
 import com.mocuscuk.yoldaingilizce.lesson.Lessons
 import com.mocuscuk.yoldaingilizce.playback.Catalog
 import com.mocuscuk.yoldaingilizce.playback.LessonService
+import java.time.LocalDate
 
 /**
  * The phone screen: progress, playback controls and lesson shortcuts (see [HomeScreen]).
@@ -47,6 +53,16 @@ class MainActivity : ComponentActivity() {
         override fun onIsPlayingChanged(playing: Boolean) {
             isPlaying = playing
         }
+    }
+
+    /** "Dosyaya kaydet": the learner picks where the backup file goes (Drive, Downloads, ...). */
+    private val saveBackup = registerForActivityResult(ActivityResultContracts.CreateDocument("application/zip")) { uri ->
+        uri?.let { writeBackup(it) }
+    }
+
+    /** "Dosyadan yükle": the learner picks a backup file. */
+    private val openBackup = registerForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
+        uri?.let { readBackup(it) }
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -73,6 +89,8 @@ class MainActivity : ComponentActivity() {
                         onVoiceEnabled = {
                             if (!micAllowed()) requestPermissions(arrayOf(Manifest.permission.RECORD_AUDIO), 2)
                         },
+                        onBackup = { saveBackup.launch("yolda-yedek-${LocalDate.now()}.zip") },
+                        onRestore = { openBackup.launch(arrayOf("application/zip", "application/octet-stream")) },
                     )
                 }
             }
@@ -111,6 +129,49 @@ class MainActivity : ComponentActivity() {
 
     private fun endTrip() {
         controller?.sendCustomCommand(SessionCommand(LessonService.CMD_END, Bundle.EMPTY), Bundle.EMPTY)
+    }
+
+    private fun writeBackup(uri: Uri) {
+        val app = App.instance
+        Thread({
+            val ok = runCatching {
+                app.memory.flush()
+                contentResolver.openOutputStream(uri)?.use { Backup.export(app.filesDir, it) } ?: error("No stream")
+            }.isSuccess
+            runOnUiThread {
+                Toast.makeText(this, if (ok) "İlerleme dosyaya kaydedildi." else "Yedek kaydedilemedi.", Toast.LENGTH_LONG).show()
+            }
+        }, "backup").start()
+    }
+
+    /** Stops the lesson, puts the backup in place and starts the app again, so every store reads the restored files. */
+    private fun readBackup(uri: Uri) {
+        endTrip()
+        val app = App.instance
+        Thread({
+            val ok = runCatching {
+                app.memory.flush()
+                // From here on the running app must not write its old progress over the backup.
+                app.progress.frozen = true
+                app.memory.frozen = true
+                contentResolver.openInputStream(uri)?.use { Backup.restore(app.filesDir, it) } ?: false
+            }.getOrDefault(false)
+            if (!ok) {
+                app.progress.frozen = false
+                app.memory.frozen = false
+            }
+            runOnUiThread {
+                if (!ok) {
+                    Toast.makeText(this, "Bu dosya bir Yolda yedeği değil. Hiçbir şey değişmedi.", Toast.LENGTH_LONG).show()
+                    return@runOnUiThread
+                }
+                Toast.makeText(this, "Yedek yüklendi. Uygulama yeniden açılıyor.", Toast.LENGTH_LONG).show()
+                packageManager.getLaunchIntentForPackage(packageName)?.let {
+                    startActivity(it.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK))
+                }
+                Runtime.getRuntime().exit(0)
+            }
+        }, "restore").start()
     }
 
     private fun micAllowed(): Boolean =
