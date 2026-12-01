@@ -706,5 +706,370 @@
     "why": "En fazla elli euro harcayacaklar."
    }
   ]
+ },
+ {
+  "id": "it_b1_ritardo",
+  "lv": "B1",
+  "tr": "Tren gecikti",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Scusi, il treno per Bologna è in ritardo?"
+   },
+   {
+    "who": 1,
+    "t": "Sì, purtroppo ha quaranta minuti di ritardo per un guasto sulla linea."
+   },
+   {
+    "who": 0,
+    "t": "Accidenti. Ho una coincidenza a Bologna per Venezia alle undici."
+   },
+   {
+    "who": 1,
+    "t": "Con questo ritardo la perderà, temo. Ma può prendere il regionale delle undici e mezza."
+   },
+   {
+    "who": 0,
+    "t": "Devo comprare un altro biglietto?"
+   },
+   {
+    "who": 1,
+    "t": "No, il suo biglietto vale anche per quel treno, visto che il ritardo non dipende da lei."
+   },
+   {
+    "who": 0,
+    "t": "Meno male. E da quale binario parte?"
+   },
+   {
+    "who": 1,
+    "t": "Di solito dal binario sette, ma controlli il tabellone quando arriva."
+   },
+   {
+    "who": 0,
+    "t": "Grazie mille, è stato molto gentile."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Il treno ha quaranta minuti di ritardo.",
+    "ok": true,
+    "at": 1,
+    "why": "Quaranta minuti di ritardo, yani kırk dakika gecikme."
+   },
+   {
+    "s": "Il ritardo è per uno sciopero.",
+    "ok": false,
+    "at": 1,
+    "why": "Grev değil, hatta bir arıza var: un guasto."
+   },
+   {
+    "s": "Deve comprare un nuovo biglietto.",
+    "ok": false,
+    "at": 5,
+    "why": "Bileti o tren için de geçerli."
+   },
+   {
+    "s": "Il regionale parte alle undici e mezza.",
+    "ok": true,
+    "at": 3,
+    "why": "Il regionale delle undici e mezza diyor."
+   },
+   {
+    "s": "Il binario è sicuro, non deve controllare.",
+    "ok": false,
+    "at": 7,
+    "why": "Genelde yedinci peron ama panoya bakmalı."
+   }
+  ]
+ },
+ {
+  "id": "it_b1_lavoro",
+  "lv": "B1",
+  "tr": "Yeni iş",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Allora, com'è il nuovo lavoro?"
+   },
+   {
+    "who": 1,
+    "t": "Mi piace molto. I colleghi sono simpatici e il capo è una persona disponibile."
+   },
+   {
+    "who": 0,
+    "t": "E l'orario? Prima lavoravi fino alle sette."
+   },
+   {
+    "who": 1,
+    "t": "Adesso finisco alle cinque e mezza, e il venerdì posso lavorare da casa."
+   },
+   {
+    "who": 0,
+    "t": "Che fortuna! E come ci arrivi?"
+   },
+   {
+    "who": 1,
+    "t": "In treno. Ci metto quaranta minuti, ma almeno posso leggere."
+   },
+   {
+    "who": 0,
+    "t": "Non ti manca la macchina?"
+   },
+   {
+    "who": 1,
+    "t": "Per niente. Con il traffico di Milano ci mettevo un'ora e mezza."
+   },
+   {
+    "who": 0,
+    "t": "Sono contenta che tu stia bene."
+   },
+   {
+    "who": 1,
+    "t": "Grazie. Speriamo che continui così."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Al nuovo lavoro finisce alle sette.",
+    "ok": false,
+    "at": 3,
+    "why": "Artık beş buçukta bitiriyor."
+   },
+   {
+    "s": "Il venerdì può lavorare da casa.",
+    "ok": true,
+    "at": 3,
+    "why": "Il venerdì posso lavorare da casa diyor."
+   },
+   {
+    "s": "Va al lavoro in macchina.",
+    "ok": false,
+    "at": 5,
+    "why": "İşe trenle gidiyor."
+   },
+   {
+    "s": "Con la macchina ci metteva un'ora e mezza.",
+    "ok": true,
+    "at": 7,
+    "why": "Trafikte bir buçuk saat sürüyordu."
+   }
+  ]
+ },
+ {
+  "id": "it_b1_reclamo",
+  "lv": "B1",
+  "tr": "Otelde şikâyet",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Buongiorno. Sono il signor Kaya, della camera trecentoquattro."
+   },
+   {
+    "who": 1,
+    "t": "Buongiorno, signor Kaya. Mi dica."
+   },
+   {
+    "who": 0,
+    "t": "Stanotte non ho dormito per niente. L'aria condizionata non funziona e faceva un caldo terribile."
+   },
+   {
+    "who": 1,
+    "t": "Mi dispiace moltissimo. Mando subito un tecnico."
+   },
+   {
+    "who": 0,
+    "t": "Il problema è che stasera ho una riunione importante e vorrei riposare nel pomeriggio."
+   },
+   {
+    "who": 1,
+    "t": "Capisco. Allora le propongo un'altra camera al quinto piano, più tranquilla e con l'aria condizionata nuova."
+   },
+   {
+    "who": 0,
+    "t": "Perfetto. Posso spostarmi adesso?"
+   },
+   {
+    "who": 1,
+    "t": "Certo. E per scusarci, la colazione di domani è offerta dall'albergo."
+   },
+   {
+    "who": 0,
+    "t": "Molto gentile, grazie."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Il signor Kaya ha dormito male.",
+    "ok": true,
+    "at": 2,
+    "why": "Non ho dormito per niente diyor."
+   },
+   {
+    "s": "Il problema è il riscaldamento.",
+    "ok": false,
+    "at": 2,
+    "why": "Sorun ısıtma değil klima: l'aria condizionata."
+   },
+   {
+    "s": "Gli offrono una camera al quinto piano.",
+    "ok": true,
+    "at": 5,
+    "why": "Beşinci katta daha sakin bir oda öneriyor."
+   },
+   {
+    "s": "Domani deve pagare la colazione.",
+    "ok": false,
+    "at": 7,
+    "why": "Yarınki kahvaltı otelin ikramı."
+   }
+  ]
+ },
+ {
+  "id": "it_b1_cena",
+  "lv": "B1",
+  "tr": "Akşam yemeğine davet",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Pronto, Giulia? Sono Emre. Sabato sera io e mia moglie organizziamo una cena. Venite anche voi?"
+   },
+   {
+    "who": 1,
+    "t": "Che bello! Sabato... aspetta, controllo. Sì, siamo liberi."
+   },
+   {
+    "who": 0,
+    "t": "Perfetto. Cuciniamo piatti turchi, va bene per voi?"
+   },
+   {
+    "who": 1,
+    "t": "Benissimo, li adoro! Ma Marco non mangia la carne, te lo ricordi?"
+   },
+   {
+    "who": 0,
+    "t": "Sì, sì, me l'avevi detto. Prepariamo anche dei piatti vegetariani."
+   },
+   {
+    "who": 1,
+    "t": "Grazie. Portiamo noi il dolce?"
+   },
+   {
+    "who": 0,
+    "t": "Se volete, ma non è necessario. Magari portate del vino."
+   },
+   {
+    "who": 1,
+    "t": "D'accordo. A che ora?"
+   },
+   {
+    "who": 0,
+    "t": "Verso le otto. Vi mando l'indirizzo per messaggio."
+   }
+  ],
+  "qs": [
+   {
+    "s": "La cena è domenica sera.",
+    "ok": false,
+    "at": 0,
+    "why": "Yemek cumartesi akşamı: sabato sera."
+   },
+   {
+    "s": "Marco non mangia la carne.",
+    "ok": true,
+    "at": 3,
+    "why": "Marco et yemiyor."
+   },
+   {
+    "s": "Emre aveva dimenticato che Marco è vegetariano.",
+    "ok": false,
+    "at": 4,
+    "why": "Unutmamış: me l'avevi detto diyor."
+   },
+   {
+    "s": "Emre chiede di portare del vino.",
+    "ok": true,
+    "at": 6,
+    "why": "Magari portate del vino diyor."
+   },
+   {
+    "s": "La cena comincia verso le nove.",
+    "ok": false,
+    "at": 8,
+    "why": "Saat sekiz civarında: verso le otto."
+   }
+  ]
+ },
+ {
+  "id": "it_b1_meccanico",
+  "lv": "B1",
+  "tr": "Tamircide",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Buongiorno. La macchina fa un rumore strano quando freno."
+   },
+   {
+    "who": 1,
+    "t": "Da quanto tempo?"
+   },
+   {
+    "who": 0,
+    "t": "Da una settimana circa. All'inizio era leggero, adesso è più forte."
+   },
+   {
+    "who": 1,
+    "t": "Probabilmente sono i freni. Devo controllarli, ma credo che vadano cambiati."
+   },
+   {
+    "who": 0,
+    "t": "Quanto costerebbe?"
+   },
+   {
+    "who": 1,
+    "t": "Più o meno duecento euro, compreso il lavoro. Le faccio un preventivo preciso dopo il controllo."
+   },
+   {
+    "who": 0,
+    "t": "E quando sarebbe pronta?"
+   },
+   {
+    "who": 1,
+    "t": "Se me la lascia adesso, domani pomeriggio."
+   },
+   {
+    "who": 0,
+    "t": "Va bene. Mi chiama quando è pronta?"
+   },
+   {
+    "who": 1,
+    "t": "Certo. Mi lasci il suo numero."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Il rumore c'è da un mese.",
+    "ok": false,
+    "at": 2,
+    "why": "Yaklaşık bir haftadır var."
+   },
+   {
+    "s": "Il meccanico pensa che il problema siano i freni.",
+    "ok": true,
+    "at": 3,
+    "why": "Probabilmente sono i freni diyor."
+   },
+   {
+    "s": "La riparazione costa circa duecento euro.",
+    "ok": true,
+    "at": 5,
+    "why": "Più o meno duecento euro."
+   },
+   {
+    "s": "La macchina sarà pronta stasera.",
+    "ok": false,
+    "at": 7,
+    "why": "Yarın öğleden sonra hazır olacak."
+   }
+  ]
  }
 ]

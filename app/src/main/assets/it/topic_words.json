@@ -306,5 +306,131 @@
   "ex": "Vado in palestra due volte a settimana.",
   "tp": "daily",
   "lv": "A2"
+ },
+ {
+  "w": "la coincidenza",
+  "tr": "aktarma (bağlantılı sefer)",
+  "ex": "Ho perso la coincidenza per Bologna.",
+  "tp": "travel",
+  "lv": "B1"
+ },
+ {
+  "w": "il ritardo",
+  "tr": "gecikme",
+  "ex": "Il volo ha due ore di ritardo.",
+  "tp": "travel",
+  "lv": "B1"
+ },
+ {
+  "w": "l'autostrada",
+  "tr": "otoyol",
+  "ex": "In autostrada c'è molto traffico.",
+  "tp": "travel",
+  "lv": "B1"
+ },
+ {
+  "w": "il pedaggio",
+  "tr": "otoyol ücreti",
+  "ex": "Il pedaggio costa dieci euro.",
+  "tp": "travel",
+  "lv": "B1"
+ },
+ {
+  "w": "il distributore",
+  "tr": "benzin istasyonu",
+  "ex": "Mi fermo al distributore a fare benzina.",
+  "tp": "travel",
+  "lv": "B1"
+ },
+ {
+  "w": "la carta d'imbarco",
+  "tr": "biniş kartı",
+  "ex": "Mostri la carta d'imbarco, per favore.",
+  "tp": "travel",
+  "lv": "B1"
+ },
+ {
+  "w": "la scadenza",
+  "tr": "son tarih",
+  "ex": "La scadenza del progetto è venerdì.",
+  "tp": "business",
+  "lv": "B1"
+ },
+ {
+  "w": "la riunione online",
+  "tr": "çevrim içi toplantı",
+  "ex": "Ho una riunione online alle dieci.",
+  "tp": "business",
+  "lv": "B1"
+ },
+ {
+  "w": "il preventivo",
+  "tr": "fiyat teklifi",
+  "ex": "Ci mandi un preventivo entro lunedì?",
+  "tp": "business",
+  "lv": "B1"
+ },
+ {
+  "w": "la fattura",
+  "tr": "fatura",
+  "ex": "La fattura è arrivata ieri.",
+  "tp": "business",
+  "lv": "B1"
+ },
+ {
+  "w": "il fornitore",
+  "tr": "tedarikçi",
+  "ex": "Il fornitore ha consegnato in ritardo.",
+  "tp": "business",
+  "lv": "B1"
+ },
+ {
+  "w": "assumere",
+  "tr": "işe almak",
+  "ex": "L'azienda vuole assumere due ingegneri.",
+  "tp": "business",
+  "lv": "B1"
+ },
+ {
+  "w": "il colloquio",
+  "tr": "iş görüşmesi",
+  "ex": "Domani ho un colloquio di lavoro.",
+  "tp": "business",
+  "lv": "B1"
+ },
+ {
+  "w": "il trasloco",
+  "tr": "taşınma",
+  "ex": "Il trasloco è sabato prossimo.",
+  "tp": "daily",
+  "lv": "B1"
+ },
+ {
+  "w": "l'affitto",
+  "tr": "kira",
+  "ex": "L'affitto è aumentato quest'anno.",
+  "tp": "daily",
+  "lv": "B1"
+ },
+ {
+  "w": "la bolletta",
+  "tr": "fatura (elektrik, su)",
+  "ex": "La bolletta della luce è molto alta.",
+  "tp": "daily",
+  "lv": "B1"
+ },
+ {
+  "w": "il vicinato",
+  "tr": "komşuluk, mahalle",
+  "ex": "Nel nostro vicinato ci conosciamo tutti.",
+  "tp": "daily",
+  "lv": "B1"
+ },
+ {
+  "w": "fare due chiacchiere",
+  "tr": "biraz sohbet etmek",
+  "ex": "Ci fermiamo a fare due chiacchiere al bar.",
+  "tp": "daily",
+  "lv": "B1"
  }
 ]
