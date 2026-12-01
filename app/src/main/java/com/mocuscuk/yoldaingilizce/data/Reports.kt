@@ -224,7 +224,7 @@ object Reports {
         Skill.VOCAB -> "bir hafta sonra sorulan kelimeleri hatırlama oranın yüzde $rate"
         Skill.GRAMMAR -> "ilk kez gördüğün gramer cümlelerinde başarın yüzde $rate"
         Skill.LISTENING -> "dinleme sorularında başarın yüzde $rate"
-        Skill.SPEAKING -> "Türkçeden İngilizceye cümlelerde başarın yüzde $rate"
+        Skill.SPEAKING -> "Türkçeden ${learning.dat} cümlelerde başarın yüzde $rate"
         Skill.COMMUNICATION -> "senaryolarda hedefe ulaşma oranın yüzde $rate"
     }
 
@@ -317,7 +317,7 @@ object Reports {
                 lines += when (focus) {
                     Skill.COMMUNICATION -> "Geçen hafta hiç senaryo oynamadın."
                     Skill.LISTENING -> "Geçen hafta hiç dinleme yapmadın."
-                    Skill.SPEAKING -> "Geçen hafta hiç Türkçeden İngilizceye cümle kurmadın."
+                    Skill.SPEAKING -> "Geçen hafta hiç Türkçeden ${learning.dat} cümle kurmadın."
                     Skill.GRAMMAR -> "Geçen hafta yeni gramer cümlesi çalışmadın."
                     Skill.VOCAB -> "Geçen hafta bir hafta önceki kelimeleri tekrar etmedin."
                 }

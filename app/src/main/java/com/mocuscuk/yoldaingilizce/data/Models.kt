@@ -20,8 +20,8 @@ data class Word(
 /** A word theme the learner can pick. */
 data class WordTopic(val id: String, val tr: String, val en: String)
 
-val WORD_TOPICS = listOf(
-    WordTopic("business", "İş İngilizcesi", "work, office and business"),
+val WORD_TOPICS: List<WordTopic> get() = listOf(
+    WordTopic("business", "İş ${learning.poss}", "work, office and business"),
     WordTopic("travel", "Seyahat", "travel, hotels, airports and getting around"),
     WordTopic("daily", "Günlük konuşma", "everyday conversation, shopping, home and friends"),
 )

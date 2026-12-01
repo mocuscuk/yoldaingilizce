@@ -4,6 +4,7 @@ import com.mocuscuk.yoldaingilizce.audio.Lang
 import com.mocuscuk.yoldaingilizce.data.ErrorBook
 import com.mocuscuk.yoldaingilizce.data.ErrorEntry
 import com.mocuscuk.yoldaingilizce.data.Skill
+import com.mocuscuk.yoldaingilizce.data.learning
 import kotlin.random.Random
 
 /** Thinking time before the right sentence is read, when the answer is not heard by voice. */
@@ -91,8 +92,8 @@ private enum class ReviewAnswer { RIGHT, WRONG, NONE, DELETED }
 /** "Say it in English." */
 private suspend fun LessonContext.recallQuestion(entry: ErrorEntry, hint: Boolean): ReviewAnswer {
     clearInput()
-    show("İngilizcesi ne?", entry.tr)
-    tr(if (hint) "Bu cümleyi İngilizce söyle." else "İngilizce söyle.")
+    show("${learning.poss} ne?", entry.tr)
+    tr(if (hint) "Bu cümleyi ${learning.nameTr} söyle." else "${learning.nameTr} söyle.")
     tr(entry.tr)
     var heardRight = false
     if (voiceOn) {

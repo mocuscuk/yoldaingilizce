@@ -5,6 +5,7 @@ import com.mocuscuk.yoldaingilizce.data.ProgressStore
 import com.mocuscuk.yoldaingilizce.data.Skill
 import com.mocuscuk.yoldaingilizce.data.SkillScores
 import com.mocuscuk.yoldaingilizce.data.TripSummary
+import com.mocuscuk.yoldaingilizce.data.learning
 
 /** End of the drive: what you did on this trip and your daily streak, read aloud. */
 suspend fun LessonContext.tripSummary() {
@@ -37,9 +38,9 @@ fun tripLines(t: TripSummary): List<String> = buildList {
         if (t.newWords > 0) add("${t.newWords} yeni kelimeyle tanıştın.")
     }
     if (t.grammar > 0) add("Gramerde ${t.grammar} sorudan ${t.grammarRight} tanesi doğru.")
-    if (t.built > 0) add("Türkçeden İngilizceye ${t.built} cümle kurdun, ${t.builtRight} tanesi doğru.")
+    if (t.built > 0) add("Türkçeden ${learning.dat} ${t.built} cümle kurdun, ${t.builtRight} tanesi doğru.")
     if (t.listening > 0) add("Dinlemede ${t.listening} sorudan ${t.listeningRight} tanesi doğru.")
-    if (t.chatTurns > 0) add("Sohbette ${t.chatTurns} kez İngilizce cevap verdin.")
+    if (t.chatTurns > 0) add("Sohbette ${t.chatTurns} kez ${learning.nameTr} cevap verdin.")
     if (t.scenarios > 0) add(
         if (t.scenarios == 1) (if (t.scenariosReached == 1) "Bir senaryo oynadın ve hedefe ulaştın." else "Bir senaryo oynadın.")
         else "${t.scenarios} senaryo oynadın, ${t.scenariosReached} tanesinde hedefe ulaştın."

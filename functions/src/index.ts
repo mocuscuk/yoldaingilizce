@@ -30,10 +30,12 @@ const PRICES: Record<string, [number, number]> = {
 
 /** Tokens and dollars spent while answering one call of the app. */
 type Usage = { input: number; output: number; cost: number };
-const spent = new AsyncLocalStorage<Usage>();
+/** What one call of the app needs everywhere: the language being learned, and the money spent so far. */
+type Call = { language: string; usage: Usage };
+const current = new AsyncLocalStorage<Call>();
 
 function record(model: string, input: number, output: number) {
-  const u = spent.getStore();
+  const u = current.getStore()?.usage;
   if (!u) return;
   const [inPrice, outPrice] = PRICES[model] ?? PRICES[MODEL];
   u.input += input;
@@ -45,7 +47,7 @@ const LEVELS = ["A1", "A2", "B1", "B2", "C1"] as const;
 const WordBatch = z.object({
   words: z.array(
     z.object({
-      w: z.string().describe("English word or short phrase"),
+      w: z.string().describe("Word or short phrase in the target language"),
       tr: z.string().describe("Short Turkish meaning, 1-3 words"),
       ex: z.string().describe("Short natural example sentence"),
       lv: z.enum(LEVELS),
@@ -67,9 +69,9 @@ const GrammarBatch = z.object({
 const ChatTurn = z.object({
   fixed: z
     .string()
-    .describe("The learner's last sentence rewritten as natural, correct English; empty if it was already fine"),
+    .describe("The learner's last sentence rewritten as natural, correct target language; empty if it was already fine"),
   note: z.string().describe("One short Turkish sentence explaining the main correction; empty when fixed is empty"),
-  reply: z.string().describe("Your next spoken line in English: react briefly and ask one simple question"),
+  reply: z.string().describe("Your next spoken line in the target language: react briefly and ask one simple question"),
   tr: z.string().describe("Natural Turkish meaning of the fixed sentence; empty when fixed is empty"),
   rule: z
     .string()
@@ -80,7 +82,7 @@ const BuildBatch = z.object({
   items: z.array(
     z.object({
       tr: z.string().describe("Natural Turkish sentence, 5 to 10 words"),
-      en: z.string().describe("A natural English translation that uses the grammar topic"),
+      en: z.string().describe("A natural translation into the target language that uses the grammar topic"),
     }),
   ),
 });
@@ -97,7 +99,7 @@ const DialogueBatch = z.object({
       ),
       qs: z.array(
         z.object({
-          s: z.string().describe("An English statement about the dialogue"),
+          s: z.string().describe("A statement in the target language about the dialogue"),
           ok: z.boolean().describe("true if the statement is true according to the dialogue"),
           at: z.number().int().describe("0-based index of the line that shows the answer"),
           why: z.string().describe("One short Turkish sentence giving the correct fact from the dialogue"),
@@ -108,7 +110,7 @@ const DialogueBatch = z.object({
 });
 
 const BuildCheck = z.object({
-  ok: z.boolean().describe("true if the learner's English says the same thing correctly"),
+  ok: z.boolean().describe("true if the learner's sentence in the target language says the same thing correctly"),
   fixed: z
     .string()
     .describe("The learner's sentence corrected (as close to their words as possible); empty when ok is true"),
@@ -132,7 +134,7 @@ const WordCheck = z.object({
       meaning: z.boolean().describe("true if tr is a correct, common Turkish meaning of the word"),
       example: z
         .boolean()
-        .describe("true if ex is correct, natural English and uses the word with that meaning"),
+        .describe("true if ex is correct, natural target language and uses the word with that meaning"),
       level: z.boolean().describe("true if the word fits the stated CEFR level or one level next to it"),
     }),
   ),
@@ -152,8 +154,8 @@ const TranslationCheck = z.object({
     z.object({
       index: z.number().int().describe("0-based pair number"),
       turkish: z.boolean().describe("true if the Turkish is natural and has one clear meaning"),
-      english: z.boolean().describe("true if the English is correct, natural and says the same thing"),
-      topic: z.boolean().describe("true if the English uses the grammar topic"),
+      english: z.boolean().describe("true if the translation is correct, natural and says the same thing"),
+      topic: z.boolean().describe("true if the translation uses the grammar topic"),
     }),
   ),
 });
@@ -162,7 +164,7 @@ const TranslationCheck = z.object({
 const DIALOGUE_WORDS: Record<(typeof LEVELS)[number], string> = {
   A1: "50 to 80 words, very short and simple sentences",
   A2: "70 to 100 words, short everyday sentences",
-  B1: "100 to 140 words, natural everyday English",
+  B1: "100 to 140 words, natural everyday language",
   B2: "120 to 170 words, natural speech with some idioms and longer turns",
   C1: "140 to 190 words, fully natural, fast-moving speech with idioms, opinions and implied meaning",
 };
@@ -170,16 +172,16 @@ const DIALOGUE_WORDS: Record<(typeof LEVELS)[number], string> = {
 const ScenarioTurn = z.object({
   fixed: z
     .string()
-    .describe("The learner's last sentence rewritten as natural, correct English; empty if it was already fine"),
+    .describe("The learner's last sentence rewritten as natural, correct target language; empty if it was already fine"),
   note: z.string().describe("One short Turkish sentence explaining the main correction; empty when fixed is empty"),
   tr: z.string().describe("Natural Turkish meaning of the fixed sentence; empty when fixed is empty"),
   rule: z
     .string()
     .describe("Two to four English words naming the rule behind the correction, like past simple; empty when fixed is empty"),
-  reply: z.string().describe("Your next spoken line in character, in English, one or two short sentences"),
+  reply: z.string().describe("Your next spoken line in character, in the target language, one or two short sentences"),
   hint: z
     .string()
-    .describe("One short English sentence the learner could say next to move toward the goal, at their level"),
+    .describe("One short sentence in the target language the learner could say next to move toward the goal, at their level"),
   goalMet: z.boolean().describe("true when the learner has now fully reached the goal of the scene"),
   unclear: z.boolean().describe("true when the learner's last line makes no sense, probably a speech recognition error"),
 });
@@ -192,17 +194,35 @@ const ScenarioEnd = z.object({
   tips: z
     .array(
       z.object({
-        fixed: z.string().describe("A correct English sentence the learner should remember"),
+        fixed: z.string().describe("A correct sentence in the target language the learner should remember"),
         note: z.string().describe("One short Turkish sentence explaining it"),
       }),
     )
     .describe("At most two of the most useful corrections; empty if there were none"),
 });
 
-const SYSTEM =
-  "You write content for a Turkish adult learning English by listening while driving. " +
-  "Everything will be read aloud by text-to-speech, so avoid symbols, brackets, abbreviations " +
-  "and anything that only makes sense on screen. Keep sentences short, natural and everyday.";
+/** Languages the app teaches, by the code it sends. Older apps send none: English. */
+const LANGUAGES: Record<string, string> = {
+  en: "English",
+  it: "Italian",
+  el: "Greek",
+  es: "Spanish",
+  de: "German",
+};
+
+/** Name of the language being learned in this request. */
+function target(data: Record<string, unknown>): string {
+  return LANGUAGES[typeof data.language === "string" ? data.language : "en"] ?? "English";
+}
+
+function system(language: string): string {
+  return (
+    `You write content for a Turkish adult learning ${language} by listening while driving. ` +
+    `"The target language" always means ${language}; explanations for the learner are in Turkish. ` +
+    "Everything will be read aloud by text-to-speech, so avoid symbols, brackets, abbreviations " +
+    "and anything that only makes sense on screen. Keep sentences short, natural and everyday."
+  );
+}
 
 export const tutor = onCall(
   {
@@ -228,7 +248,7 @@ export const tutor = onCall(
     const client = new Anthropic({ apiKey: ANTHROPIC_API_KEY.value() });
 
     const used: Usage = { input: 0, output: 0, cost: 0 };
-    const json = await spent.run(used, () => run(client, data));
+    const json = await current.run({ language: target(data), usage: used }, () => run(client, data));
     return { json, usage: used };
   },
 );
@@ -343,6 +363,7 @@ function shuffled<T>(items: T[]): T[] {
 }
 
 async function words(client: Anthropic, data: Record<string, unknown>) {
+  const L = target(data);
   const lv = level(data.level);
   const n = count(data.count, 40);
   const exclude = Array.isArray(data.exclude)
@@ -351,10 +372,10 @@ async function words(client: Anthropic, data: Record<string, unknown>) {
   const topic = text(data.topic, 100);
   const me = learner(data);
   const theme = topic
-    ? `that are most useful for the theme "${topic}" (words, phrasal verbs or short set phrases), most useful first. `
-    : `that belong to the 3000 most frequently used words of everyday English, most frequent first. `;
+    ? `that are most useful for the theme "${topic}" (words, ${L === "${L}" ? "phrasal verbs" : "short expressions"} or short set phrases), most useful first. `
+    : `that belong to the 3000 most frequently used words of everyday ${L}, most frequent first. `;
   const prompt =
-    `List ${n} English words or common phrasal verbs at CEFR level ${lv} ` +
+    `List ${n} ${L} words or common ${L === "${L}" ? "phrasal verbs" : "short set phrases"} at CEFR level ${lv} ` +
     theme +
     `Do not include any of these words the learner already has: ${exclude.join(", ")}.\n` +
     `For each give: w (the word), tr (its most common Turkish meaning, 1 to 3 words), ` +
@@ -373,9 +394,9 @@ async function words(client: Anthropic, data: Record<string, unknown>) {
   const table = list.map((w, i) => `${i}. word: ${w.w} | Turkish: ${w.tr} | example: ${w.ex}`).join("\n");
   const verdict = await ask(
     client,
-    `Check these vocabulary cards for a Turkish learner of English at CEFR level ${lv}. For each card say ` +
+    `Check these vocabulary cards for a Turkish learner of ${L} at CEFR level ${lv}. For each card say ` +
       `whether the Turkish is a correct, common meaning of the word, whether the example sentence is correct, ` +
-      `natural English that uses the word with that meaning, and whether the word fits level ${lv} or one level ` +
+      `natural ${L} that uses the word with that meaning, and whether the word fits level ${lv} or one level ` +
       `next to it. Be strict: if in doubt, answer false.\n\n${table}`,
     WordCheck,
   );
@@ -392,13 +413,14 @@ function personal(me: Learner | null, use: string, withErrors = true): string {
 }
 
 async function grammar(client: Anthropic, data: Record<string, unknown>) {
+  const L = target(data);
   const lv = level(data.level);
   const n = count(data.count, 20);
   const topic = text(data.topic);
   const topicTr = text(data.topicTr);
   const me = learner(data);
   const prompt =
-    `Write ${n} short spoken English sentences that test the grammar topic "${topic}" ` +
+    `Write ${n} short spoken ${L} sentences that test the grammar topic "${topic}" ` +
     `(Turkish: ${topicTr}) at CEFR level ${lv}. The learner hears one sentence and says whether it is ` +
     `correct. Make about half of them correct and half contain exactly one typical mistake a Turkish ` +
     `speaker makes on this topic. Sentences at most 12 words, about work, commuting, family and daily life. ` +
@@ -420,7 +442,7 @@ async function grammar(client: Anthropic, data: Record<string, unknown>) {
   ]);
   const judged = await ask(
     client,
-    `Is each of these spoken English sentences grammatically correct and natural? Answer "correct", "wrong", ` +
+    `Is each of these spoken ${L} sentences grammatically correct and natural? Answer "correct", "wrong", ` +
       `or "unclear" if it depends on context or reasonable speakers would disagree. Ignore missing punctuation.\n\n` +
       pool.map((p, k) => `${k}. ${p.text}`).join("\n"),
     SentenceJudge,
@@ -434,6 +456,7 @@ async function grammar(client: Anthropic, data: Record<string, unknown>) {
 }
 
 async function sentences(client: Anthropic, data: Record<string, unknown>) {
+  const L = target(data);
   const lv = level(data.level);
   const n = count(data.count, 20);
   const topic = text(data.topic);
@@ -443,12 +466,12 @@ async function sentences(client: Anthropic, data: Record<string, unknown>) {
     : [];
   const me = learner(data);
   const prompt =
-    `Write ${n} short Turkish sentences for a Turkish adult at CEFR level ${lv} to say in English out loud ` +
+    `Write ${n} short Turkish sentences for a Turkish adult at CEFR level ${lv} to say in ${L} out loud ` +
     `while driving. Each sentence must practise the grammar topic "${topic}" (Turkish: ${topicTr}) and be ` +
     `5 to 10 words long, about work, commuting, family and daily life, with words at level ${lv} or easier. ` +
-    `Use plain, natural Turkish that has one clear English translation. ` +
+    `Use plain, natural Turkish that has one clear ${L} translation. ` +
     (exclude.length ? `Do not repeat these: ${exclude.join(" | ")}.\n` : "") +
-    `For each give: tr (the Turkish sentence) and en (the most natural English translation, using the topic).` +
+    `For each give: tr (the Turkish sentence) and en (the most natural ${L} translation, using the topic).` +
     personal(
       me,
       `Where it fits naturally, build some sentences around the words they keep forgetting and around the ` +
@@ -458,12 +481,12 @@ async function sentences(client: Anthropic, data: Record<string, unknown>) {
   const list = batch.items.slice(0, n).filter((b) => b.tr && b.en);
   if (list.length === 0) return { items: [] };
 
-  const pairs = list.map((b, i) => `${i}. Turkish: ${b.tr}\n   English: ${b.en}`).join("\n");
+  const pairs = list.map((b, i) => `${i}. Turkish: ${b.tr}\n   ${L}: ${b.en}`).join("\n");
   const verdict = await ask(
     client,
-    `Check these Turkish sentences and their English translations, written for a learner practising the grammar ` +
+    `Check these Turkish sentences and their ${L} translations, written for a learner practising the grammar ` +
       `topic "${topic}". For each pair say whether the Turkish is natural with one clear meaning, whether the ` +
-      `English is correct, natural and says the same thing, and whether the English uses the topic. ` +
+      `${L} is correct, natural and says the same thing, and whether the ${L} uses the topic. ` +
       `Be strict: if in doubt, answer false.\n\n${pairs}`,
     TranslationCheck,
   );
@@ -474,6 +497,7 @@ async function sentences(client: Anthropic, data: Record<string, unknown>) {
 }
 
 async function check(client: Anthropic, data: Record<string, unknown>) {
+  const L = target(data);
   const lv = level(data.level);
   const tr = text(data.tr, 300);
   const en = text(data.en, 300);
@@ -482,13 +506,13 @@ async function check(client: Anthropic, data: Record<string, unknown>) {
     ? data.said.filter((s): s is string => typeof s === "string").slice(0, 3).map((s) => s.slice(0, 300))
     : [];
   const prompt =
-    `A Turkish learner of English at CEFR level ${lv} heard this Turkish sentence and said it in English.\n` +
+    `A Turkish learner of ${L} at CEFR level ${lv} heard this Turkish sentence and said it in ${L}.\n` +
     `Turkish: ${tr}\n` +
     `One good answer: ${en}\n` +
     (topic ? `Grammar topic being practised: ${topic}\n` : "") +
     `What speech recognition heard (best guess first, the others are alternatives of the same speech):\n` +
     said.map((s, i) => `${i + 1}. ${s}`).join("\n") +
-    `\n\nDecide if the learner's English correctly says the same thing. Any natural, correct wording counts, ` +
+    `\n\nDecide if the learner's ${L} correctly says the same thing. Any natural, correct wording counts, ` +
     `it does not have to match the good answer. Ignore punctuation, capital letters and obvious speech ` +
     `recognition slips (if any alternative is right, it is right). If it is wrong, put the learner's sentence ` +
     `corrected, staying as close to their words as possible, in "fixed", and explain the main mistake in one ` +
@@ -505,19 +529,20 @@ async function check(client: Anthropic, data: Record<string, unknown>) {
  * from the dialogue alone. Only dialogues where every answer matches are returned.
  */
 async function listening(client: Anthropic, data: Record<string, unknown>) {
+  const L = target(data);
   const lv = level(data.level);
   const n = count(data.count, 4);
   const avoid = Array.isArray(data.avoid)
     ? data.avoid.filter((t): t is string => typeof t === "string").slice(-60).map((t) => t.slice(0, 60))
     : [];
   const prompt =
-    `Write ${n} different two-person English dialogues for listening practice at CEFR level ${lv}. ` +
+    `Write ${n} different two-person ${L} dialogues for listening practice at CEFR level ${lv}. ` +
     `Each is ${DIALOGUE_WORDS[lv]} in total, 6 to 12 lines, speakers alternate between 0 and 1. ` +
     `Situations an adult meets at work, while travelling, shopping, at home, with friends or on the phone. ` +
     `Never use names that need spelling, numbers written as digits, symbols or anything that only makes sense on screen; ` +
     `write numbers and times as words. ` +
     (avoid.length ? `Choose situations different from these Turkish titles: ${avoid.join(", ")}. ` : "") +
-    `For each dialogue give tr (a 2 to 4 word Turkish title), lines, and qs: exactly 4 short English statements ` +
+    `For each dialogue give tr (a 2 to 4 word Turkish title), lines, and qs: exactly 4 short ${L} statements ` +
     `about details in the dialogue, 2 true and 2 false, in mixed order, each clearly answerable from one line ` +
     `(give its 0-based index in at). False statements must change one detail heard in the dialogue (a time, place, ` +
     `person, reason or opinion), never something that was simply not mentioned. ` +
@@ -568,6 +593,7 @@ function mergeFocus(value: unknown, me: Learner | null): string[] {
 }
 
 async function chat(client: Anthropic, data: Record<string, unknown>) {
+  const L = target(data);
   const lv = level(data.level);
   const topic = text(data.topic, 100);
   const history = Array.isArray(data.history)
@@ -594,7 +620,7 @@ async function chat(client: Anthropic, data: Record<string, unknown>) {
       ? `They are currently studying the grammar topic "${grammarTopic}"; now and then ask a question that invites it. `
       : "");
   const prompt =
-    `You are a friendly English conversation partner for a Turkish adult at CEFR level ${lv}. ` +
+    `You are a friendly ${L} conversation partner for a Turkish adult at CEFR level ${lv}. ` +
     `The learner is driving, so everything is spoken: keep it light and easy, never ask them to look ` +
     `at, read or write anything, and avoid stressful or emotional subjects. ` +
     (topic ? `Prefer the theme: ${topic}. ` : `Talk about everyday life: work, commuting, family, plans, hobbies. `) +
@@ -641,6 +667,7 @@ function scene(data: Record<string, unknown>) {
 }
 
 async function scenario(client: Anthropic, data: Record<string, unknown>) {
+  const L = target(data);
   const lv = level(data.level);
   const { role, setting, goal } = scene(data);
   const history = turns(data.history, 20);
@@ -666,7 +693,7 @@ async function scenario(client: Anthropic, data: Record<string, unknown>) {
       ? `This is the learner's last turn: whatever happened, close the scene politely in your reply. `
       : `The learner has about ${left} more turns, so move the scene along and do not drag it out. `;
   const prompt =
-    `Role play for a Turkish adult learning English at CEFR level ${lv}. They are driving, so everything is ` +
+    `Role play for a Turkish adult learning ${L} at CEFR level ${lv}. They are driving, so everything is ` +
     `spoken: never ask them to look at, read or write anything.\n` +
     `You play: ${role}. Situation: ${setting}\n` +
     `The learner's goal (they know it): ${goal}.\n` +
@@ -698,13 +725,14 @@ async function scenario(client: Anthropic, data: Record<string, unknown>) {
 }
 
 async function scenarioEnd(client: Anthropic, data: Record<string, unknown>) {
+  const L = target(data);
   const lv = level(data.level);
   const { role, setting, goal } = scene(data);
   const history = turns(data.history, 24);
   const fixes = Array.isArray(data.fixes) ? data.fixes.map((f) => text(f, 200)).filter(Boolean).slice(0, 8) : [];
   const transcript = history.map((t) => `${t.who}: ${t.text}`).join("\n") || "(nothing was said)";
   const prompt =
-    `A Turkish adult at CEFR level ${lv} just did a spoken English role play while driving. ` +
+    `A Turkish adult at CEFR level ${lv} just did a spoken ${L} role play while driving. ` +
     `The partner played ${role}. Situation: ${setting} The learner's goal: ${goal}.\n\n` +
     `Transcript (the learner's lines come from speech recognition):\n${transcript}\n\n` +
     (fixes.length
@@ -728,7 +756,7 @@ async function ask<T extends z.ZodType>(client: Anthropic, prompt: string, schem
       max_tokens: 16000,
       betas: ["server-side-fallback-2026-07-01"],
       fallbacks: "default",
-      system: SYSTEM,
+      system: system(current.getStore()?.language ?? "English"),
       output_config: { effort: "low", format: betaZodOutputFormat(schema) },
       messages: [{ role: "user", content: prompt }],
     });
