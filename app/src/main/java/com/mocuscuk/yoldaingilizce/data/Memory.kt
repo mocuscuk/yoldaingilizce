@@ -86,8 +86,7 @@ object ErrorBook {
     const val MAX_RECENT = 60
 
     /** Lower case letters and digits only, single spaces. "Yesterday, I went!" -> "yesterday i went". */
-    fun normalize(s: String): String =
-        s.lowercase().replace("’", "'").replace(Regex("[^a-z0-9' ]"), " ").replace(Regex("\\s+"), " ").trim()
+    fun normalize(s: String): String = plain(s)
 
     /** True when the two sentences only differ in punctuation or capitals. */
     fun same(a: String, b: String): Boolean = normalize(a) == normalize(b)

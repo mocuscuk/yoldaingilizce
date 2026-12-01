@@ -6,6 +6,7 @@ import com.mocuscuk.yoldaingilizce.audio.VoiceCommands
 import com.mocuscuk.yoldaingilizce.data.ErrorBook
 import com.mocuscuk.yoldaingilizce.data.Skill
 import com.mocuscuk.yoldaingilizce.data.learning
+import com.mocuscuk.yoldaingilizce.data.plain
 import com.mocuscuk.yoldaingilizce.data.wordTopic
 import kotlinx.coroutines.CancellationException
 
@@ -124,6 +125,6 @@ private suspend fun LessonContext.askTutor(history: List<Pair<String, String>>):
 }
 
 private fun sameSentence(a: String, b: String): Boolean {
-    fun norm(s: String) = s.lowercase().replace(Regex("[^a-z0-9 ]"), "").replace(Regex("\\s+"), " ").trim()
+    fun norm(s: String) = plain(s).replace("'", "")
     return norm(a) == norm(b)
 }

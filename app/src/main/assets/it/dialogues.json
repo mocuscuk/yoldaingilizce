@@ -1,0 +1,335 @@
+[
+ {
+  "id": "it_a1_bar",
+  "lv": "A1",
+  "tr": "Barda sipariş",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Buongiorno. Cosa prende?"
+   },
+   {
+    "who": 1,
+    "t": "Buongiorno. Un cappuccino, per favore."
+   },
+   {
+    "who": 0,
+    "t": "Qualcosa da mangiare?"
+   },
+   {
+    "who": 1,
+    "t": "Sì, un cornetto alla crema."
+   },
+   {
+    "who": 0,
+    "t": "Mi dispiace, alla crema non ci sono più. Abbiamo cornetti al cioccolato."
+   },
+   {
+    "who": 1,
+    "t": "Va bene, al cioccolato. Quanto costa?"
+   },
+   {
+    "who": 0,
+    "t": "Tre euro e cinquanta."
+   },
+   {
+    "who": 1,
+    "t": "Ecco a lei. Grazie, buona giornata."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Il signore prende un cappuccino.",
+    "ok": true,
+    "at": 1,
+    "why": "Un cappuccino, per favore diyor."
+   },
+   {
+    "s": "Ci sono cornetti alla crema.",
+    "ok": false,
+    "at": 4,
+    "why": "Kremalı kalmamış, sadece çikolatalı var."
+   },
+   {
+    "s": "Il signore prende un cornetto al cioccolato.",
+    "ok": true,
+    "at": 5,
+    "why": "Va bene, al cioccolato diyor."
+   },
+   {
+    "s": "Paga cinque euro.",
+    "ok": false,
+    "at": 6,
+    "why": "Üç buçuk euro ödüyor: tre euro e cinquanta."
+   }
+  ]
+ },
+ {
+  "id": "it_a1_famiglia",
+  "lv": "A1",
+  "tr": "Aile fotoğrafı",
+  "lines": [
+   {
+    "who": 0,
+    "t": "È una foto della tua famiglia?"
+   },
+   {
+    "who": 1,
+    "t": "Sì. Questa è mia moglie, Laura."
+   },
+   {
+    "who": 0,
+    "t": "E il bambino chi è?"
+   },
+   {
+    "who": 1,
+    "t": "È mio figlio, Matteo. Ha otto anni."
+   },
+   {
+    "who": 0,
+    "t": "E la bambina?"
+   },
+   {
+    "who": 1,
+    "t": "È mia figlia, Sofia. Ha cinque anni."
+   },
+   {
+    "who": 0,
+    "t": "Avete un cane?"
+   },
+   {
+    "who": 1,
+    "t": "No, abbiamo un gatto. Si chiama Neve."
+   },
+   {
+    "who": 0,
+    "t": "Un gatto bianco?"
+   },
+   {
+    "who": 1,
+    "t": "Sì, tutto bianco."
+   }
+  ],
+  "qs": [
+   {
+    "s": "La moglie si chiama Laura.",
+    "ok": true,
+    "at": 1,
+    "why": "Questa è mia moglie, Laura diyor."
+   },
+   {
+    "s": "Matteo ha cinque anni.",
+    "ok": false,
+    "at": 3,
+    "why": "Matteo sekiz yaşında, beş yaşında olan Sofia."
+   },
+   {
+    "s": "La famiglia ha un cane.",
+    "ok": false,
+    "at": 7,
+    "why": "Köpekleri yok, bir kedileri var."
+   },
+   {
+    "s": "Il gatto è bianco.",
+    "ok": true,
+    "at": 9,
+    "why": "Tutto bianco, yani bembeyaz."
+   }
+  ]
+ },
+ {
+  "id": "it_a1_strada",
+  "lv": "A1",
+  "tr": "Yol sormak",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Scusi, dov'è la stazione?"
+   },
+   {
+    "who": 1,
+    "t": "La stazione? È vicino. Va dritto per questa strada."
+   },
+   {
+    "who": 0,
+    "t": "Dritto, va bene. E poi?"
+   },
+   {
+    "who": 1,
+    "t": "Poi a destra, dopo la farmacia."
+   },
+   {
+    "who": 0,
+    "t": "È lontano a piedi?"
+   },
+   {
+    "who": 1,
+    "t": "No, dieci minuti."
+   },
+   {
+    "who": 0,
+    "t": "Grazie mille."
+   },
+   {
+    "who": 1,
+    "t": "Prego, buona giornata."
+   }
+  ],
+  "qs": [
+   {
+    "s": "La stazione è lontana.",
+    "ok": false,
+    "at": 1,
+    "why": "È vicino diyor, yani yakın."
+   },
+   {
+    "s": "Dopo la farmacia deve girare a destra.",
+    "ok": true,
+    "at": 3,
+    "why": "Poi a destra, dopo la farmacia diyor."
+   },
+   {
+    "s": "A piedi ci vogliono dieci minuti.",
+    "ok": true,
+    "at": 5,
+    "why": "No, dieci minuti diyor."
+   },
+   {
+    "s": "Deve girare a sinistra.",
+    "ok": false,
+    "at": 3,
+    "why": "Sola değil sağa dönmeli: a destra."
+   }
+  ]
+ },
+ {
+  "id": "it_a1_albergo",
+  "lv": "A1",
+  "tr": "Otelde",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Buonasera. Ho una prenotazione. Mi chiamo Demir."
+   },
+   {
+    "who": 1,
+    "t": "Buonasera, signor Demir. Una camera singola per due notti?"
+   },
+   {
+    "who": 0,
+    "t": "Sì, esatto."
+   },
+   {
+    "who": 1,
+    "t": "Ecco la chiave. È la camera quarantadue, al quarto piano."
+   },
+   {
+    "who": 0,
+    "t": "A che ora è la colazione?"
+   },
+   {
+    "who": 1,
+    "t": "Dalle sette alle dieci, al piano terra."
+   },
+   {
+    "who": 0,
+    "t": "C'è il wifi in camera?"
+   },
+   {
+    "who": 1,
+    "t": "Sì, la password è sulla chiave."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Il signore resta due notti.",
+    "ok": true,
+    "at": 1,
+    "why": "Una camera singola per due notti diyor."
+   },
+   {
+    "s": "La camera è al secondo piano.",
+    "ok": false,
+    "at": 3,
+    "why": "Oda dördüncü katta: al quarto piano."
+   },
+   {
+    "s": "La colazione comincia alle sette.",
+    "ok": true,
+    "at": 5,
+    "why": "Dalle sette alle dieci, yani yediden ona kadar."
+   },
+   {
+    "s": "In camera non c'è il wifi.",
+    "ok": false,
+    "at": 7,
+    "why": "Wifi var, şifre anahtarın üzerinde."
+   }
+  ]
+ },
+ {
+  "id": "it_a1_sabato",
+  "lv": "A1",
+  "tr": "Cumartesi planı",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Cosa fai sabato?"
+   },
+   {
+    "who": 1,
+    "t": "La mattina lavoro. Il pomeriggio sono libera."
+   },
+   {
+    "who": 0,
+    "t": "Andiamo al cinema?"
+   },
+   {
+    "who": 1,
+    "t": "Sì, bella idea. A che ora?"
+   },
+   {
+    "who": 0,
+    "t": "Il film comincia alle cinque."
+   },
+   {
+    "who": 1,
+    "t": "Perfetto. Ci vediamo davanti al cinema alle quattro e mezza."
+   },
+   {
+    "who": 0,
+    "t": "Va bene. A sabato!"
+   },
+   {
+    "who": 1,
+    "t": "Ciao, a sabato!"
+   }
+  ],
+  "qs": [
+   {
+    "s": "Lei lavora sabato mattina.",
+    "ok": true,
+    "at": 1,
+    "why": "La mattina lavoro diyor."
+   },
+   {
+    "s": "Vanno a teatro.",
+    "ok": false,
+    "at": 2,
+    "why": "Tiyatroya değil sinemaya gidiyorlar: al cinema."
+   },
+   {
+    "s": "Il film comincia alle cinque.",
+    "ok": true,
+    "at": 4,
+    "why": "Alle cinque, yani saat beşte başlıyor."
+   },
+   {
+    "s": "Si vedono alle cinque e mezza.",
+    "ok": false,
+    "at": 5,
+    "why": "Dört buçukta buluşuyorlar: alle quattro e mezza."
+   }
+  ]
+ }
+]

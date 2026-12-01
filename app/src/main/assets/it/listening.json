@@ -1,0 +1,110 @@
+[
+ {
+  "lv": "A1",
+  "en": "Ho due fratelli.",
+  "tr": "İki erkek kardeşim var.",
+  "wrong": [
+   "İki kız kardeşim var.",
+   "İki erkek kardeşi var."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Il negozio apre alle nove.",
+  "tr": "Dükkân dokuzda açılıyor.",
+  "wrong": [
+   "Dükkân dokuzda kapanıyor.",
+   "Dükkân onda açılıyor."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Non mi piace il tè.",
+  "tr": "Çayı sevmem.",
+  "wrong": [
+   "Kahveyi sevmem.",
+   "Çayı çok severim."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Mia madre abita a Roma.",
+  "tr": "Annem Roma'da yaşıyor.",
+  "wrong": [
+   "Babam Roma'da yaşıyor.",
+   "Annem Roma'ya gidiyor."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Siamo in ritardo.",
+  "tr": "Geç kaldık.",
+  "wrong": [
+   "Erken geldik.",
+   "Onlar geç kaldı."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "La camera è piccola.",
+  "tr": "Oda küçük.",
+  "wrong": [
+   "Oda büyük.",
+   "Ev küçük."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Prendo il treno delle otto.",
+  "tr": "Saat sekiz trenine biniyorum.",
+  "wrong": [
+   "Saat sekiz otobüsüne biniyorum.",
+   "Saat dokuz trenine biniyorum."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Hai fame?",
+  "tr": "Aç mısın?",
+  "wrong": [
+   "Susadın mı?",
+   "Yorgun musun?"
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "C'è un bar qui vicino.",
+  "tr": "Yakında bir bar var.",
+  "wrong": [
+   "Yakında bar yok.",
+   "Uzakta bir bar var."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Oggi fa freddo.",
+  "tr": "Bugün hava soğuk.",
+  "wrong": [
+   "Bugün hava sıcak.",
+   "Yarın hava soğuk."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Lavoro in un ufficio.",
+  "tr": "Bir ofiste çalışıyorum.",
+  "wrong": [
+   "Bir bankada çalışıyorum.",
+   "Bir ofiste çalışıyor."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Domani non lavoro.",
+  "tr": "Yarın çalışmıyorum.",
+  "wrong": [
+   "Bugün çalışmıyorum.",
+   "Yarın çalışıyorum."
+  ]
+ }
+]

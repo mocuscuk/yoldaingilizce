@@ -80,7 +80,7 @@ object Scenarios {
         ),
         Scenario(
             "flight", "Uçuş iptal oldu", "B1",
-            "an airline agent at the airport desk", "The learner's flight to London was just cancelled.",
+            "an airline agent at the airport desk", "The learner's flight home was just cancelled.",
             "get a seat on the next flight and ask about a meal or hotel voucher",
             "bir sonraki uçuşta yer almak ve yemek ya da otel kuponu istemek", "Ben havayolu şirketinin görevlisiyim.",
         ),

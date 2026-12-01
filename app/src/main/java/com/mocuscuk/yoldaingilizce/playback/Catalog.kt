@@ -13,6 +13,7 @@ object Catalog {
     const val ROOT = "root"
     const val TOPICS = "topics"
     const val SCENARIOS = "scenarios"
+    const val LANGUAGES = "languages"
 
     private val entries get() = listOf(
         Triple(Lessons.JOURNEY, "Yolculuk modu", "Kelime ve gramer, sırayla"),
@@ -33,6 +34,12 @@ object Catalog {
     val root: MediaItem = folder(ROOT, "Yolda İngilizce", "")
     val topicsFolder: MediaItem = folder(TOPICS, "Kelime konusu", "İş, seyahat, günlük konuşma")
     val scenariosFolder: MediaItem = folder(SCENARIOS, "Senaryolar", "Bir senaryo seç")
+    val languagesFolder: MediaItem = folder(LANGUAGES, "Dil seç", Languages.ALL.joinToString(", ") { it.nameTr })
+
+    /** Picking one switches the language being learned and starts the journey. */
+    val languages: List<MediaItem> = Languages.ALL.map {
+        playable(Lessons.LANG_PREFIX + it.code, "${it.flag} ${it.nameTr}", "Bu dile geç, yolculuk modu")
+    }
 
     /** Every role play, easiest first. */
     val scenarios: List<MediaItem> = Scenarios.ALL.map {
@@ -45,8 +52,9 @@ object Catalog {
     /** Picking one sets the word theme and starts the journey. */
     val topics: List<MediaItem> get() = perLanguage().second
 
-    /** What the car shows at the top level. */
-    val children: List<MediaItem> get() = lessons + scenariosFolder + topicsFolder
+    /** What the car shows at the top level. The language folder only once there is a choice. */
+    val children: List<MediaItem> get() =
+        lessons + scenariosFolder + topicsFolder + if (Languages.ALL.size > 1) listOf(languagesFolder) else emptyList()
 
     /** Lessons and themes name the language being learned, so they are built again when it changes. */
     @Volatile private var built: Triple<String, List<MediaItem>, List<MediaItem>>? = null
@@ -65,6 +73,7 @@ object Catalog {
         ROOT -> children
         TOPICS -> topics
         SCENARIOS -> scenarios
+        LANGUAGES -> languages
         else -> emptyList()
     }
 
@@ -72,7 +81,16 @@ object Catalog {
         ROOT -> root
         TOPICS -> topicsFolder
         SCENARIOS -> scenariosFolder
-        else -> (lessons + topics + scenarios).firstOrNull { it.mediaId == id }
+        LANGUAGES -> languagesFolder
+        else -> (lessons + topics + scenarios + languages).firstOrNull { it.mediaId == id } ?: languageLesson(id)
+    }
+
+    /** "lang:it:grammar", from a spoken request: the lesson, played after switching to that language. */
+    private fun languageLesson(id: String): MediaItem? {
+        val (code, lesson) = Lessons.splitLanguage(id)
+        val language = Languages.ALL.firstOrNull { it.code == code } ?: return null
+        val base = (lessons + topics + scenarios).firstOrNull { it.mediaId == lesson } ?: return null
+        return playable(id, base.mediaMetadata.title.toString(), "${language.flag} ${language.nameTr}")
     }
 
     fun item(id: String): MediaItem = find(id)?.takeIf { it.mediaMetadata.isPlayable == true } ?: lessons.first()

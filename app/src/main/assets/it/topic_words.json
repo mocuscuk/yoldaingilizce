@@ -1,0 +1,128 @@
+[
+ {
+  "w": "il caffè",
+  "tr": "kahve",
+  "ex": "Prendo un caffè dopo pranzo.",
+  "tp": "daily",
+  "lv": "A1"
+ },
+ {
+  "w": "la colazione",
+  "tr": "kahvaltı",
+  "ex": "Faccio colazione alle sette.",
+  "tp": "daily",
+  "lv": "A1"
+ },
+ {
+  "w": "la cena",
+  "tr": "akşam yemeği",
+  "ex": "La cena è pronta.",
+  "tp": "daily",
+  "lv": "A1"
+ },
+ {
+  "w": "il negozio",
+  "tr": "dükkân, mağaza",
+  "ex": "Il negozio chiude alle otto.",
+  "tp": "daily",
+  "lv": "A1"
+ },
+ {
+  "w": "comprare",
+  "tr": "satın almak",
+  "ex": "Devo comprare il latte.",
+  "tp": "daily",
+  "lv": "A1"
+ },
+ {
+  "w": "il fratello",
+  "tr": "erkek kardeş",
+  "ex": "Mio fratello lavora in banca.",
+  "tp": "daily",
+  "lv": "A1"
+ },
+ {
+  "w": "la sorella",
+  "tr": "kız kardeş",
+  "ex": "Mia sorella ha due figli.",
+  "tp": "daily",
+  "lv": "A1"
+ },
+ {
+  "w": "il fine settimana",
+  "tr": "hafta sonu",
+  "ex": "Il fine settimana resto a casa.",
+  "tp": "daily",
+  "lv": "A1"
+ },
+ {
+  "w": "la stazione",
+  "tr": "istasyon",
+  "ex": "La stazione è vicina all'albergo.",
+  "tp": "travel",
+  "lv": "A1"
+ },
+ {
+  "w": "il biglietto",
+  "tr": "bilet",
+  "ex": "Vorrei un biglietto per Firenze.",
+  "tp": "travel",
+  "lv": "A1"
+ },
+ {
+  "w": "l'albergo",
+  "tr": "otel",
+  "ex": "L'albergo ha una bella vista.",
+  "tp": "travel",
+  "lv": "A1"
+ },
+ {
+  "w": "l'aereo",
+  "tr": "uçak",
+  "ex": "L'aereo parte alle dieci.",
+  "tp": "travel",
+  "lv": "A1"
+ },
+ {
+  "w": "la valigia",
+  "tr": "bavul",
+  "ex": "La mia valigia è molto pesante.",
+  "tp": "travel",
+  "lv": "A1"
+ },
+ {
+  "w": "il mare",
+  "tr": "deniz",
+  "ex": "Andiamo al mare in agosto.",
+  "tp": "travel",
+  "lv": "A1"
+ },
+ {
+  "w": "l'ufficio",
+  "tr": "ofis",
+  "ex": "Il mio ufficio è al terzo piano.",
+  "tp": "business",
+  "lv": "A1"
+ },
+ {
+  "w": "il collega",
+  "tr": "iş arkadaşı",
+  "ex": "Il mio collega è molto gentile.",
+  "tp": "business",
+  "lv": "A1"
+ },
+ {
+  "w": "la riunione",
+  "tr": "toplantı",
+  "ex": "La riunione comincia alle dieci.",
+  "tp": "business",
+  "lv": "A1"
+ },
+ {
+  "w": "il capo",
+  "tr": "patron, şef",
+  "ex": "Il capo è in ufficio oggi.",
+  "tp": "business",
+  "lv": "A1"
+ }
+]

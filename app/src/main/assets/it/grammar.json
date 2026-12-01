@@ -1,0 +1,2806 @@
+{
+ "topics": [
+  {
+   "id": "essere_present",
+   "title": "The verb essere (sono, sei, è)",
+   "tr": "Essere fiili: sono, sei, è",
+   "lv": "A1",
+   "tip": "io sono, tu sei, lui ve lei è, noi siamo, voi siete, loro sono.",
+   "intro": [
+    {
+     "t": "Bu konuda İtalyancanın en temel fiilini öğreniyoruz: essere, yani olmak. Türkçede 'yorgunum', 'evdeyiz' derken kullandığımız -im, -iz ekleri İtalyancada essere fiiliyle söylenir."
+    },
+    {
+     "t": "Ben için sono, sen için sei, o için è denir. È, üstü işaretli bir e harfidir ve 'e' diye okunur."
+    },
+    {
+     "t": "Io sono stanco. Tu sei italiano? Lei è a casa.",
+     "en": true
+    },
+    {
+     "t": "Biz için siamo, siz için siete, onlar için yine sono kullanılır."
+    },
+    {
+     "t": "Noi siamo in ritardo. Voi siete pronti? Loro sono amici.",
+     "en": true
+    },
+    {
+     "t": "İtalyancada fiilin sonu kimden bahsettiğini zaten söyler. Bu yüzden io, tu gibi zamirler çoğu zaman söylenmez, tıpkı Türkçede 'ben yorgunum' yerine 'yorgunum' dememiz gibi."
+    },
+    {
+     "t": "Sono stanco. Siamo a Roma.",
+     "en": true
+    },
+    {
+     "t": "Olumsuz yapmak için fiilin önüne non eklenir: non sono, yani değilim."
+    },
+    {
+     "t": "Non sono pronto. Marco non è a casa.",
+     "en": true
+    },
+    {
+     "t": "Türklerin en sık hatası sono ile è'yi karıştırmak ya da fiili hiç kullanmamaktır. 'Io stanco' demek yanlış, 'Io sono stanco' ya da sadece 'Sono stanco' demelisin. Şimdi cümleleri dinle ve doğru mu yanlış mı karar ver."
+    }
+   ]
+  },
+  {
+   "id": "subject_pronouns",
+   "title": "Subject pronouns and the polite Lei",
+   "tr": "Kişi zamirleri ve kibar Lei",
+   "lv": "A1",
+   "tip": "io, tu, lui, lei, noi, voi, loro. Kibar hitapta Lei ve fiilin 'o' hali kullanılır.",
+   "intro": [
+    {
+     "t": "Bu konuda kişi zamirlerini öğreniyoruz: io ben, tu sen, lui o erkek, lei o kadın, noi biz, voi siz, loro onlar."
+    },
+    {
+     "t": "Io lavoro. Lui è Paolo. Lei è Anna.",
+     "en": true
+    },
+    {
+     "t": "Türkçede 'o' hem erkek hem kadın içindir, İtalyancada ise ayrılır: erkek için lui, kadın için lei."
+    },
+    {
+     "t": "Tanımadığın birine, bir garsona ya da bir müşteriye kibarca 'siz' derken Lei kullanılır. Bu Lei büyük harfle yazılır ve fiil 'o' haliyle çekilir."
+    },
+    {
+     "t": "Lei è il signor Rossi? Come sta?",
+     "en": true
+    },
+    {
+     "t": "Yani 'Nasılsınız?' kibarca 'Come sta?' olur, arkadaşa ise 'Come stai?' denir."
+    },
+    {
+     "t": "Ciao Luca, come stai? Buongiorno signora, come sta?",
+     "en": true
+    },
+    {
+     "t": "Voi ise birden fazla kişiye 'siz' demektir, kibar değil çoğuldur."
+    },
+    {
+     "t": "Zamirler çoğu zaman söylenmez, çünkü fiilin sonu kişiyi gösterir. Ama vurgu yapmak ya da karşılaştırmak için söylenir: Io lavoro, lui no."
+    },
+    {
+     "t": "Dikkat: 'o' için lui ile lei'yi karıştırma. Bir kadından bahsederken lui demek Türklerin sık hatasıdır. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "noun_gender",
+   "title": "Noun gender: masculine and feminine",
+   "tr": "İsimlerde cinsiyet: eril ve dişil",
+   "lv": "A1",
+   "tip": "-o ile biten isimler çoğunlukla eril, -a ile bitenler dişil. -e ile bitenler ikisi de olabilir.",
+   "intro": [
+    {
+     "t": "Bu konuda İtalyancada her ismin bir cinsiyeti olduğunu öğreniyoruz: eril ya da dişil. Türkçede böyle bir şey yok, o yüzden başta garip gelir."
+    },
+    {
+     "t": "Kural basit başlar: -o ile biten isimler çoğunlukla erildir."
+    },
+    {
+     "t": "il libro, il treno, il ragazzo",
+     "en": true
+    },
+    {
+     "t": "-a ile biten isimler çoğunlukla dişildir."
+    },
+    {
+     "t": "la casa, la macchina, la ragazza",
+     "en": true
+    },
+    {
+     "t": "-e ile biten isimler eril de olabilir dişil de. Bunları artikeliyle birlikte ezberlemek gerekir."
+    },
+    {
+     "t": "il giornale, il ristorante, la notte, la chiave",
+     "en": true
+    },
+    {
+     "t": "Birkaç istisna var: la mano, yani el, dişildir. Il problema ve il programma ise -a ile bitse de erildir."
+    },
+    {
+     "t": "la mano, il problema, il caffè",
+     "en": true
+    },
+    {
+     "t": "Cinsiyet önemlidir, çünkü artikel ve sıfat buna göre değişir: il ragazzo alto, la ragazza alta."
+    },
+    {
+     "t": "En iyi yöntem: her yeni kelimeyi artikeliyle birlikte öğren. Sadece 'casa' değil, 'la casa'. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "plural_nouns",
+   "title": "Plural nouns",
+   "tr": "İsimlerin çoğulu",
+   "lv": "A1",
+   "tip": "-o olan -i olur, -a olan -e olur, -e olan -i olur: libro libri, casa case, notte notti.",
+   "intro": [
+    {
+     "t": "Bu konuda isimlerin çoğulunu öğreniyoruz. Türkçede her kelimeye -ler, -lar ekleriz. İtalyancada ise kelimenin son harfi değişir."
+    },
+    {
+     "t": "-o ile biten eril isimlerde o, i olur."
+    },
+    {
+     "t": "un libro, due libri. un ragazzo, tre ragazzi.",
+     "en": true
+    },
+    {
+     "t": "-a ile biten dişil isimlerde a, e olur."
+    },
+    {
+     "t": "una casa, due case. una ragazza, tre ragazze.",
+     "en": true
+    },
+    {
+     "t": "-e ile biten isimlerde, eril de olsa dişil de olsa e, i olur."
+    },
+    {
+     "t": "una notte, due notti. un giornale, tre giornali.",
+     "en": true
+    },
+    {
+     "t": "Vurgulu harfle biten ya da yabancı kelimeler değişmez: un caffè, due caffè. un bar, due bar. una città, due città."
+    },
+    {
+     "t": "Bir de -ca ve -go ile biten bazı kelimeler sesini korumak için h alır: amica amiche, albergo alberghi."
+    },
+    {
+     "t": "Ho due amiche a Roma.",
+     "en": true
+    },
+    {
+     "t": "Dikkat: 'due libro' ya da 'tre casa' demek yanlış. İkiden itibaren isim mutlaka çoğul olur, Türkçedeki 'iki kitap' gibi tekil kalmaz. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "indefinite_articles",
+   "title": "Indefinite articles (un, uno, una, un')",
+   "tr": "Belirsiz artikel: un, uno, una, un'",
+   "lv": "A1",
+   "tip": "Eril: un, ama s+ünsüz ve z ile uno. Dişil: una, sesliden önce un'.",
+   "intro": [
+    {
+     "t": "Bu konuda 'bir' anlamındaki belirsiz artikeli öğreniyoruz. Türkçedeki 'bir kitap' gibi, ama İtalyancada cinsiyete göre değişir."
+    },
+    {
+     "t": "Eril isimlerin çoğuyla un kullanılır."
+    },
+    {
+     "t": "un libro, un amico, un treno",
+     "en": true
+    },
+    {
+     "t": "Eril isim s ve ardından bir ünsüzle ya da z ile başlıyorsa uno kullanılır."
+    },
+    {
+     "t": "uno studente, uno zaino, uno sport",
+     "en": true
+    },
+    {
+     "t": "Dişil isimlerle una kullanılır."
+    },
+    {
+     "t": "una casa, una macchina, una ragazza",
+     "en": true
+    },
+    {
+     "t": "Dişil isim sesli harfle başlıyorsa una kısalır ve un' olur: un'amica, un'ora."
+    },
+    {
+     "t": "Ho un'amica a Firenze. Aspetto un'ora.",
+     "en": true
+    },
+    {
+     "t": "Dikkat: eril amico ile un, ama dişil amica ile un' kullanılır. Yazıda kesme işareti fark eder, konuşurken ikisi de 'un amico', 'un amica' gibi duyulur."
+    },
+    {
+     "t": "Türklerin sık hatası artikeli hiç kullanmamaktır: 'Ho macchina' değil, 'Ho una macchina'. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "definite_articles",
+   "title": "Definite articles (il, lo, la, l', i, gli, le)",
+   "tr": "Belirli artikel: il, lo, la, i, gli, le",
+   "lv": "A1",
+   "tip": "Eril: il / lo / l', çoğulda i / gli. Dişil: la / l', çoğulda le.",
+   "intro": [
+    {
+     "t": "Bu konuda belirli artikeli öğreniyoruz, yani İngilizcedeki 'the'. İtalyancada cinsiyete, sayıya ve kelimenin ilk harfine göre değişir."
+    },
+    {
+     "t": "Eril tekil isimlerin çoğu il alır, çoğulda i olur."
+    },
+    {
+     "t": "il libro, i libri. il treno, i treni.",
+     "en": true
+    },
+    {
+     "t": "Eril isim s ve ünsüzle ya da z ile başlıyorsa lo alır, çoğulda gli olur."
+    },
+    {
+     "t": "lo studente, gli studenti. lo zio, gli zii.",
+     "en": true
+    },
+    {
+     "t": "Eril isim sesliyle başlıyorsa l' alır, çoğulda yine gli olur."
+    },
+    {
+     "t": "l'amico, gli amici. l'albergo, gli alberghi.",
+     "en": true
+    },
+    {
+     "t": "Dişil isimler la alır, sesliden önce l' olur, çoğulda hepsi le olur."
+    },
+    {
+     "t": "la casa, le case. l'amica, le amiche.",
+     "en": true
+    },
+    {
+     "t": "İtalyancada artikel Türkçeden çok daha sık kullanılır. Genel şeylerden bahsederken bile söylenir: Mi piace il caffè, yani kahveyi severim."
+    },
+    {
+     "t": "Dikkat: 'gli studenti' doğru, 'i studenti' yanlış. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "adjective_agreement",
+   "title": "Adjective agreement and position",
+   "tr": "Sıfat uyumu ve yeri",
+   "lv": "A1",
+   "tip": "Sıfat ismin ardından gelir ve ona uyar: un ragazzo alto, una ragazza alta, due ragazzi alti.",
+   "intro": [
+    {
+     "t": "Bu konuda sıfatları öğreniyoruz. İki önemli fark var. Birincisi, sıfat çoğunlukla ismin arkasından gelir: Türkçedeki 'kırmızı araba', İtalyancada 'la macchina rossa' olur."
+    },
+    {
+     "t": "una macchina rossa, un libro interessante",
+     "en": true
+    },
+    {
+     "t": "İkincisi, sıfat ismin cinsiyetine ve sayısına uyar. -o ile biten sıfatların dört hali vardır: alto, alta, alti, alte."
+    },
+    {
+     "t": "un ragazzo alto, una ragazza alta, due ragazzi alti, due ragazze alte",
+     "en": true
+    },
+    {
+     "t": "-e ile biten sıfatların iki hali vardır: tekilde -e, çoğulda -i. Eril ve dişil aynıdır."
+    },
+    {
+     "t": "un libro interessante, una città interessante, due film interessanti",
+     "en": true
+    },
+    {
+     "t": "Essere fiilinden sonra gelen sıfat da uyar: La casa è piccola. I bambini sono stanchi."
+    },
+    {
+     "t": "Bello, buono, grande gibi birkaç sık sıfat ismin önüne de gelebilir: una bella giornata, un buon caffè."
+    },
+    {
+     "t": "Che bella giornata! È un buon ristorante.",
+     "en": true
+    },
+    {
+     "t": "Türklerin sık hatası sıfatı ismin önüne koymak ya da uyumu unutmaktır: 'la casa rosso' yanlış, 'la casa rossa' doğru. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "avere_present",
+   "title": "The verb avere and its expressions",
+   "tr": "Avere fiili: ho, hai, ha",
+   "lv": "A1",
+   "tip": "ho, hai, ha, abbiamo, avete, hanno. Yaş, açlık, soğuk avere ile söylenir: ho trent'anni, ho fame.",
+   "intro": [
+    {
+     "t": "Bu konuda avere fiilini öğreniyoruz, yani sahip olmak. Türkçedeki 'var' anlamını verir: 'bir arabam var' İtalyancada 'ho una macchina' olur."
+    },
+    {
+     "t": "Çekimi şöyle: io ho, tu hai, lui ve lei ha, noi abbiamo, voi avete, loro hanno. H harfi hiç okunmaz: ho 'o' diye, ha 'a' diye okunur."
+    },
+    {
+     "t": "Ho una macchina. Hai tempo? Marco ha due figli.",
+     "en": true
+    },
+    {
+     "t": "Abbiamo una casa al mare. Avete fame? Hanno un cane.",
+     "en": true
+    },
+    {
+     "t": "Çok önemli bir fark: yaşı söylerken İtalyancada avere kullanılır, essere değil. 'Otuz yaşındayım' İtalyancada 'otuz yılım var' gibi söylenir."
+    },
+    {
+     "t": "Ho trent'anni. Quanti anni hai?",
+     "en": true
+    },
+    {
+     "t": "Aynı şekilde açlık, susuzluk, soğuk, sıcak, uyku ve korku da avere ile söylenir."
+    },
+    {
+     "t": "Ho fame. Ho sete. Ho freddo. Ho sonno. Ho paura.",
+     "en": true
+    },
+    {
+     "t": "Türklerin en sık hatası 'Sono trenta anni' ya da 'Sono fame' demektir. Doğrusu 'Ho trent'anni' ve 'Ho fame'. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "are_verbs",
+   "title": "Present tense of -are verbs",
+   "tr": "-are fiilleri: geniş ve şimdiki zaman",
+   "lv": "A1",
+   "tip": "parlare: parlo, parli, parla, parliamo, parlate, parlano.",
+   "intro": [
+    {
+     "t": "Bu konuda en kalabalık fiil grubunu öğreniyoruz: -are ile bitenler. Parlare konuşmak, lavorare çalışmak, abitare oturmak, mangiare yemek."
+    },
+    {
+     "t": "Kökü bul, sonra ek ekle. Parlare'nin kökü parl. Ekler: io -o, tu -i, lui ve lei -a, noi -iamo, voi -ate, loro -ano."
+    },
+    {
+     "t": "parlo, parli, parla, parliamo, parlate, parlano",
+     "en": true
+    },
+    {
+     "t": "İtalyancada bu zaman hem 'konuşurum' hem 'konuşuyorum' demektir. Türkçedeki geniş zaman ve şimdiki zaman birlikte."
+    },
+    {
+     "t": "Lavoro in banca. Abito a Milano. Stasera mangiamo a casa.",
+     "en": true
+    },
+    {
+     "t": "Loro için olan -ano ekinde vurgu sondan üçüncü hecededir: PAR-la-no, LA-vo-ra-no. Arabada dinlerken buna dikkat et."
+    },
+    {
+     "t": "Mangiare ve cercare gibi fiillerde küçük yazım farkları olur: tu mangi, tu cerchi. Söylenişi düzenlidir."
+    },
+    {
+     "t": "Cosa mangi? Cerchi qualcosa?",
+     "en": true
+    },
+    {
+     "t": "Türklerin sık hatası mastarı çekmeden kullanmaktır: 'Io parlare italiano' yanlış, 'Io parlo italiano' doğru. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "ere_ire_verbs",
+   "title": "Present tense of -ere and -ire verbs",
+   "tr": "-ere ve -ire fiilleri",
+   "lv": "A1",
+   "tip": "prendere: prendo, prendi, prende, prendiamo, prendete, prendono. dormire: dormo, dormi, dorme, dormiamo, dormite, dormono.",
+   "intro": [
+    {
+     "t": "Bu konuda diğer iki fiil grubunu öğreniyoruz: -ere ile bitenler, örneğin prendere almak, leggere okumak, ve -ire ile bitenler, örneğin dormire uyumak, partire yola çıkmak."
+    },
+    {
+     "t": "-ere fiillerinin ekleri: -o, -i, -e, -iamo, -ete, -ono."
+    },
+    {
+     "t": "prendo, prendi, prende, prendiamo, prendete, prendono",
+     "en": true
+    },
+    {
+     "t": "-ire fiillerinin ekleri neredeyse aynı, sadece voi için -ite: -o, -i, -e, -iamo, -ite, -ono."
+    },
+    {
+     "t": "dormo, dormi, dorme, dormiamo, dormite, dormono",
+     "en": true
+    },
+    {
+     "t": "Gördüğün gibi io, tu ve noi her grupta aynıdır: -o, -i, -iamo. Farklar lui, voi ve loro'dadır."
+    },
+    {
+     "t": "Prendo un caffè. Leggi il giornale? Partiamo domani. Dormono poco.",
+     "en": true
+    },
+    {
+     "t": "-are fiilinde lui 'parla' iken, -ere ve -ire fiillerinde 'prende', 'dorme' olur. Loro ise 'parlano' değil 'prendono', 'dormono' olur."
+    },
+    {
+     "t": "Türklerin sık hatası grupları karıştırmaktır: 'lui prenda' yanlış, 'lui prende' doğru. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "isc_verbs",
+   "title": "-ire verbs with -isc- (capisco, finisco)",
+   "tr": "-isc- alan fiiller: capisco, finisco",
+   "lv": "A1",
+   "tip": "capire: capisco, capisci, capisce, capiamo, capite, capiscono. Noi ve voi'de -isc- yok.",
+   "intro": [
+    {
+     "t": "Bu konuda -ire fiillerinin özel bir grubunu öğreniyoruz. Capire anlamak, finire bitirmek, preferire tercih etmek, pulire temizlemek gibi fiiller kökten sonra -isc- ekler."
+    },
+    {
+     "t": "capisco, capisci, capisce, capiamo, capite, capiscono",
+     "en": true
+    },
+    {
+     "t": "Dikkat: noi ve voi için -isc- eklenmez: capiamo, capite."
+    },
+    {
+     "t": "Söylenişe de dikkat: capisco 'kapisko', capisci ve capisce ise 'kapişi', 'kapişe' gibi okunur. Sc harfleri i ve e'den önce Türkçedeki ş gibi okunur."
+    },
+    {
+     "t": "Non capisco. Capisci l'italiano? Il film finisce alle dieci.",
+     "en": true
+    },
+    {
+     "t": "Bu fiil grubunu ayırt etmenin kesin bir kuralı yok, ama en sık kullanılanlar şunlar: capire, finire, preferire, pulire, spedire."
+    },
+    {
+     "t": "Preferisco il tè. Finiamo il lavoro alle sei.",
+     "en": true
+    },
+    {
+     "t": "Arabada en çok işine yarayacak cümle: Non capisco, puoi ripetere? Yani anlamıyorum, tekrar eder misin?"
+    },
+    {
+     "t": "Türklerin sık hatası 'io capo' ya da 'noi capisciamo' demektir. Doğrusu 'io capisco' ve 'noi capiamo'. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "negation_questions",
+   "title": "Negation with non and yes/no questions",
+   "tr": "Olumsuzluk ve soru: non",
+   "lv": "A1",
+   "tip": "Olumsuz için fiilin önüne non gelir. Soru için cümle aynı kalır, sadece ses yükselir.",
+   "intro": [
+    {
+     "t": "Bu konuda olumsuz cümle ve soru kurmayı öğreniyoruz. İkisi de İtalyancada çok kolay."
+    },
+    {
+     "t": "Olumsuz yapmak için fiilin hemen önüne non koyulur."
+    },
+    {
+     "t": "Non lavoro oggi. Marco non parla inglese. Non abbiamo tempo.",
+     "en": true
+    },
+    {
+     "t": "Non her zaman fiilden önce gelir, fiilden sonra değil."
+    },
+    {
+     "t": "Evet hayır sorusu için kelime sırası değişmez. Cümlenin sonunda ses yükselir. Yazıda sadece soru işareti eklenir."
+    },
+    {
+     "t": "Parli italiano? Sei stanco? Hai fame?",
+     "en": true
+    },
+    {
+     "t": "Cevap verirken sì evet, no hayır demektir. Olumsuz cevapta no ve non birlikte gelir."
+    },
+    {
+     "t": "No, non parlo italiano. Sì, sono stanco.",
+     "en": true
+    },
+    {
+     "t": "Sık kullanılan bir kalıp: Non lo so, yani bilmiyorum."
+    },
+    {
+     "t": "Dov'è la stazione? Non lo so.",
+     "en": true
+    },
+    {
+     "t": "Türklerin sık hatası non'u fiilden sonra koymaktır: 'Parlo non inglese' yanlış, 'Non parlo inglese' doğru. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "c_e_ci_sono",
+   "title": "There is, there are: c'è and ci sono",
+   "tr": "Var anlamında c'è ve ci sono",
+   "lv": "A1",
+   "tip": "Tekil için c'è, çoğul için ci sono: c'è un bar, ci sono due bar.",
+   "intro": [
+    {
+     "t": "Bu konuda bir yerde bir şeyin var olduğunu söylemeyi öğreniyoruz. Türkçedeki 'var' kelimesi."
+    },
+    {
+     "t": "Tek bir şey için c'è kullanılır. 'Çe' diye okunur."
+    },
+    {
+     "t": "C'è un bar qui vicino. C'è un problema.",
+     "en": true
+    },
+    {
+     "t": "Birden fazla şey için ci sono kullanılır."
+    },
+    {
+     "t": "Ci sono due farmacie in questa strada. Ci sono molte persone.",
+     "en": true
+    },
+    {
+     "t": "Olumsuz için başa non gelir: non c'è, non ci sono."
+    },
+    {
+     "t": "Non c'è latte. Non ci sono taxi.",
+     "en": true
+    },
+    {
+     "t": "Soru için ses yükselir: C'è un bagno? Ci sono posti liberi?"
+    },
+    {
+     "t": "Dikkat: sahip olmak için c'è kullanılmaz. 'Bir arabam var' derken 'ho una macchina' denir. C'è sadece bir yerde bir şeyin bulunduğunu söyler."
+    },
+    {
+     "t": "Türklerin sık hatası çoğul için de c'è demektir: 'C'è tre camere' yanlış, 'Ci sono tre camere' doğru. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "question_words",
+   "title": "Question words",
+   "tr": "Soru kelimeleri: chi, cosa, dove, quando, come, perché",
+   "lv": "A1",
+   "tip": "chi kim, che cosa ne, dove nerede, quando ne zaman, come nasıl, perché neden, quanto ne kadar.",
+   "intro": [
+    {
+     "t": "Bu konuda soru kelimelerini öğreniyoruz. Soru kelimesi cümlenin başına gelir, fiil hemen arkasından gelir."
+    },
+    {
+     "t": "Chi kim, che cosa ya da kısaca cosa ne demektir."
+    },
+    {
+     "t": "Chi è? Che cosa fai? Cosa mangi?",
+     "en": true
+    },
+    {
+     "t": "Dove nerede, quando ne zaman, come nasıl demektir. Dove è kısalıp dov'è olur."
+    },
+    {
+     "t": "Dove abiti? Quando parti? Come ti chiami? Dov'è la stazione?",
+     "en": true
+    },
+    {
+     "t": "Perché hem neden hem çünkü demektir. Soru da cevap da aynı kelimeyle başlar."
+    },
+    {
+     "t": "Perché sei stanco? Perché lavoro troppo.",
+     "en": true
+    },
+    {
+     "t": "Quanto ne kadar demektir ve isme uyar: quanto costa, quanti anni, quante persone."
+    },
+    {
+     "t": "Quanto costa? Quanti anni hai? Quante persone ci sono?",
+     "en": true
+    },
+    {
+     "t": "Quale hangi demektir: Qual è il tuo numero? Burada kesme işareti yoktur."
+    },
+    {
+     "t": "Türklerin sık hatası soru kelimesini sona koymaktır: 'Abiti dove?' konuşmada bazen duyulur ama doğru ve güvenli olanı 'Dove abiti?'. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "possessives",
+   "title": "Possessives (il mio, la mia) and family",
+   "tr": "İyelik: il mio, la mia, mio padre",
+   "lv": "A1",
+   "tip": "Artikel + iyelik + isim: il mio libro, la mia casa. Tekil aile üyesiyle artikel yok: mia madre.",
+   "intro": [
+    {
+     "t": "Bu konuda 'benim, senin' gibi iyelik kelimelerini öğreniyoruz. Türkçede ek kullanırız: kitabım. İtalyancada ayrı bir kelime ve çoğunlukla artikel gelir."
+    },
+    {
+     "t": "il mio libro, la mia casa, i miei amici, le mie chiavi",
+     "en": true
+    },
+    {
+     "t": "İyelik kelimesi, sahibe değil eşyaya uyar. 'Onun arabası' her zaman la sua macchina olur, sahibi erkek de olsa kadın da olsa."
+    },
+    {
+     "t": "La macchina di Marco è la sua macchina. Il telefono di Anna è il suo telefono.",
+     "en": true
+    },
+    {
+     "t": "Biçimler: mio benim, tuo senin, suo onun, nostro bizim, vostro sizin, loro onların. Loro hiç değişmez: il loro, la loro."
+    },
+    {
+     "t": "Önemli istisna: tekil aile üyeleriyle artikel kullanılmaz: mia madre, mio padre, tua sorella."
+    },
+    {
+     "t": "Mia madre abita a Izmir. Mio fratello lavora a Milano.",
+     "en": true
+    },
+    {
+     "t": "Ama çoğulda ya da loro ile artikel geri gelir: i miei fratelli, la loro figlia."
+    },
+    {
+     "t": "I miei genitori sono in pensione.",
+     "en": true
+    },
+    {
+     "t": "Türklerin sık hatası artikeli unutmaktır: 'Mio libro è qui' yanlış, 'Il mio libro è qui' doğru. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "irregular_present",
+   "title": "Irregular verbs: andare, fare, stare, venire",
+   "tr": "Düzensiz fiiller: andare, fare, stare, venire",
+   "lv": "A1",
+   "tip": "vado, vai, va. faccio, fai, fa. sto, stai, sta. vengo, vieni, viene.",
+   "intro": [
+    {
+     "t": "Bu konuda en sık kullanılan dört düzensiz fiili öğreniyoruz. Bunları ezberlemek gerekir, ama her gün duyacaksın."
+    },
+    {
+     "t": "Andare gitmek: vado, vai, va, andiamo, andate, vanno."
+    },
+    {
+     "t": "Vado al lavoro in macchina. Dove vai? Andiamo!",
+     "en": true
+    },
+    {
+     "t": "Fare yapmak: faccio, fai, fa, facciamo, fate, fanno."
+    },
+    {
+     "t": "Cosa fai stasera? Faccio la spesa. Fa freddo.",
+     "en": true
+    },
+    {
+     "t": "Stare kalmak ya da durmak, ama en çok halini sormak için: sto, stai, sta, stiamo, state, stanno."
+    },
+    {
+     "t": "Come stai? Sto bene, grazie.",
+     "en": true
+    },
+    {
+     "t": "Venire gelmek: vengo, vieni, viene, veniamo, venite, vengono."
+    },
+    {
+     "t": "Vieni con noi? Vengo da Istanbul.",
+     "en": true
+    },
+    {
+     "t": "Yönlere dikkat: andare a gidilen şehir için, venire da gelinen yer için: vado a Roma, vengo da Ankara."
+    },
+    {
+     "t": "Türklerin sık hatası 'io ando' ya da 'io veno' demektir. Doğrusu 'vado' ve 'vengo'. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "numbers_time",
+   "title": "Numbers, time and dates",
+   "tr": "Sayılar, saat ve tarih",
+   "lv": "A1",
+   "tip": "Che ore sono? Sono le tre. È l'una. È mezzogiorno. Alle otto: saat sekizde.",
+   "intro": [
+    {
+     "t": "Bu konuda saati ve tarihi söylemeyi öğreniyoruz. Saat sorusu: Che ore sono? Yani saat kaç?"
+    },
+    {
+     "t": "Cevapta saat çoğul kabul edilir: Sono le tre, sono le otto. Sadece saat bir tekildir: È l'una."
+    },
+    {
+     "t": "Che ore sono? Sono le quattro. È l'una.",
+     "en": true
+    },
+    {
+     "t": "Dakikalar e ile eklenir, çeyrek un quarto, buçuk mezza demektir. Eksik için meno kullanılır."
+    },
+    {
+     "t": "Sono le due e dieci. Sono le tre e mezza. Sono le otto meno un quarto.",
+     "en": true
+    },
+    {
+     "t": "Bir şeyin saatini söylerken alle kullanılır: alle otto saat sekizde, all'una saat birde."
+    },
+    {
+     "t": "Il treno parte alle sette e mezza. Ci vediamo all'una.",
+     "en": true
+    },
+    {
+     "t": "Öğlen mezzogiorno, gece yarısı mezzanotte: È mezzogiorno."
+    },
+    {
+     "t": "Tarihte gün sayısı ayın önüne gelir ve artikel alır: il tre maggio, il venti luglio. Ayın biri için il primo kullanılır."
+    },
+    {
+     "t": "Oggi è il primo giugno. Il mio compleanno è il dodici marzo.",
+     "en": true
+    },
+    {
+     "t": "Türklerin sık hatası 'È le tre' demektir. Bir dışındaki her saatte 'sono le' kullanılır. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "simple_prepositions",
+   "title": "Simple prepositions: a, in, di, da, con, per",
+   "tr": "Basit edatlar: a, in, di, da, con, per",
+   "lv": "A1",
+   "tip": "Şehirde a, ülkede in: a Roma, in Italia. Di aitlik ve köken, da birinin yanında ya da -den.",
+   "intro": [
+    {
+     "t": "Bu konuda en sık edatları öğreniyoruz. Türkçede -de, -e, -den eklerini kelimenin sonuna koyarız, İtalyancada ise önüne küçük bir kelime gelir."
+    },
+    {
+     "t": "Şehirler için a kullanılır, hem 'de' hem 'e' anlamında. Ülkeler ve bölgeler için in."
+    },
+    {
+     "t": "Abito a Roma. Vado a Milano. Lavoro in Italia. Vado in Turchia.",
+     "en": true
+    },
+    {
+     "t": "Bazı yerlerle de in kullanılır: in ufficio, in banca, in macchina, in treno. Bazılarıyla a: a casa, a scuola, a letto."
+    },
+    {
+     "t": "Vado in ufficio in macchina. Stasera resto a casa.",
+     "en": true
+    },
+    {
+     "t": "Di aitlik ve köken içindir: il libro di Marco, sono di Istanbul."
+    },
+    {
+     "t": "Da '-den' demektir, ama bir kişinin yanına gitmek için de kullanılır: vengo da Ankara, vado dal medico."
+    },
+    {
+     "t": "Vengo da Napoli. Vado da Paolo stasera.",
+     "en": true
+    },
+    {
+     "t": "Con birlikte, per için ya da bir süre için demektir."
+    },
+    {
+     "t": "Esco con gli amici. Questo è per te. Resto qui per due giorni.",
+     "en": true
+    },
+    {
+     "t": "Türklerin sık hatası şehirle in kullanmaktır: 'Abito in Roma' yanlış, 'Abito a Roma' doğru. Şimdi cümleleri dinle."
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "topic": "essere_present",
+   "s": "Io sono molto stanco stasera.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "essere_present",
+   "s": "Lei sono la mia amica.",
+   "ok": false,
+   "fix": "Lei è la mia amica.",
+   "why": "Lei, yani o, ile 'è' kullanılır."
+  },
+  {
+   "topic": "essere_present",
+   "s": "Noi è in ritardo oggi.",
+   "ok": false,
+   "fix": "Noi siamo in ritardo oggi.",
+   "why": "Noi ile 'siamo' kullanılır."
+  },
+  {
+   "topic": "essere_present",
+   "s": "Siete pronti per la cena?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "essere_present",
+   "s": "Marco è un bravo medico.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "essere_present",
+   "s": "Tu è italiano?",
+   "ok": false,
+   "fix": "Tu sei italiano?",
+   "why": "Tu ile 'sei' kullanılır."
+  },
+  {
+   "topic": "essere_present",
+   "s": "Non sono a casa adesso.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "essere_present",
+   "s": "Io stanco dopo il lavoro.",
+   "ok": false,
+   "fix": "Io sono stanco dopo il lavoro.",
+   "why": "Fiil eksik: 'sono' söylenmeli."
+  },
+  {
+   "topic": "essere_present",
+   "s": "Loro sono i miei colleghi.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "essere_present",
+   "s": "Voi sono molto gentili.",
+   "ok": false,
+   "fix": "Voi siete molto gentili.",
+   "why": "Voi ile 'siete' kullanılır."
+  },
+  {
+   "topic": "essere_present",
+   "s": "La macchina è nel garage.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "essere_present",
+   "s": "Sono non pronto.",
+   "ok": false,
+   "fix": "Non sono pronto.",
+   "why": "Non fiilin önüne gelir."
+  },
+  {
+   "topic": "essere_present",
+   "s": "Siamo amici da molti anni.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "essere_present",
+   "s": "Il caffè sono caldo.",
+   "ok": false,
+   "fix": "Il caffè è caldo.",
+   "why": "Tek bir şey için 'è' kullanılır."
+  },
+  {
+   "topic": "essere_present",
+   "s": "Sei a casa stasera?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "essere_present",
+   "s": "Loro è in ufficio.",
+   "ok": false,
+   "fix": "Loro sono in ufficio.",
+   "why": "Loro ile 'sono' kullanılır."
+  },
+  {
+   "topic": "subject_pronouns",
+   "s": "Lei è mia sorella Giulia.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "subject_pronouns",
+   "s": "Lui è mia madre.",
+   "ok": false,
+   "fix": "Lei è mia madre.",
+   "why": "Kadından bahsederken 'lei' denir."
+  },
+  {
+   "topic": "subject_pronouns",
+   "s": "Buongiorno signora, come sta?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "subject_pronouns",
+   "s": "Signor Rossi, come stai?",
+   "ok": false,
+   "fix": "Signor Rossi, come sta?",
+   "why": "Kibar hitapta 'sta' kullanılır."
+  },
+  {
+   "topic": "subject_pronouns",
+   "s": "Noi abitiamo a Milano.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "subject_pronouns",
+   "s": "Lui è il mio collega Paolo.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "subject_pronouns",
+   "s": "Lei è mio fratello Luca.",
+   "ok": false,
+   "fix": "Lui è mio fratello Luca.",
+   "why": "Erkekten bahsederken 'lui' denir."
+  },
+  {
+   "topic": "subject_pronouns",
+   "s": "Ciao Marco, come stai?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "subject_pronouns",
+   "s": "Loro siamo di Napoli.",
+   "ok": false,
+   "fix": "Loro sono di Napoli.",
+   "why": "Loro ile 'sono' kullanılır."
+  },
+  {
+   "topic": "subject_pronouns",
+   "s": "Io lavoro, lui studia.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "subject_pronouns",
+   "s": "Voi siete i nuovi studenti?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "subject_pronouns",
+   "s": "Tu siete molto gentile.",
+   "ok": false,
+   "fix": "Tu sei molto gentile.",
+   "why": "Tu ile 'sei' kullanılır."
+  },
+  {
+   "topic": "subject_pronouns",
+   "s": "Lei parla italiano, signore?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "subject_pronouns",
+   "s": "Noi sono pronti.",
+   "ok": false,
+   "fix": "Noi siamo pronti.",
+   "why": "Noi ile 'siamo' kullanılır."
+  },
+  {
+   "topic": "subject_pronouns",
+   "s": "Anna è in ufficio, lei lavora molto.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "subject_pronouns",
+   "s": "Io è di Istanbul.",
+   "ok": false,
+   "fix": "Io sono di Istanbul.",
+   "why": "Io ile 'sono' kullanılır."
+  },
+  {
+   "topic": "noun_gender",
+   "s": "La casa è grande.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "noun_gender",
+   "s": "Il casa è nuova.",
+   "ok": false,
+   "fix": "La casa è nuova.",
+   "why": "Casa dişildir, 'la' alır."
+  },
+  {
+   "topic": "noun_gender",
+   "s": "Il libro è sul tavolo.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "noun_gender",
+   "s": "La treno è in ritardo.",
+   "ok": false,
+   "fix": "Il treno è in ritardo.",
+   "why": "Treno erildir, 'il' alır."
+  },
+  {
+   "topic": "noun_gender",
+   "s": "La notte è fredda.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "noun_gender",
+   "s": "Il ristorante è chiuso oggi.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "noun_gender",
+   "s": "Il macchina è rossa.",
+   "ok": false,
+   "fix": "La macchina è rossa.",
+   "why": "Macchina dişildir, 'la' alır."
+  },
+  {
+   "topic": "noun_gender",
+   "s": "Il problema è semplice.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "noun_gender",
+   "s": "La problema è grande.",
+   "ok": false,
+   "fix": "Il problema è grande.",
+   "why": "Problema -a ile bitse de erildir."
+  },
+  {
+   "topic": "noun_gender",
+   "s": "La chiave è in borsa.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "noun_gender",
+   "s": "Il mano è fredda.",
+   "ok": false,
+   "fix": "La mano è fredda.",
+   "why": "Mano -o ile bitse de dişildir."
+  },
+  {
+   "topic": "noun_gender",
+   "s": "Il giornale è sul divano.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "noun_gender",
+   "s": "La ragazzo è simpatico.",
+   "ok": false,
+   "fix": "Il ragazzo è simpatico.",
+   "why": "Ragazzo erildir, 'il' alır."
+  },
+  {
+   "topic": "noun_gender",
+   "s": "La finestra è aperta.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "noun_gender",
+   "s": "Il caffè è molto buono.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "noun_gender",
+   "s": "Il pizza è calda.",
+   "ok": false,
+   "fix": "La pizza è calda.",
+   "why": "Pizza dişildir, 'la' alır."
+  },
+  {
+   "topic": "plural_nouns",
+   "s": "Ho due fratelli e una sorella.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "plural_nouns",
+   "s": "Ho tre libro nuovi.",
+   "ok": false,
+   "fix": "Ho tre libri nuovi.",
+   "why": "Çoğulda libro, libri olur."
+  },
+  {
+   "topic": "plural_nouns",
+   "s": "Le case sono molto care qui.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "plural_nouns",
+   "s": "Ci sono due ragazza al bar.",
+   "ok": false,
+   "fix": "Ci sono due ragazze al bar.",
+   "why": "Çoğulda ragazza, ragazze olur."
+  },
+  {
+   "topic": "plural_nouns",
+   "s": "Prendiamo due caffè, per favore.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "plural_nouns",
+   "s": "Due caffès, per favore.",
+   "ok": false,
+   "fix": "Due caffè, per favore.",
+   "why": "Caffè çoğulda değişmez."
+  },
+  {
+   "topic": "plural_nouns",
+   "s": "Lavoro tre notti alla settimana.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "plural_nouns",
+   "s": "Ho due amica a Roma.",
+   "ok": false,
+   "fix": "Ho due amiche a Roma.",
+   "why": "Amica çoğulda amiche olur."
+  },
+  {
+   "topic": "plural_nouns",
+   "s": "Leggo due giornali ogni giorno.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "plural_nouns",
+   "s": "Le città italiane sono belle.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "plural_nouns",
+   "s": "Ci sono molti treno oggi.",
+   "ok": false,
+   "fix": "Ci sono molti treni oggi.",
+   "why": "Çoğulda treno, treni olur."
+  },
+  {
+   "topic": "plural_nouns",
+   "s": "I ragazzi sono a scuola.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "plural_nouns",
+   "s": "Ho quattro chiave.",
+   "ok": false,
+   "fix": "Ho quattro chiavi.",
+   "why": "-e ile biten kelime çoğulda -i olur."
+  },
+  {
+   "topic": "plural_nouns",
+   "s": "Ci sono tre alberghi vicino alla stazione.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "plural_nouns",
+   "s": "Le macchina sono nuove.",
+   "ok": false,
+   "fix": "Le macchine sono nuove.",
+   "why": "Çoğulda macchina, macchine olur."
+  },
+  {
+   "topic": "plural_nouns",
+   "s": "Ho due biglietti per stasera.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "indefinite_articles",
+   "s": "Ho un fratello a Torino.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "indefinite_articles",
+   "s": "Lui è un studente.",
+   "ok": false,
+   "fix": "Lui è uno studente.",
+   "why": "S ve ünsüzle başlayan eril isim 'uno' alır."
+  },
+  {
+   "topic": "indefinite_articles",
+   "s": "Vorrei una birra, per favore.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "indefinite_articles",
+   "s": "Ho una amica a Roma.",
+   "ok": false,
+   "fix": "Ho un'amica a Roma.",
+   "why": "Sesliyle başlayan dişil isim 'un'' alır."
+  },
+  {
+   "topic": "indefinite_articles",
+   "s": "Aspetto da un'ora.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "indefinite_articles",
+   "s": "Cerco uno albergo economico.",
+   "ok": false,
+   "fix": "Cerco un albergo economico.",
+   "why": "Sesliyle başlayan eril isim 'un' alır."
+  },
+  {
+   "topic": "indefinite_articles",
+   "s": "Compro uno zaino nuovo.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "indefinite_articles",
+   "s": "Ho macchina rossa.",
+   "ok": false,
+   "fix": "Ho una macchina rossa.",
+   "why": "Artikel eksik: 'una macchina'."
+  },
+  {
+   "topic": "indefinite_articles",
+   "s": "C'è un problema con il treno.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "indefinite_articles",
+   "s": "Prendo una caffè.",
+   "ok": false,
+   "fix": "Prendo un caffè.",
+   "why": "Caffè erildir, 'un' alır."
+  },
+  {
+   "topic": "indefinite_articles",
+   "s": "Lavoro in una banca.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "indefinite_articles",
+   "s": "È uno sport molto bello.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "indefinite_articles",
+   "s": "Ho uno cane.",
+   "ok": false,
+   "fix": "Ho un cane.",
+   "why": "Cane normal ünsüzle başlar, 'un' alır."
+  },
+  {
+   "topic": "indefinite_articles",
+   "s": "Mia sorella è un'insegnante.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "indefinite_articles",
+   "s": "È un buona idea.",
+   "ok": false,
+   "fix": "È una buona idea.",
+   "why": "Idea dişildir, 'una' alır."
+  },
+  {
+   "topic": "indefinite_articles",
+   "s": "Abbiamo una casa al mare.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "definite_articles",
+   "s": "Il treno parte alle otto.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "definite_articles",
+   "s": "I studenti sono in classe.",
+   "ok": false,
+   "fix": "Gli studenti sono in classe.",
+   "why": "S ve ünsüzle başlayan çoğul eril 'gli' alır."
+  },
+  {
+   "topic": "definite_articles",
+   "s": "Lo zaino è sulla sedia.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "definite_articles",
+   "s": "Il amico di Paolo è qui.",
+   "ok": false,
+   "fix": "L'amico di Paolo è qui.",
+   "why": "Sesliyle başlayan isim 'l'' alır."
+  },
+  {
+   "topic": "definite_articles",
+   "s": "Le chiavi sono in macchina.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "definite_articles",
+   "s": "La libri sono sul tavolo.",
+   "ok": false,
+   "fix": "I libri sono sul tavolo.",
+   "why": "Çoğul eril 'i' alır."
+  },
+  {
+   "topic": "definite_articles",
+   "s": "Gli amici di Marco sono simpatici.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "definite_articles",
+   "s": "Il zio di Anna è medico.",
+   "ok": false,
+   "fix": "Lo zio di Anna è medico.",
+   "why": "Z ile başlayan eril isim 'lo' alır."
+  },
+  {
+   "topic": "definite_articles",
+   "s": "Mi piace molto il caffè italiano.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "definite_articles",
+   "s": "Mi piace caffè.",
+   "ok": false,
+   "fix": "Mi piace il caffè.",
+   "why": "Genel anlamda da artikel kullanılır."
+  },
+  {
+   "topic": "definite_articles",
+   "s": "L'ufficio è al secondo piano.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "definite_articles",
+   "s": "I bambini giocano in giardino.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "definite_articles",
+   "s": "Le ragazzi sono stanchi.",
+   "ok": false,
+   "fix": "I ragazzi sono stanchi.",
+   "why": "Ragazzi eril çoğuldur, 'i' alır."
+  },
+  {
+   "topic": "definite_articles",
+   "s": "La stazione è vicina.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "definite_articles",
+   "s": "Gli case sono nuove.",
+   "ok": false,
+   "fix": "Le case sono nuove.",
+   "why": "Dişil çoğul 'le' alır."
+  },
+  {
+   "topic": "definite_articles",
+   "s": "Gli alberghi sono pieni in agosto.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "adjective_agreement",
+   "s": "Ho una macchina nuova.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "adjective_agreement",
+   "s": "La casa è piccolo.",
+   "ok": false,
+   "fix": "La casa è piccola.",
+   "why": "Casa dişildir, sıfat 'piccola' olur."
+  },
+  {
+   "topic": "adjective_agreement",
+   "s": "I bambini sono molto stanchi.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "adjective_agreement",
+   "s": "Ho una rossa macchina.",
+   "ok": false,
+   "fix": "Ho una macchina rossa.",
+   "why": "Renk sıfatı ismin arkasından gelir."
+  },
+  {
+   "topic": "adjective_agreement",
+   "s": "È una città molto interessante.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "adjective_agreement",
+   "s": "Le ragazze sono alti.",
+   "ok": false,
+   "fix": "Le ragazze sono alte.",
+   "why": "Dişil çoğulda sıfat '-e' ile biter."
+  },
+  {
+   "topic": "adjective_agreement",
+   "s": "Che bella giornata oggi!",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "adjective_agreement",
+   "s": "Il caffè è freddi.",
+   "ok": false,
+   "fix": "Il caffè è freddo.",
+   "why": "Tekil eril isimle 'freddo' kullanılır."
+  },
+  {
+   "topic": "adjective_agreement",
+   "s": "Le scarpe nere sono care.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "adjective_agreement",
+   "s": "I libri sono interessante.",
+   "ok": false,
+   "fix": "I libri sono interessanti.",
+   "why": "Çoğulda '-e' ile biten sıfat '-i' olur."
+  },
+  {
+   "topic": "adjective_agreement",
+   "s": "Mio padre è un uomo gentile.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "adjective_agreement",
+   "s": "Le finestre sono aperte.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "adjective_agreement",
+   "s": "La pizza è buono.",
+   "ok": false,
+   "fix": "La pizza è buona.",
+   "why": "Pizza dişildir, sıfat 'buona' olur."
+  },
+  {
+   "topic": "adjective_agreement",
+   "s": "Abbiamo due figli piccoli.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "adjective_agreement",
+   "s": "È un italiano ristorante.",
+   "ok": false,
+   "fix": "È un ristorante italiano.",
+   "why": "Milliyet sıfatı ismin arkasından gelir."
+  },
+  {
+   "topic": "adjective_agreement",
+   "s": "La stanza è grande e luminosa.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "avere_present",
+   "s": "Ho due figli e una figlia.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "avere_present",
+   "s": "Sono trentacinque anni.",
+   "ok": false,
+   "fix": "Ho trentacinque anni.",
+   "why": "Yaş 'avere' ile söylenir."
+  },
+  {
+   "topic": "avere_present",
+   "s": "Hai tempo domani mattina?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "avere_present",
+   "s": "Sono molta fame.",
+   "ok": false,
+   "fix": "Ho molta fame.",
+   "why": "Açlık 'avere' ile söylenir: ho fame."
+  },
+  {
+   "topic": "avere_present",
+   "s": "Abbiamo una piccola casa in campagna.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "avere_present",
+   "s": "Loro ha un cane.",
+   "ok": false,
+   "fix": "Loro hanno un cane.",
+   "why": "Loro ile 'hanno' kullanılır."
+  },
+  {
+   "topic": "avere_present",
+   "s": "Quanti anni ha tua madre?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "avere_present",
+   "s": "Noi avete una domanda.",
+   "ok": false,
+   "fix": "Noi abbiamo una domanda.",
+   "why": "Noi ile 'abbiamo' kullanılır."
+  },
+  {
+   "topic": "avere_present",
+   "s": "Ho freddo, chiudi la finestra.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "avere_present",
+   "s": "Sono sete dopo la corsa.",
+   "ok": false,
+   "fix": "Ho sete dopo la corsa.",
+   "why": "Susuzluk 'avere' ile söylenir."
+  },
+  {
+   "topic": "avere_present",
+   "s": "Avete una camera libera?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "avere_present",
+   "s": "Mio fratello ha una moto nuova.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "avere_present",
+   "s": "Tu ha ragione.",
+   "ok": false,
+   "fix": "Tu hai ragione.",
+   "why": "Tu ile 'hai' kullanılır."
+  },
+  {
+   "topic": "avere_present",
+   "s": "Ho sonno, vado a letto.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "avere_present",
+   "s": "Io ha un problema.",
+   "ok": false,
+   "fix": "Io ho un problema.",
+   "why": "Io ile 'ho' kullanılır."
+  },
+  {
+   "topic": "avere_present",
+   "s": "I bambini hanno paura del buio.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "are_verbs",
+   "s": "Lavoro in un ufficio in centro.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "are_verbs",
+   "s": "Io parlare un po' di italiano.",
+   "ok": false,
+   "fix": "Io parlo un po' di italiano.",
+   "why": "Fiil çekilmeli: io parlo."
+  },
+  {
+   "topic": "are_verbs",
+   "s": "Abitiamo vicino alla stazione.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "are_verbs",
+   "s": "Loro lavora fino alle sei.",
+   "ok": false,
+   "fix": "Loro lavorano fino alle sei.",
+   "why": "Loro ile '-ano' eki gelir."
+  },
+  {
+   "topic": "are_verbs",
+   "s": "Cosa mangi a pranzo?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "are_verbs",
+   "s": "Noi parlate inglese.",
+   "ok": false,
+   "fix": "Noi parliamo inglese.",
+   "why": "Noi ile '-iamo' eki gelir."
+  },
+  {
+   "topic": "are_verbs",
+   "s": "Mia moglie insegna in una scuola.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "are_verbs",
+   "s": "Tu lavora troppo.",
+   "ok": false,
+   "fix": "Tu lavori troppo.",
+   "why": "Tu ile '-i' eki gelir."
+  },
+  {
+   "topic": "are_verbs",
+   "s": "Ascoltate la radio in macchina?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "are_verbs",
+   "s": "Marco abito a Napoli.",
+   "ok": false,
+   "fix": "Marco abita a Napoli.",
+   "why": "Lui ile '-a' eki gelir."
+  },
+  {
+   "topic": "are_verbs",
+   "s": "Ogni mattina compro il giornale.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "are_verbs",
+   "s": "I miei genitori abitano in Turchia.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "are_verbs",
+   "s": "Io cerca le chiavi.",
+   "ok": false,
+   "fix": "Io cerco le chiavi.",
+   "why": "Io ile '-o' eki gelir."
+  },
+  {
+   "topic": "are_verbs",
+   "s": "Stasera guardiamo un film.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "are_verbs",
+   "s": "Voi parlano troppo veloce.",
+   "ok": false,
+   "fix": "Voi parlate troppo veloce.",
+   "why": "Voi ile '-ate' eki gelir."
+  },
+  {
+   "topic": "are_verbs",
+   "s": "Arrivo a casa alle sette.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "ere_ire_verbs",
+   "s": "Prendo l'autobus ogni mattina.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "ere_ire_verbs",
+   "s": "Lui prenda un tè.",
+   "ok": false,
+   "fix": "Lui prende un tè.",
+   "why": "-ere fiilinde lui ile '-e' gelir."
+  },
+  {
+   "topic": "ere_ire_verbs",
+   "s": "Dormite bene in questo albergo?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "ere_ire_verbs",
+   "s": "Loro leggiano molti libri.",
+   "ok": false,
+   "fix": "Loro leggono molti libri.",
+   "why": "-ere fiilinde loro ile '-ono' gelir."
+  },
+  {
+   "topic": "ere_ire_verbs",
+   "s": "Il treno parte alle nove.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "ere_ire_verbs",
+   "s": "Voi dormete troppo.",
+   "ok": false,
+   "fix": "Voi dormite troppo.",
+   "why": "-ire fiilinde voi ile '-ite' gelir."
+  },
+  {
+   "topic": "ere_ire_verbs",
+   "s": "Leggo il giornale al bar.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "ere_ire_verbs",
+   "s": "Io scrivi una mail.",
+   "ok": false,
+   "fix": "Io scrivo una mail.",
+   "why": "Io ile '-o' gelir."
+  },
+  {
+   "topic": "ere_ire_verbs",
+   "s": "Apriamo la finestra, fa caldo.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "ere_ire_verbs",
+   "s": "Mia figlia vive a Londra.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "ere_ire_verbs",
+   "s": "Marco senta la musica.",
+   "ok": false,
+   "fix": "Marco sente la musica.",
+   "why": "-ire fiilinde lui ile '-e' gelir."
+  },
+  {
+   "topic": "ere_ire_verbs",
+   "s": "Prendete un caffè con noi?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "ere_ire_verbs",
+   "s": "Noi partono domani.",
+   "ok": false,
+   "fix": "Noi partiamo domani.",
+   "why": "Noi ile '-iamo' gelir."
+  },
+  {
+   "topic": "ere_ire_verbs",
+   "s": "I bambini dormono già.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "ere_ire_verbs",
+   "s": "Tu vede il mare da qui?",
+   "ok": false,
+   "fix": "Tu vedi il mare da qui?",
+   "why": "Tu ile '-i' gelir."
+  },
+  {
+   "topic": "ere_ire_verbs",
+   "s": "Scrivo un messaggio a Luca.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "isc_verbs",
+   "s": "Non capisco, puoi ripetere?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "isc_verbs",
+   "s": "Io capo bene l'italiano.",
+   "ok": false,
+   "fix": "Io capisco bene l'italiano.",
+   "why": "Capire fiili io ile 'capisco' olur."
+  },
+  {
+   "topic": "isc_verbs",
+   "s": "Il film finisce alle undici.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "isc_verbs",
+   "s": "Noi capisciamo tutto.",
+   "ok": false,
+   "fix": "Noi capiamo tutto.",
+   "why": "Noi ile '-isc-' eklenmez."
+  },
+  {
+   "topic": "isc_verbs",
+   "s": "Preferisco il treno alla macchina.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "isc_verbs",
+   "s": "Loro finono tardi.",
+   "ok": false,
+   "fix": "Loro finiscono tardi.",
+   "why": "Finire loro ile 'finiscono' olur."
+  },
+  {
+   "topic": "isc_verbs",
+   "s": "Capite quando parlo veloce?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "isc_verbs",
+   "s": "Lui prefere il caffè.",
+   "ok": false,
+   "fix": "Lui preferisce il caffè.",
+   "why": "Preferire lui ile 'preferisce' olur."
+  },
+  {
+   "topic": "isc_verbs",
+   "s": "Puliamo la casa il sabato.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "isc_verbs",
+   "s": "Mia madre non capisce l'inglese.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "isc_verbs",
+   "s": "Voi finiscete presto oggi?",
+   "ok": false,
+   "fix": "Voi finite presto oggi?",
+   "why": "Voi ile '-isc-' eklenmez."
+  },
+  {
+   "topic": "isc_verbs",
+   "s": "Finisco il lavoro e arrivo.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "isc_verbs",
+   "s": "Tu capi la domanda?",
+   "ok": false,
+   "fix": "Tu capisci la domanda?",
+   "why": "Capire tu ile 'capisci' olur."
+  },
+  {
+   "topic": "isc_verbs",
+   "s": "I ragazzi preferiscono la pizza.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "isc_verbs",
+   "s": "Io pulo la macchina.",
+   "ok": false,
+   "fix": "Io pulisco la macchina.",
+   "why": "Pulire io ile 'pulisco' olur."
+  },
+  {
+   "topic": "isc_verbs",
+   "s": "Capisci quello che dico?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "negation_questions",
+   "s": "Non lavoro il sabato.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "negation_questions",
+   "s": "Parlo non tedesco.",
+   "ok": false,
+   "fix": "Non parlo tedesco.",
+   "why": "Non fiilin önüne gelir."
+  },
+  {
+   "topic": "negation_questions",
+   "s": "Sei pronto per partire?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "negation_questions",
+   "s": "Io no capisco.",
+   "ok": false,
+   "fix": "Io non capisco.",
+   "why": "Fiili olumsuz yapmak için 'non' kullanılır."
+  },
+  {
+   "topic": "negation_questions",
+   "s": "No, non ho fame, grazie.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "negation_questions",
+   "s": "Lei è non italiana.",
+   "ok": false,
+   "fix": "Lei non è italiana.",
+   "why": "Non fiilin önüne gelir."
+  },
+  {
+   "topic": "negation_questions",
+   "s": "Hai una penna, per favore?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "negation_questions",
+   "s": "Non lo so, mi dispiace.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "negation_questions",
+   "s": "Abbiamo non tempo.",
+   "ok": false,
+   "fix": "Non abbiamo tempo.",
+   "why": "Non fiilin önüne gelir."
+  },
+  {
+   "topic": "negation_questions",
+   "s": "Marco non mangia la carne.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "negation_questions",
+   "s": "No, non so lo.",
+   "ok": false,
+   "fix": "No, non lo so.",
+   "why": "Doğru kalıp 'non lo so'."
+  },
+  {
+   "topic": "negation_questions",
+   "s": "Parlate inglese qui?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "negation_questions",
+   "s": "Lavori non domani?",
+   "ok": false,
+   "fix": "Non lavori domani?",
+   "why": "Non fiilin önüne gelir."
+  },
+  {
+   "topic": "negation_questions",
+   "s": "Non abitiamo più a Roma.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "negation_questions",
+   "s": "Lui no lavora oggi.",
+   "ok": false,
+   "fix": "Lui non lavora oggi.",
+   "why": "Fiilden önce 'non' kullanılır."
+  },
+  {
+   "topic": "negation_questions",
+   "s": "È libero questo posto?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "c_e_ci_sono",
+   "s": "C'è un supermercato vicino all'albergo.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "c_e_ci_sono",
+   "s": "C'è molti turisti in centro.",
+   "ok": false,
+   "fix": "Ci sono molti turisti in centro.",
+   "why": "Çoğul için 'ci sono' kullanılır."
+  },
+  {
+   "topic": "c_e_ci_sono",
+   "s": "Ci sono due posti liberi.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "c_e_ci_sono",
+   "s": "Ci sono un bagno al piano terra.",
+   "ok": false,
+   "fix": "C'è un bagno al piano terra.",
+   "why": "Tekil için 'c'è' kullanılır."
+  },
+  {
+   "topic": "c_e_ci_sono",
+   "s": "Non c'è latte nel frigo.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "c_e_ci_sono",
+   "s": "C'è non tempo.",
+   "ok": false,
+   "fix": "Non c'è tempo.",
+   "why": "Non en başa gelir: non c'è."
+  },
+  {
+   "topic": "c_e_ci_sono",
+   "s": "C'è un problema con la mia camera.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "c_e_ci_sono",
+   "s": "Ci sono molte macchine in strada oggi.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "c_e_ci_sono",
+   "s": "C'è tre camere libere.",
+   "ok": false,
+   "fix": "Ci sono tre camere libere.",
+   "why": "Çoğul için 'ci sono' kullanılır."
+  },
+  {
+   "topic": "c_e_ci_sono",
+   "s": "Scusi, c'è una farmacia qui?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "c_e_ci_sono",
+   "s": "Non ci è nessuno in ufficio.",
+   "ok": false,
+   "fix": "Non c'è nessuno in ufficio.",
+   "why": "Doğru kalıp 'c'è'."
+  },
+  {
+   "topic": "c_e_ci_sono",
+   "s": "In questa città ci sono tanti musei.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "c_e_ci_sono",
+   "s": "Ci è un taxi alla stazione?",
+   "ok": false,
+   "fix": "C'è un taxi alla stazione?",
+   "why": "Doğru biçim 'c'è'."
+  },
+  {
+   "topic": "c_e_ci_sono",
+   "s": "Non ci sono taxi alla stazione.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "c_e_ci_sono",
+   "s": "Ci sono un buon ristorante qui.",
+   "ok": false,
+   "fix": "C'è un buon ristorante qui.",
+   "why": "Tekil için 'c'è' kullanılır."
+  },
+  {
+   "topic": "c_e_ci_sono",
+   "s": "C'è il sole oggi.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "question_words",
+   "s": "Dove lavori adesso?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "question_words",
+   "s": "Quanto anni hai?",
+   "ok": false,
+   "fix": "Quanti anni hai?",
+   "why": "Anni eril çoğuldur, 'quanti' olur."
+  },
+  {
+   "topic": "question_words",
+   "s": "Perché non vieni con noi?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "question_words",
+   "s": "Come costa il biglietto?",
+   "ok": false,
+   "fix": "Quanto costa il biglietto?",
+   "why": "Fiyat 'quanto' ile sorulur."
+  },
+  {
+   "topic": "question_words",
+   "s": "Quando arriva il treno?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "question_words",
+   "s": "Chi cosa fai stasera?",
+   "ok": false,
+   "fix": "Che cosa fai stasera?",
+   "why": "Ne anlamında 'che cosa' kullanılır."
+  },
+  {
+   "topic": "question_words",
+   "s": "Come ti chiami?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "question_words",
+   "s": "Qual è il tuo indirizzo?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "question_words",
+   "s": "Dove è sei?",
+   "ok": false,
+   "fix": "Dove sei?",
+   "why": "Tek fiil yeterli: dove sei."
+  },
+  {
+   "topic": "question_words",
+   "s": "Chi è quel signore?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "question_words",
+   "s": "Quante costa questa borsa?",
+   "ok": false,
+   "fix": "Quanto costa questa borsa?",
+   "why": "Fiyat sorusu 'quanto costa' olur."
+  },
+  {
+   "topic": "question_words",
+   "s": "Quante persone vengono alla cena?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "question_words",
+   "s": "Cosa è il tuo nome?",
+   "ok": false,
+   "fix": "Qual è il tuo nome?",
+   "why": "İsim sorulurken 'qual è' kullanılır."
+  },
+  {
+   "topic": "question_words",
+   "s": "Dov'è il bagno, per favore?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "question_words",
+   "s": "Quale è il tuo numero?",
+   "ok": false,
+   "fix": "Qual è il tuo numero?",
+   "why": "Quale, è'den önce 'qual' olur."
+  },
+  {
+   "topic": "question_words",
+   "s": "Cosa prendi da bere?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "possessives",
+   "s": "La mia macchina è in garage.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "possessives",
+   "s": "Mio libro è sul tavolo.",
+   "ok": false,
+   "fix": "Il mio libro è sul tavolo.",
+   "why": "İyelikten önce artikel gelir: il mio."
+  },
+  {
+   "topic": "possessives",
+   "s": "Mia sorella lavora in ospedale.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "possessives",
+   "s": "La mia madre è medico.",
+   "ok": false,
+   "fix": "Mia madre è medico.",
+   "why": "Tekil aile üyesiyle artikel kullanılmaz."
+  },
+  {
+   "topic": "possessives",
+   "s": "I miei amici arrivano stasera.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "possessives",
+   "s": "Marco parla con il suo moglie.",
+   "ok": false,
+   "fix": "Marco parla con sua moglie.",
+   "why": "Moglie dişildir ve tekil aile üyesidir: sua moglie."
+  },
+  {
+   "topic": "possessives",
+   "s": "Dove sono le mie chiavi?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "possessives",
+   "s": "I mio genitori sono in Turchia.",
+   "ok": false,
+   "fix": "I miei genitori sono in Turchia.",
+   "why": "Eril çoğulda 'miei' olur."
+  },
+  {
+   "topic": "possessives",
+   "s": "Questa è la nostra casa.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "possessives",
+   "s": "Anna parla con il suo capo.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "possessives",
+   "s": "La sua telefono è nuovo.",
+   "ok": false,
+   "fix": "Il suo telefono è nuovo.",
+   "why": "Telefono erildir: il suo."
+  },
+  {
+   "topic": "possessives",
+   "s": "Mio padre ha sessant'anni.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "possessives",
+   "s": "Le loro figlia è piccola.",
+   "ok": false,
+   "fix": "La loro figlia è piccola.",
+   "why": "Tekil dişil 'la loro' alır."
+  },
+  {
+   "topic": "possessives",
+   "s": "È la tua borsa?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "possessives",
+   "s": "Miei fratelli abitano a Roma.",
+   "ok": false,
+   "fix": "I miei fratelli abitano a Roma.",
+   "why": "Çoğul aile üyesiyle artikel gelir."
+  },
+  {
+   "topic": "possessives",
+   "s": "Il vostro albergo è vicino al mare?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "irregular_present",
+   "s": "Vado in ufficio alle otto.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "irregular_present",
+   "s": "Io ando a casa.",
+   "ok": false,
+   "fix": "Io vado a casa.",
+   "why": "Andare io ile 'vado' olur."
+  },
+  {
+   "topic": "irregular_present",
+   "s": "Come stai oggi?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "irregular_present",
+   "s": "Cosa facete stasera?",
+   "ok": false,
+   "fix": "Cosa fate stasera?",
+   "why": "Fare voi ile 'fate' olur."
+  },
+  {
+   "topic": "irregular_present",
+   "s": "Vengo da Istanbul.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "irregular_present",
+   "s": "Loro andano al mare.",
+   "ok": false,
+   "fix": "Loro vanno al mare.",
+   "why": "Andare loro ile 'vanno' olur."
+  },
+  {
+   "topic": "irregular_present",
+   "s": "Oggi fa molto caldo.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "irregular_present",
+   "s": "Io veno con te.",
+   "ok": false,
+   "fix": "Io vengo con te.",
+   "why": "Venire io ile 'vengo' olur."
+  },
+  {
+   "topic": "irregular_present",
+   "s": "Stiamo a casa stasera.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "irregular_present",
+   "s": "Mia madre viene domani.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "irregular_present",
+   "s": "Io faco la spesa.",
+   "ok": false,
+   "fix": "Io faccio la spesa.",
+   "why": "Fare io ile 'faccio' olur."
+  },
+  {
+   "topic": "irregular_present",
+   "s": "Dove andate in vacanza?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "irregular_present",
+   "s": "Loro venono domani.",
+   "ok": false,
+   "fix": "Loro vengono domani.",
+   "why": "Venire loro ile 'vengono' olur."
+  },
+  {
+   "topic": "irregular_present",
+   "s": "Faccio colazione al bar.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "irregular_present",
+   "s": "Lui sto bene.",
+   "ok": false,
+   "fix": "Lui sta bene.",
+   "why": "Stare lui ile 'sta' olur."
+  },
+  {
+   "topic": "irregular_present",
+   "s": "I bambini vengono con noi.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "numbers_time",
+   "s": "Sono le otto e un quarto.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "numbers_time",
+   "s": "È le tre e mezza.",
+   "ok": false,
+   "fix": "Sono le tre e mezza.",
+   "why": "Bir dışındaki saatlerde 'sono le' kullanılır."
+  },
+  {
+   "topic": "numbers_time",
+   "s": "È l'una e venti.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "numbers_time",
+   "s": "Sono le una.",
+   "ok": false,
+   "fix": "È l'una.",
+   "why": "Saat bir tekildir: è l'una."
+  },
+  {
+   "topic": "numbers_time",
+   "s": "Il film comincia alle nove.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "numbers_time",
+   "s": "La riunione è a le dieci.",
+   "ok": false,
+   "fix": "La riunione è alle dieci.",
+   "why": "A ile le birleşir: alle."
+  },
+  {
+   "topic": "numbers_time",
+   "s": "Ci vediamo a mezzogiorno.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "numbers_time",
+   "s": "Oggi è il quindici settembre.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "numbers_time",
+   "s": "Oggi è il uno maggio.",
+   "ok": false,
+   "fix": "Oggi è il primo maggio.",
+   "why": "Ayın biri 'il primo' olur."
+  },
+  {
+   "topic": "numbers_time",
+   "s": "Il negozio chiude alle sette e mezza.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "numbers_time",
+   "s": "Arrivo a sette.",
+   "ok": false,
+   "fix": "Arrivo alle sette.",
+   "why": "Saat söylenirken 'alle' kullanılır."
+  },
+  {
+   "topic": "numbers_time",
+   "s": "Sono le dieci meno cinque.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "numbers_time",
+   "s": "Che ora sono?",
+   "ok": false,
+   "fix": "Che ore sono?",
+   "why": "Saat sorusu çoğuldur: che ore sono."
+  },
+  {
+   "topic": "numbers_time",
+   "s": "Il mio compleanno è il tre aprile.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "numbers_time",
+   "s": "Parto a l'una.",
+   "ok": false,
+   "fix": "Parto all'una.",
+   "why": "A ile l' birleşir: all'una."
+  },
+  {
+   "topic": "numbers_time",
+   "s": "È mezzanotte, andiamo a dormire.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "simple_prepositions",
+   "s": "Abito a Firenze da tre anni.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "simple_prepositions",
+   "s": "Vado in Milano domani.",
+   "ok": false,
+   "fix": "Vado a Milano domani.",
+   "why": "Şehirlerle 'a' kullanılır."
+  },
+  {
+   "topic": "simple_prepositions",
+   "s": "Lavoro in banca.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "simple_prepositions",
+   "s": "Mia figlia studia a Germania.",
+   "ok": false,
+   "fix": "Mia figlia studia in Germania.",
+   "why": "Ülkelerle 'in' kullanılır."
+  },
+  {
+   "topic": "simple_prepositions",
+   "s": "Stasera resto a casa.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "simple_prepositions",
+   "s": "Sono da Istanbul.",
+   "ok": false,
+   "fix": "Sono di Istanbul.",
+   "why": "Köken 'essere di' ile söylenir."
+  },
+  {
+   "topic": "simple_prepositions",
+   "s": "Vengo da Ankara in aereo.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "simple_prepositions",
+   "s": "Esco con i miei colleghi.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "simple_prepositions",
+   "s": "Vado a ufficio a piedi.",
+   "ok": false,
+   "fix": "Vado in ufficio a piedi.",
+   "why": "Ofis için 'in ufficio' denir."
+  },
+  {
+   "topic": "simple_prepositions",
+   "s": "Questo regalo è per te.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "simple_prepositions",
+   "s": "Il libro da Marco è qui.",
+   "ok": false,
+   "fix": "Il libro di Marco è qui.",
+   "why": "Aitlik 'di' ile söylenir."
+  },
+  {
+   "topic": "simple_prepositions",
+   "s": "Vado in ufficio in treno.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "simple_prepositions",
+   "s": "Vado a macchina.",
+   "ok": false,
+   "fix": "Vado in macchina.",
+   "why": "Araçlarla 'in' kullanılır."
+  },
+  {
+   "topic": "simple_prepositions",
+   "s": "Resto in Italia per una settimana.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "simple_prepositions",
+   "s": "Domani vado al Paolo.",
+   "ok": false,
+   "fix": "Domani vado da Paolo.",
+   "why": "Birinin yanına gitmek 'da' ile söylenir."
+  },
+  {
+   "topic": "simple_prepositions",
+   "s": "Parlo con mia madre ogni sera.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  }
+ ]
+}
