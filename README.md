@@ -67,7 +67,8 @@ Android Auto, Play Store dışından yüklenen medya uygulamalarını varsayıla
    Gerekirse Android Auto ayarlarında "Başlatıcıyı özelleştir" bölümünden ekle.
 
 Sesli başlatma: "Hey Google, Yolda Öğren'de gramer çal" ya da "kelime çal", "seviye testi çal", "sohbet çal", "senaryo çal", "seyahat çal", "özet çal", "rapor çal".
-Dil adı söylenirse önce o dile geçer: "İtalyanca çal", "İtalyanca gramer çal", "İngilizce kelime çal".
+Dil adı söylenirse önce o dile geçer: "İtalyanca çal", "İtalyanca gramer çal", "Yunanca çal", "İngilizce kelime çal".
+Yunanca için telefonda Yunanca ses yüklü olmalı. Yoksa uygulama dil seçiminin altında "Yunanca sesi indir" düğmesi gösterir.
 
 ### 3. Yapay zekayı bağla (Firebase, bir kere yapılır)
 

@@ -13,6 +13,7 @@ import android.speech.RecognizerIntent
 import android.speech.SpeechRecognizer
 import androidx.core.content.ContextCompat
 import com.mocuscuk.yoldaingilizce.data.learning
+import com.mocuscuk.yoldaingilizce.data.plain
 import kotlinx.coroutines.suspendCancellableCoroutine
 import kotlin.coroutines.resume
 
@@ -205,6 +206,8 @@ object VoiceCommands {
     /** "Stop" words for the conversation modes: Turkish, plus those of the language being learned. */
     fun isEndOfChat(text: String): Boolean {
         val t = " " + text.lowercase(tr).replace(Regex("[^\\p{L}' ]"), " ") + " "
-        return (listOf("bitir", "stop") + learning.endWords).any { " $it " in t }
+        // Greek and Italian words also match without their accents ("τελος", "e tutto").
+        val bare = " " + plain(text) + " "
+        return (listOf("bitir", "stop") + learning.endWords).any { " $it " in t || " ${plain(it)} " in bare }
     }
 }
