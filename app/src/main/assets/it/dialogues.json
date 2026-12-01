@@ -1071,5 +1071,358 @@
     "why": "Yarın öğleden sonra hazır olacak."
    }
   ]
+ },
+ {
+  "id": "it_b2_riunione",
+  "lv": "B2",
+  "tr": "Proje toplantısı",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Allora, a che punto siamo con il progetto per il cliente di Torino?"
+   },
+   {
+    "who": 1,
+    "t": "Siamo un po' in ritardo. Il fornitore ci ha consegnato il materiale con due settimane di ritardo."
+   },
+   {
+    "who": 0,
+    "t": "Pensi che riusciremo a finire entro la fine del mese?"
+   },
+   {
+    "who": 1,
+    "t": "Sinceramente no. Se avessimo avuto il materiale in tempo, ce l'avremmo fatta. Proporrei di spostare la consegna al quindici del mese prossimo."
+   },
+   {
+    "who": 0,
+    "t": "Il cliente non sarà contento. Avevamo promesso che avremmo finito a marzo."
+   },
+   {
+    "who": 1,
+    "t": "Lo so. Però, se gli spieghiamo il motivo, credo che capirà. E potremmo offrirgli uno sconto sul prossimo ordine."
+   },
+   {
+    "who": 0,
+    "t": "D'accordo. Prepara una mail e mandamela prima di inviarla. Voglio leggerla io."
+   },
+   {
+    "who": 1,
+    "t": "Va bene, te la mando entro stasera."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Il ritardo è colpa del fornitore.",
+    "ok": true,
+    "at": 1,
+    "why": "Tedarikçi malzemeyi iki hafta geç teslim etmiş."
+   },
+   {
+    "s": "Lui pensa di finire entro la fine del mese.",
+    "ok": false,
+    "at": 3,
+    "why": "Ay sonuna yetişemeyeceklerini düşünüyor."
+   },
+   {
+    "s": "Propone di consegnare il quindici del mese prossimo.",
+    "ok": true,
+    "at": 3,
+    "why": "Teslimi gelecek ayın on beşine kaydırmayı öneriyor."
+   },
+   {
+    "s": "Propone di offrire uno sconto al cliente.",
+    "ok": true,
+    "at": 5,
+    "why": "Bir sonraki siparişte indirim önerebiliriz diyor."
+   },
+   {
+    "s": "La mail viene inviata subito al cliente.",
+    "ok": false,
+    "at": 6,
+    "why": "Önce yöneticiye gönderilecek, o okuyacak."
+   }
+  ]
+ },
+ {
+  "id": "it_b2_vacanza",
+  "lv": "B2",
+  "tr": "Kötü giden tatil",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Com'è andata la vacanza in Sardegna?"
+   },
+   {
+    "who": 1,
+    "t": "Insomma. Il posto era bellissimo, ma abbiamo avuto un sacco di problemi."
+   },
+   {
+    "who": 0,
+    "t": "Cioè? Cos'è successo?"
+   },
+   {
+    "who": 1,
+    "t": "Prima di tutto la valigia di mia moglie è andata persa all'aeroporto. L'hanno ritrovata solo dopo tre giorni."
+   },
+   {
+    "who": 0,
+    "t": "Che sfortuna! E poi?"
+   },
+   {
+    "who": 1,
+    "t": "Poi l'albergo non era come nelle foto. La camera dava sul parcheggio, non sul mare."
+   },
+   {
+    "who": 0,
+    "t": "Vi siete lamentati?"
+   },
+   {
+    "who": 1,
+    "t": "Certo. Alla fine ci hanno dato un'altra camera, ma solo l'ultima notte. Se avessi saputo, avrei prenotato un altro albergo."
+   },
+   {
+    "who": 0,
+    "t": "Almeno il mare era bello?"
+   },
+   {
+    "who": 1,
+    "t": "Quello sì, stupendo. L'acqua era così trasparente che sembrava una piscina."
+   }
+  ],
+  "qs": [
+   {
+    "s": "La valigia persa era di sua moglie.",
+    "ok": true,
+    "at": 3,
+    "why": "Eşinin bavulu kaybolmuş."
+   },
+   {
+    "s": "La valigia è stata ritrovata il giorno dopo.",
+    "ok": false,
+    "at": 3,
+    "why": "Ancak üç gün sonra bulunmuş."
+   },
+   {
+    "s": "La camera dava sul mare.",
+    "ok": false,
+    "at": 5,
+    "why": "Oda denize değil otoparka bakıyormuş."
+   },
+   {
+    "s": "Hanno avuto un'altra camera per tutta la vacanza.",
+    "ok": false,
+    "at": 7,
+    "why": "Başka odayı sadece son gece vermişler."
+   },
+   {
+    "s": "Il mare era molto bello.",
+    "ok": true,
+    "at": 9,
+    "why": "Stupendo, yani harikaymış."
+   }
+  ]
+ },
+ {
+  "id": "it_b2_casa",
+  "lv": "B2",
+  "tr": "Uzaktan çalışma tartışması",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Hai sentito? L'azienda vuole che torniamo in ufficio cinque giorni su cinque."
+   },
+   {
+    "who": 1,
+    "t": "Sì, l'ho letto stamattina. Secondo me è un errore."
+   },
+   {
+    "who": 0,
+    "t": "Perché? Io trovo che in ufficio si lavori meglio, ci si confronta di più."
+   },
+   {
+    "who": 1,
+    "t": "Può darsi, ma io ci metto un'ora e mezza ad arrivare. Lavorando da casa risparmio tre ore al giorno."
+   },
+   {
+    "who": 0,
+    "t": "Hai ragione, per chi abita lontano è pesante. Però anche i rapporti con i colleghi sono importanti."
+   },
+   {
+    "who": 1,
+    "t": "Sono d'accordo, infatti non dico di lavorare sempre da casa. Due o tre giorni in ufficio basterebbero."
+   },
+   {
+    "who": 0,
+    "t": "Forse dovremmo proporlo al direttore tutti insieme."
+   },
+   {
+    "who": 1,
+    "t": "Buona idea. Ne parlo con gli altri e organizziamo una riunione."
+   }
+  ],
+  "qs": [
+   {
+    "s": "L'azienda vuole che tornino in ufficio tutti i giorni.",
+    "ok": true,
+    "at": 0,
+    "why": "Haftanın beş günü ofise dönmelerini istiyor."
+   },
+   {
+    "s": "Lui ci mette mezz'ora ad arrivare in ufficio.",
+    "ok": false,
+    "at": 3,
+    "why": "Ofise varması bir buçuk saat sürüyor."
+   },
+   {
+    "s": "Lui vorrebbe lavorare sempre da casa.",
+    "ok": false,
+    "at": 5,
+    "why": "Her zaman değil; iki üç gün ofis yeter diyor."
+   },
+   {
+    "s": "Pensano di parlare con il direttore.",
+    "ok": true,
+    "at": 6,
+    "why": "Direktöre hep birlikte önermeyi düşünüyorlar."
+   }
+  ]
+ },
+ {
+  "id": "it_b2_multa",
+  "lv": "B2",
+  "tr": "Hız cezası",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Non ci posso credere, mi è arrivata una multa per eccesso di velocità."
+   },
+   {
+    "who": 1,
+    "t": "Dove te l'hanno fatta?"
+   },
+   {
+    "who": 0,
+    "t": "Sull'autostrada per Bologna, il mese scorso. Andavo a centoquaranta, il limite era centotrenta."
+   },
+   {
+    "who": 1,
+    "t": "Beh, dieci chilometri non sono tanti. Quanto devi pagare?"
+   },
+   {
+    "who": 0,
+    "t": "Quaranta euro, se pago entro cinque giorni. Altrimenti di più."
+   },
+   {
+    "who": 1,
+    "t": "Allora pagala subito. Puoi farlo anche online, con l'app delle poste."
+   },
+   {
+    "who": 0,
+    "t": "Sì, lo faccio stasera. Però mi dà fastidio, c'era pochissimo traffico."
+   },
+   {
+    "who": 1,
+    "t": "Lo so, ma i limiti vanno rispettati. Ormai ci sono tutor dappertutto."
+   },
+   {
+    "who": 0,
+    "t": "Hai ragione. Da adesso metto il limitatore di velocità."
+   }
+  ],
+  "qs": [
+   {
+    "s": "La multa è per eccesso di velocità.",
+    "ok": true,
+    "at": 0,
+    "why": "Hız sınırını aştığı için ceza gelmiş."
+   },
+   {
+    "s": "Il limite era centoquaranta.",
+    "ok": false,
+    "at": 2,
+    "why": "Sınır yüz otuzmuş, o yüz kırkla gidiyormuş."
+   },
+   {
+    "s": "Se paga entro cinque giorni, paga quaranta euro.",
+    "ok": true,
+    "at": 4,
+    "why": "Beş gün içinde öderse kırk euro."
+   },
+   {
+    "s": "Non si può pagare online.",
+    "ok": false,
+    "at": 5,
+    "why": "Postanenin uygulamasıyla internetten ödenebiliyor."
+   }
+  ]
+ },
+ {
+  "id": "it_b2_trasloco",
+  "lv": "B2",
+  "tr": "Taşınmak için yardım",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Ciao Paolo, scusa se ti disturbo. Volevo chiederti un favore."
+   },
+   {
+    "who": 1,
+    "t": "Dimmi pure, nessun disturbo."
+   },
+   {
+    "who": 0,
+    "t": "Sabato faccio il trasloco e la ditta che avevo prenotato ha annullato all'ultimo momento."
+   },
+   {
+    "who": 1,
+    "t": "Ma dai! E adesso come fai?"
+   },
+   {
+    "who": 0,
+    "t": "Ho noleggiato un furgone, ma da solo non ce la faccio a portare i mobili pesanti. Mi daresti una mano?"
+   },
+   {
+    "who": 1,
+    "t": "Certo, volentieri. Però sabato mattina ho già un impegno. Va bene se arrivo verso l'una?"
+   },
+   {
+    "who": 0,
+    "t": "Perfetto. Le cose piccole le porto io la mattina, così il pomeriggio facciamo solo i mobili."
+   },
+   {
+    "who": 1,
+    "t": "Ottimo. Chiedo anche a mio fratello se viene, così finiamo prima."
+   },
+   {
+    "who": 0,
+    "t": "Sei un amico. La cena è offerta da me, ovviamente."
+   }
+  ],
+  "qs": [
+   {
+    "s": "La ditta del trasloco ha annullato.",
+    "ok": true,
+    "at": 2,
+    "why": "Nakliye firması son anda iptal etmiş."
+   },
+   {
+    "s": "Ha noleggiato un furgone.",
+    "ok": true,
+    "at": 4,
+    "why": "Bir kamyonet kiralamış."
+   },
+   {
+    "s": "Paolo arriva sabato mattina presto.",
+    "ok": false,
+    "at": 5,
+    "why": "Sabah işi var, saat bir civarında gelecek."
+   },
+   {
+    "s": "Paolo chiede aiuto anche a sua sorella.",
+    "ok": false,
+    "at": 7,
+    "why": "Kız kardeşine değil erkek kardeşine soracak."
+   }
+  ]
  }
 ]

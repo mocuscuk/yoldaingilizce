@@ -2548,6 +2548,879 @@
      "t": "Türklerin sık hatası volerci ve metterci'yi karıştırmaktır: genel süre 'ci vuole', kişinin süresi 'ci metto'. Şimdi cümleleri dinle."
     }
    ]
+  },
+  {
+   "id": "congiuntivo_passato",
+   "title": "Past subjunctive (che abbia fatto)",
+   "tr": "Geçmiş congiuntivo: che abbia fatto",
+   "lv": "B2",
+   "tip": "abbia / sia + geçmiş ortaç: penso che abbia ragione değil, penso che abbia capito; spero che sia arrivato.",
+   "intro": [
+    {
+     "t": "Bu konuda congiuntivo'nun geçmiş halini öğreniyoruz. Ana cümle şimdiki zamanda, ama düşündüğümüz şey geçmişte olmuşsa kullanılır."
+    },
+    {
+     "t": "Yapısı passato prossimo gibi, sadece yardımcı fiil congiuntivo'dadır: abbia, sia."
+    },
+    {
+     "t": "Penso che Marco abbia già mangiato. Spero che siate arrivati bene.",
+     "en": true
+    },
+    {
+     "t": "Karşılaştır: Penso che sia a casa, şimdi evde olduğunu düşünüyorum. Penso che sia andato a casa, eve gittiğini düşünüyorum."
+    },
+    {
+     "t": "Credo che abbiano perso il treno.",
+     "en": true
+    },
+    {
+     "t": "Essere ile ortaç yine özneye uyar: Spero che Anna sia arrivata."
+    },
+    {
+     "t": "Duygu ifadelerinde de: Mi dispiace che tu non sia potuto venire. Sono contento che vi sia piaciuto."
+    },
+    {
+     "t": "Sono contento che ti sia piaciuto il film.",
+     "en": true
+    },
+    {
+     "t": "Türklerin sık hatası burada passato prossimo kullanmaktır: 'Penso che ha capito' konuşmada duyulur ama doğrusu 'Penso che abbia capito'. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "congiuntivo_imperfetto",
+   "title": "Imperfect subjunctive (che fosse, se avessi)",
+   "tr": "Congiuntivo imperfetto: che fosse, se avessi",
+   "lv": "B2",
+   "tip": "parlassi, prendessi, dormissi. essere: fossi, fossi, fosse, fossimo, foste, fossero. Ana cümle geçmişte ya da condizionale'de.",
+   "intro": [
+    {
+     "t": "Bu konuda congiuntivo imperfetto'yu öğreniyoruz. Ana cümle geçmiş zamanda ya da condizionale'de ise kullanılır."
+    },
+    {
+     "t": "Yapılışı: kök, artı -assi, -essi, -issi ve kişi ekleri: parlassi, parlassi, parlasse, parlassimo, parlaste, parlassero."
+    },
+    {
+     "t": "Pensavo che tu parlassi tedesco. Volevo che lui venisse.",
+     "en": true
+    },
+    {
+     "t": "Essere'nin hali çok sık duyulur: fossi, fossi, fosse, fossimo, foste, fossero. Fare facessi, dire dicessi, stare stessi, dare dessi."
+    },
+    {
+     "t": "Pensavo che fosse chiuso. Credevo che stessi male.",
+     "en": true
+    },
+    {
+     "t": "Condizionale'den sonra da gelir: Vorrei che tu restassi. Sarebbe meglio che partissimo."
+    },
+    {
+     "t": "Vorrei che tu mi ascoltassi.",
+     "en": true
+    },
+    {
+     "t": "Ve se ile gerçek dışı koşullarda, bir sonraki konuda göreceğiz: Se avessi tempo."
+    },
+    {
+     "t": "Türklerin sık hatası 'Pensavo che era' demektir. Konuşmada duyulur, ama doğrusu 'Pensavo che fosse'. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "congiuntivo_trapassato",
+   "title": "Pluperfect subjunctive (che avesse fatto)",
+   "tr": "Congiuntivo trapassato: che avesse fatto",
+   "lv": "B2",
+   "tip": "avessi / fossi + geçmiş ortaç: pensavo che fosse già partito, se avessi saputo.",
+   "intro": [
+    {
+     "t": "Bu konuda congiuntivo'nun en geçmiş halini öğreniyoruz. Ana cümle geçmişte, düşünülen şey ondan da önce olmuşsa kullanılır."
+    },
+    {
+     "t": "Yapısı: avessi ya da fossi, artı geçmiş ortaç."
+    },
+    {
+     "t": "Pensavo che avessi già mangiato. Credevo che fossero già partiti.",
+     "en": true
+    },
+    {
+     "t": "Türkçedeki 'gitmiş olduğunu sanıyordum' gibi."
+    },
+    {
+     "t": "Non sapevo che fosse stato malato.",
+     "en": true
+    },
+    {
+     "t": "Gerçek dışı geçmiş koşullarda da kullanılır: Se avessi saputo, sarei venuto. Bunu ileride ayrıca göreceğiz."
+    },
+    {
+     "t": "Magari ile pişmanlık: Magari avessi studiato di più! Keşke daha çok çalışsaydım."
+    },
+    {
+     "t": "Magari ti avessi ascoltato!",
+     "en": true
+    },
+    {
+     "t": "Türklerin sık hatası trapassato prossimo kullanmaktır: 'Pensavo che era già partito' yerine 'fosse già partito'. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "conjunctions_subjunctive",
+   "title": "Conjunctions with the subjunctive (benché, affinché, prima che)",
+   "tr": "Congiuntivo isteyen bağlaçlar: benché, prima che, purché",
+   "lv": "B2",
+   "tip": "benché / sebbene -e rağmen, affinché / perché -sın diye, prima che -meden önce, a meno che -medikçe, purché yeter ki, senza che.",
+   "intro": [
+    {
+     "t": "Bu konuda arkasından her zaman congiuntivo gelen bağlaçları öğreniyoruz."
+    },
+    {
+     "t": "Benché ve sebbene, yani -e rağmen, -se de."
+    },
+    {
+     "t": "Benché sia tardi, resto ancora un po'. Sebbene piovesse, siamo usciti.",
+     "en": true
+    },
+    {
+     "t": "Affinché ve perché, amaç anlamında: -sın diye."
+    },
+    {
+     "t": "Te lo spiego affinché tu capisca. Parlo piano perché tutti capiscano.",
+     "en": true
+    },
+    {
+     "t": "Prima che, -meden önce. Aynı özneyse prima di artı mastar: Prima di partire, chiamami."
+    },
+    {
+     "t": "Torniamo prima che faccia buio.",
+     "en": true
+    },
+    {
+     "t": "Purché yeter ki, a meno che non -medikçe, senza che -meden."
+    },
+    {
+     "t": "Vengo, purché tu guidi. Esco, a meno che non piova. È uscito senza che nessuno lo vedesse.",
+     "en": true
+    },
+    {
+     "t": "Dikkat: anche se ise congiuntivo istemez: Anche se piove, esco. Türklerin sık hatası benché'den sonra düz zaman kullanmaktır. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "periodo_ipotetico_possibile",
+   "title": "Unreal present conditions (se avessi tempo, viaggerei)",
+   "tr": "Gerçek dışı koşul: se avessi tempo, viaggerei",
+   "lv": "B2",
+   "tip": "se + congiuntivo imperfetto, ana cümle condizionale: se fossi ricco, comprerei una barca.",
+   "intro": [
+    {
+     "t": "Bu konuda şu an gerçek olmayan ya da pek olası olmayan koşulları öğreniyoruz. Türkçedeki 'zengin olsam bir tekne alırdım' gibi."
+    },
+    {
+     "t": "Se'den sonra congiuntivo imperfetto, ana cümlede condizionale gelir."
+    },
+    {
+     "t": "Se avessi tempo, viaggerei di più. Se fossi in te, accetterei.",
+     "en": true
+    },
+    {
+     "t": "Se fossi in te, yani senin yerinde olsam, tavsiye vermenin en doğal yoludur."
+    },
+    {
+     "t": "Se fossi in te, chiamerei subito il medico.",
+     "en": true
+    },
+    {
+     "t": "Sıra değişebilir: Viaggerei di più se avessi tempo."
+    },
+    {
+     "t": "Çok önemli: se'den sonra asla condizionale gelmez. 'Se avrei' her zaman yanlıştır. Bu kural İtalyanların bile hata yaptığı bir yerdir, ama doğru konuşan herkes 'se avessi' der."
+    },
+    {
+     "t": "Cosa faresti se vincessi alla lotteria?",
+     "en": true
+    },
+    {
+     "t": "Türklerin sık hatası iki tarafa da condizionale koymaktır: 'Se sarei ricco, comprerei' yanlış, 'Se fossi ricco, comprerei' doğru. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "periodo_ipotetico_irreale",
+   "title": "Unreal past conditions (se avessi saputo, sarei venuto)",
+   "tr": "Geçmişte gerçekleşmemiş koşul: se avessi saputo",
+   "lv": "B2",
+   "tip": "se + congiuntivo trapassato, ana cümle condizionale passato: se fossi partito prima, sarei arrivato in tempo.",
+   "intro": [
+    {
+     "t": "Bu konuda geçmişte olmamış bir koşulu ve sonucunu öğreniyoruz. Türkçedeki 'bilseydim gelirdim' ya da 'erken çıksaydım yetişirdim'."
+    },
+    {
+     "t": "Se'den sonra congiuntivo trapassato, ana cümlede condizionale passato gelir: avrei ya da sarei artı ortaç."
+    },
+    {
+     "t": "Se avessi saputo, sarei venuto. Se fossimo partiti prima, saremmo arrivati in tempo.",
+     "en": true
+    },
+    {
+     "t": "Pişmanlık ve eleştiri için çok kullanılır."
+    },
+    {
+     "t": "Se mi avessi chiamato, ti avrei aiutato.",
+     "en": true
+    },
+    {
+     "t": "Günlük konuşmada iki tarafta da imperfetto duyarsın: Se lo sapevo, venivo. Bu konuşma dilidir. Yazıda ve resmi konuşmada tam biçim kullanılır."
+    },
+    {
+     "t": "Se lo sapevo, venivo anch'io.",
+     "en": true
+    },
+    {
+     "t": "Essere ile ortaç yine uyar: Se Anna fosse arrivata prima, avrebbe visto Marco."
+    },
+    {
+     "t": "Türklerin sık hatası ana cümlede düz condizionale kullanmaktır: 'Se avessi saputo, verrei' yerine 'sarei venuto'. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "condizionale_passato",
+   "title": "Past conditional and the future in the past",
+   "tr": "Condizionale passato: avrei voluto, ha detto che sarebbe venuto",
+   "lv": "B2",
+   "tip": "avrei / sarei + ortaç: avrei voluto. Geçmişteki gelecek: ha detto che sarebbe venuto.",
+   "intro": [
+    {
+     "t": "Bu konuda condizionale'nin geçmiş halini öğreniyoruz: avrei fatto, sarei andato. Türkçedeki 'yapardım ama', 'gidecektim'."
+    },
+    {
+     "t": "Olmamış bir isteği ya da planı anlatır: Avrei voluto venire, ma ero malato."
+    },
+    {
+     "t": "Sarei venuto volentieri, ma dovevo lavorare.",
+     "en": true
+    },
+    {
+     "t": "Geçmişte yapılmamış bir şey için eleştiri: Avresti dovuto chiamarmi, yani beni araman gerekirdi."
+    },
+    {
+     "t": "Avresti dovuto dirmelo prima.",
+     "en": true
+    },
+    {
+     "t": "Çok önemli bir kullanım: geçmişteki gelecek. Türkçede 'geleceğini söyledi' deriz. İtalyancada burada düz condizionale değil condizionale passato gelir."
+    },
+    {
+     "t": "Ha detto che sarebbe venuto. Pensavo che avrebbe piovuto.",
+     "en": true
+    },
+    {
+     "t": "Haberlerde duyulan bir kullanım da var: söylentiler. Secondo la polizia, l'uomo sarebbe fuggito. Yani polise göre adam kaçmış."
+    },
+    {
+     "t": "Türklerin sık hatası geçmişteki gelecekte düz condizionale kullanmaktır: 'Ha detto che verrebbe' yanlış, 'Ha detto che sarebbe venuto' doğru. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "concordanza_tempi",
+   "title": "Sequence of tenses with the subjunctive",
+   "tr": "Zaman uyumu: penso che sia, pensavo che fosse",
+   "lv": "B2",
+   "tip": "Şimdi + şimdi: penso che sia. Şimdi + geçmiş: penso che sia stato. Geçmiş + aynı an: pensavo che fosse. Geçmiş + önce: pensavo che fosse stato.",
+   "intro": [
+    {
+     "t": "Bu konuda congiuntivo'da hangi zamanı seçeceğini öğreniyoruz. Ana fikir: ana cümlenin zamanına ve iki olay arasındaki sıraya bak."
+    },
+    {
+     "t": "Ana cümle şimdiki zamanda ise: aynı an için congiuntivo presente, önceki olay için congiuntivo passato."
+    },
+    {
+     "t": "Penso che Marco sia a casa. Penso che Marco sia andato a casa.",
+     "en": true
+    },
+    {
+     "t": "Ana cümle geçmişte ya da condizionale'de ise: aynı an için congiuntivo imperfetto, önceki olay için trapassato."
+    },
+    {
+     "t": "Pensavo che Marco fosse a casa. Pensavo che Marco fosse andato a casa.",
+     "en": true
+    },
+    {
+     "t": "Sonraki bir olay için ana cümle şimdiyse gelecek zaman, geçmişse condizionale passato kullanılabilir."
+    },
+    {
+     "t": "Penso che verrà. Pensavo che sarebbe venuto.",
+     "en": true
+    },
+    {
+     "t": "Bu tablo ilk başta zor görünür ama kulak zamanla alışır. Arabada cümleleri dinlerken ana fiile dikkat et: penso mu, pensavo mu?"
+    },
+    {
+     "t": "Türklerin sık hatası geçmiş ana cümleden sonra congiuntivo presente kullanmaktır: 'Pensavo che sia' yanlış, 'Pensavo che fosse' doğru. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "passive_essere",
+   "title": "The passive with essere",
+   "tr": "Edilgen çatı: è stato costruito",
+   "lv": "B2",
+   "tip": "essere + ortaç, ortaç özneye uyar: la casa è stata venduta. Yapan kişi da ile: da un turista.",
+   "intro": [
+    {
+     "t": "Bu konuda edilgen çatıyı öğreniyoruz. Türkçedeki 'yapıldı, satıldı' gibi."
+    },
+    {
+     "t": "Essere fiili, artı geçmiş ortaç. Ortaç özneye uyar."
+    },
+    {
+     "t": "Il ponte è stato costruito nel milleottocento. La casa è stata venduta.",
+     "en": true
+    },
+    {
+     "t": "Yapanı söylemek istersen da kullanılır, gerekirse artikelle birleşir: dal, dalla."
+    },
+    {
+     "t": "Il quadro è stato dipinto da Leonardo. La lettera è stata scritta dal direttore.",
+     "en": true
+    },
+    {
+     "t": "Bütün zamanlarda kullanılır: è fatto, era fatto, sarà fatto, è stato fatto."
+    },
+    {
+     "t": "Il pacco sarà consegnato domani.",
+     "en": true
+    },
+    {
+     "t": "Dikkat: edilgen birleşik zamanda iki ortaç vardır ve ikisi de uyar: è stata venduta, sono stati invitati."
+    },
+    {
+     "t": "Türklerin sık hatası ortacı uydurmamaktır: 'La casa è stato venduto' yanlış, 'La casa è stata venduta' doğru. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "passive_venire_andare",
+   "title": "Passive with venire and andare (va fatto)",
+   "tr": "Venire ve andare ile edilgen: viene fatto, va fatto",
+   "lv": "B2",
+   "tip": "venire + ortaç: yapılır (sadece basit zamanlar). andare + ortaç: yapılmalı: il modulo va firmato.",
+   "intro": [
+    {
+     "t": "Bu konuda edilgenin iki farklı biçimini öğreniyoruz."
+    },
+    {
+     "t": "Venire, essere yerine kullanılır ve bir eylemi, süreci vurgular. Sadece basit zamanlarda: viene, veniva, verrà."
+    },
+    {
+     "t": "La pasta viene servita calda. Le porte vengono chiuse alle dieci.",
+     "en": true
+    },
+    {
+     "t": "Dikkat: birleşik zamanda venire kullanılmaz: 'è venuto costruito' yanlış, 'è stato costruito' doğru."
+    },
+    {
+     "t": "Andare ise zorunluluk anlamı katar: yapılmalı, yapılması gerekir."
+    },
+    {
+     "t": "Il modulo va firmato qui. Questi documenti vanno spediti entro lunedì.",
+     "en": true
+    },
+    {
+     "t": "Kaybolma anlamında da andare kullanılır: Il bagaglio è andato perso, yani bagaj kayboldu."
+    },
+    {
+     "t": "Purtroppo la valigia è andata persa.",
+     "en": true
+    },
+    {
+     "t": "Resmi yazılarda, kullanım kılavuzlarında ve işte çok duyarsın. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "si_passivante_compound",
+   "title": "Si with compound tenses (si è detto, si sono visti)",
+   "tr": "Si yapısı birleşik zamanlarda: si è detto",
+   "lv": "B2",
+   "tip": "si + essere: si è parlato molto. Nesneyle uyum: si sono venduti molti biglietti.",
+   "intro": [
+    {
+     "t": "Bu konuda daha önce öğrendiğin si yapısını geçmiş zamanda öğreniyoruz."
+    },
+    {
+     "t": "Si ile birleşik zamanlarda her zaman essere kullanılır: si è mangiato, si è detto."
+    },
+    {
+     "t": "Ieri si è parlato molto del nuovo progetto.",
+     "en": true
+    },
+    {
+     "t": "Bir nesne varsa ortaç ve fiil ona uyar."
+    },
+    {
+     "t": "Si è venduta una casa. Si sono venduti molti biglietti.",
+     "en": true
+    },
+    {
+     "t": "Fiil normalde essere alıyorsa, ortaç çoğul eril olur: Si è arrivati tardi. Si è stati bene."
+    },
+    {
+     "t": "Alla fine si è arrivati a un accordo.",
+     "en": true
+    },
+    {
+     "t": "Bu yapı haberlerde ve toplantılarda çok duyulur: Si è deciso di rinviare la riunione."
+    },
+    {
+     "t": "Si è deciso di rinviare la riunione.",
+     "en": true
+    },
+    {
+     "t": "Türklerin sık hatası avere kullanmaktır: 'Si ha detto' yanlış, 'Si è detto' doğru. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "reported_speech",
+   "title": "Reported speech",
+   "tr": "Dolaylı anlatım: ha detto che",
+   "lv": "B2",
+   "tip": "Ana fiil geçmişteyse zaman geri kayar: 'Sono stanco' > ha detto che era stanco. io > lui, qui > lì, domani > il giorno dopo.",
+   "intro": [
+    {
+     "t": "Bu konuda birinin söylediğini aktarmayı öğreniyoruz."
+    },
+    {
+     "t": "Ana fiil şimdiki zamandaysa zaman değişmez: Dice che è stanco."
+    },
+    {
+     "t": "Ana fiil geçmişteyse zaman bir adım geri gider. Şimdiki zaman imperfetto olur, passato prossimo trapassato olur, gelecek zaman condizionale passato olur."
+    },
+    {
+     "t": "Marco: Sono stanco. Marco ha detto che era stanco.",
+     "en": true
+    },
+    {
+     "t": "Anna: Ho perso il treno. Anna ha detto che aveva perso il treno.",
+     "en": true
+    },
+    {
+     "t": "Luca: Verrò domani. Luca ha detto che sarebbe venuto il giorno dopo.",
+     "en": true
+    },
+    {
+     "t": "Zamirler ve yer zaman kelimeleri de değişir: qui lì olur, oggi quel giorno, domani il giorno dopo."
+    },
+    {
+     "t": "Emir cümleleri di artı mastar olur: Chiudi la porta! Mi ha detto di chiudere la porta."
+    },
+    {
+     "t": "Türklerin sık hatası geçmişte zamanı değiştirmemektir: 'Ha detto che verrà' konuşmada duyulur ama geçmişte kalan bir söz için 'sarebbe venuto' doğrudur. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "indirect_questions",
+   "title": "Indirect questions (mi chiedo se, non so dove)",
+   "tr": "Dolaylı sorular: mi chiedo se, non so dove",
+   "lv": "B2",
+   "tip": "Soru kelimesi aynı kalır, sıra düz olur: non so dove abita. Evet/hayır sorusu: se. Kibar dilde congiuntivo: non so se sia vero.",
+   "intro": [
+    {
+     "t": "Bu konuda bir soruyu başka bir cümlenin içine yerleştirmeyi öğreniyoruz."
+    },
+    {
+     "t": "Soru kelimeleri aynı kalır: Dove abita? Non so dove abita."
+    },
+    {
+     "t": "Mi sai dire dove è la stazione? Non so quanto costa.",
+     "en": true
+    },
+    {
+     "t": "Evet hayır soruları se ile bağlanır, yani -ip -mediğini."
+    },
+    {
+     "t": "Mi chiedo se sia una buona idea. Non so se viene.",
+     "en": true
+    },
+    {
+     "t": "Daha kibar ve yazılı dilde dolaylı sorudan sonra congiuntivo gelir: Non so dove abiti. Konuşmada indicativo da doğal kabul edilir."
+    },
+    {
+     "t": "Kibar istekte çok işe yarar: Potrebbe dirmi a che ora parte il treno?"
+    },
+    {
+     "t": "Potrebbe dirmi a che ora apre l'ufficio?",
+     "en": true
+    },
+    {
+     "t": "Geçmişte zaman uyumu yine geçerli: Mi ha chiesto se fossi libero."
+    },
+    {
+     "t": "Türklerin sık hatası 'Non so se o no' gibi yarım cümleler ya da soru kelimesini atlamaktır. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "relative_possessive",
+   "title": "Possessive relative: il cui, la cui",
+   "tr": "Sahiplik bildiren ilgi: il cui, la cui",
+   "lv": "B2",
+   "tip": "artikel + cui + isim: l'uomo il cui figlio... Artikel sahip olunan isme uyar: la ragazza il cui padre.",
+   "intro": [
+    {
+     "t": "Bu konuda 'babası doktor olan kız' gibi sahiplik bildiren ilgi cümlelerini öğreniyoruz."
+    },
+    {
+     "t": "Yapı: artikel, artı cui, artı isim. Artikel sahibine değil sahip olunan isme uyar."
+    },
+    {
+     "t": "La ragazza il cui padre è medico. Lo scrittore i cui libri leggo sempre.",
+     "en": true
+    },
+    {
+     "t": "Türkçeye çevirirken '-sı -olan' düşün: l'uomo la cui macchina è rossa, arabası kırmızı olan adam."
+    },
+    {
+     "t": "È un'azienda il cui direttore è molto giovane.",
+     "en": true
+    },
+    {
+     "t": "Bu yapı resmi ve yazılı dilde daha sık, ama haberlerde ve işte duyarsın."
+    },
+    {
+     "t": "Konuşmada bazen 'che' artı iyelik ile basitleştirilir, ama bu yanlış kabul edilir: 'la ragazza che suo padre' yerine 'la ragazza il cui padre' denmeli."
+    },
+    {
+     "t": "Il paese le cui spiagge sono famose.",
+     "en": true
+    },
+    {
+     "t": "Türklerin sık hatası artikeli sahibine uydurmaktır: 'la donna la cui figlio' yanlış, 'la donna il cui figlio' doğru. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "fare_causative",
+   "title": "Causative fare (faccio riparare la macchina)",
+   "tr": "Ettirgen fare: faccio riparare la macchina",
+   "lv": "B2",
+   "tip": "fare + mastar: bir şeyi başkasına yaptırmak. Zamir fare'nin önüne: la faccio riparare. Farsi: mi sono fatto tagliare i capelli.",
+   "intro": [
+    {
+     "t": "Bu konuda bir işi başkasına yaptırmayı öğreniyoruz. Türkçedeki 'tamir ettirdim, kestirdim' gibi -tir eki."
+    },
+    {
+     "t": "Fare artı mastar: Faccio riparare la macchina, yani arabayı tamir ettiriyorum."
+    },
+    {
+     "t": "Ho fatto riparare la lavatrice. Faccio pulire la casa una volta al mese.",
+     "en": true
+    },
+    {
+     "t": "Zamir fare'nin önüne gelir: La faccio riparare. L'ho fatta riparare."
+    },
+    {
+     "t": "Kendine yaptırmak için farsi: Mi sono fatto tagliare i capelli. Ci siamo fatti portare la cena."
+    },
+    {
+     "t": "Mi sono fatta tagliare i capelli. Fatti aiutare da tuo fratello.",
+     "en": true
+    },
+    {
+     "t": "Birine bir şey yaptırmak: Faccio venire l'idraulico. Ve izin anlamında değil, sebep olmak: Mi fai ridere, yani beni güldürüyorsun."
+    },
+    {
+     "t": "Mi fai sempre ridere.",
+     "en": true
+    },
+    {
+     "t": "Türklerin sık hatası ikinci fiili çekmektir: 'Ho fatto ripara la macchina' yanlış, 'Ho fatto riparare la macchina' doğru. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "lasciare_perception",
+   "title": "Lasciare and verbs of perception + infinitive",
+   "tr": "Lasciare ve algı fiilleri: lascialo parlare, l'ho sentito cantare",
+   "lv": "B2",
+   "tip": "lasciare + mastar: izin vermek. vedere, sentire, guardare + mastar: birinin bir şey yaptığını görmek, duymak.",
+   "intro": [
+    {
+     "t": "Bu konuda iki benzer yapıyı öğreniyoruz."
+    },
+    {
+     "t": "Lasciare artı mastar, izin vermek ya da bırakmak demektir: Lascialo parlare, yani bırak konuşsun."
+    },
+    {
+     "t": "Lasciami pensare. I miei genitori non mi lasciavano uscire la sera.",
+     "en": true
+    },
+    {
+     "t": "Lascia stare ve lascia perdere, yani boş ver, çok sık kullanılır."
+    },
+    {
+     "t": "Lascia perdere, non è importante.",
+     "en": true
+    },
+    {
+     "t": "Vedere, sentire, guardare ve ascoltare artı mastar: bir kişinin bir şey yaptığını görmek ya da duymak."
+    },
+    {
+     "t": "Ho visto Marco uscire. Ti ho sentito cantare.",
+     "en": true
+    },
+    {
+     "t": "Zamir yine ana fiilin önüne gelir: L'ho visto uscire. Li sento parlare."
+    },
+    {
+     "t": "Türklerin sık hatası che ile uzun cümle kurmaktır. 'Ho visto che Marco usciva' da doğru, ama 'Ho visto Marco uscire' daha doğal ve kısa. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "gerund_past_participle",
+   "title": "Past gerund and absolute participle (avendo finito, finito il lavoro)",
+   "tr": "Geçmiş ulaç ve kısaltma: avendo finito, finito il lavoro",
+   "lv": "B2",
+   "tip": "avendo / essendo + ortaç: -dıktan sonra, -dığı için. Kısaltma: finito il lavoro, sono uscito.",
+   "intro": [
+    {
+     "t": "Bu konuda iki kısa ve şık yapıyı öğreniyoruz. Haberlerde ve yazılarda çok sık geçer."
+    },
+    {
+     "t": "Gerundio passato: avendo ya da essendo, artı ortaç. Önce olan bir olayı ya da sebebi anlatır."
+    },
+    {
+     "t": "Avendo finito il lavoro, sono tornato a casa. Essendo arrivati tardi, abbiamo perso l'inizio.",
+     "en": true
+    },
+    {
+     "t": "Türkçede 'işi bitirdiğim için' ya da 'işi bitirince' gibi çevrilir."
+    },
+    {
+     "t": "Participio assoluto: sadece ortaç, artı isim. 'İş bitince' anlamında, daha da kısa."
+    },
+    {
+     "t": "Finito il lavoro, sono uscito. Arrivati a Roma, abbiamo cercato l'albergo.",
+     "en": true
+    },
+    {
+     "t": "Essere ile ortaç uyar: Arrivata a casa, Anna ha cenato. Zamirler sona yapışır: Vistolo, l'ho salutato."
+    },
+    {
+     "t": "Arrivata a casa, ha chiamato sua madre.",
+     "en": true
+    },
+    {
+     "t": "Türklerin sık hatası essere alan fiillerle avendo kullanmaktır: 'Avendo arrivato' yanlış, 'Essendo arrivato' doğru. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "past_infinitive",
+   "title": "Past infinitive (dopo aver mangiato)",
+   "tr": "Geçmiş mastar: dopo aver mangiato",
+   "lv": "B2",
+   "tip": "avere / essere + ortaç: dopo aver mangiato, dopo essere arrivato. Pişmanlık: mi dispiace di non averti chiamato.",
+   "intro": [
+    {
+     "t": "Bu konuda geçmiş mastarı öğreniyoruz. Türkçedeki 'yedikten sonra', 'aramadığım için' gibi yapıların karşılığıdır."
+    },
+    {
+     "t": "Yapısı: avere ya da essere mastarı, artı geçmiş ortaç. Avere çoğunlukla aver diye kısalır."
+    },
+    {
+     "t": "Dopo aver mangiato, faccio una passeggiata. Dopo essere arrivato, ti chiamo.",
+     "en": true
+    },
+    {
+     "t": "Dopo'dan sonra her zaman geçmiş mastar gelir: dopo mangiare değil, dopo aver mangiato."
+    },
+    {
+     "t": "Duygu ve düşüncelerde, aynı özne varsa: Mi dispiace di averti disturbato. Penso di aver sbagliato."
+    },
+    {
+     "t": "Mi dispiace di non averti chiamato. Sono contento di essere venuto.",
+     "en": true
+    },
+    {
+     "t": "Essere ile ortaç uyar: Dopo essere uscita, Anna ha preso un taxi."
+    },
+    {
+     "t": "Grazie per avermi aiutato.",
+     "en": true
+    },
+    {
+     "t": "Türklerin sık hatası dopo'dan sonra düz mastar kullanmaktır: 'Dopo mangiare' yanlış, 'Dopo aver mangiato' doğru. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "ci_ne_advanced",
+   "title": "Advanced uses of ci and ne (ci penso, ne parlo)",
+   "tr": "Ci ve ne'nin ileri kullanımı: ci penso, ne parlo",
+   "lv": "B2",
+   "tip": "ci = a + şey: ci penso (penso a questo), ci credo. ne = di + şey: ne parlo (parlo di questo), ne ho bisogno.",
+   "intro": [
+    {
+     "t": "Bu konuda ci ve ne'nin sadece yer ve miktar için değil, a ve di edatlarının yerine de kullanıldığını öğreniyoruz."
+    },
+    {
+     "t": "Ci, a artı bir şey yerine geçer. Pensare a, credere a, riuscire a gibi fiillerle."
+    },
+    {
+     "t": "Pensi al viaggio? Sì, ci penso spesso. Credi a questa storia? No, non ci credo.",
+     "en": true
+    },
+    {
+     "t": "Ne, di artı bir şey yerine geçer. Parlare di, avere bisogno di, essere sicuro di gibi fiillerle."
+    },
+    {
+     "t": "Hai bisogno della macchina? Sì, ne ho bisogno. Ne parliamo domani.",
+     "en": true
+    },
+    {
+     "t": "Ci penso io kalıbı çok sık duyulur: ben hallederim."
+    },
+    {
+     "t": "Non preoccuparti, ci penso io.",
+     "en": true
+    },
+    {
+     "t": "Ne ile cinsiyet uyumu: Ho visto delle scarpe e ne ho comprate due."
+    },
+    {
+     "t": "Kişiler için ci değil kişi zamiri kullanılır: Penso a Marco, penso a lui. Türklerin sık hatası bu küçük kelimeleri atlamaktır: 'Sì, penso' yerine 'Sì, ci penso'. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "connectors_b2",
+   "title": "Linking words: tuttavia, comunque, eppure, nonostante, dato che",
+   "tr": "Bağlaçlar: tuttavia, eppure, nonostante, dato che",
+   "lv": "B2",
+   "tip": "tuttavia / eppure: buna rağmen, yine de. nonostante + isim ya da congiuntivo. dato che / visto che: -dığı için. inoltre: ayrıca.",
+   "intro": [
+    {
+     "t": "Bu konuda biraz daha resmi bağlaçları öğreniyoruz. İş toplantılarında ve haberlerde sık duyarsın."
+    },
+    {
+     "t": "Tuttavia ve eppure, yani buna rağmen, yine de."
+    },
+    {
+     "t": "Il progetto è costoso, tuttavia è necessario. Ho studiato molto, eppure non ho passato l'esame.",
+     "en": true
+    },
+    {
+     "t": "Nonostante -e rağmen: isimle doğrudan, cümleyle congiuntivo."
+    },
+    {
+     "t": "Nonostante la pioggia, siamo usciti. Nonostante fosse tardi, ha continuato a lavorare.",
+     "en": true
+    },
+    {
+     "t": "Dato che, visto che ve poiché, yani -dığı için."
+    },
+    {
+     "t": "Visto che sei qui, prendiamo un caffè.",
+     "en": true
+    },
+    {
+     "t": "Inoltre ayrıca, infatti nitekim, cioè yani, perciò bu yüzden."
+    },
+    {
+     "t": "L'albergo è centrale, inoltre è economico.",
+     "en": true
+    },
+    {
+     "t": "Türklerin sık hatası nonostante'den sonra düz zaman kullanmaktır: 'Nonostante era stanco' yerine 'Nonostante fosse stanco'. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "modals_past",
+   "title": "Modal verbs in the past (ho dovuto or dovevo?)",
+   "tr": "Geçmişte yardımcı fiiller: ho dovuto mu, dovevo mu?",
+   "lv": "B2",
+   "tip": "ho dovuto / ho potuto: yaptım (olay gerçekleşti). dovevo / potevo: gerekiyordu, yapabilirdim (belki olmadı). Essere fiilleriyle: sono dovuto andare.",
+   "intro": [
+    {
+     "t": "Bu konuda dovere, potere ve volere'yi geçmişte doğru kullanmayı öğreniyoruz. İki geçmiş zaman burada anlamı değiştirir."
+    },
+    {
+     "t": "Passato prossimo, eylemin gerçekten olduğunu söyler: Ho dovuto lavorare, yani çalışmak zorunda kaldım ve çalıştım."
+    },
+    {
+     "t": "Ieri ho dovuto lavorare fino a tardi. Non ho potuto venire.",
+     "en": true
+    },
+    {
+     "t": "İmperfetto ise bir gerekliliği ya da imkânı anlatır, olup olmadığı belli değildir: Dovevo lavorare, yani çalışmam gerekiyordu."
+    },
+    {
+     "t": "Dovevo partire alle otto, ma ho perso il treno.",
+     "en": true
+    },
+    {
+     "t": "Yardımcı fiil, arkadaki fiile göre seçilir: andare essere alır, o halde sono dovuto andare. Konuşmada ho dovuto andare da duyulur."
+    },
+    {
+     "t": "Sono dovuta tornare a casa. Siamo potuti partire solo il giorno dopo.",
+     "en": true
+    },
+    {
+     "t": "Volere'de de aynı fark: Ho voluto vedere, görmek istedim ve gördüm. Volevo vedere, görmek istiyordum."
+    },
+    {
+     "t": "Türklerin sık hatası planı anlatırken passato prossimo kullanmaktır: 'Ho dovuto partire, ma ho perso il treno' çelişkilidir, 'Dovevo partire' doğru. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "cleft_emphasis",
+   "title": "Emphasis: è lui che, è qui che",
+   "tr": "Vurgu yapıları: è lui che, è qui che",
+   "lv": "B2",
+   "tip": "è + vurgulanan + che: è Marco che ha chiamato. Kişi zamiri vurgu için fiilden sonra: l'ho fatto io.",
+   "intro": [
+    {
+     "t": "Bu konuda cümlenin bir parçasını öne çıkarmayı öğreniyoruz. Türkçede vurguyu sesle ve kelime sırasıyla yaparız: 'Arayan Marco'ydu.'"
+    },
+    {
+     "t": "Yapı: è artı vurgulanan kelime artı che: È Marco che ha chiamato, yani arayan Marco."
+    },
+    {
+     "t": "È stato Marco a chiamare. È qui che abito. È per questo che sono venuto.",
+     "en": true
+    },
+    {
+     "t": "Kişiden bahsederken che yerine a artı mastar da çok doğaldır: È stata Anna a dirmelo."
+    },
+    {
+     "t": "Vurgu için kişi zamiri fiilin arkasına konur: L'ho fatto io, yani ben yaptım. Pago io, yani ben ödüyorum."
+    },
+    {
+     "t": "Pago io stasera. Chi l'ha detto? L'ha detto lui.",
+     "en": true
+    },
+    {
+     "t": "Zaman için: È da un anno che non lo vedo. Yani onu görmeyeli bir yıl oldu."
+    },
+    {
+     "t": "È da tanto che non ci vediamo!",
+     "en": true
+    },
+    {
+     "t": "Türklerin sık hatası vurgulu zamiri fiilin önüne koymaktır: 'Io pago' de doğru ama vurgusuz kalır. 'Ben öderim' demek istiyorsan 'Pago io' de. Şimdi cümleleri dinle."
+    }
+   ]
   }
  ],
  "items": [
@@ -9267,6 +10140,2470 @@
   {
    "topic": "pronominal_verbs",
    "s": "Se ne sono andati senza pagare.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "congiuntivo_passato",
+   "s": "Penso che abbia già finito.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "congiuntivo_passato",
+   "s": "Spero che hai dormito bene.",
+   "ok": false,
+   "fix": "Spero che tu abbia dormito bene.",
+   "why": "Spero che'den sonra congiuntivo: abbia dormito."
+  },
+  {
+   "topic": "congiuntivo_passato",
+   "s": "Mi dispiace che non siate potuti venire.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "congiuntivo_passato",
+   "s": "Credo che Laura sia partito ieri.",
+   "ok": false,
+   "fix": "Credo che Laura sia partita ieri.",
+   "why": "Özne dişil: partita."
+  },
+  {
+   "topic": "congiuntivo_passato",
+   "s": "È strano che non abbia chiamato.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "congiuntivo_passato",
+   "s": "Penso che loro abbiano andati via.",
+   "ok": false,
+   "fix": "Penso che loro siano andati via.",
+   "why": "Andare 'essere' alır."
+  },
+  {
+   "topic": "congiuntivo_passato",
+   "s": "Sono contento che ti sia piaciuta la cena.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "congiuntivo_passato",
+   "s": "Non credo che abbiano capito.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "congiuntivo_passato",
+   "s": "Sembra che ha piovuto tutta la notte.",
+   "ok": false,
+   "fix": "Sembra che abbia piovuto tutta la notte.",
+   "why": "Sembra che'den sonra congiuntivo."
+  },
+  {
+   "topic": "congiuntivo_passato",
+   "s": "Spero che il pacco sia arrivato.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "congiuntivo_passato",
+   "s": "È possibile che abbia sbagliata strada.",
+   "ok": false,
+   "fix": "È possibile che abbia sbagliato strada.",
+   "why": "Avere ile ortaç değişmez: sbagliato."
+  },
+  {
+   "topic": "congiuntivo_passato",
+   "s": "Dubito che abbia detto la verità.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "congiuntivo_passato",
+   "s": "Sono felice che voi siete venuti.",
+   "ok": false,
+   "fix": "Sono felice che voi siate venuti.",
+   "why": "Duygudan sonra congiuntivo: siate."
+  },
+  {
+   "topic": "congiuntivo_passato",
+   "s": "Immagino che tu sia stanco dopo il viaggio.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "congiuntivo_passato",
+   "s": "Penso che io abbia sbagliato.",
+   "ok": false,
+   "fix": "Penso di avere sbagliato.",
+   "why": "Aynı özne: di artı geçmiş mastar."
+  },
+  {
+   "topic": "congiuntivo_passato",
+   "s": "Peccato che il museo abbia già chiuso.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "congiuntivo_imperfetto",
+   "s": "Pensavo che fosse più vicino.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "congiuntivo_imperfetto",
+   "s": "Volevo che tu vieni con me.",
+   "ok": false,
+   "fix": "Volevo che tu venissi con me.",
+   "why": "Geçmiş ana cümleden sonra: venissi."
+  },
+  {
+   "topic": "congiuntivo_imperfetto",
+   "s": "Vorrei che smettesse di piovere.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "congiuntivo_imperfetto",
+   "s": "Credevo che loro erano italiani.",
+   "ok": false,
+   "fix": "Credevo che loro fossero italiani.",
+   "why": "Credevo che'den sonra congiuntivo: fossero."
+  },
+  {
+   "topic": "congiuntivo_imperfetto",
+   "s": "Sarebbe meglio che partissimo subito.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "congiuntivo_imperfetto",
+   "s": "Speravo che tu facevi presto.",
+   "ok": false,
+   "fix": "Speravo che tu facessi presto.",
+   "why": "Fare'nin congiuntivo imperfetto'su 'facessi'."
+  },
+  {
+   "topic": "congiuntivo_imperfetto",
+   "s": "Non sapevo che parlassi così bene l'italiano.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "congiuntivo_imperfetto",
+   "s": "Mi ha chiesto di aiutarlo, come se fossi un esperto.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "congiuntivo_imperfetto",
+   "s": "Vorrei che voi restiate qui.",
+   "ok": false,
+   "fix": "Vorrei che voi restaste qui.",
+   "why": "Vorrei'den sonra imperfetto: restaste."
+  },
+  {
+   "topic": "congiuntivo_imperfetto",
+   "s": "Pensavo che stessi dormendo.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "congiuntivo_imperfetto",
+   "s": "Era necessario che tutti arrivano prima.",
+   "ok": false,
+   "fix": "Era necessario che tutti arrivassero prima.",
+   "why": "Geçmiş ana cümleden sonra: arrivassero."
+  },
+  {
+   "topic": "congiuntivo_imperfetto",
+   "s": "Volevano che io lavorassi anche il sabato.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "congiuntivo_imperfetto",
+   "s": "Pensavo che lei sia già partita.",
+   "ok": false,
+   "fix": "Pensavo che lei fosse già partita.",
+   "why": "Geçmiş ana cümleden sonra: fosse."
+  },
+  {
+   "topic": "congiuntivo_imperfetto",
+   "s": "Avevo paura che non mi riconoscessi.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "congiuntivo_imperfetto",
+   "s": "Mi piacerebbe che tu mi dica la verità.",
+   "ok": false,
+   "fix": "Mi piacerebbe che tu mi dicessi la verità.",
+   "why": "Condizionale'den sonra imperfetto: dicessi."
+  },
+  {
+   "topic": "congiuntivo_imperfetto",
+   "s": "Bisognava che qualcuno lo avvisasse.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "congiuntivo_trapassato",
+   "s": "Pensavo che avessi già finito.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "congiuntivo_trapassato",
+   "s": "Credevo che fosse già mangiato.",
+   "ok": false,
+   "fix": "Credevo che avesse già mangiato.",
+   "why": "Mangiare 'avere' alır."
+  },
+  {
+   "topic": "congiuntivo_trapassato",
+   "s": "Non sapevo che fossi stata in Turchia.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "congiuntivo_trapassato",
+   "s": "Pensavo che era già arrivato.",
+   "ok": false,
+   "fix": "Pensavo che fosse già arrivato.",
+   "why": "Pensavo che'den sonra congiuntivo: fosse arrivato."
+  },
+  {
+   "topic": "congiuntivo_trapassato",
+   "s": "Magari avessi studiato di più!",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "congiuntivo_trapassato",
+   "s": "Sembrava che avessero piangiuto.",
+   "ok": false,
+   "fix": "Sembrava che avessero pianto.",
+   "why": "Piangere'nin ortacı 'pianto'."
+  },
+  {
+   "topic": "congiuntivo_trapassato",
+   "s": "Era strano che nessuno ci avesse avvisato.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "congiuntivo_trapassato",
+   "s": "Avevo paura che fosse successo qualcosa.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "congiuntivo_trapassato",
+   "s": "Magari ci fossimo andato prima!",
+   "ok": false,
+   "fix": "Magari ci fossimo andati prima!",
+   "why": "Noi ile ortaç çoğul: andati."
+  },
+  {
+   "topic": "congiuntivo_trapassato",
+   "s": "Speravo che avessero trovato una soluzione.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "congiuntivo_trapassato",
+   "s": "Credevo che tu abbia già letto il libro.",
+   "ok": false,
+   "fix": "Credevo che tu avessi già letto il libro.",
+   "why": "Geçmiş ana cümle ve önceki olay: avessi letto."
+  },
+  {
+   "topic": "congiuntivo_trapassato",
+   "s": "Non pensavo che fosse stato così difficile.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "congiuntivo_trapassato",
+   "s": "Mi dispiaceva che non eravate venuti.",
+   "ok": false,
+   "fix": "Mi dispiaceva che non foste venuti.",
+   "why": "Duygudan sonra congiuntivo: foste venuti."
+  },
+  {
+   "topic": "congiuntivo_trapassato",
+   "s": "Sembrava che non avesse dormito per niente.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "congiuntivo_trapassato",
+   "s": "Pensavo che Anna fosse uscito.",
+   "ok": false,
+   "fix": "Pensavo che Anna fosse uscita.",
+   "why": "Özne dişil: uscita."
+  },
+  {
+   "topic": "congiuntivo_trapassato",
+   "s": "Magari me lo avessi detto prima!",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "conjunctions_subjunctive",
+   "s": "Benché sia stanco, finisco il lavoro.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "conjunctions_subjunctive",
+   "s": "Sebbene piove, andiamo al mare.",
+   "ok": false,
+   "fix": "Sebbene piova, andiamo al mare.",
+   "why": "Sebbene'den sonra congiuntivo."
+  },
+  {
+   "topic": "conjunctions_subjunctive",
+   "s": "Te lo ripeto affinché tu non lo dimentichi.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "conjunctions_subjunctive",
+   "s": "Partiamo prima che arriva il traffico.",
+   "ok": false,
+   "fix": "Partiamo prima che arrivi il traffico.",
+   "why": "Prima che'den sonra congiuntivo."
+  },
+  {
+   "topic": "conjunctions_subjunctive",
+   "s": "Ti presto la macchina, purché tu stia attento.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "conjunctions_subjunctive",
+   "s": "Prima che io parta, ti chiamo.",
+   "ok": false,
+   "fix": "Prima di partire, ti chiamo.",
+   "why": "Aynı özne: prima di artı mastar."
+  },
+  {
+   "topic": "conjunctions_subjunctive",
+   "s": "Usciamo, a meno che non faccia troppo freddo.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "conjunctions_subjunctive",
+   "s": "È entrato senza che nessuno lo sentisse.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "conjunctions_subjunctive",
+   "s": "Anche se sia caro, lo compro.",
+   "ok": false,
+   "fix": "Anche se è caro, lo compro.",
+   "why": "Anche se ile congiuntivo gelmez."
+  },
+  {
+   "topic": "conjunctions_subjunctive",
+   "s": "Sebbene avesse fretta, si è fermato a salutarci.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "conjunctions_subjunctive",
+   "s": "Ti do le chiavi affinché puoi entrare.",
+   "ok": false,
+   "fix": "Ti do le chiavi affinché tu possa entrare.",
+   "why": "Affinché'den sonra congiuntivo."
+  },
+  {
+   "topic": "conjunctions_subjunctive",
+   "s": "Lo dico perché tutti lo sappiano.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "conjunctions_subjunctive",
+   "s": "Ti presto i soldi, purché me li restituisci.",
+   "ok": false,
+   "fix": "Ti presto i soldi, purché me li restituisca.",
+   "why": "Purché'den sonra congiuntivo."
+  },
+  {
+   "topic": "conjunctions_subjunctive",
+   "s": "Ho chiuso la finestra prima che cominciasse a piovere.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "conjunctions_subjunctive",
+   "s": "Benché aveva poco tempo, mi ha aiutato.",
+   "ok": false,
+   "fix": "Benché avesse poco tempo, mi ha aiutato.",
+   "why": "Benché'den sonra congiuntivo: avesse."
+  },
+  {
+   "topic": "conjunctions_subjunctive",
+   "s": "Ti aspetto qui, a meno che tu non preferisca entrare.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "periodo_ipotetico_possibile",
+   "s": "Se avessi più tempo, imparerei a suonare la chitarra.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "periodo_ipotetico_possibile",
+   "s": "Se avrei soldi, comprerei una casa.",
+   "ok": false,
+   "fix": "Se avessi soldi, comprerei una casa.",
+   "why": "Se'den sonra congiuntivo imperfetto: avessi."
+  },
+  {
+   "topic": "periodo_ipotetico_possibile",
+   "s": "Se fossi in te, non direi niente.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "periodo_ipotetico_possibile",
+   "s": "Se sarei ricco, smetterei di lavorare.",
+   "ok": false,
+   "fix": "Se fossi ricco, smetterei di lavorare.",
+   "why": "Se'den sonra 'fossi' gelir."
+  },
+  {
+   "topic": "periodo_ipotetico_possibile",
+   "s": "Cosa faresti se perdessi il lavoro?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "periodo_ipotetico_possibile",
+   "s": "Se avessi tempo, vengo con voi.",
+   "ok": false,
+   "fix": "Se avessi tempo, verrei con voi.",
+   "why": "Ana cümle condizionale olur: verrei."
+  },
+  {
+   "topic": "periodo_ipotetico_possibile",
+   "s": "Se abitassimo al mare, andremmo in spiaggia ogni giorno.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "periodo_ipotetico_possibile",
+   "s": "Sarebbe più facile se tu mi aiutassi.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "periodo_ipotetico_possibile",
+   "s": "Se potrei, ti aiuterei.",
+   "ok": false,
+   "fix": "Se potessi, ti aiuterei.",
+   "why": "Se'den sonra congiuntivo: potessi."
+  },
+  {
+   "topic": "periodo_ipotetico_possibile",
+   "s": "Se parlassi meglio l'italiano, lavorerei in Italia.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "periodo_ipotetico_possibile",
+   "s": "Se fossi in te, accetterò l'offerta.",
+   "ok": false,
+   "fix": "Se fossi in te, accetterei l'offerta.",
+   "why": "Ana cümle condizionale olur: accetterei."
+  },
+  {
+   "topic": "periodo_ipotetico_possibile",
+   "s": "Se non piovesse, faremmo una passeggiata.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "periodo_ipotetico_possibile",
+   "s": "Se tu sapresti la verità, ti arrabbieresti.",
+   "ok": false,
+   "fix": "Se tu sapessi la verità, ti arrabbieresti.",
+   "why": "Se'den sonra congiuntivo: sapessi."
+  },
+  {
+   "topic": "periodo_ipotetico_possibile",
+   "s": "Se vincessi alla lotteria, farei il giro del mondo.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "periodo_ipotetico_possibile",
+   "s": "Se loro venissero, saremo contenti.",
+   "ok": false,
+   "fix": "Se loro venissero, saremmo contenti.",
+   "why": "Condizionale: saremmo."
+  },
+  {
+   "topic": "periodo_ipotetico_possibile",
+   "s": "Mi farebbe piacere se veniste anche voi.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "periodo_ipotetico_irreale",
+   "s": "Se avessi saputo, ti avrei aspettato.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "periodo_ipotetico_irreale",
+   "s": "Se avrei studiato, avrei passato l'esame.",
+   "ok": false,
+   "fix": "Se avessi studiato, avrei passato l'esame.",
+   "why": "Se'den sonra congiuntivo: avessi studiato."
+  },
+  {
+   "topic": "periodo_ipotetico_irreale",
+   "s": "Se fossimo partiti prima, non avremmo perso il treno.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "periodo_ipotetico_irreale",
+   "s": "Se mi avessi chiamato, ti aiuterei ieri.",
+   "ok": false,
+   "fix": "Se mi avessi chiamato, ti avrei aiutato ieri.",
+   "why": "Geçmiş sonuç: avrei aiutato."
+  },
+  {
+   "topic": "periodo_ipotetico_irreale",
+   "s": "Se non avesse piovuto, saremmo andati al mare.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "periodo_ipotetico_irreale",
+   "s": "Se fossi saputo la verità, non sarei venuto.",
+   "ok": false,
+   "fix": "Se avessi saputo la verità, non sarei venuto.",
+   "why": "Sapere 'avere' alır."
+  },
+  {
+   "topic": "periodo_ipotetico_irreale",
+   "s": "Se Anna fosse venuta, si sarebbe divertita.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "periodo_ipotetico_irreale",
+   "s": "Avrei comprato quella casa se avessi avuto i soldi.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "periodo_ipotetico_irreale",
+   "s": "Se avessimo preso l'autostrada, avremmo arrivati prima.",
+   "ok": false,
+   "fix": "Se avessimo preso l'autostrada, saremmo arrivati prima.",
+   "why": "Arrivare 'essere' alır."
+  },
+  {
+   "topic": "periodo_ipotetico_irreale",
+   "s": "Se me l'avessi detto, non mi sarei arrabbiato.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "periodo_ipotetico_irreale",
+   "s": "Se avessi ascoltato il tuo consiglio, non avrei sbagliata.",
+   "ok": false,
+   "fix": "Se avessi ascoltato il tuo consiglio, non avrei sbagliato.",
+   "why": "Avere ile ortaç değişmez: sbagliato."
+  },
+  {
+   "topic": "periodo_ipotetico_irreale",
+   "s": "Cosa avresti fatto al mio posto?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "periodo_ipotetico_irreale",
+   "s": "Se fosse uscita prima, sarebbe arrivato in orario.",
+   "ok": false,
+   "fix": "Se fosse uscita prima, sarebbe arrivata in orario.",
+   "why": "Özne dişil: arrivata."
+  },
+  {
+   "topic": "periodo_ipotetico_irreale",
+   "s": "Se avessi guidato più piano, non avrei preso la multa.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "periodo_ipotetico_irreale",
+   "s": "Se lo sapessi ieri, sarei venuto.",
+   "ok": false,
+   "fix": "Se lo avessi saputo ieri, sarei venuto.",
+   "why": "Geçmiş koşul: avessi saputo."
+  },
+  {
+   "topic": "periodo_ipotetico_irreale",
+   "s": "Se non ci fossimo incontrati, non ci saremmo sposati.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "condizionale_passato",
+   "s": "Avrei voluto chiamarti, ma non avevo il tuo numero.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "condizionale_passato",
+   "s": "Mi ha detto che verrebbe alle otto.",
+   "ok": false,
+   "fix": "Mi ha detto che sarebbe venuto alle otto.",
+   "why": "Geçmişteki gelecek: sarebbe venuto."
+  },
+  {
+   "topic": "condizionale_passato",
+   "s": "Avresti dovuto dirmelo prima.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "condizionale_passato",
+   "s": "Avrei venuto volentieri, ma ero malato.",
+   "ok": false,
+   "fix": "Sarei venuto volentieri, ma ero malato.",
+   "why": "Venire 'essere' alır."
+  },
+  {
+   "topic": "condizionale_passato",
+   "s": "Pensavo che avrebbe piovuto tutto il giorno.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "condizionale_passato",
+   "s": "Ero sicuro che vincerebbe.",
+   "ok": false,
+   "fix": "Ero sicuro che avrebbe vinto.",
+   "why": "Geçmişteki gelecek: avrebbe vinto."
+  },
+  {
+   "topic": "condizionale_passato",
+   "s": "Al tuo posto, avrei accettato subito.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "condizionale_passato",
+   "s": "Saremmo partiti, ma lo sciopero ci ha fermati.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "condizionale_passato",
+   "s": "Avrei andato volentieri alla festa.",
+   "ok": false,
+   "fix": "Sarei andato volentieri alla festa.",
+   "why": "Andare 'essere' alır."
+  },
+  {
+   "topic": "condizionale_passato",
+   "s": "Secondo i giornali, il ministro si sarebbe dimesso.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "condizionale_passato",
+   "s": "Mi ha promesso che mi aiuterà, ma non l'ha fatto.",
+   "ok": false,
+   "fix": "Mi ha promesso che mi avrebbe aiutato, ma non l'ha fatto.",
+   "why": "Geçmişteki söz: avrebbe aiutato."
+  },
+  {
+   "topic": "condizionale_passato",
+   "s": "Non avrei mai pensato di vivere in Italia.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "condizionale_passato",
+   "s": "Lei sarebbe venuto, ma ha perso il treno.",
+   "ok": false,
+   "fix": "Lei sarebbe venuta, ma ha perso il treno.",
+   "why": "Özne dişil: venuta."
+  },
+  {
+   "topic": "condizionale_passato",
+   "s": "Avremmo preferito un tavolo vicino alla finestra.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "condizionale_passato",
+   "s": "Sapevo che tu ce la faresti.",
+   "ok": false,
+   "fix": "Sapevo che tu ce l'avresti fatta.",
+   "why": "Geçmişteki gelecek: ce l'avresti fatta."
+  },
+  {
+   "topic": "condizionale_passato",
+   "s": "Avrebbe dovuto partire ieri, invece è ancora qui.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "concordanza_tempi",
+   "s": "Credo che sia già partito.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "concordanza_tempi",
+   "s": "Credevo che sia già partito.",
+   "ok": false,
+   "fix": "Credevo che fosse già partito.",
+   "why": "Geçmiş ana cümle: fosse partito."
+  },
+  {
+   "topic": "concordanza_tempi",
+   "s": "Pensavo che tu fossi in vacanza.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "concordanza_tempi",
+   "s": "Penso che ieri fosse malato.",
+   "ok": false,
+   "fix": "Penso che ieri sia stato malato.",
+   "why": "Şimdi ana cümle, geçmiş olay: sia stato."
+  },
+  {
+   "topic": "concordanza_tempi",
+   "s": "Speravo che vi foste divertiti.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "concordanza_tempi",
+   "s": "Vorrei che tu venga con me.",
+   "ok": false,
+   "fix": "Vorrei che tu venissi con me.",
+   "why": "Condizionale'den sonra imperfetto: venissi."
+  },
+  {
+   "topic": "concordanza_tempi",
+   "s": "Mi sembra che abbia ragione lui.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "concordanza_tempi",
+   "s": "Non sapevo che si fossero sposati.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "concordanza_tempi",
+   "s": "Mi sembrava che stia male.",
+   "ok": false,
+   "fix": "Mi sembrava che stesse male.",
+   "why": "Geçmiş ana cümle: stesse."
+  },
+  {
+   "topic": "concordanza_tempi",
+   "s": "Ero convinto che avrebbe accettato.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "concordanza_tempi",
+   "s": "Spero che ieri sia andasse tutto bene.",
+   "ok": false,
+   "fix": "Spero che ieri sia andato tutto bene.",
+   "why": "Geçmiş olay: sia andato."
+  },
+  {
+   "topic": "concordanza_tempi",
+   "s": "È possibile che abbiano già chiuso.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "concordanza_tempi",
+   "s": "Era importante che tutti capiscano.",
+   "ok": false,
+   "fix": "Era importante che tutti capissero.",
+   "why": "Geçmiş ana cümle: capissero."
+  },
+  {
+   "topic": "concordanza_tempi",
+   "s": "Dubitavo che fosse la verità.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "concordanza_tempi",
+   "s": "Penso che domani sarebbe bel tempo.",
+   "ok": false,
+   "fix": "Penso che domani farà bel tempo.",
+   "why": "Şimdi ana cümle, sonraki olay: gelecek zaman."
+  },
+  {
+   "topic": "concordanza_tempi",
+   "s": "Avevo l'impressione che non mi ascoltassi.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_essere",
+   "s": "Il museo è stato chiuso per lavori.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_essere",
+   "s": "La macchina è stato riparata ieri.",
+   "ok": false,
+   "fix": "La macchina è stata riparata ieri.",
+   "why": "Dişil özne: è stata."
+  },
+  {
+   "topic": "passive_essere",
+   "s": "I biglietti sono stati venduti in un'ora.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_essere",
+   "s": "Il libro è stato scritto di un giornalista.",
+   "ok": false,
+   "fix": "Il libro è stato scritto da un giornalista.",
+   "why": "Yapan kişi 'da' ile söylenir."
+  },
+  {
+   "topic": "passive_essere",
+   "s": "La riunione sarà organizzata dalla segretaria.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_essere",
+   "s": "Le lettere sono stati spedite.",
+   "ok": false,
+   "fix": "Le lettere sono state spedite.",
+   "why": "Dişil çoğul: sono state spedite."
+  },
+  {
+   "topic": "passive_essere",
+   "s": "Il ladro è stato fermato dalla polizia.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_essere",
+   "s": "Tutti gli ospiti sono stati invitati.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_essere",
+   "s": "Il ponte ha stato costruito nel milleottocento.",
+   "ok": false,
+   "fix": "Il ponte è stato costruito nel milleottocento.",
+   "why": "Edilgen 'essere' ile kurulur."
+  },
+  {
+   "topic": "passive_essere",
+   "s": "La notizia è stata data alla radio.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_essere",
+   "s": "Il pacco è stato consegnato da il corriere.",
+   "ok": false,
+   "fix": "Il pacco è stato consegnato dal corriere.",
+   "why": "Da ile il birleşir: dal."
+  },
+  {
+   "topic": "passive_essere",
+   "s": "Questa chiesa fu costruita nel Medioevo.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_essere",
+   "s": "I documenti saranno firmato domani.",
+   "ok": false,
+   "fix": "I documenti saranno firmati domani.",
+   "why": "Eril çoğul: firmati."
+  },
+  {
+   "topic": "passive_essere",
+   "s": "Il concerto è stato annullato per la pioggia.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_essere",
+   "s": "La cena è preparata da mia madre ieri.",
+   "ok": false,
+   "fix": "La cena è stata preparata da mia madre ieri.",
+   "why": "Geçmiş edilgen: è stata preparata."
+  },
+  {
+   "topic": "passive_essere",
+   "s": "Il vincitore sarà annunciato stasera.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_venire_andare",
+   "s": "Il vino rosso viene servito a temperatura ambiente.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_venire_andare",
+   "s": "Il ponte è venuto costruito nel duemila.",
+   "ok": false,
+   "fix": "Il ponte è stato costruito nel duemila.",
+   "why": "Birleşik zamanda 'venire' kullanılmaz."
+  },
+  {
+   "topic": "passive_venire_andare",
+   "s": "Questo modulo va compilato in stampatello.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_venire_andare",
+   "s": "I documenti va firmati entro domani.",
+   "ok": false,
+   "fix": "I documenti vanno firmati entro domani.",
+   "why": "Çoğul: vanno."
+  },
+  {
+   "topic": "passive_venire_andare",
+   "s": "La valigia è andata persa all'aeroporto.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_venire_andare",
+   "s": "Le finestre vengono chiuso ogni sera.",
+   "ok": false,
+   "fix": "Le finestre vengono chiuse ogni sera.",
+   "why": "Dişil çoğul: chiuse."
+  },
+  {
+   "topic": "passive_venire_andare",
+   "s": "Le medicine vanno prese dopo i pasti.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_venire_andare",
+   "s": "Ogni anno vengono venduti milioni di biglietti.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_venire_andare",
+   "s": "Questa regola va ricordare.",
+   "ok": false,
+   "fix": "Questa regola va ricordata.",
+   "why": "Andare'den sonra ortaç gelir."
+  },
+  {
+   "topic": "passive_venire_andare",
+   "s": "Il pane viene fatto ogni mattina.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_venire_andare",
+   "s": "La lettera viene scritto dal capo.",
+   "ok": false,
+   "fix": "La lettera viene scritta dal capo.",
+   "why": "Dişil: scritta."
+  },
+  {
+   "topic": "passive_venire_andare",
+   "s": "La carne va cotta bene.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_venire_andare",
+   "s": "Le tasse vanno pagato entro giugno.",
+   "ok": false,
+   "fix": "Le tasse vanno pagate entro giugno.",
+   "why": "Dişil çoğul: pagate."
+  },
+  {
+   "topic": "passive_venire_andare",
+   "s": "Le lezioni vengono registrate.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_venire_andare",
+   "s": "Il pacco è andato perduta.",
+   "ok": false,
+   "fix": "Il pacco è andato perso.",
+   "why": "Eril: perso."
+  },
+  {
+   "topic": "passive_venire_andare",
+   "s": "Le bottiglie vanno messe nel contenitore verde.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "si_passivante_compound",
+   "s": "Si è deciso di cambiare fornitore.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "si_passivante_compound",
+   "s": "Si ha parlato molto di te.",
+   "ok": false,
+   "fix": "Si è parlato molto di te.",
+   "why": "Si ile birleşik zaman 'essere' alır."
+  },
+  {
+   "topic": "si_passivante_compound",
+   "s": "Quest'anno si sono vendute più macchine elettriche.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "si_passivante_compound",
+   "s": "Si è venduto molte case.",
+   "ok": false,
+   "fix": "Si sono vendute molte case.",
+   "why": "Nesne dişil çoğul: si sono vendute."
+  },
+  {
+   "topic": "si_passivante_compound",
+   "s": "Alla festa si è mangiato benissimo.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "si_passivante_compound",
+   "s": "Si è arrivato tardi alla stazione.",
+   "ok": false,
+   "fix": "Si è arrivati tardi alla stazione.",
+   "why": "Essere alan fiilde ortaç çoğul: arrivati."
+  },
+  {
+   "topic": "si_passivante_compound",
+   "s": "Si sono fatti molti errori.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "si_passivante_compound",
+   "s": "In quella vacanza si è stati davvero bene.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "si_passivante_compound",
+   "s": "Si hanno trovato le chiavi.",
+   "ok": false,
+   "fix": "Si sono trovate le chiavi.",
+   "why": "Si ile 'essere' ve uyum: trovate."
+  },
+  {
+   "topic": "si_passivante_compound",
+   "s": "Non si è mai capito cosa sia successo.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "si_passivante_compound",
+   "s": "Si è comprata due biglietti.",
+   "ok": false,
+   "fix": "Si sono comprati due biglietti.",
+   "why": "Biglietti eril çoğul: si sono comprati."
+  },
+  {
+   "topic": "si_passivante_compound",
+   "s": "Si è lavorato fino a tardi.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "si_passivante_compound",
+   "s": "Si è discusso i problemi.",
+   "ok": false,
+   "fix": "Si sono discussi i problemi.",
+   "why": "Nesne çoğul: si sono discussi."
+  },
+  {
+   "topic": "si_passivante_compound",
+   "s": "Finalmente si è trovata una soluzione.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "si_passivante_compound",
+   "s": "Si sono parlato di politica.",
+   "ok": false,
+   "fix": "Si è parlato di politica.",
+   "why": "Nesne yok, fiil tekil: si è parlato."
+  },
+  {
+   "topic": "si_passivante_compound",
+   "s": "Si sono spesi troppi soldi per la festa.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reported_speech",
+   "s": "Ha detto che era molto stanco.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reported_speech",
+   "s": "Mi ha detto che ha perso il treno il giorno prima.",
+   "ok": false,
+   "fix": "Mi ha detto che aveva perso il treno il giorno prima.",
+   "why": "Geçmişte aktarılan önceki olay: aveva perso."
+  },
+  {
+   "topic": "reported_speech",
+   "s": "Dice che arriva tra dieci minuti.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reported_speech",
+   "s": "Mi ha detto che chiudi la porta.",
+   "ok": false,
+   "fix": "Mi ha detto di chiudere la porta.",
+   "why": "Aktarılan emir: di artı mastar."
+  },
+  {
+   "topic": "reported_speech",
+   "s": "Ha promesso che sarebbe venuto il giorno dopo.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reported_speech",
+   "s": "Ieri Anna ha detto che verrebbe oggi.",
+   "ok": false,
+   "fix": "Ieri Anna ha detto che sarebbe venuta oggi.",
+   "why": "Geçmişteki gelecek: sarebbe venuta."
+  },
+  {
+   "topic": "reported_speech",
+   "s": "Mi ha chiesto di aspettarlo.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reported_speech",
+   "s": "Hanno detto che non potevano venire.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reported_speech",
+   "s": "Ha detto che è malato la settimana scorsa.",
+   "ok": false,
+   "fix": "Ha detto che era malato la settimana scorsa.",
+   "why": "Geçmişte aktarılan durum: era."
+  },
+  {
+   "topic": "reported_speech",
+   "s": "Il medico mi ha detto di riposare.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reported_speech",
+   "s": "Mi ha detto di che aspettassi.",
+   "ok": false,
+   "fix": "Mi ha detto di aspettare.",
+   "why": "Di artı mastar: di aspettare."
+  },
+  {
+   "topic": "reported_speech",
+   "s": "Laura ha detto che le piaceva molto il film.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reported_speech",
+   "s": "Ha detto che domani verrebbe.",
+   "ok": false,
+   "fix": "Ha detto che il giorno dopo sarebbe venuto.",
+   "why": "Geçmişteki gelecek: sarebbe venuto."
+  },
+  {
+   "topic": "reported_speech",
+   "s": "Ci hanno spiegato che il volo era stato cancellato.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "reported_speech",
+   "s": "Marco ha detto che io sono stanco.",
+   "ok": false,
+   "fix": "Marco ha detto che era stanco.",
+   "why": "Marco'nun sözü aktarılırken zamir değişir."
+  },
+  {
+   "topic": "reported_speech",
+   "s": "Mi ha scritto che stava bene.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "indirect_questions",
+   "s": "Non so a che ora chiude il negozio.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "indirect_questions",
+   "s": "Mi chiedo che sia una buona idea.",
+   "ok": false,
+   "fix": "Mi chiedo se sia una buona idea.",
+   "why": "Evet/hayır sorusu 'se' ile bağlanır."
+  },
+  {
+   "topic": "indirect_questions",
+   "s": "Potrebbe dirmi dove si trova la farmacia?",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "indirect_questions",
+   "s": "Non so dove abita è.",
+   "ok": false,
+   "fix": "Non so dove abita.",
+   "why": "Fazladan 'è' var."
+  },
+  {
+   "topic": "indirect_questions",
+   "s": "Mi domando perché non abbia risposto.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "indirect_questions",
+   "s": "Sai dove abita Marco dove?",
+   "ok": false,
+   "fix": "Sai dove abita Marco?",
+   "why": "Soru kelimesi bir kez söylenir."
+  },
+  {
+   "topic": "indirect_questions",
+   "s": "Non ricordo come si chiama quel ristorante.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "indirect_questions",
+   "s": "Ci hanno chiesto quanti eravamo.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "indirect_questions",
+   "s": "Non so quando parte il treno parte.",
+   "ok": false,
+   "fix": "Non so quando parte il treno.",
+   "why": "Fiil bir kez söylenir."
+  },
+  {
+   "topic": "indirect_questions",
+   "s": "Vorrei sapere se c'è un posto libero.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "indirect_questions",
+   "s": "Mi ha chiesto dove che abitavo.",
+   "ok": false,
+   "fix": "Mi ha chiesto dove abitavo.",
+   "why": "Fazladan 'che' var."
+  },
+  {
+   "topic": "indirect_questions",
+   "s": "Non capisco cosa vuoi dire.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "indirect_questions",
+   "s": "Dimmi se vieni o non.",
+   "ok": false,
+   "fix": "Dimmi se vieni o no.",
+   "why": "Doğru kalıp 'o no'."
+  },
+  {
+   "topic": "indirect_questions",
+   "s": "Mi chiedevo se ti andasse un caffè.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "indirect_questions",
+   "s": "Non so cosa che fare.",
+   "ok": false,
+   "fix": "Non so cosa fare.",
+   "why": "Fazladan 'che' var."
+  },
+  {
+   "topic": "indirect_questions",
+   "s": "Chiedi al cameriere se accettano la carta.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "relative_possessive",
+   "s": "Ho un amico il cui fratello vive a Istanbul.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "relative_possessive",
+   "s": "La signora la cui figlio studia a Roma.",
+   "ok": false,
+   "fix": "La signora il cui figlio studia a Roma.",
+   "why": "Artikel sahip olunan isme uyar: il cui figlio."
+  },
+  {
+   "topic": "relative_possessive",
+   "s": "È un libro il cui finale è sorprendente.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "relative_possessive",
+   "s": "Il collega che sua moglie è italiana.",
+   "ok": false,
+   "fix": "Il collega la cui moglie è italiana.",
+   "why": "Sahiplik için 'la cui' kullanılır."
+  },
+  {
+   "topic": "relative_possessive",
+   "s": "È una città le cui strade sono strette.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "relative_possessive",
+   "s": "Lo scrittore i libri cui leggo.",
+   "ok": false,
+   "fix": "Lo scrittore i cui libri leggo.",
+   "why": "Sıra: artikel, cui, isim."
+  },
+  {
+   "topic": "relative_possessive",
+   "s": "Conosco un ristorante il cui chef è napoletano.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "relative_possessive",
+   "s": "Sono persone le cui idee rispetto.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "relative_possessive",
+   "s": "L'azienda il cui sede è a Milano.",
+   "ok": false,
+   "fix": "L'azienda la cui sede è a Milano.",
+   "why": "Sede dişildir: la cui."
+  },
+  {
+   "topic": "relative_possessive",
+   "s": "È un attore il cui nome non ricordo.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "relative_possessive",
+   "s": "Il paese la cui spiagge sono famose.",
+   "ok": false,
+   "fix": "Il paese le cui spiagge sono famose.",
+   "why": "Spiagge dişil çoğul: le cui."
+  },
+  {
+   "topic": "relative_possessive",
+   "s": "Ho parlato con la donna il cui cane abbaia sempre.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "relative_possessive",
+   "s": "È il professore cui il corso è difficile.",
+   "ok": false,
+   "fix": "È il professore il cui corso è difficile.",
+   "why": "Artikel eksik: il cui corso."
+  },
+  {
+   "topic": "relative_possessive",
+   "s": "È una regione i cui vini sono famosi.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "relative_possessive",
+   "s": "Il ragazzo il cui la madre lavora qui.",
+   "ok": false,
+   "fix": "Il ragazzo la cui madre lavora qui.",
+   "why": "Cui'den sonra artikel gelmez."
+  },
+  {
+   "topic": "relative_possessive",
+   "s": "È un progetto il cui costo è troppo alto.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "fare_causative",
+   "s": "Domani faccio controllare i freni.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "fare_causative",
+   "s": "Ho fatto ripara la macchina.",
+   "ok": false,
+   "fix": "Ho fatto riparare la macchina.",
+   "why": "Fare'den sonra mastar gelir."
+  },
+  {
+   "topic": "fare_causative",
+   "s": "Mi sono fatto tagliare i capelli.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "fare_causative",
+   "s": "Ho fatta pulire la casa.",
+   "ok": false,
+   "fix": "Ho fatto pulire la casa.",
+   "why": "Zamir yoksa ortaç değişmez: fatto."
+  },
+  {
+   "topic": "fare_causative",
+   "s": "La macchina? L'ho fatta lavare ieri.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "fare_causative",
+   "s": "Ho fatto io tagliare i capelli.",
+   "ok": false,
+   "fix": "Mi sono fatto tagliare i capelli.",
+   "why": "Kendine yaptırmak 'farsi' ile söylenir."
+  },
+  {
+   "topic": "fare_causative",
+   "s": "Fammi sapere quando arrivi.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "fare_causative",
+   "s": "Abbiamo fatto venire un tecnico.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "fare_causative",
+   "s": "Faccio la riparare domani.",
+   "ok": false,
+   "fix": "La faccio riparare domani.",
+   "why": "Zamir fare'nin önüne gelir."
+  },
+  {
+   "topic": "fare_causative",
+   "s": "Questo film mi ha fatto piangere.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "fare_causative",
+   "s": "Fammi sai cosa decidi.",
+   "ok": false,
+   "fix": "Fammi sapere cosa decidi.",
+   "why": "Fare'den sonra mastar: sapere."
+  },
+  {
+   "topic": "fare_causative",
+   "s": "Si è fatta portare la colazione in camera.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "fare_causative",
+   "s": "Ho fatto costruito una casa.",
+   "ok": false,
+   "fix": "Ho fatto costruire una casa.",
+   "why": "Fare'den sonra mastar: costruire."
+  },
+  {
+   "topic": "fare_causative",
+   "s": "Faccio vedere le foto ai miei genitori.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "fare_causative",
+   "s": "Le ho fatta vedere a mia madre, le foto.",
+   "ok": false,
+   "fix": "Le ho fatte vedere a mia madre, le foto.",
+   "why": "Le ile ortaç dişil çoğul: fatte."
+  },
+  {
+   "topic": "fare_causative",
+   "s": "Fatti aiutare, non fare tutto da solo.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "lasciare_perception",
+   "s": "Lasciami finire, per favore.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "lasciare_perception",
+   "s": "Lascia mi parlare!",
+   "ok": false,
+   "fix": "Lasciami parlare!",
+   "why": "Emirde zamir sona yapışır: lasciami."
+  },
+  {
+   "topic": "lasciare_perception",
+   "s": "Ho visto i bambini giocare in giardino.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "lasciare_perception",
+   "s": "Ti ho sentito cantavi.",
+   "ok": false,
+   "fix": "Ti ho sentito cantare.",
+   "why": "Algı fiilinden sonra mastar gelir."
+  },
+  {
+   "topic": "lasciare_perception",
+   "s": "Lascia perdere, non ne vale la pena.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "lasciare_perception",
+   "s": "Non mi lasciano a uscire.",
+   "ok": false,
+   "fix": "Non mi lasciano uscire.",
+   "why": "Lasciare'den sonra edat gelmez."
+  },
+  {
+   "topic": "lasciare_perception",
+   "s": "L'ho visto entrare in banca.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "lasciare_perception",
+   "s": "Sento qualcuno bussare alla porta.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "lasciare_perception",
+   "s": "Vedo lo arrivare.",
+   "ok": false,
+   "fix": "Lo vedo arrivare.",
+   "why": "Zamir ana fiilin önüne gelir."
+  },
+  {
+   "topic": "lasciare_perception",
+   "s": "Lasciateli dormire, sono stanchi.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "lasciare_perception",
+   "s": "Ho sentito la radio di dire che piove.",
+   "ok": false,
+   "fix": "Ho sentito la radio dire che piove.",
+   "why": "Algı fiilinden sonra edat gelmez."
+  },
+  {
+   "topic": "lasciare_perception",
+   "s": "Guardavo la pioggia cadere.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "lasciare_perception",
+   "s": "Lascia stara, ci penso io.",
+   "ok": false,
+   "fix": "Lascia stare, ci penso io.",
+   "why": "Doğru kalıp 'lascia stare'."
+  },
+  {
+   "topic": "lasciare_perception",
+   "s": "Mio padre non mi lasciava guidare la sua macchina.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "lasciare_perception",
+   "s": "L'ho vista a uscire di casa.",
+   "ok": false,
+   "fix": "L'ho vista uscire di casa.",
+   "why": "Algı fiilinden sonra edat gelmez."
+  },
+  {
+   "topic": "lasciare_perception",
+   "s": "Ti ho sentito arrivare.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "gerund_past_participle",
+   "s": "Avendo perso il treno, ho preso un taxi.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "gerund_past_participle",
+   "s": "Avendo arrivato tardi, ho perso il volo.",
+   "ok": false,
+   "fix": "Essendo arrivato tardi, ho perso il volo.",
+   "why": "Arrivare 'essere' alır: essendo arrivato."
+  },
+  {
+   "topic": "gerund_past_participle",
+   "s": "Finita la riunione, siamo andati a pranzo.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "gerund_past_participle",
+   "s": "Finito la cena, abbiamo fatto una passeggiata.",
+   "ok": false,
+   "fix": "Finita la cena, abbiamo fatto una passeggiata.",
+   "why": "Ortaç isme uyar: finita la cena."
+  },
+  {
+   "topic": "gerund_past_participle",
+   "s": "Essendo stanca, è andata a letto presto.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "gerund_past_participle",
+   "s": "Arrivati alla stazione, abbiamo comprato i biglietti.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "gerund_past_participle",
+   "s": "Essendo finito i compiti, i bambini sono usciti.",
+   "ok": false,
+   "fix": "Avendo finito i compiti, i bambini sono usciti.",
+   "why": "Finire burada 'avere' alır."
+  },
+  {
+   "topic": "gerund_past_participle",
+   "s": "Avendo già visto il film, sono rimasto a casa.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "gerund_past_participle",
+   "s": "Arrivato a casa, Anna ha cenato.",
+   "ok": false,
+   "fix": "Arrivata a casa, Anna ha cenato.",
+   "why": "Özne dişil: arrivata."
+  },
+  {
+   "topic": "gerund_past_participle",
+   "s": "Letta la lettera, l'ha strappata.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "gerund_past_participle",
+   "s": "Avendo lo visto, l'ho salutato.",
+   "ok": false,
+   "fix": "Avendolo visto, l'ho salutato.",
+   "why": "Zamir sona yapışır: avendolo."
+  },
+  {
+   "topic": "gerund_past_participle",
+   "s": "Usciti dal cinema, siamo andati a cena.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "gerund_past_participle",
+   "s": "Avendo stato malato, non è venuto.",
+   "ok": false,
+   "fix": "Essendo stato malato, non è venuto.",
+   "why": "Essere 'essendo stato' olur."
+  },
+  {
+   "topic": "gerund_past_participle",
+   "s": "Pagato il conto, siamo andati via.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "gerund_past_participle",
+   "s": "Finiti la scuola, è partito per Londra.",
+   "ok": false,
+   "fix": "Finita la scuola, è partito per Londra.",
+   "why": "Scuola dişil tekil: finita."
+  },
+  {
+   "topic": "gerund_past_participle",
+   "s": "Non avendo capito, ho chiesto di ripetere.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "past_infinitive",
+   "s": "Dopo aver finito il lavoro, vado in palestra.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "past_infinitive",
+   "s": "Dopo mangiare, bevo un caffè.",
+   "ok": false,
+   "fix": "Dopo aver mangiato, bevo un caffè.",
+   "why": "Dopo'dan sonra geçmiş mastar gelir."
+  },
+  {
+   "topic": "past_infinitive",
+   "s": "Mi scuso per essere arrivato in ritardo.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "past_infinitive",
+   "s": "Dopo aver arrivato, ti chiamo.",
+   "ok": false,
+   "fix": "Dopo essere arrivato, ti chiamo.",
+   "why": "Arrivare 'essere' alır."
+  },
+  {
+   "topic": "past_infinitive",
+   "s": "Grazie per avermi ascoltato.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "past_infinitive",
+   "s": "Penso che io ho sbagliato.",
+   "ok": false,
+   "fix": "Penso di aver sbagliato.",
+   "why": "Aynı özne: di artı geçmiş mastar."
+  },
+  {
+   "topic": "past_infinitive",
+   "s": "Dopo essere uscita, Laura ha preso un taxi.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "past_infinitive",
+   "s": "Mi dispiace di non essere venuto alla festa.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "past_infinitive",
+   "s": "Dopo essere uscito, le ragazze sono andate al bar.",
+   "ok": false,
+   "fix": "Dopo essere uscite, le ragazze sono andate al bar.",
+   "why": "Dişil çoğul özne: uscite."
+  },
+  {
+   "topic": "past_infinitive",
+   "s": "Sono contento di aver conosciuto la tua famiglia.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "past_infinitive",
+   "s": "Grazie per aiutarmi ieri.",
+   "ok": false,
+   "fix": "Grazie per avermi aiutato ieri.",
+   "why": "Geçmişteki iyilik: avermi aiutato."
+  },
+  {
+   "topic": "past_infinitive",
+   "s": "Dopo aver letto il contratto, l'ho firmato.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "past_infinitive",
+   "s": "Mi ricordo di avere chiusa la porta.",
+   "ok": false,
+   "fix": "Mi ricordo di aver chiuso la porta.",
+   "why": "Avere ile ortaç değişmez: chiuso."
+  },
+  {
+   "topic": "past_infinitive",
+   "s": "Si è pentito di aver venduto la casa.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "past_infinitive",
+   "s": "Dopo essere mangiato, siamo usciti.",
+   "ok": false,
+   "fix": "Dopo aver mangiato, siamo usciti.",
+   "why": "Mangiare 'avere' alır."
+  },
+  {
+   "topic": "past_infinitive",
+   "s": "Dopo esserci riposati, siamo ripartiti.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "ci_ne_advanced",
+   "s": "Ci penso io, tu riposati.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "ci_ne_advanced",
+   "s": "Hai bisogno di aiuto? Sì, ci ho bisogno.",
+   "ok": false,
+   "fix": "Hai bisogno di aiuto? Sì, ne ho bisogno.",
+   "why": "Avere bisogno di: ne ho bisogno."
+  },
+  {
+   "topic": "ci_ne_advanced",
+   "s": "Ne parliamo domani in ufficio.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "ci_ne_advanced",
+   "s": "Credi a quello che dice? No, non ne credo.",
+   "ok": false,
+   "fix": "Credi a quello che dice? No, non ci credo.",
+   "why": "Credere a: ci credo."
+  },
+  {
+   "topic": "ci_ne_advanced",
+   "s": "Sei sicuro di questa scelta? Sì, ne sono sicuro.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "ci_ne_advanced",
+   "s": "Pensi a tua madre? Sì, ci penso a lei.",
+   "ok": false,
+   "fix": "Pensi a tua madre? Sì, penso a lei.",
+   "why": "Kişi için 'lui, lei' kullanılır."
+  },
+  {
+   "topic": "ci_ne_advanced",
+   "s": "Ci sei riuscito? Sì, ci sono riuscito.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "ci_ne_advanced",
+   "s": "Non ne posso più di questo caldo.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "ci_ne_advanced",
+   "s": "Pensi al viaggio? Sì, ne penso spesso.",
+   "ok": false,
+   "fix": "Pensi al viaggio? Sì, ci penso spesso.",
+   "why": "Pensare a: ci penso."
+  },
+  {
+   "topic": "ci_ne_advanced",
+   "s": "Ho provato a convincerlo, ma non ci sono riuscito.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "ci_ne_advanced",
+   "s": "Ne vado domani in centro.",
+   "ok": false,
+   "fix": "Ci vado domani in centro.",
+   "why": "Yer için 'ci' kullanılır."
+  },
+  {
+   "topic": "ci_ne_advanced",
+   "s": "Me ne sono dimenticato.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "ci_ne_advanced",
+   "s": "Ho comprato delle mele e ne ho mangiato tre.",
+   "ok": false,
+   "fix": "Ho comprato delle mele e ne ho mangiate tre.",
+   "why": "Ne ile ortaç uyar: mangiate."
+  },
+  {
+   "topic": "ci_ne_advanced",
+   "s": "Non ci credo, è incredibile!",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "ci_ne_advanced",
+   "s": "Parli spesso del lavoro? Sì, ci parlo spesso.",
+   "ok": false,
+   "fix": "Parli spesso del lavoro? Sì, ne parlo spesso.",
+   "why": "Parlare di: ne parlo."
+  },
+  {
+   "topic": "ci_ne_advanced",
+   "s": "Ci tengo molto a questo progetto.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "connectors_b2",
+   "s": "Nonostante il traffico, siamo arrivati in orario.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "connectors_b2",
+   "s": "Nonostante era stanco, ha finito il lavoro.",
+   "ok": false,
+   "fix": "Nonostante fosse stanco, ha finito il lavoro.",
+   "why": "Nonostante'den sonra congiuntivo."
+  },
+  {
+   "topic": "connectors_b2",
+   "s": "Visto che piove, restiamo a casa.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "connectors_b2",
+   "s": "Ho dormito dieci ore, perciò sono ancora stanco.",
+   "ok": false,
+   "fix": "Ho dormito dieci ore, eppure sono ancora stanco.",
+   "why": "Zıtlık için 'eppure' kullanılır."
+  },
+  {
+   "topic": "connectors_b2",
+   "s": "Il prezzo è alto, tuttavia la qualità è ottima.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "connectors_b2",
+   "s": "Dato che siamo in anticipo, facciamo colazione.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "connectors_b2",
+   "s": "Nonostante di la pioggia, siamo usciti.",
+   "ok": false,
+   "fix": "Nonostante la pioggia, siamo usciti.",
+   "why": "Nonostante doğrudan isim alır."
+  },
+  {
+   "topic": "connectors_b2",
+   "s": "È un buon lavoro, inoltre è vicino a casa.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "connectors_b2",
+   "s": "Visto che sia tardi, me ne vado.",
+   "ok": false,
+   "fix": "Visto che è tardi, me ne vado.",
+   "why": "Visto che ile congiuntivo gelmez."
+  },
+  {
+   "topic": "connectors_b2",
+   "s": "Ero sicuro di avere ragione, infatti avevo ragione.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "connectors_b2",
+   "s": "Tuttavia che era tardi, è rimasto.",
+   "ok": false,
+   "fix": "Benché fosse tardi, è rimasto.",
+   "why": "Tuttavia cümle bağlamaz; 'benché' kullanılır."
+  },
+  {
+   "topic": "connectors_b2",
+   "s": "Non mi piace guidare, perciò prendo il treno.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "connectors_b2",
+   "s": "Dato che sia domenica, i negozi sono chiusi.",
+   "ok": false,
+   "fix": "Dato che è domenica, i negozi sono chiusi.",
+   "why": "Dato che ile congiuntivo gelmez."
+  },
+  {
+   "topic": "connectors_b2",
+   "s": "Ti voglio bene, cioè ti voglio davvero bene.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "connectors_b2",
+   "s": "Poiché sia malato, non viene.",
+   "ok": false,
+   "fix": "Poiché è malato, non viene.",
+   "why": "Poiché ile congiuntivo gelmez."
+  },
+  {
+   "topic": "connectors_b2",
+   "s": "Pur avendo poco tempo, mi ha aiutato.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modals_past",
+   "s": "Ieri ho dovuto lavorare fino alle nove.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modals_past",
+   "s": "Ho dovuto partire alle otto, ma ho perso il treno.",
+   "ok": false,
+   "fix": "Dovevo partire alle otto, ma ho perso il treno.",
+   "why": "Gerçekleşmeyen plan: dovevo."
+  },
+  {
+   "topic": "modals_past",
+   "s": "Non sono potuto venire perché ero malato.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modals_past",
+   "s": "Ieri lui ha dovuto venire, ma non è venuto.",
+   "ok": false,
+   "fix": "Ieri lui doveva venire, ma non è venuto.",
+   "why": "Gerçekleşmeyen plan: doveva."
+  },
+  {
+   "topic": "modals_past",
+   "s": "Volevo chiamarti, ma non avevo il telefono.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modals_past",
+   "s": "Anna è dovuto andare dal medico.",
+   "ok": false,
+   "fix": "Anna è dovuta andare dal medico.",
+   "why": "Özne dişil: dovuta."
+  },
+  {
+   "topic": "modals_past",
+   "s": "Abbiamo dovuto aspettare due ore.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modals_past",
+   "s": "Potevi dirmelo prima!",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modals_past",
+   "s": "Ieri potevo finalmente dormire otto ore.",
+   "ok": false,
+   "fix": "Ieri ho potuto finalmente dormire otto ore.",
+   "why": "Gerçekleşen olay: ho potuto."
+  },
+  {
+   "topic": "modals_past",
+   "s": "Sono dovuto tornare in ufficio.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modals_past",
+   "s": "Siamo dovuto uscire presto.",
+   "ok": false,
+   "fix": "Siamo dovuti uscire presto.",
+   "why": "Noi ile ortaç çoğul: dovuti."
+  },
+  {
+   "topic": "modals_past",
+   "s": "Da bambino non potevo uscire la sera.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modals_past",
+   "s": "Ho volevo vedere quel film.",
+   "ok": false,
+   "fix": "Volevo vedere quel film.",
+   "why": "Doğru biçim 'volevo'."
+  },
+  {
+   "topic": "modals_past",
+   "s": "Alla fine ho voluto provare anch'io.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modals_past",
+   "s": "Ieri sono dovuto pagare la multa.",
+   "ok": false,
+   "fix": "Ieri ho dovuto pagare la multa.",
+   "why": "Pagare 'avere' alır: ho dovuto."
+  },
+  {
+   "topic": "modals_past",
+   "s": "Le ragazze sono dovute partire subito.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "cleft_emphasis",
+   "s": "È stata Giulia a organizzare tutto.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "cleft_emphasis",
+   "s": "È per questo che perché sono qui.",
+   "ok": false,
+   "fix": "È per questo che sono qui.",
+   "why": "Fazladan 'perché' var."
+  },
+  {
+   "topic": "cleft_emphasis",
+   "s": "Pago io, offro io stasera.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "cleft_emphasis",
+   "s": "È io che ho telefonato.",
+   "ok": false,
+   "fix": "Sono io che ho telefonato.",
+   "why": "Io ile 'sono io' denir."
+  },
+  {
+   "topic": "cleft_emphasis",
+   "s": "È da un anno che non vedo i miei genitori.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "cleft_emphasis",
+   "s": "È stato lui che chiamare.",
+   "ok": false,
+   "fix": "È stato lui a chiamare.",
+   "why": "A artı mastar: a chiamare."
+  },
+  {
+   "topic": "cleft_emphasis",
+   "s": "È qui che ci siamo conosciuti.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "cleft_emphasis",
+   "s": "Chi ha rotto il bicchiere? L'ha rotto lui.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "cleft_emphasis",
+   "s": "È da tanto tempo che non ci abbiamo visto.",
+   "ok": false,
+   "fix": "È da tanto tempo che non ci vediamo.",
+   "why": "Süren durum: non ci vediamo."
+  },
+  {
+   "topic": "cleft_emphasis",
+   "s": "È a Napoli che si mangia la pizza migliore.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "cleft_emphasis",
+   "s": "Sono stati loro a vincendo.",
+   "ok": false,
+   "fix": "Sono stati loro a vincere.",
+   "why": "A'dan sonra mastar gelir."
+  },
+  {
+   "topic": "cleft_emphasis",
+   "s": "Non sono io che decido.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "cleft_emphasis",
+   "s": "È a te che io parlo te.",
+   "ok": false,
+   "fix": "È a te che parlo.",
+   "why": "Te bir kez söylenir."
+  },
+  {
+   "topic": "cleft_emphasis",
+   "s": "È proprio questo che volevo dirti.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "cleft_emphasis",
+   "s": "È stata lei che dirmelo.",
+   "ok": false,
+   "fix": "È stata lei a dirmelo.",
+   "why": "A artı mastar: a dirmelo."
+  },
+  {
+   "topic": "cleft_emphasis",
+   "s": "Lo faccio io, non preoccuparti.",
    "ok": true,
    "fix": "",
    "why": ""

@@ -432,5 +432,110 @@
   "ex": "Ci fermiamo a fare due chiacchiere al bar.",
   "tp": "daily",
   "lv": "B1"
+ },
+ {
+  "w": "la trattativa",
+  "tr": "müzakere, pazarlık",
+  "ex": "La trattativa con il cliente è durata ore.",
+  "tp": "business",
+  "lv": "B2"
+ },
+ {
+  "w": "il bilancio",
+  "tr": "bilanço; bütçe",
+  "ex": "Il bilancio di quest'anno è positivo.",
+  "tp": "business",
+  "lv": "B2"
+ },
+ {
+  "w": "il fatturato",
+  "tr": "ciro",
+  "ex": "Il fatturato è cresciuto del dieci per cento.",
+  "tp": "business",
+  "lv": "B2"
+ },
+ {
+  "w": "la proposta",
+  "tr": "teklif, öneri",
+  "ex": "La vostra proposta è interessante.",
+  "tp": "business",
+  "lv": "B2"
+ },
+ {
+  "w": "rinviare",
+  "tr": "ertelemek",
+  "ex": "Dobbiamo rinviare la riunione a lunedì.",
+  "tp": "business",
+  "lv": "B2"
+ },
+ {
+  "w": "il dipendente",
+  "tr": "çalışan",
+  "ex": "L'azienda ha cento dipendenti.",
+  "tp": "business",
+  "lv": "B2"
+ },
+ {
+  "w": "l'assicurazione",
+  "tr": "sigorta",
+  "ex": "L'assicurazione della macchina scade a maggio.",
+  "tp": "travel",
+  "lv": "B2"
+ },
+ {
+  "w": "il guasto",
+  "tr": "arıza",
+  "ex": "C'è stato un guasto al motore.",
+  "tp": "travel",
+  "lv": "B2"
+ },
+ {
+  "w": "la deviazione",
+  "tr": "yol değişikliği, sapma",
+  "ex": "Per i lavori c'è una deviazione.",
+  "tp": "travel",
+  "lv": "B2"
+ },
+ {
+  "w": "lo sciopero",
+  "tr": "grev",
+  "ex": "Domani c'è sciopero dei treni.",
+  "tp": "travel",
+  "lv": "B2"
+ },
+ {
+  "w": "il rimborso",
+  "tr": "para iadesi",
+  "ex": "Ho chiesto il rimborso del biglietto.",
+  "tp": "travel",
+  "lv": "B2"
+ },
+ {
+  "w": "discutere",
+  "tr": "tartışmak, konuşmak",
+  "ex": "Abbiamo discusso a lungo del problema.",
+  "tp": "daily",
+  "lv": "B2"
+ },
+ {
+  "w": "il malinteso",
+  "tr": "yanlış anlama",
+  "ex": "È stato solo un malinteso.",
+  "tp": "daily",
+  "lv": "B2"
+ },
+ {
+  "w": "arrabbiarsi",
+  "tr": "sinirlenmek",
+  "ex": "Non arrabbiarti, era uno scherzo.",
+  "tp": "daily",
+  "lv": "B2"
+ },
+ {
+  "w": "la scusa",
+  "tr": "bahane; özür",
+  "ex": "Non cercare scuse, ammetti l'errore.",
+  "tp": "daily",
+  "lv": "B2"
  }
 ]

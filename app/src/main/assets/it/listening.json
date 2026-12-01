@@ -322,5 +322,113 @@
    "Geçen yıl sigaraya başladım.",
    "Gelecek yıl sigarayı bırakacağım."
   ]
+ },
+ {
+  "lv": "B2",
+  "en": "Se avessi tempo, verrei con voi.",
+  "tr": "Vaktim olsa sizinle gelirdim.",
+  "wrong": [
+   "Vaktim var, sizinle geliyorum.",
+   "Vaktim olsaydı sizinle gelmezdim."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Se l'avessi saputo, sarei venuto prima.",
+  "tr": "Bilseydim daha erken gelirdim.",
+  "wrong": [
+   "Bildiğim için erken geldim.",
+   "Bilseydim hiç gelmezdim."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Pensavo che fossi già partito.",
+  "tr": "Çoktan gittiğini sanıyordum.",
+  "wrong": [
+   "Henüz gitmediğini biliyordum.",
+   "Yarın gideceğini sanıyordum."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Ha detto che sarebbe arrivato alle nove.",
+  "tr": "Saat dokuzda geleceğini söyledi.",
+  "wrong": [
+   "Saat dokuzda geldiğini söyledi.",
+   "Saat dokuzda gelemeyeceğini söyledi."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Il modulo va firmato entro venerdì.",
+  "tr": "Form cumaya kadar imzalanmalı.",
+  "wrong": [
+   "Form cuma günü imzalandı.",
+   "Formu cuma günü imzalamana gerek yok."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Ho fatto riparare la macchina.",
+  "tr": "Arabayı tamir ettirdim.",
+  "wrong": [
+   "Arabayı kendim tamir ettim.",
+   "Arabayı tamire götüremedim."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Benché fosse stanco, ha finito il lavoro.",
+  "tr": "Yorgun olmasına rağmen işi bitirdi.",
+  "wrong": [
+   "Yorgun olduğu için işi bitiremedi.",
+   "İşi bitirince yoruldu."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Dopo aver mangiato, siamo usciti.",
+  "tr": "Yemek yedikten sonra çıktık.",
+  "wrong": [
+   "Yemek yemeden önce çıktık.",
+   "Çıktıktan sonra yemek yedik."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "È stata lei a dirmelo.",
+  "tr": "Bunu bana söyleyen oydu.",
+  "wrong": [
+   "Bunu ona ben söyledim.",
+   "Bunu bana kimse söylemedi."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Dovevo partire, ma ho perso il treno.",
+  "tr": "Gitmem gerekiyordu ama treni kaçırdım.",
+  "wrong": [
+   "Gitmek zorunda kaldım ve trene yetiştim.",
+   "Gitmek istemedim, treni kaçırdım."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Nonostante la pioggia, la partita è continuata.",
+  "tr": "Yağmura rağmen maç devam etti.",
+  "wrong": [
+   "Yağmur yüzünden maç durdu.",
+   "Yağmur başlayınca maç bitti."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Non ne posso più di questo rumore.",
+  "tr": "Bu gürültüye artık dayanamıyorum.",
+  "wrong": [
+   "Bu gürültüyü hiç duymuyorum.",
+   "Bu gürültü beni rahatsız etmiyor."
+  ]
  }
 ]
