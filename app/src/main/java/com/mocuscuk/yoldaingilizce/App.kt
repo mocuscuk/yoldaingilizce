@@ -52,6 +52,16 @@ class App : Application() {
         Thread({ runCatching { reports.refresh(events, memory.value.trips) } }, "reports").apply { isDaemon = true }.start()
     }
 
+    /**
+     * Skips the placement test and starts learning from zero (see [com.mocuscuk.yoldaingilizce.data.Progress.startFromZero]).
+     * Grammar sentences queued for a retry are dropped too; the error notebook and trips stay.
+     */
+    fun startFromZero() {
+        val first = content.topics.firstOrNull()?.id.orEmpty()
+        progress.update { it.startFromZero(first) }
+        memory.update { it.copy(grammarRetry = emptyList(), grammarRecent = emptyList()) }
+    }
+
     /** Progress saved before topics had ids in progress holds only an index: store the topic id. */
     private fun migrateGrammarTopic() {
         val p = progress.value

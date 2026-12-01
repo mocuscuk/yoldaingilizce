@@ -241,6 +241,32 @@ data class Progress(
         grammarHelped = false,
     )
     val seenWords: Int get() = words.size
+
+    /**
+     * "Sıfırdan başla": skips the placement test and starts learning from A1 and the first
+     * grammar topic, as if the test had put the learner there. Learning progress (words,
+     * ladder, checkpoints, listening, journey scores) is cleared; XP, the daily streak, the
+     * last trip and the settings are kept. The placement test stays available.
+     */
+    fun startFromZero(firstTopicId: String): Progress = Progress(
+        schema = schema,
+        placementDone = true,
+        level = LEVELS.first(),
+        grammarLevel = LEVELS.first(),
+        grammarTopicId = firstTopicId,
+        // Already "seeded": old answers in the event log must not refill the journey scores.
+        skillSeeded = true,
+        xp = xp,
+        streakDays = streakDays,
+        lastActiveDay = lastActiveDay,
+        slow = slow,
+        voice = voice,
+        voiceHintDone = voiceHintDone,
+        speakHintDone = speakHintDone,
+        listeningHintDone = listeningHintDone,
+        wordTopic = wordTopic,
+        lastTrip = lastTrip,
+    )
 }
 
 /** What happened during one drive. */
