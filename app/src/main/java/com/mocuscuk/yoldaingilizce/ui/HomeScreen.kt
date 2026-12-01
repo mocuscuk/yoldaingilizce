@@ -173,7 +173,7 @@ private fun Header(p: Progress) {
         Column(Modifier.weight(1f)) {
             Text("Merhaba! 👋", fontSize = 30.sp, fontWeight = FontWeight.Black)
             Text(
-                "Yolda İngilizce · bugün hangi görevi yapıyoruz?",
+                "Yolda Öğren · bugün hangi görevi yapıyoruz?",
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )

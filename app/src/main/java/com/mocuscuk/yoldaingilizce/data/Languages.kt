@@ -44,14 +44,25 @@ object Languages {
      * Only languages with content are matched.
      */
     fun fromSpoken(query: String): TargetLanguage? {
-        // The app's own name says "İngilizce"; it does not ask for English.
-        val q = query.lowercase(Locale.forLanguageTag("tr-TR")).replace("yolda ingilizce", " ")
+        val q = withoutAppName(query)
         val names = mapOf(
             EN.code to listOf("ingilizce", "english"),
             IT.code to listOf("italyanca", "italyan", "italian", "italiano"),
         )
         return ALL.firstOrNull { lang -> names[lang.code].orEmpty().any { it in q } }
     }
+
+    /**
+     * The request in lower case, without the app's name. The old name "Yolda İngilizce" names
+     * English but does not ask for it, and "öğren" in the new name is not a lesson.
+     */
+    fun withoutAppName(query: String): String {
+        var q = query.lowercase(Locale.forLanguageTag("tr-TR"))
+        for (name in APP_NAMES) q = q.replace(name, " ")
+        return q
+    }
+
+    private val APP_NAMES = listOf("yolda öğren", "yolda ögren", "yolda ogren", "yolda ingilizce")
 
     fun byCode(code: String): TargetLanguage = ALL.firstOrNull { it.code == code } ?: EN
 

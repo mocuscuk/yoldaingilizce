@@ -31,7 +31,7 @@ object Catalog {
         Triple(Lessons.REPORT, "Haftalık rapor", "Geçen hafta ne ilerledi, bu hafta neye odaklanıyoruz"),
     )
 
-    val root: MediaItem = folder(ROOT, "Yolda İngilizce", "")
+    val root: MediaItem = folder(ROOT, "Yolda Öğren", "")
     val topicsFolder: MediaItem = folder(TOPICS, "Kelime konusu", "İş, seyahat, günlük konuşma")
     val scenariosFolder: MediaItem = folder(SCENARIOS, "Senaryolar", "Bir senaryo seç")
     val languagesFolder: MediaItem = folder(LANGUAGES, "Dil seç", Languages.ALL.joinToString(", ") { it.nameTr })

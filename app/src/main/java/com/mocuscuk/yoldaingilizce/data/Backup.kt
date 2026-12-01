@@ -35,7 +35,7 @@ object Backup {
         var count = 0
         ZipOutputStream(out).use { zip ->
             zip.putNextEntry(ZipEntry(MARKER))
-            zip.write("Yolda İngilizce yedeği\n".toByteArray())
+            zip.write("Yolda Öğren yedeği\n".toByteArray())
             zip.closeEntry()
             dir.walkTopDown().filter { it.isFile }.forEach { f ->
                 val path = f.relativeTo(dir).invariantSeparatorsPath

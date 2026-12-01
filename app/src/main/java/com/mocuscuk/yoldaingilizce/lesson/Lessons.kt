@@ -80,7 +80,7 @@ object Lessons {
     }
 
     /**
-     * Maps a spoken search ("Hey Google, play grammar on Yolda İngilizce") to a lesson.
+     * Maps a spoken search ("Hey Google, Yolda Öğren'de gramer çal") to a lesson.
      * A named language ("İtalyanca gramer çal") switches to it first.
      */
     fun fromSearch(query: String?): String {
@@ -90,7 +90,7 @@ object Lessons {
     }
 
     private fun lessonFromSearch(query: String?): String {
-        val q = " " + query.orEmpty().lowercase(java.util.Locale.forLanguageTag("tr-TR")) + " "
+        val q = " " + Languages.withoutAppName(query.orEmpty()) + " "
         return when {
             listOf("dinleme", "dinle ", "listening", "diyalog", "dialogue").any { it in q } -> LISTENING
             listOf("seyahat", "travel", "tatil").any { it in q } -> TOPIC_PREFIX + "travel"

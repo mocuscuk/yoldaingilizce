@@ -69,6 +69,9 @@ class ItalianTest {
         assertEquals("lang:en:vocab", Lessons.fromSearch("İngilizce kelime çal"))
         assertEquals(Lessons.GRAMMAR, Lessons.fromSearch("gramer çal"))
         assertEquals(Lessons.GRAMMAR, Lessons.fromSearch("Yolda İngilizce'de gramer çal"))
+        assertEquals(Lessons.GRAMMAR, Lessons.fromSearch("Yolda Öğren'de gramer çal"))
+        assertEquals("lang:it:grammar", Lessons.fromSearch("Yolda Öğren'de İtalyanca gramer çal"))
+        assertEquals("lang:it:journey", Lessons.fromSearch("Yolda Öğren'de İtalyanca çal"))
     }
 
     @Test
