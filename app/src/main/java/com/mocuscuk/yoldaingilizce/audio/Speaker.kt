@@ -6,14 +6,24 @@ import android.speech.tts.TextToSpeech
 import android.speech.tts.UtteranceProgressListener
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CompletableDeferred
+import com.mocuscuk.yoldaingilizce.data.Languages
 import java.util.Locale
 import java.util.UUID
 import java.util.concurrent.ConcurrentHashMap
 
-enum class Lang(val locale: Locale) {
-    EN(Locale.US),
-    TR(Locale.forLanguageTag("tr-TR")),
+/** [EN] is the language being learned (English or another one, see [Languages]); [TR] is Turkish. */
+enum class Lang {
+    EN,
+    TR;
+
+    val locale: Locale
+        get() = when (this) {
+            EN -> Languages.current.locale
+            TR -> TURKISH
+        }
 }
+
+private val TURKISH: Locale = Locale.forLanguageTag("tr-TR")
 
 /** Text to speech that can be awaited, one sentence at a time. */
 class Speaker(context: Context) {

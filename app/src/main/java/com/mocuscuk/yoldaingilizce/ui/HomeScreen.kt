@@ -65,6 +65,7 @@ import androidx.media3.common.MediaItem
 import com.mocuscuk.yoldaingilizce.App
 import com.mocuscuk.yoldaingilizce.data.Progress
 import com.mocuscuk.yoldaingilizce.data.AiCredits
+import com.mocuscuk.yoldaingilizce.data.Languages
 import com.mocuscuk.yoldaingilizce.data.ProgressStore
 import com.mocuscuk.yoldaingilizce.data.aiCreditsLeft
 import com.mocuscuk.yoldaingilizce.data.aiSince
@@ -639,6 +640,36 @@ private fun SettingsCard(p: Progress, micAllowed: Boolean, onVoiceEnabled: () ->
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer),
     ) {
         Column(Modifier.padding(vertical = 8.dp)) {
+            if (Languages.ALL.size > 1) {
+                Column(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
+                    Text("Öğrendiğim dil", style = MaterialTheme.typography.bodyLarge)
+                    Text(
+                        "Her dilin ilerlemesi ayrı tutulur. Seri, XP ve raporlar ortak.",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                    Spacer(Modifier.height(8.dp))
+                    Row(
+                        horizontalArrangement = Arrangement.spacedBy(8.dp),
+                        modifier = Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()),
+                    ) {
+                        Languages.ALL.forEach { lang ->
+                            FilterChip(
+                                selected = p.language == lang.code,
+                                onClick = {
+                                    if (p.language != lang.code) {
+                                        // Stop a running lesson first, so it cannot save into the other language.
+                                        onEndTrip()
+                                        App.instance.switchLanguage(lang.code)
+                                    }
+                                },
+                                label = { Text("${lang.flag} ${lang.nameTr}") },
+                            )
+                        }
+                    }
+                }
+                HorizontalDivider(Modifier.padding(horizontal = 16.dp), color = MaterialTheme.colorScheme.outlineVariant)
+            }
             Column(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
                 Text("Kelime konusu", style = MaterialTheme.typography.bodyLarge)
                 Text(

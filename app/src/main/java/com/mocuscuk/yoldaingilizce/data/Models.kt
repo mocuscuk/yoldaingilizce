@@ -225,7 +225,31 @@ data class Progress(
     val aiUsage: List<AiDay> = emptyList(),
     /** Daily AI credits for conversation and role play; 0 means no limit. */
     val aiDailyLimit: Int = AiCredits.DEFAULT_LIMIT,
+    /** Code of the language being learned (see [Languages]). Shared: kept in the top level progress.json. */
+    val language: String = Languages.EN.code,
 ) {
+    /**
+     * This language's progress with everything shared by all languages taken from [from]:
+     * XP, the daily streak, the settings, the last trip, the AI credits and the chosen language.
+     */
+    fun withShared(from: Progress): Progress = copy(
+        schema = from.schema,
+        xp = from.xp,
+        streakDays = from.streakDays,
+        lastActiveDay = from.lastActiveDay,
+        slow = from.slow,
+        voice = from.voice,
+        voiceHintDone = from.voiceHintDone,
+        answerPauseMs = from.answerPauseMs,
+        speakHintDone = from.speakHintDone,
+        listeningHintDone = from.listeningHintDone,
+        wordTopic = from.wordTopic,
+        lastTrip = from.lastTrip,
+        aiUsage = from.aiUsage,
+        aiDailyLimit = from.aiDailyLimit,
+        language = from.language,
+    )
+
     /** Grammar level for display; old saves had one level for both. */
     val grammarLevelOrWord: String get() = grammarLevel.ifEmpty { level }
 
@@ -275,6 +299,7 @@ data class Progress(
         lastTrip = lastTrip,
         aiUsage = aiUsage,
         aiDailyLimit = aiDailyLimit,
+        language = language,
     )
 }
 
