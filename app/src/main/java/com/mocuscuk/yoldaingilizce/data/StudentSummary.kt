@@ -42,7 +42,7 @@ data class StudentSummary(
             Skill.VOCAB to "vocabulary",
             Skill.GRAMMAR to "grammar",
             Skill.LISTENING to "listening",
-            Skill.SPEAKING to "saying Turkish sentences in the target language",
+            Skill.SPEAKING to "speaking Turkish sentences in the target language",
             Skill.COMMUNICATION to "conversation",
         )
 

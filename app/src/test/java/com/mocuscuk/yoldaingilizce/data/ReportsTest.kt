@@ -34,7 +34,7 @@ class ReportsTest {
         assertEquals(3, w.answers)
         assertEquals(2, w.days)
         assertEquals(mapOf("en" to 2, "it" to 1), w.langDays)
-        assertEquals("2 gün İngilizce, bir gün it", Reports.languagesSaid(w.langDays))
+        assertEquals("2 gün İngilizce, bir gün İtalyanca", Reports.languagesSaid(w.langDays))
         assertNull(Reports.languagesSaid(mapOf("en" to 4)))
     }
 
