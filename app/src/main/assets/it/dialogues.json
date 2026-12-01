@@ -331,5 +331,380 @@
     "why": "Dört buçukta buluşuyorlar: alle quattro e mezza."
    }
   ]
+ },
+ {
+  "id": "it_a2_ristorante",
+  "lv": "A2",
+  "tr": "Restoranda sipariş",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Buonasera. Avete deciso?"
+   },
+   {
+    "who": 1,
+    "t": "Sì. Per me gli spaghetti alle vongole, per favore."
+   },
+   {
+    "who": 0,
+    "t": "Mi dispiace, le vongole sono finite. Posso consigliarle il risotto ai funghi?"
+   },
+   {
+    "who": 1,
+    "t": "Va bene, prendo il risotto. E da bere un bicchiere di vino bianco."
+   },
+   {
+    "who": 0,
+    "t": "Perfetto. Desidera anche un secondo?"
+   },
+   {
+    "who": 1,
+    "t": "No, grazie. Solo un'insalata mista."
+   },
+   {
+    "who": 0,
+    "t": "Benissimo. Il risotto è pronto tra un quarto d'ora."
+   },
+   {
+    "who": 1,
+    "t": "Nessun problema, non ho fretta."
+   },
+   {
+    "who": 0,
+    "t": "Le porto intanto dell'acqua?"
+   },
+   {
+    "who": 1,
+    "t": "Sì, naturale, grazie."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Il cliente mangia gli spaghetti alle vongole.",
+    "ok": false,
+    "at": 2,
+    "why": "Vongole bitmiş, mantarlı risotto alıyor."
+   },
+   {
+    "s": "Il cliente beve vino bianco.",
+    "ok": true,
+    "at": 3,
+    "why": "Bir bardak beyaz şarap istiyor."
+   },
+   {
+    "s": "Il cliente ordina anche un'insalata.",
+    "ok": true,
+    "at": 5,
+    "why": "Solo un'insalata mista diyor."
+   },
+   {
+    "s": "Il risotto è pronto subito.",
+    "ok": false,
+    "at": 6,
+    "why": "Risotto on beş dakika sonra hazır olacak."
+   },
+   {
+    "s": "Il cliente vuole acqua frizzante.",
+    "ok": false,
+    "at": 9,
+    "why": "Gazsız su istiyor: naturale."
+   }
+  ]
+ },
+ {
+  "id": "it_a2_weekend",
+  "lv": "A2",
+  "tr": "Hafta sonu ne yaptın?",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Ciao Sara! Cosa hai fatto questo fine settimana?"
+   },
+   {
+    "who": 1,
+    "t": "Sono andata al lago con mio fratello."
+   },
+   {
+    "who": 0,
+    "t": "Che bello! Faceva caldo?"
+   },
+   {
+    "who": 1,
+    "t": "Sabato sì, c'era il sole. Domenica invece pioveva."
+   },
+   {
+    "who": 0,
+    "t": "E cosa avete fatto domenica?"
+   },
+   {
+    "who": 1,
+    "t": "Siamo rimasti in albergo e abbiamo giocato a carte. E tu?"
+   },
+   {
+    "who": 0,
+    "t": "Io sono rimasto a casa. Ho dovuto finire un progetto per il lavoro."
+   },
+   {
+    "who": 1,
+    "t": "Peccato! Il prossimo fine settimana vieni con noi."
+   },
+   {
+    "who": 0,
+    "t": "Volentieri, se non devo lavorare."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Sara è andata al lago con un'amica.",
+    "ok": false,
+    "at": 1,
+    "why": "Erkek kardeşiyle gitmiş: con mio fratello."
+   },
+   {
+    "s": "Domenica pioveva.",
+    "ok": true,
+    "at": 3,
+    "why": "Domenica invece pioveva diyor."
+   },
+   {
+    "s": "Domenica sono andati in barca.",
+    "ok": false,
+    "at": 5,
+    "why": "Pazar günü otelde kalıp kâğıt oynamışlar."
+   },
+   {
+    "s": "Lui ha lavorato durante il fine settimana.",
+    "ok": true,
+    "at": 6,
+    "why": "Bir iş projesini bitirmek zorunda kalmış."
+   }
+  ]
+ },
+ {
+  "id": "it_a2_appartamento",
+  "lv": "A2",
+  "tr": "Ev aramak",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Buongiorno, chiamo per l'appartamento in via Roma."
+   },
+   {
+    "who": 1,
+    "t": "Sì, buongiorno. È ancora libero."
+   },
+   {
+    "who": 0,
+    "t": "Quante camere ci sono?"
+   },
+   {
+    "who": 1,
+    "t": "Ci sono due camere da letto, una cucina grande e un bagno."
+   },
+   {
+    "who": 0,
+    "t": "Quanto costa al mese?"
+   },
+   {
+    "who": 1,
+    "t": "Ottocento euro, più le spese."
+   },
+   {
+    "who": 0,
+    "t": "È vicino alla metropolitana?"
+   },
+   {
+    "who": 1,
+    "t": "Sì, la fermata è a due minuti a piedi."
+   },
+   {
+    "who": 0,
+    "t": "Posso vederlo domani pomeriggio?"
+   },
+   {
+    "who": 1,
+    "t": "Certo. Va bene alle cinque?"
+   },
+   {
+    "who": 0,
+    "t": "Perfetto, a domani."
+   }
+  ],
+  "qs": [
+   {
+    "s": "L'appartamento ha due camere da letto.",
+    "ok": true,
+    "at": 3,
+    "why": "Due camere da letto diyor."
+   },
+   {
+    "s": "Ci sono due bagni.",
+    "ok": false,
+    "at": 3,
+    "why": "Sadece bir banyo var."
+   },
+   {
+    "s": "L'affitto è di ottocento euro al mese.",
+    "ok": true,
+    "at": 5,
+    "why": "Ottocento euro, artı masraflar."
+   },
+   {
+    "s": "La metropolitana è lontana.",
+    "ok": false,
+    "at": 7,
+    "why": "Durak yürüyerek iki dakika."
+   },
+   {
+    "s": "Vedrà l'appartamento domani mattina.",
+    "ok": false,
+    "at": 9,
+    "why": "Yarın öğleden sonra saat beşte görecek."
+   }
+  ]
+ },
+ {
+  "id": "it_a2_medico",
+  "lv": "A2",
+  "tr": "Doktorda",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Buongiorno. Cosa si sente?"
+   },
+   {
+    "who": 1,
+    "t": "Ho mal di gola e un po' di febbre da due giorni."
+   },
+   {
+    "who": 0,
+    "t": "Ha anche la tosse?"
+   },
+   {
+    "who": 1,
+    "t": "Sì, soprattutto di notte. Non riesco a dormire."
+   },
+   {
+    "who": 0,
+    "t": "Vediamo. Apra la bocca, per favore. Sì, la gola è rossa."
+   },
+   {
+    "who": 1,
+    "t": "È qualcosa di grave?"
+   },
+   {
+    "who": 0,
+    "t": "No, è un'influenza. Deve restare a casa tre giorni e bere molto."
+   },
+   {
+    "who": 1,
+    "t": "Posso andare al lavoro domani?"
+   },
+   {
+    "who": 0,
+    "t": "No, meglio di no. Le scrivo un certificato per il lavoro."
+   },
+   {
+    "who": 1,
+    "t": "Grazie, dottore."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Ha la febbre da una settimana.",
+    "ok": false,
+    "at": 1,
+    "why": "İki gündür ateşi var: da due giorni."
+   },
+   {
+    "s": "Di notte tossisce molto.",
+    "ok": true,
+    "at": 3,
+    "why": "Soprattutto di notte diyor."
+   },
+   {
+    "s": "Il medico dice che è una cosa grave.",
+    "ok": false,
+    "at": 6,
+    "why": "Ciddi değil, grip diyor."
+   },
+   {
+    "s": "Deve restare a casa tre giorni.",
+    "ok": true,
+    "at": 6,
+    "why": "Üç gün evde kalmalı."
+   },
+   {
+    "s": "Il medico scrive un certificato per il lavoro.",
+    "ok": true,
+    "at": 8,
+    "why": "İş için rapor yazıyor."
+   }
+  ]
+ },
+ {
+  "id": "it_a2_regalo",
+  "lv": "A2",
+  "tr": "Doğum günü hediyesi",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Sabato è il compleanno di Giulia. Cosa le regaliamo?"
+   },
+   {
+    "who": 1,
+    "t": "Le piace molto leggere. Un libro?"
+   },
+   {
+    "who": 0,
+    "t": "Un libro le abbiamo regalato l'anno scorso. Qualcosa di diverso?"
+   },
+   {
+    "who": 1,
+    "t": "Allora una borsa? La sua è vecchia."
+   },
+   {
+    "who": 0,
+    "t": "Buona idea. Ma quanto vogliamo spendere?"
+   },
+   {
+    "who": 1,
+    "t": "Non più di cinquanta euro in due."
+   },
+   {
+    "who": 0,
+    "t": "Va bene. Andiamo in centro domani dopo il lavoro?"
+   },
+   {
+    "who": 1,
+    "t": "Sì, ci vediamo alle sei davanti al negozio di scarpe."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Il compleanno di Giulia è domenica.",
+    "ok": false,
+    "at": 0,
+    "why": "Doğum günü cumartesi: sabato."
+   },
+   {
+    "s": "A Giulia piace leggere.",
+    "ok": true,
+    "at": 1,
+    "why": "Le piace molto leggere diyor."
+   },
+   {
+    "s": "Decidono di comprare una borsa.",
+    "ok": true,
+    "at": 3,
+    "why": "Eski çantası yerine yeni bir çanta alacaklar."
+   },
+   {
+    "s": "Vogliono spendere cento euro.",
+    "ok": false,
+    "at": 5,
+    "why": "En fazla elli euro harcayacaklar."
+   }
+  ]
  }
 ]

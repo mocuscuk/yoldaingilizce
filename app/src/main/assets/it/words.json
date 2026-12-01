@@ -238,5 +238,185 @@
   "tr": "çok",
   "ex": "Mi piace molto questa canzone.",
   "lv": "A1"
+ },
+ {
+  "w": "il viaggio",
+  "tr": "yolculuk, seyahat",
+  "ex": "Il viaggio in treno è durato tre ore.",
+  "lv": "A2"
+ },
+ {
+  "w": "la settimana",
+  "tr": "hafta",
+  "ex": "La settimana prossima sono in ferie.",
+  "lv": "A2"
+ },
+ {
+  "w": "il mese",
+  "tr": "ay",
+  "ex": "Il mese scorso ho cambiato lavoro.",
+  "lv": "A2"
+ },
+ {
+  "w": "l'anno",
+  "tr": "yıl",
+  "ex": "Quest'anno andiamo in Sicilia.",
+  "lv": "A2"
+ },
+ {
+  "w": "la gente",
+  "tr": "insanlar",
+  "ex": "In centro c'è sempre tanta gente.",
+  "lv": "A2"
+ },
+ {
+  "w": "il prezzo",
+  "tr": "fiyat",
+  "ex": "Il prezzo della benzina è salito.",
+  "lv": "A2"
+ },
+ {
+  "w": "la spesa",
+  "tr": "alışveriş (market)",
+  "ex": "Il sabato faccio la spesa.",
+  "lv": "A2"
+ },
+ {
+  "w": "il conto",
+  "tr": "hesap",
+  "ex": "Il conto, per favore.",
+  "lv": "A2"
+ },
+ {
+  "w": "la salute",
+  "tr": "sağlık",
+  "ex": "La salute è la cosa più importante.",
+  "lv": "A2"
+ },
+ {
+  "w": "il tempo libero",
+  "tr": "boş zaman",
+  "ex": "Nel tempo libero leggo molto.",
+  "lv": "A2"
+ },
+ {
+  "w": "la vacanza",
+  "tr": "tatil",
+  "ex": "Le vacanze finiscono domani.",
+  "lv": "A2"
+ },
+ {
+  "w": "il vicino",
+  "tr": "komşu (erkek)",
+  "ex": "Il mio vicino ha un cane enorme.",
+  "lv": "A2"
+ },
+ {
+  "w": "la chiave",
+  "tr": "anahtar",
+  "ex": "Non trovo la chiave della macchina.",
+  "lv": "A2"
+ },
+ {
+  "w": "il traffico",
+  "tr": "trafik",
+  "ex": "Stamattina c'era molto traffico.",
+  "lv": "A2"
+ },
+ {
+  "w": "il semaforo",
+  "tr": "trafik ışığı",
+  "ex": "Al semaforo gira a sinistra.",
+  "lv": "A2"
+ },
+ {
+  "w": "presto",
+  "tr": "erken; yakında",
+  "ex": "Domani mi alzo presto.",
+  "lv": "A2"
+ },
+ {
+  "w": "tardi",
+  "tr": "geç",
+  "ex": "È tardi, devo andare.",
+  "lv": "A2"
+ },
+ {
+  "w": "insieme",
+  "tr": "birlikte",
+  "ex": "Andiamo insieme al concerto?",
+  "lv": "A2"
+ },
+ {
+  "w": "di solito",
+  "tr": "genellikle",
+  "ex": "Di solito pranzo alle una.",
+  "lv": "A2"
+ },
+ {
+  "w": "ancora",
+  "tr": "hâlâ; tekrar",
+  "ex": "Sei ancora in ufficio?",
+  "lv": "A2"
+ },
+ {
+  "w": "già",
+  "tr": "zaten, çoktan",
+  "ex": "Ho già mangiato, grazie.",
+  "lv": "A2"
+ },
+ {
+  "w": "aspettare",
+  "tr": "beklemek",
+  "ex": "Ti aspetto davanti al bar.",
+  "lv": "A2"
+ },
+ {
+  "w": "cercare",
+  "tr": "aramak",
+  "ex": "Cerco un appartamento in centro.",
+  "lv": "A2"
+ },
+ {
+  "w": "trovare",
+  "tr": "bulmak",
+  "ex": "Non trovo il mio telefono.",
+  "lv": "A2"
+ },
+ {
+  "w": "pensare",
+  "tr": "düşünmek",
+  "ex": "Penso di restare a casa.",
+  "lv": "A2"
+ },
+ {
+  "w": "ricordare",
+  "tr": "hatırlamak",
+  "ex": "Non ricordo il suo nome.",
+  "lv": "A2"
+ },
+ {
+  "w": "dimenticare",
+  "tr": "unutmak",
+  "ex": "Ho dimenticato l'ombrello in macchina.",
+  "lv": "A2"
+ },
+ {
+  "w": "cominciare",
+  "tr": "başlamak",
+  "ex": "La lezione comincia alle sei.",
+  "lv": "A2"
+ },
+ {
+  "w": "finire",
+  "tr": "bitirmek, bitmek",
+  "ex": "Il film finisce a mezzanotte.",
+  "lv": "A2"
+ },
+ {
+  "w": "tornare",
+  "tr": "dönmek",
+  "ex": "Torno a casa verso le sette.",
+  "lv": "A2"
  }
 ]
