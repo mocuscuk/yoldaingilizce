@@ -16,10 +16,6 @@ private const val CLIMB_RIGHT = 8
 /** ...and at least this many correct sentences and this many wrong sentences were judged right. */
 private const val CLIMB_EACH_KIND = 3
 
-/** Step down when only [DROP_RIGHT] or fewer of the last [DROP_WINDOW] answers are right. */
-private const val DROP_WINDOW = 6
-private const val DROP_RIGHT = 2
-
 /** After this many answers on one topic without climbing: replay the explanation with examples. */
 private const val HELP_AFTER = 20
 
@@ -71,11 +67,11 @@ private fun LessonContext.saveGrammarQueue() {
     memory.update { it.copy(grammarRetry = retry, grammarRecent = recent) }
 }
 
-private enum class Move { UP, DOWN, FINISHED, HELP, PASSED, PASSED_LAST }
+private enum class Move { UP, FINISHED, HELP, PASSED, PASSED_LAST }
 
 /**
  * Grammar. You hear a sentence and judge it: Next = correct, Previous = wrong.
- * On the ladder you climb after a streak and step back after misses. Each new topic
+ * On the ladder you climb after a streak and never step back. Each new topic
  * starts with a short spoken explanation. After the last topic, it becomes a mixed
  * review of all topics, asking the ones with the most mistakes more often.
  * When [explain] is true, the explanation is played even if it was heard before.
@@ -164,13 +160,6 @@ private suspend fun LessonContext.ladder(questions: Int, explain: Boolean) {
                 topic = currentTopic()
                 show("Gramer", topic.title)
                 tr("Harika, bir basamak yukarı çıktın. Yeni konu: ${topic.tr}.")
-                introduce(topic)
-            }
-            Move.DOWN -> {
-                retryQueue.clear()
-                topic = currentTopic()
-                show("Gramer", topic.title)
-                tr("Bir basamak geri dönelim: ${topic.tr}.")
                 introduce(topic)
             }
             Move.FINISHED -> {
@@ -313,7 +302,7 @@ private suspend fun LessonContext.feedback(item: GrammarItem, correct: Boolean) 
 /**
  * Updates the ladder. Climbing needs at least 8 of the last 10 answers right, with at least
  * 3 correct and 3 wrong sentences judged right, so pressing one button all the time never
- * climbs. Two or fewer right in the last 6 steps down. A learner stuck for 20 answers hears
+ * climbs. The ladder never steps down. A learner stuck for 20 answers hears
  * the explanation again; after 30 the topic is marked weak and the ladder moves on.
  */
 private fun LessonContext.recordLadder(topic: GrammarTopic, item: GrammarItem, correct: Boolean): Move? {
@@ -334,8 +323,6 @@ private fun LessonContext.recordLadder(topic: GrammarTopic, item: GrammarItem, c
         val index = content.topicIndex(p0)
         val canClimb = recent.size >= CLIMB_WINDOW && recent.count { it } >= CLIMB_RIGHT &&
             okRight >= CLIMB_EACH_KIND && badRight >= CLIMB_EACH_KIND
-        val lastSix = recent.takeLast(DROP_WINDOW)
-        val shouldDrop = lastSix.size >= DROP_WINDOW && lastSix.count { it } <= DROP_RIGHT
         when {
             canClimb && index < last -> {
                 moved = Move.UP
@@ -355,16 +342,11 @@ private fun LessonContext.recordLadder(topic: GrammarTopic, item: GrammarItem, c
                     base.onGrammarTopic(index, topics[index].id).copy(grammarWeak = weak, grammarMixed = true)
                 }
             }
-            shouldDrop && index > 0 -> {
-                moved = Move.DOWN
-                base.onGrammarTopic(index - 1, topics[index - 1].id)
-            }
             else -> {
                 val help = answers >= HELP_AFTER && !p0.grammarHelped
                 if (help) moved = Move.HELP
-                // After a step down, a fresh window avoids dropping again straight away.
                 base.copy(
-                    grammarRecent = if (shouldDrop) emptyList() else recent,
+                    grammarRecent = recent,
                     grammarTopicAnswers = answers,
                     grammarOkRight = okRight,
                     grammarBadRight = badRight,

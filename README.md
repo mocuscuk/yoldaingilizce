@@ -31,7 +31,7 @@ dersi arabaya binince telefondaki **Oynat** tuşuyla başlat, sonra telefonu bı
 
 - **Seviye tespiti:** Yaklaşık 10 dakikalık, uyarlamalı doğru/yanlış testi. Seni A1 ile C1 arasında bir yere koyar.
 - **Kelime turu:** En yaygın kelimeler, aralıklı tekrarla (Leitner kutuları). Bilmediğin kelime aynı turda bir kez daha ve sonraki günlerde daha sık gelir.
-- **Gramer merdiveni:** A1'den C1'e 30 basamak. Üst üste 4 doğru bir basamak çıkarır, üst üste 2 yanlış bir basamak indirir.
+- **Gramer merdiveni:** A1'den C1'e 100 konu. Son 10 cevabın en az 8'i doğruysa (doğru ve yanlış cümlelerden en az 3'er tane doğru bilinmişse) bir basamak çıkarsın. Merdivende geri düşme yoktur: zorlandığın konuda 20 cevaptan sonra konu tekrar anlatılır, 30 cevapta konu zayıf olarak işaretlenip bir sonrakine geçilir.
 - **Yolculuk modu:** İlk sürüşte seviye tespiti, sonra kelime ve gramer sırayla döner.
 - **Oyunlaştırma:** XP, günlük seri, öğrenilen kelime sayısı. Telefon ekranında özet olarak görünür.
 - **Yapay zeka (Claude):** Kelime listesi ve gramer soruları bittikçe yenilerini üretir. Üretilenler telefonda saklanır, tünelde de çalışır.
