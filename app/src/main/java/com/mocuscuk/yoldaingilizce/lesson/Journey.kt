@@ -62,7 +62,8 @@ fun skillName(kind: String): String = when (kind) {
 }
 
 /**
- * The commute mode: placement test on the first drive, then short blocks until you stop.
+ * The commute mode: on the first drive it asks whether to start from A1 or take the placement test,
+ * then short blocks until you stop.
  * Each block is a few minutes, so stopping after five minutes still covers what matters most:
  *  1. Error notebook sentences that are due.
  *  2. Due word reviews, when there are several (once per trip, at the start).
@@ -71,8 +72,11 @@ fun skillName(kind: String): String = when (kind) {
  * Every answer is saved as it is given, so stopping at any moment loses nothing.
  */
 suspend fun LessonContext.journey(greet: Boolean = true) {
-    if (!store.value.placementDone) {
-        tr(if (store.value.placement == null) "Merhaba! Önce seviyeni belirleyelim." else "Merhaba!")
+    if (!store.value.placementDone && store.value.placement == null) {
+        // A language not started yet: ask instead of forcing the test on someone who knows none of it.
+        if (wantsPlacement()) placementTest() else startFromZeroNow()
+    } else if (!store.value.placementDone) {
+        tr("Merhaba!")
         placementTest()
     } else if (store.value.placement != null) {
         tr("Merhaba! Yarım kalan seviye testini bitirelim.")

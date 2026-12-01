@@ -63,7 +63,7 @@ private fun kindOf(i: Int): Kind = when (i % 4) {
  * Words and grammar are measured apart: word meaning and listening questions move the
  * word level, sentence questions the grammar level. The listening score is reported too.
  * Progress is saved after every question, so a test stopped midway (the drive ended)
- * resumes where it stopped. A result that looks unreliable gets a retest offer.
+ * resumes where it stopped; saying "çık" (or Bitir) offers to leave it. A result that looks unreliable gets a retest offer.
  */
 suspend fun LessonContext.placementTest() {
     var state = store.value.placement
@@ -71,6 +71,7 @@ suspend fun LessonContext.placementTest() {
     if (state != null && state.next in 1 until QUESTIONS) {
         tr("Seviye tespit testine kaldığın yerden devam ediyoruz. ${state.next + 1}. soru.")
         howToAnswerPlacement(short = true)
+        tr(if (voiceOn) "Bırakmak istersen çık de." else "Bırakmak istersen bitir tuşuna bas.")
     } else {
         state = PlacementState()
         store.update { it.copy(placement = PlacementState()) }
@@ -80,10 +81,25 @@ suspend fun LessonContext.placementTest() {
                 "Söylenen doğruysa ileri, yanlışsa geri tuşuna bas."
         )
         howToAnswerPlacement(short = false)
-        tr("Cevap vermezsen o soru yanlış sayılır. Yolculuk biterse test kaldığı yerden devam eder. Başlıyoruz.")
+        tr("Cevap vermezsen o soru yanlış sayılır. Yolculuk biterse test kaldığı yerden devam eder.")
+        tr(if (voiceOn) "Testi yarıda bırakmak istersen çık ya da bitir de. Başlıyoruz." else "Testi yarıda bırakmak istersen bitir tuşuna bas. Başlıyoruz.")
     }
 
     var s: PlacementState = state ?: PlacementState()
+    try {
+        s = askQuestions(s)
+    } catch (e: EndTrip) {
+        // "Çık" / "bitir" or the Bitir button in the middle of the test.
+        clearEnd()
+        if (leavePlacement(store.value.placement ?: s)) return
+        throw e // end the trip; the test resumes on the next drive
+    }
+    finishPlacement(s)
+}
+
+/** Asks the remaining questions, saving after each one. Returns the final state. */
+private suspend fun LessonContext.askQuestions(start: PlacementState): PlacementState {
+    var s = start
     while (s.next < QUESTIONS) {
         val i = s.next
         show("Seviye tespiti", "Soru ${i + 1} / $QUESTIONS")
@@ -115,18 +131,72 @@ suspend fun LessonContext.placementTest() {
         store.update { it.copy(placement = saved) }
         gap(300)
     }
-    finishPlacement(s)
+    return s
 }
 
-private suspend fun LessonContext.howToAnswerPlacement(short: Boolean) {
-    if (short) {
-        tr(if (voiceOn) "Doğruysa ileri ya da doğru, yanlışsa geri ya da yanlış." else "Doğruysa ileri, yanlışsa geri.")
-    } else if (voiceOn) {
-        tr("Tuşlar yerine doğru ya da yanlış da diyebilirsin. Tekrar dersen soruyu yeniden söylerim.")
+/**
+ * First drive in a language: asks whether to start from A1 or take the placement test.
+ * Next / "evet" starts from zero, Back / "hayır" takes the test. No answer starts from zero,
+ * since the test can be chosen from the menu any time. Returns true for the test.
+ */
+suspend fun LessonContext.wantsPlacement(): Boolean {
+    show("${learning.flag} ${learning.nameTr}", "İleri: A1'den başla · Geri: seviye testi")
+    tr("Merhaba! ${learning.nameTr} ile ilk yolculuğumuz.")
+    val question = "Sıfırdan, A1 seviyesinden başlayalım mı? Evet ya da ileri tuşu: A1'den başlarız. " +
+        "Hayır ya da geri tuşu: önce seviye testi yaparız."
+    clearInput()
+    tr(question, interruptible = true)
+    val answer = awaitAnswer(ANSWER_MS) { tr(question) }
+    if (answer == Input.PREV) {
+        tr("Tamam, önce seviyeni belirleyelim.")
+        return true
     }
+    if (answer == null) tr("Cevap gelmedi, A1'den başlıyoruz.")
+    return false
 }
 
-private suspend fun LessonContext.finishPlacement(s: PlacementState) {
+/** Starts this language from A1 and its first grammar topic, without the test. */
+suspend fun LessonContext.startFromZeroNow() {
+    val first = content.topics.firstOrNull()?.id.orEmpty()
+    store.update { it.startFromZero(first) }
+    memory.update { it.copy(grammarRetry = emptyList(), grammarRecent = emptyList()) }
+    show("${learning.flag} ${learning.nameTr}", "A1 · ilk konu")
+    tr("Tamam, A1 seviyesinden, ilk konudan başlıyoruz. Seviye testini istediğin zaman menüden Seviye tespiti ile yapabilirsin.")
+}
+
+/**
+ * The driver stopped the test midway. Next / "evet" leaves the test, Back / "hayır" or no answer
+ * ends the trip as before (the test resumes next time). Returns true when the test was left.
+ * Leaving a first test keeps the levels already reached (A1 when too few answers);
+ * leaving a retake keeps the old levels.
+ */
+private suspend fun LessonContext.leavePlacement(s: PlacementState): Boolean {
+    show("Testi bırak?", "İleri: testi bırak · Geri: yolculuğu bitir")
+    val question = "Seviye testini bırakalım mı? Evet ya da ileri tuşu: testi bırakıp derse geçeriz. " +
+        "Hayır ya da geri tuşu: yolculuğu bitiririz, test sonra kaldığı yerden devam eder."
+    clearInput()
+    tr(question, interruptible = true)
+    if (awaitAnswer(ANSWER_MS) { tr(question) } != Input.NEXT) return false
+
+    if (store.value.placementDone) {
+        store.update { it.copy(placement = null) }
+        tr("Tamam, testi bıraktık. Önceki seviyenle devam ediyoruz.")
+        return true
+    }
+    val words = s.words.result()
+    val grammar = s.grammar.result()
+    if (words == 0 && grammar == 0) {
+        startFromZeroNow()
+        return true
+    }
+    saveLevels(s)
+    show("Kelime ${LEVELS[words]} · Gramer ${LEVELS[grammar]}", "")
+    tr("Tamam, testi bıraktık. Şimdiye kadarki cevaplarına göre kelime seviyen ${LEVELS[words]}, gramer seviyen ${LEVELS[grammar]}.")
+    return true
+}
+
+/** Saves the levels [s] reached and ends the test. */
+private fun LessonContext.saveLevels(s: PlacementState) {
     val wordLevel = LEVELS[s.words.result()]
     val grammarLevel = LEVELS[s.grammar.result()]
     val listening = if (s.listenAsked > 0) "${s.listenRight} / ${s.listenAsked}" else ""
@@ -142,6 +212,21 @@ private suspend fun LessonContext.finishPlacement(s: PlacementState) {
             grammarReview = emptyMap(),
         ).onGrammarTopic(topicIndex, content.topics[topicIndex].id)
     }
+}
+
+private suspend fun LessonContext.howToAnswerPlacement(short: Boolean) {
+    if (short) {
+        tr(if (voiceOn) "Doğruysa ileri ya da doğru, yanlışsa geri ya da yanlış." else "Doğruysa ileri, yanlışsa geri.")
+    } else if (voiceOn) {
+        tr("Tuşlar yerine doğru ya da yanlış da diyebilirsin. Tekrar dersen soruyu yeniden söylerim.")
+    }
+}
+
+private suspend fun LessonContext.finishPlacement(s: PlacementState) {
+    val wordLevel = LEVELS[s.words.result()]
+    val grammarLevel = LEVELS[s.grammar.result()]
+    val listening = if (s.listenAsked > 0) "${s.listenRight} / ${s.listenAsked}" else ""
+    saveLevels(s)
     store.addXp(50)
     store.markActiveToday()
     show("Kelime $wordLevel · Gramer $grammarLevel", if (listening.isEmpty()) "" else "Dinleme: $listening")
