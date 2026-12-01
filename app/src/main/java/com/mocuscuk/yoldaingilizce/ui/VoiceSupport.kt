@@ -95,10 +95,13 @@ private fun checkVoice(context: Context, language: TargetLanguage, result: (Bool
                 .putExtra(RecognizerIntent.EXTRA_LANGUAGE, language.locale.toLanguageTag())
             r.checkRecognitionSupport(intent, ContextCompat.getMainExecutor(app), object : RecognitionSupportCallback {
                 override fun onSupportResult(support: RecognitionSupport) {
-                    val known = support.installedOnDeviceLanguages + support.pendingOnDeviceLanguages +
-                        support.supportedOnDeviceLanguages + support.onlineLanguages
-                    // Only an engine that lists its languages and leaves this one out counts as missing.
-                    earMissing = known.isNotEmpty() && known.none { it.substringBefore('-') == language.locale.language }
+                    // Many engines (Google on Samsung phones too) list only the languages they can
+                    // recognise offline, and say nothing about the far longer online list. So only an
+                    // engine that lists its online languages and leaves this one out counts as missing.
+                    val online = support.onlineLanguages
+                    val all = online + support.installedOnDeviceLanguages + support.pendingOnDeviceLanguages +
+                        support.supportedOnDeviceLanguages
+                    earMissing = online.isNotEmpty() && all.none { it.substringBefore('-') == language.locale.language }
                     result(voiceMissing, earMissing)
                     runCatching { r.destroy() }
                 }
