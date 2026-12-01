@@ -16,7 +16,7 @@ WORD_RANGE = {"A1": (35, 110), "A2": (50, 140), "B1": (70, 180), "B2": (90, 220)
 
 
 def plain(s):
-    s = s.lower().replace("’", "'")
+    s = s.lower().replace("’", "'").replace("ς", "σ")
     s = "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn")
     return re.sub(r"\s+", " ", re.sub(r"[^\w' ]", " ", s)).strip()
 

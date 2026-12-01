@@ -33,6 +33,7 @@ object ModeStyles {
         Catalog.LANGUAGES to ModeStyle("🌍", 0xFF2F9E44.toInt(), 0xFF1864AB.toInt()),
         Lessons.LANG_PREFIX + "en" to ModeStyle("🇬🇧", 0xFF364FC7.toInt(), 0xFFC92A2A.toInt()),
         Lessons.LANG_PREFIX + "it" to ModeStyle("🇮🇹", 0xFF2B8A3E.toInt(), 0xFFC92A2A.toInt()),
+        Lessons.LANG_PREFIX + "el" to ModeStyle("🇬🇷", 0xFF0D5EAF.toInt(), 0xFF4DABF7.toInt()),
         Catalog.TOPICS to ModeStyle("🗂️", 0xFF8E7CFF.toInt(), 0xFF4D7CFF.toInt()),
         Lessons.TOPIC_PREFIX + "business" to ModeStyle("💼", 0xFF5C7CFA.toInt(), 0xFF364FC7.toInt()),
         Lessons.TOPIC_PREFIX + "travel" to ModeStyle("✈️", 0xFF15AABF.toInt(), 0xFF1C7ED6.toInt()),

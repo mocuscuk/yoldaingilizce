@@ -1,0 +1,218 @@
+[
+ {
+  "lv": "A1",
+  "en": "Έχω δύο αδερφούς.",
+  "tr": "İki erkek kardeşim var.",
+  "wrong": [
+   "İki kız kardeşim var.",
+   "İki erkek kardeşi var."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Το μαγαζί ανοίγει στις εννιά.",
+  "tr": "Dükkân dokuzda açılıyor.",
+  "wrong": [
+   "Dükkân dokuzda kapanıyor.",
+   "Dükkân onda açılıyor."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Δεν μου αρέσει το τσάι.",
+  "tr": "Çayı sevmem.",
+  "wrong": [
+   "Kahveyi sevmem.",
+   "Çayı çok severim."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Η μητέρα μου μένει στην Αθήνα.",
+  "tr": "Annem Atina'da yaşıyor.",
+  "wrong": [
+   "Babam Atina'da yaşıyor.",
+   "Annem Atina'ya gidiyor."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Πού είναι ο σταθμός;",
+  "tr": "İstasyon nerede?",
+  "wrong": [
+   "Liman nerede?",
+   "İstasyon uzak mı?"
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Είμαι πολύ κουρασμένος σήμερα.",
+  "tr": "Bugün çok yorgunum.",
+  "wrong": [
+   "Dün çok yorgundum.",
+   "Bugün çok mutluyum."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Θέλω ένα μπουκάλι νερό.",
+  "tr": "Bir şişe su istiyorum.",
+  "wrong": [
+   "Bir bardak su istiyorum.",
+   "Bir şişe şarap istiyorum."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Το λεωφορείο έρχεται σε δέκα λεπτά.",
+  "tr": "Otobüs on dakika sonra geliyor.",
+  "wrong": [
+   "Otobüs on dakika önce geldi.",
+   "Tren on dakika sonra geliyor."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Ο Νίκος δουλεύει σε μια τράπεζα.",
+  "tr": "Nikos bir bankada çalışıyor.",
+  "wrong": [
+   "Nikos bir okulda çalışıyor.",
+   "Nikos bir banka arıyor."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Έχουμε ένα δωμάτιο για δύο νύχτες.",
+  "tr": "İki gecelik bir odamız var.",
+  "wrong": [
+   "Üç gecelik bir odamız var.",
+   "İki kişilik bir odamız var."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Το αυτοκίνητό μου είναι στο γκαράζ.",
+  "tr": "Arabam garajda.",
+  "wrong": [
+   "Arabam sokakta.",
+   "Arabam yeni."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Η ταβέρνα κλείνει στις έντεκα.",
+  "tr": "Taverna on birde kapanıyor.",
+  "wrong": [
+   "Taverna on birde açılıyor.",
+   "Taverna yedide kapanıyor."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Χθες πήγα στη θάλασσα με τα παιδιά.",
+  "tr": "Dün çocuklarla denize gittim.",
+  "wrong": [
+   "Yarın çocuklarla denize gideceğim.",
+   "Dün çocuklarla dağa gittim."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Θα έρθω σπίτι μετά τις οκτώ.",
+  "tr": "Saat sekizden sonra eve geleceğim.",
+  "wrong": [
+   "Saat sekizden önce eve geleceğim.",
+   "Saat sekizde evden çıkacağım."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Πρέπει να πάρω το φάρμακο μετά το φαγητό.",
+  "tr": "İlacı yemekten sonra almalıyım.",
+  "wrong": [
+   "İlacı yemekten önce almalıyım.",
+   "İlacı yemekle almalıyım."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Δεν βρίσκω τα κλειδιά του αυτοκινήτου.",
+  "tr": "Arabanın anahtarlarını bulamıyorum.",
+  "wrong": [
+   "Evin anahtarlarını bulamıyorum.",
+   "Arabanın anahtarlarını buldum."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Η Ελένη είναι πιο ψηλή από την αδερφή της.",
+  "tr": "Eleni kız kardeşinden daha uzun.",
+  "wrong": [
+   "Eleni kız kardeşinden daha kısa.",
+   "Eleni erkek kardeşinden daha uzun."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Όταν ήμουν παιδί, έμενα σε ένα χωριό.",
+  "tr": "Çocukken bir köyde yaşıyordum.",
+  "wrong": [
+   "Çocukken bir şehirde yaşıyordum.",
+   "Çocuğum bir köyde yaşıyor."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Μην ξεχάσεις να αγοράσεις ψωμί.",
+  "tr": "Ekmek almayı unutma.",
+  "wrong": [
+   "Ekmek aldım, unutmadım.",
+   "Süt almayı unutma."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Το πλοίο φεύγει στις επτά και μισή.",
+  "tr": "Gemi yedi buçukta kalkıyor.",
+  "wrong": [
+   "Gemi yedi buçukta varıyor.",
+   "Gemi sekiz buçukta kalkıyor."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Αν βρέξει, θα μείνουμε σπίτι.",
+  "tr": "Yağmur yağarsa evde kalacağız.",
+  "wrong": [
+   "Yağmur yağdığı için evde kaldık.",
+   "Yağmur yağarsa dışarı çıkacağız."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Του τηλεφώνησα, αλλά δεν απάντησε.",
+  "tr": "Onu aradım ama açmadı.",
+  "wrong": [
+   "O beni aradı ama açmadım.",
+   "Onu aradım ve hemen açtı."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Δουλεύω σε αυτή την εταιρεία εδώ και πέντε χρόνια.",
+  "tr": "Beş yıldır bu şirkette çalışıyorum.",
+  "wrong": [
+   "Beş yıl önce bu şirkette çalıştım.",
+   "Beş aydır bu şirkette çalışıyorum."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Ο δρόμος ήταν άδειος σήμερα το πρωί.",
+  "tr": "Bu sabah yol boştu.",
+  "wrong": [
+   "Bu sabah yol doluydu.",
+   "Bu akşam yol boştu."
+  ]
+ }
+]

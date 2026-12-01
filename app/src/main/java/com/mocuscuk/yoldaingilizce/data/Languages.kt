@@ -36,8 +36,18 @@ object Languages {
         wordPrefix = Regex("^(il|lo|la|i|gli|le|un|uno|una) |^(l|un|dell|nell|all)'"),
     )
 
+    /**
+     * Greek. Words are compared in [plain] form (no accents, final ς as σ), so the articles
+     * here are written that way too.
+     */
+    val EL = TargetLanguage(
+        "el", "Yunanca", "Yunancasını", "Yunancası", "Yunancaya", Locale.forLanguageTag("el-GR"), "🇬🇷",
+        endWords = listOf("τέλος", "αντίο", "φτάνει", "τελείωσα", "τελειώσαμε", "αυτά ήταν"),
+        wordPrefix = Regex("^(ο|η|το|οι|τα|τον|την|ενασ|μια|ενα) "),
+    )
+
     /** Languages with content in the app. New ones are added here with their content folder. */
-    val ALL = listOf(EN, IT)
+    val ALL = listOf(EN, IT, EL)
 
     /**
      * The language a spoken request names ("İtalyanca çal", "italian"), or null.
@@ -48,6 +58,7 @@ object Languages {
         val names = mapOf(
             EN.code to listOf("ingilizce", "english"),
             IT.code to listOf("italyanca", "italyan", "italian", "italiano"),
+            EL.code to listOf("yunanca", "yunan", "greek", "ελληνικά", "ελληνικα"),
         )
         return ALL.firstOrNull { lang -> names[lang.code].orEmpty().any { it in q } }
     }

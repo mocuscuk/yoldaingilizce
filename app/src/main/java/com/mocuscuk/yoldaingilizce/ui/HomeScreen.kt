@@ -697,6 +697,7 @@ private fun SettingsCard(
                             )
                         }
                     }
+                    VoiceSupportNote(Languages.byCode(p.language))
                 }
                 HorizontalDivider(Modifier.padding(horizontal = 16.dp), color = MaterialTheme.colorScheme.outlineVariant)
             }
