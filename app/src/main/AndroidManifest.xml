@@ -42,12 +42,9 @@
             </intent-filter>
         </activity>
 
-        <!-- Android Auto shows the media service icon: a simpler one without flags,
-             because the flags turn into dots at car-screen size. -->
         <service
             android:name=".playback.LessonService"
             android:exported="true"
-            android:icon="@mipmap/ic_launcher_car"
             android:foregroundServiceType="mediaPlayback|microphone">
             <intent-filter>
                 <action android:name="androidx.media3.session.MediaLibraryService" />
