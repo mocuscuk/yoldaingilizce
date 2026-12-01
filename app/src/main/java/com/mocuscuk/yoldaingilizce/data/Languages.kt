@@ -17,13 +17,41 @@ data class TargetLanguage(
     /** Voice and speech recognition locale. */
     val locale: Locale,
     val flag: String,
+    /** Spoken words that end the conversation and role play modes, besides "bitir" and "stop". */
+    val endWords: List<String> = emptyList(),
+    /** Articles and the like that may come before a word ("the time", "il tempo"); ignored when checking a spoken word. */
+    val wordPrefix: Regex = Regex("^$"),
 )
 
 object Languages {
-    val EN = TargetLanguage("en", "İngilizce", "İngilizcesini", "İngilizcesi", "İngilizceye", Locale.US, "🇬🇧")
+    val EN = TargetLanguage(
+        "en", "İngilizce", "İngilizcesini", "İngilizcesi", "İngilizceye", Locale.US, "🇬🇧",
+        endWords = listOf("finish", "goodbye", "bye bye", "end the conversation", "that's all"),
+        wordPrefix = Regex("^(to|a|an|the) "),
+    )
+
+    val IT = TargetLanguage(
+        "it", "İtalyanca", "İtalyancasını", "İtalyancası", "İtalyancaya", Locale.ITALY, "🇮🇹",
+        endWords = listOf("basta", "arrivederci", "ciao ciao", "ho finito", "è tutto", "abbiamo finito"),
+        wordPrefix = Regex("^(il|lo|la|i|gli|le|un|uno|una) |^(l|un|dell|nell|all)'"),
+    )
 
     /** Languages with content in the app. New ones are added here with their content folder. */
-    val ALL = listOf(EN)
+    val ALL = listOf(EN, IT)
+
+    /**
+     * The language a spoken request names ("İtalyanca çal", "italian"), or null.
+     * Only languages with content are matched.
+     */
+    fun fromSpoken(query: String): TargetLanguage? {
+        // The app's own name says "İngilizce"; it does not ask for English.
+        val q = query.lowercase(Locale.forLanguageTag("tr-TR")).replace("yolda ingilizce", " ")
+        val names = mapOf(
+            EN.code to listOf("ingilizce", "english"),
+            IT.code to listOf("italyanca", "italyan", "italian", "italiano"),
+        )
+        return ALL.firstOrNull { lang -> names[lang.code].orEmpty().any { it in q } }
+    }
 
     fun byCode(code: String): TargetLanguage = ALL.firstOrNull { it.code == code } ?: EN
 

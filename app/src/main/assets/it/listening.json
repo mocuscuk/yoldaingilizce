@@ -1,0 +1,218 @@
+[
+ {
+  "lv": "A1",
+  "en": "Ho due fratelli.",
+  "tr": "İki erkek kardeşim var.",
+  "wrong": [
+   "İki kız kardeşim var.",
+   "İki erkek kardeşi var."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Il negozio apre alle nove.",
+  "tr": "Dükkân dokuzda açılıyor.",
+  "wrong": [
+   "Dükkân dokuzda kapanıyor.",
+   "Dükkân onda açılıyor."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Non mi piace il tè.",
+  "tr": "Çayı sevmem.",
+  "wrong": [
+   "Kahveyi sevmem.",
+   "Çayı çok severim."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Mia madre abita a Roma.",
+  "tr": "Annem Roma'da yaşıyor.",
+  "wrong": [
+   "Babam Roma'da yaşıyor.",
+   "Annem Roma'ya gidiyor."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Siamo in ritardo.",
+  "tr": "Geç kaldık.",
+  "wrong": [
+   "Erken geldik.",
+   "Onlar geç kaldı."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "La camera è piccola.",
+  "tr": "Oda küçük.",
+  "wrong": [
+   "Oda büyük.",
+   "Ev küçük."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Prendo il treno delle otto.",
+  "tr": "Saat sekiz trenine biniyorum.",
+  "wrong": [
+   "Saat sekiz otobüsüne biniyorum.",
+   "Saat dokuz trenine biniyorum."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Hai fame?",
+  "tr": "Aç mısın?",
+  "wrong": [
+   "Susadın mı?",
+   "Yorgun musun?"
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "C'è un bar qui vicino.",
+  "tr": "Yakında bir bar var.",
+  "wrong": [
+   "Yakında bar yok.",
+   "Uzakta bir bar var."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Oggi fa freddo.",
+  "tr": "Bugün hava soğuk.",
+  "wrong": [
+   "Bugün hava sıcak.",
+   "Yarın hava soğuk."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Lavoro in un ufficio.",
+  "tr": "Bir ofiste çalışıyorum.",
+  "wrong": [
+   "Bir bankada çalışıyorum.",
+   "Bir ofiste çalışıyor."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Domani non lavoro.",
+  "tr": "Yarın çalışmıyorum.",
+  "wrong": [
+   "Bugün çalışmıyorum.",
+   "Yarın çalışıyorum."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Sono arrivato in ritardo per colpa del traffico.",
+  "tr": "Trafik yüzünden geç kaldım.",
+  "wrong": [
+   "Trafik yüzünden erken geldim.",
+   "Trafik olmasına rağmen zamanında geldim."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Mi piacciono i film italiani.",
+  "tr": "İtalyan filmlerini severim.",
+  "wrong": [
+   "İtalyan şarkılarını severim.",
+   "İtalyan filmlerini sevmem."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Ieri sera siamo rimasti a casa.",
+  "tr": "Dün akşam evde kaldık.",
+  "wrong": [
+   "Dün akşam dışarı çıktık.",
+   "Yarın akşam evde kalacağız."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Devo lavorare anche sabato.",
+  "tr": "Cumartesi de çalışmak zorundayım.",
+  "wrong": [
+   "Cumartesi çalışmak istiyorum.",
+   "Cumartesi çalışmıyorum."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Da bambino abitavo vicino al mare.",
+  "tr": "Çocukken denize yakın otururdum.",
+  "wrong": [
+   "Çocukken dağda otururdum.",
+   "Şimdi denize yakın oturuyorum."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Il treno parte tra dieci minuti.",
+  "tr": "Tren on dakika sonra kalkıyor.",
+  "wrong": [
+   "Tren on dakika önce kalktı.",
+   "Tren on dakika gecikti."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Non ho ancora finito il lavoro.",
+  "tr": "İşi henüz bitirmedim.",
+  "wrong": [
+   "İşi çoktan bitirdim.",
+   "İşe henüz başlamadım."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Domani pioverà tutto il giorno.",
+  "tr": "Yarın bütün gün yağmur yağacak.",
+  "wrong": [
+   "Bugün bütün gün yağmur yağdı.",
+   "Yarın bütün gün güneşli olacak."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Gli ho telefonato stamattina.",
+  "tr": "Bu sabah onu aradım.",
+  "wrong": [
+   "Bu sabah o beni aradı.",
+   "Bu akşam onu arayacağım."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Questo albergo è più caro dell'altro.",
+  "tr": "Bu otel diğerinden daha pahalı.",
+  "wrong": [
+   "Bu otel diğerinden daha ucuz.",
+   "Bu otel diğeri kadar pahalı."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Abito qui da tre anni.",
+  "tr": "Üç yıldır burada oturuyorum.",
+  "wrong": [
+   "Üç yıl önce burada oturuyordum.",
+   "Üç yıl sonra buraya taşınacağım."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Ne prendo due, grazie.",
+  "tr": "Ondan iki tane alıyorum, teşekkürler.",
+  "wrong": [
+   "Ondan üç tane alıyorum, teşekkürler.",
+   "Hiç almıyorum, teşekkürler."
+  ]
+ }
+]

@@ -30,6 +30,9 @@ object ModeStyles {
         Lessons.PLACEMENT to ModeStyle("🎯", 0xFFFF5A5F.toInt(), 0xFFD6336C.toInt()),
         Lessons.SUMMARY to ModeStyle("🏆", 0xFF00C2D1.toInt(), 0xFF2F80ED.toInt()),
         Lessons.REPORT to ModeStyle("📈", 0xFF20C997.toInt(), 0xFF5C7CFA.toInt()),
+        Catalog.LANGUAGES to ModeStyle("🌍", 0xFF2F9E44.toInt(), 0xFF1864AB.toInt()),
+        Lessons.LANG_PREFIX + "en" to ModeStyle("🇬🇧", 0xFF364FC7.toInt(), 0xFFC92A2A.toInt()),
+        Lessons.LANG_PREFIX + "it" to ModeStyle("🇮🇹", 0xFF2B8A3E.toInt(), 0xFFC92A2A.toInt()),
         Catalog.TOPICS to ModeStyle("🗂️", 0xFF8E7CFF.toInt(), 0xFF4D7CFF.toInt()),
         Lessons.TOPIC_PREFIX + "business" to ModeStyle("💼", 0xFF5C7CFA.toInt(), 0xFF364FC7.toInt()),
         Lessons.TOPIC_PREFIX + "travel" to ModeStyle("✈️", 0xFF15AABF.toInt(), 0xFF1C7ED6.toInt()),
@@ -39,7 +42,11 @@ object ModeStyles {
     private val fallback = ModeStyle("🎧", 0xFF7C4DFF.toInt(), 0xFF448AFF.toInt())
 
     fun of(id: String): ModeStyle = styles[id]
-        ?: if (id.startsWith(Lessons.SCENARIO_PREFIX)) styles.getValue(Lessons.SCENARIO) else fallback
+        ?: when {
+            id.startsWith(Lessons.SCENARIO_PREFIX) -> styles.getValue(Lessons.SCENARIO)
+            id.startsWith(Lessons.LANG_PREFIX) -> of(Lessons.splitLanguage(id).second)
+            else -> fallback
+        }
 
     private val pngCache = HashMap<String, ByteArray>()
 

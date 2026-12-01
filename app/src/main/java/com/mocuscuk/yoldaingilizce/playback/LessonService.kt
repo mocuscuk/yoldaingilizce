@@ -35,6 +35,7 @@ import com.mocuscuk.yoldaingilizce.audio.Ear
 import com.mocuscuk.yoldaingilizce.audio.Speaker
 import com.mocuscuk.yoldaingilizce.lesson.Input
 import com.mocuscuk.yoldaingilizce.lesson.LessonContext
+import com.mocuscuk.yoldaingilizce.data.Languages
 import com.mocuscuk.yoldaingilizce.lesson.Lessons
 import com.mocuscuk.yoldaingilizce.ui.MainActivity
 import kotlinx.coroutines.CancellationException
@@ -135,6 +136,11 @@ class LessonService : MediaLibraryService(), LessonPlayer.Listener {
     override fun onStartLesson(id: String, playing: Boolean) {
         stopLesson()
         val app = App.instance
+        // "İtalyanca çal" from the car: switch while no lesson runs, then start the lesson.
+        val (language, lessonId) = Lessons.splitLanguage(id)
+        val languageChanged = language != null && language != app.progress.language &&
+            Languages.ALL.any { it.code == language }
+        if (languageChanged) app.switchLanguage(language!!)
         val ctx = LessonContext(
             speaker = speaker,
             store = app.progress,
@@ -152,7 +158,7 @@ class LessonService : MediaLibraryService(), LessonPlayer.Listener {
         lesson = ctx
         lessonJob = scope.launch {
             try {
-                Lessons.run(id, ctx)
+                Lessons.run(lessonId, ctx, languageChanged)
             } catch (e: CancellationException) {
                 throw e
             } catch (e: Exception) {

@@ -1,5 +1,7 @@
 package com.mocuscuk.yoldaingilizce.lesson
 
+import com.mocuscuk.yoldaingilizce.data.Languages
+import com.mocuscuk.yoldaingilizce.data.learning
 import com.mocuscuk.yoldaingilizce.data.wordTopic
 
 /** The things you can start from the car or the phone. */
@@ -28,8 +30,28 @@ object Lessons {
     const val TOPIC_PREFIX = "topic:"
     const val TOPIC_ALL = "all"
 
-    suspend fun run(id: String, ctx: LessonContext) {
+    /**
+     * "lang:it" switches to Italian and starts the journey; "lang:it:grammar" switches and starts
+     * that lesson. The switch itself is done by the player before the lesson starts.
+     */
+    const val LANG_PREFIX = "lang:"
+
+    /** The language code and the lesson of a "lang:" id; no code for any other id. */
+    fun splitLanguage(id: String): Pair<String?, String> {
+        if (!id.startsWith(LANG_PREFIX)) return null to id
+        val rest = id.removePrefix(LANG_PREFIX)
+        val code = rest.substringBefore(':')
+        val lesson = rest.substringAfter(':', "").ifEmpty { JOURNEY }
+        return code to lesson
+    }
+
+    /** [languageChanged]: the player just switched the language, so it is said first. */
+    suspend fun run(id: String, ctx: LessonContext, languageChanged: Boolean = false) {
         try {
+            if (languageChanged) {
+                ctx.show("Dil", "${learning.flag} ${learning.nameTr}")
+                ctx.tr("${learning.nameTr} çalışıyoruz.")
+            }
             when {
                 id == SUMMARY -> ctx.tripSummary()
                 id == REPORT -> ctx.weeklyReport(force = true)
@@ -57,13 +79,22 @@ object Lessons {
         }
     }
 
-    /** Maps a spoken search ("Hey Google, play grammar on Yolda İngilizce") to a lesson. */
+    /**
+     * Maps a spoken search ("Hey Google, play grammar on Yolda İngilizce") to a lesson.
+     * A named language ("İtalyanca gramer çal") switches to it first.
+     */
     fun fromSearch(query: String?): String {
+        val language = Languages.fromSpoken(query.orEmpty())
+        val lesson = lessonFromSearch(query)
+        return if (language == null) lesson else LANG_PREFIX + language.code + ":" + lesson
+    }
+
+    private fun lessonFromSearch(query: String?): String {
         val q = " " + query.orEmpty().lowercase(java.util.Locale.forLanguageTag("tr-TR")) + " "
         return when {
             listOf("dinleme", "dinle ", "listening", "diyalog", "dialogue").any { it in q } -> LISTENING
             listOf("seyahat", "travel", "tatil").any { it in q } -> TOPIC_PREFIX + "travel"
-            listOf("iş ingilizce", "business", "ofis", " iş ").any { it in q } -> TOPIC_PREFIX + "business"
+            listOf("iş ingilizce", "iş italyanca", "business", "ofis", " iş ").any { it in q } -> TOPIC_PREFIX + "business"
             listOf("günlük", "daily").any { it in q } -> TOPIC_PREFIX + "daily"
             listOf("karışık", "mixed").any { it in q } -> TOPIC_PREFIX + TOPIC_ALL
             listOf("türkçeden", "cümle kur", "speak", "say it").any { it in q } -> SPEAK

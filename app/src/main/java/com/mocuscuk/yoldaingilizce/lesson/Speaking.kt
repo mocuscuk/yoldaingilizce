@@ -8,6 +8,7 @@ import com.mocuscuk.yoldaingilizce.data.GrammarTopic
 import com.mocuscuk.yoldaingilizce.data.Skill
 import com.mocuscuk.yoldaingilizce.data.Word
 import com.mocuscuk.yoldaingilizce.data.learning
+import com.mocuscuk.yoldaingilizce.data.plain
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withTimeoutOrNull
@@ -334,8 +335,7 @@ private fun isOnlyRepeat(text: String): Boolean =
     text.trim().split(Regex("\\s+")).size <= 2 && VoiceCommands.parse(listOf(text)) == VoiceCommands.Command.REPEAT
 
 /** Lowercase letters, digits and apostrophes only, single spaces. */
-private fun norm(s: String): String =
-    s.lowercase().replace("’", "'").replace(Regex("[^a-z0-9' ]"), " ").replace(Regex("\\s+"), " ").trim()
+private fun norm(s: String): String = plain(s)
 
 internal fun sameAnswer(a: String, b: String): Boolean {
     fun n(s: String) = norm(s).replace("'", "")
@@ -343,12 +343,14 @@ internal fun sameAnswer(a: String, b: String): Boolean {
 }
 
 /**
- * True when one of the transcripts says the word. Articles and "to" in front are ignored,
+ * True when one of the transcripts says the word. Articles and "to" in front are ignored
+ * (see [com.mocuscuk.yoldaingilizce.data.TargetLanguage.wordPrefix]),
  * the word may come inside a short phrase ("the time"), and one letter off is
  * forgiven in longer words (speech recognition slips).
  */
 internal fun matchesWord(target: String, heard: List<String>): Boolean {
-    fun strip(s: String) = norm(s).replace(Regex("^(to|a|an|the) "), "")
+    val prefix = learning.wordPrefix
+    fun strip(s: String) = norm(s).replace(prefix, "")
     val t = strip(target)
     if (t.isEmpty()) return false
     return heard.any { raw ->
