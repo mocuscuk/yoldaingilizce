@@ -29,6 +29,9 @@ class ProgressStore(private val dir: File) {
     val state: StateFlow<Progress> = _state.asStateFlow()
     val value: Progress get() = _state.value
 
+    /** Set while a backup is put in place: nothing is written any more until the app starts again. */
+    @Volatile var frozen = false
+
     /** Code of the language being learned. */
     val language: String get() = value.language
 
@@ -81,6 +84,7 @@ class ProgressStore(private val dir: File) {
         runCatching { if (file.exists()) json.decodeFromString<Progress>(file.readText()) else null }.getOrNull()
 
     private fun save(p: Progress) {
+        if (frozen) return
         root = if (p.language == Languages.EN.code) p else root.withShared(p).also { write(fileFor(p.language), p) }
         write(rootFile, root)
     }

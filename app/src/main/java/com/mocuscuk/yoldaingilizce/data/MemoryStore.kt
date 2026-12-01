@@ -33,6 +33,9 @@ class MemoryStore(private val dir: File, language: String = Languages.EN.code) {
     val state: StateFlow<MemoryState> = _state.asStateFlow()
     val value: MemoryState get() = _state.value
 
+    /** Set while a backup is put in place: nothing is written any more until the app starts again. */
+    @Volatile var frozen = false
+
     /** Switches to another language's error notebook and grammar queue; the trip history stays. */
     @Synchronized
     fun switchLanguage(code: String) {
@@ -95,6 +98,7 @@ class MemoryStore(private val dir: File, language: String = Languages.EN.code) {
 
     /** Runs on the writer thread only, so it needs no lock (and must not take this store's lock: see [switchLanguage]). */
     private fun save(code: String, m: MemoryState) {
+        if (frozen) return
         if (code == Languages.EN.code) {
             root = m
         } else {
