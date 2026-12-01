@@ -207,6 +207,8 @@ data class Progress(
     /** Answer by voice ("biliyorum", "bilmiyorum", "tekrar") as well as buttons. */
     val voice: Boolean = true,
     val voiceHintDone: Boolean = false,
+    /** How long a pause inside a spoken answer may be before the answer counts as finished. */
+    val answerPauseMs: Int = 2_500,
     /** The "I say the Turkish, you say the English" hint was played. */
     val speakHintDone: Boolean = false,
     /** Word theme id, empty means mixed. */
@@ -262,6 +264,7 @@ data class Progress(
         slow = slow,
         voice = voice,
         voiceHintDone = voiceHintDone,
+        answerPauseMs = answerPauseMs,
         speakHintDone = speakHintDone,
         listeningHintDone = listeningHintDone,
         wordTopic = wordTopic,

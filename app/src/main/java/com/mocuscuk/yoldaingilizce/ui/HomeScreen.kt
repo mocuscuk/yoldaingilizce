@@ -1,5 +1,6 @@
 package com.mocuscuk.yoldaingilizce.ui
 
+import com.mocuscuk.yoldaingilizce.audio.LongAnswer
 import androidx.compose.foundation.background
 import androidx.compose.ui.text.style.TextDecoration
 import com.mocuscuk.yoldaingilizce.data.ErrorBook
@@ -630,6 +631,25 @@ private fun SettingsCard(p: Progress, micAllowed: Boolean, onVoiceEnabled: () ->
             ) { on ->
                 progress.update { it.copy(voice = on) }
                 if (on) onVoiceEnabled()
+            }
+            HorizontalDivider(Modifier.padding(horizontal = 16.dp), color = MaterialTheme.colorScheme.outlineVariant)
+            Column(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
+                Text("Cevabımı bekle", style = MaterialTheme.typography.bodyLarge)
+                Text(
+                    "Konuşurken bu kadar susarsan cevabın bitti sayılır. Hemen bitirmek için ileri tuşuna bas ya da sonunda “tamam” de.",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+                Spacer(Modifier.height(8.dp))
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    LongAnswer.PAUSE_CHOICES.forEach { ms ->
+                        FilterChip(
+                            selected = p.answerPauseMs == ms,
+                            onClick = { progress.update { it.copy(answerPauseMs = ms) } },
+                            label = { Text("%.1f sn".format(java.util.Locale.forLanguageTag("tr-TR"), ms / 1000.0)) },
+                        )
+                    }
+                }
             }
             HorizontalDivider(Modifier.padding(horizontal = 16.dp), color = MaterialTheme.colorScheme.outlineVariant)
             Row(

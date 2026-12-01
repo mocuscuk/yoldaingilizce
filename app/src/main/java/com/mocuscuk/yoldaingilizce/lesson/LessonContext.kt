@@ -5,6 +5,7 @@ import android.util.Log
 import com.mocuscuk.yoldaingilizce.ai.AiClient
 import com.mocuscuk.yoldaingilizce.audio.Ear
 import com.mocuscuk.yoldaingilizce.audio.Lang
+import com.mocuscuk.yoldaingilizce.audio.LongAnswer
 import com.mocuscuk.yoldaingilizce.audio.Speaker
 import com.mocuscuk.yoldaingilizce.audio.VoiceCommands
 import com.mocuscuk.yoldaingilizce.data.ContentRepository
@@ -241,9 +242,18 @@ class LessonContext(
         }
     }
 
+    /** How long the driver may pause inside an answer before it counts as finished. */
+    private val pauseMs: Long
+        get() = store.value.answerPauseMs.toLong().coerceIn(1_000, 8_000)
+
     /**
      * Listens for a free sentence (conversation mode). A button press also ends the wait.
      * Pausing (navigation talking) restarts the listening afterwards.
+     *
+     * With [longSpeech], a short pause does not end the answer: when the phone stops
+     * listening, listening starts again at once and the pieces are joined. The answer
+     * ends after [pauseMs] without a new word, when the driver says "tamam" at the end,
+     * or presses a button (the press then only means "I'm done").
      */
     suspend fun listenText(lang: Lang, timeoutMs: Long, longSpeech: Boolean = true): Heard {
         val e = ear ?: return Heard.Silence
@@ -251,20 +261,7 @@ class LessonContext(
         while (SystemClock.elapsedRealtime() < deadline) {
             paused.first { !it }
             if (ended.value) throw EndTrip()
-            val result: Any? = coroutineScope {
-                val speech = async { e.hear(lang, longSpeech = longSpeech) }
-                val other = async {
-                    merge(input.filterNotNull(), paused.filter { it }.map { PauseEvent }, ended.filter { it }.map { EndEvent }).first()
-                }
-                val r = kotlinx.coroutines.selects.select<Any?> {
-                    speech.onAwait { it }
-                    other.onAwait { it }
-                }
-                speech.cancel()
-                other.cancel()
-                r
-            }
-            when (result) {
+            when (val result = hearOrEvent { e.hear(lang, longSpeech = longSpeech, silenceMs = pauseMs) }) {
                 null -> return Heard.Silence // recognition not possible
                 is Input -> {
                     input.value = null
@@ -274,12 +271,72 @@ class LessonContext(
                 PauseEvent -> continue
                 is List<*> -> {
                     val all = result.filterIsInstance<String>().filter { it.isNotBlank() }
-                    if (all.isNotEmpty()) return Heard.Speech(all.first(), all)
+                    if (all.isNotEmpty()) {
+                        if (!longSpeech || LongAnswer.isQuickCommand(all)) return Heard.Speech(all.first(), all)
+                        return continueAnswer(e, lang, all)
+                    }
                     delay(200)
                 }
             }
         }
         return Heard.Silence
+    }
+
+    /** Keeps listening after the first piece of a long answer, until the driver is done. */
+    private suspend fun continueAnswer(e: Ear, lang: Lang, first: List<String>): Heard {
+        val pieces = mutableListOf(first)
+        val started = SystemClock.elapsedRealtime()
+        var lastWords = maxOf(e.lastWordsAt, started - 300)
+        fun answer(): Heard {
+            val all = LongAnswer.join(pieces)
+            return if (all.isEmpty()) Heard.Silence else Heard.Speech(all.first(), all)
+        }
+        while (SystemClock.elapsedRealtime() - started < LongAnswer.MAX_ANSWER_MS) {
+            if (LongAnswer.endsWithDone(pieces.last().first())) break
+            val quietFor = SystemClock.elapsedRealtime() - lastWords
+            val left = pauseMs - quietFor
+            if (left <= 0) break
+            show("Dinliyorum…", LongAnswer.join(pieces).firstOrNull().orEmpty())
+            when (val result = hearOrEvent {
+                e.hear(lang, longSpeech = true, silenceMs = pauseMs, wordsWithinMs = maxOf(left, 700))
+            }) {
+                null -> break
+                is Input -> {
+                    // Forward (or any) button: the answer is finished now.
+                    input.value = null
+                    break
+                }
+                EndEvent -> throw EndTrip()
+                PauseEvent -> {
+                    // The navigation spoke over the answer: keep what was said.
+                    paused.first { !it }
+                    break
+                }
+                is List<*> -> {
+                    val texts = result.filterIsInstance<String>().filter { it.isNotBlank() }
+                    if (texts.isNotEmpty()) {
+                        pieces += texts
+                        lastWords = maxOf(e.lastWordsAt, lastWords)
+                    }
+                }
+            }
+        }
+        return answer()
+    }
+
+    /** Runs one recognition, but returns early on a button press, pause or "bitir". */
+    private suspend fun hearOrEvent(hear: suspend () -> List<String>?): Any? = coroutineScope {
+        val speech = async { hear() }
+        val other = async {
+            merge(input.filterNotNull(), paused.filter { it }.map { PauseEvent }, ended.filter { it }.map { EndEvent }).first()
+        }
+        val r = kotlinx.coroutines.selects.select<Any?> {
+            speech.onAwait { it }
+            other.onAwait { it }
+        }
+        speech.cancel()
+        other.cancel()
+        r
     }
 
     /** Lets the summary itself be spoken after [EndTrip]. */

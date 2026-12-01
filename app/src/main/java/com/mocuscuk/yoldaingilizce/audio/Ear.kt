@@ -7,6 +7,7 @@ import android.content.pm.PackageManager
 import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
+import android.os.SystemClock
 import android.speech.RecognitionListener
 import android.speech.RecognizerIntent
 import android.speech.SpeechRecognizer
@@ -38,25 +39,80 @@ class Ear(context: Context) {
         get() = !broken && hasPermission && SpeechRecognizer.isRecognitionAvailable(context)
 
     /**
+     * When words were last recognised (elapsedRealtime), from partial or final results.
+     * Used to measure how long the speaker has really been silent.
+     */
+    @Volatile var lastWordsAt = 0L
+        private set
+
+    /**
      * Listens until the speaker stops talking. Returns the candidate transcripts
      * (empty when nothing was understood), or null when recognition is not possible.
      * Call on the main thread. Cancelling closes the microphone.
+     *
+     * [silenceMs] is how long a pause may be before the phone ends the utterance;
+     * many recognizers ignore it, which is why long answers are also continued by
+     * [com.mocuscuk.yoldaingilizce.lesson.LessonContext.listenText].
+     * With [wordsWithinMs], listening gives up (returns empty) when no word has been
+     * recognised that long after the microphone opened.
      */
-    suspend fun hear(lang: Lang, longSpeech: Boolean = false): List<String>? {
+    suspend fun hear(
+        lang: Lang,
+        longSpeech: Boolean = false,
+        silenceMs: Long = 2_500,
+        wordsWithinMs: Long? = null,
+    ): List<String>? {
         if (!available) return null
         return suspendCancellableCoroutine { cont ->
             val recognizer = SpeechRecognizer.createSpeechRecognizer(context)
             var done = false
+            var heardWords = false
+            var speechStartedAt = 0L
+            var partial: List<String> = emptyList()
+            var giveUp: Runnable? = null
             fun finish(result: List<String>?) {
                 if (done) return
                 done = true
                 listening = false
-                main.post { runCatching { recognizer.destroy() } }
+                main.post {
+                    giveUp?.let { main.removeCallbacks(it) }
+                    runCatching { recognizer.cancel() }
+                    runCatching { recognizer.destroy() }
+                }
                 if (cont.isActive) cont.resume(result)
+            }
+            // Gives up when nobody spoke. A word that has just begun gets a moment more.
+            giveUp = object : Runnable {
+                var extended = 0
+                override fun run() {
+                    if (done || heardWords) return
+                    val sinceStart = SystemClock.elapsedRealtime() - speechStartedAt
+                    if (speechStartedAt > 0 && sinceStart < 1_200 && extended < 2) {
+                        extended++
+                        main.postDelayed(this, 700)
+                        return
+                    }
+                    finish(emptyList())
+                }
             }
             recognizer.setRecognitionListener(object : RecognitionListener {
                 override fun onResults(results: Bundle?) {
-                    finish(results?.getStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION).orEmpty())
+                    val texts = results?.getStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION).orEmpty()
+                        .filter { it.isNotBlank() }
+                    // Partial results tell when the words were spoken; final ones come later.
+                    if (texts.isNotEmpty() && !heardWords) lastWordsAt = SystemClock.elapsedRealtime()
+                    // Some engines drop the final text after a long pause; keep what was shown.
+                    finish(texts.ifEmpty { partial })
+                }
+
+                override fun onPartialResults(partialResults: Bundle?) {
+                    val texts = partialResults?.getStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION).orEmpty()
+                        .filter { it.isNotBlank() }
+                    if (texts.isNotEmpty() && texts != partial) {
+                        partial = texts
+                        heardWords = true
+                        lastWordsAt = SystemClock.elapsedRealtime()
+                    }
                 }
 
                 override fun onError(error: Int) {
@@ -65,16 +121,20 @@ class Ear(context: Context) {
                             broken = true
                             finish(null)
                         }
-                        else -> finish(emptyList())
+                        else -> finish(partial)
                     }
                 }
 
-                override fun onReadyForSpeech(params: Bundle?) {}
-                override fun onBeginningOfSpeech() {}
+                override fun onReadyForSpeech(params: Bundle?) {
+                    val g = giveUp
+                    if (wordsWithinMs != null && g != null) main.postDelayed(g, wordsWithinMs)
+                }
+                override fun onBeginningOfSpeech() {
+                    speechStartedAt = SystemClock.elapsedRealtime()
+                }
                 override fun onRmsChanged(rmsdB: Float) {}
                 override fun onBufferReceived(buffer: ByteArray?) {}
                 override fun onEndOfSpeech() {}
-                override fun onPartialResults(partialResults: Bundle?) {}
                 override fun onEvent(eventType: Int, params: Bundle?) {}
             })
             val intent = Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH)
@@ -82,14 +142,16 @@ class Ear(context: Context) {
                 .putExtra(RecognizerIntent.EXTRA_LANGUAGE, lang.locale.toLanguageTag())
                 .putExtra(RecognizerIntent.EXTRA_MAX_RESULTS, 5)
                 .putExtra(RecognizerIntent.EXTRA_CALLING_PACKAGE, context.packageName)
+                .putExtra(RecognizerIntent.EXTRA_PARTIAL_RESULTS, true)
             if (longSpeech) {
-                intent.putExtra(RecognizerIntent.EXTRA_SPEECH_INPUT_COMPLETE_SILENCE_LENGTH_MILLIS, 2_000L)
-                intent.putExtra(RecognizerIntent.EXTRA_SPEECH_INPUT_POSSIBLY_COMPLETE_SILENCE_LENGTH_MILLIS, 1_500L)
+                intent.putExtra(RecognizerIntent.EXTRA_SPEECH_INPUT_COMPLETE_SILENCE_LENGTH_MILLIS, silenceMs)
+                intent.putExtra(RecognizerIntent.EXTRA_SPEECH_INPUT_POSSIBLY_COMPLETE_SILENCE_LENGTH_MILLIS, silenceMs)
             }
             cont.invokeOnCancellation {
                 done = true
                 listening = false
                 main.post {
+                    giveUp?.let { main.removeCallbacks(it) }
                     runCatching { recognizer.cancel() }
                     runCatching { recognizer.destroy() }
                 }
