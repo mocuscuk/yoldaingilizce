@@ -430,5 +430,113 @@
    "Bu gürültüyü hiç duymuyorum.",
    "Bu gürültü beni rahatsız etmiyor."
   ]
+ },
+ {
+  "lv": "C1",
+  "en": "Magari fosse vero!",
+  "tr": "Keşke doğru olsa!",
+  "wrong": [
+   "Neyse ki doğru!",
+   "Belki doğrudur."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Parla come se fosse il capo.",
+  "tr": "Sanki patronmuş gibi konuşuyor.",
+  "wrong": [
+   "Patron olduğu için konuşuyor.",
+   "Patronla konuşuyor."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Se avessi accettato, ora vivrei a Milano.",
+  "tr": "Kabul etseydim şimdi Milano'da yaşıyor olurdum.",
+  "wrong": [
+   "Kabul ettim ve şimdi Milano'da yaşıyorum.",
+   "Kabul edersem Milano'ya taşınacağım."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Cerco qualcuno che sappia il tedesco.",
+  "tr": "Almanca bilen birini arıyorum.",
+  "wrong": [
+   "Almanca bilen birini tanıyorum.",
+   "Almanca öğrenmek istiyorum."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Qualunque cosa succeda, chiamami.",
+  "tr": "Ne olursa olsun beni ara.",
+  "wrong": [
+   "Bir şey olmazsa beni arama.",
+   "Bir şey olunca seni ararım."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Non sarà mica arrabbiato?",
+  "tr": "Kızgın değildir herhalde, değil mi?",
+  "wrong": [
+   "Kesinlikle kızgın.",
+   "Hiç kızmaz."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Dante nacque a Firenze.",
+  "tr": "Dante Floransa'da doğdu.",
+  "wrong": [
+   "Dante Floransa'da öldü.",
+   "Dante Floransa'da yaşıyor."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Se l'è presa per niente.",
+  "tr": "Boş yere alındı.",
+  "wrong": [
+   "Hiçbir şey almadı.",
+   "Her şeyi aldı götürdü."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Avrà perso il treno.",
+  "tr": "Treni kaçırmıştır herhalde.",
+  "wrong": [
+   "Treni kaçıracak.",
+   "Trene yetişti."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Il treno proveniente da Napoli è in ritardo.",
+  "tr": "Napoli'den gelen tren gecikmeli.",
+  "wrong": [
+   "Napoli'ye giden tren gecikmeli.",
+   "Napoli'den gelen tren zamanında."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Non me la sento di guidare stanotte.",
+  "tr": "Bu gece araba kullanacak gücü kendimde bulmuyorum.",
+  "wrong": [
+   "Bu gece araba kullanmak istiyorum.",
+   "Bu gece araba kullanmayı unuttum."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Qualora avesse bisogno, mi chiami.",
+  "tr": "İhtiyacınız olursa beni arayın.",
+  "wrong": [
+   "İhtiyacım olduğu için sizi aradım.",
+   "İhtiyacınız yoksa da arayın."
+  ]
  }
 ]

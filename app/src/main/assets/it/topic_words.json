@@ -537,5 +537,75 @@
   "ex": "Non cercare scuse, ammetti l'errore.",
   "tp": "daily",
   "lv": "B2"
+ },
+ {
+  "w": "la scadenza contrattuale",
+  "tr": "sözleşme bitiş tarihi",
+  "ex": "La scadenza contrattuale è fissata a dicembre.",
+  "tp": "business",
+  "lv": "C1"
+ },
+ {
+  "w": "il rendimento",
+  "tr": "verim, getiri",
+  "ex": "Il rendimento del team è migliorato.",
+  "tp": "business",
+  "lv": "C1"
+ },
+ {
+  "w": "la clausola",
+  "tr": "madde, şart",
+  "ex": "Questa clausola va modificata.",
+  "tp": "business",
+  "lv": "C1"
+ },
+ {
+  "w": "delegare",
+  "tr": "yetki devretmek",
+  "ex": "Un buon capo sa delegare.",
+  "tp": "business",
+  "lv": "C1"
+ },
+ {
+  "w": "il soggiorno",
+  "tr": "konaklama; oturma odası",
+  "ex": "Il soggiorno comprende la colazione.",
+  "tp": "travel",
+  "lv": "C1"
+ },
+ {
+  "w": "la meta",
+  "tr": "varış yeri, hedef",
+  "ex": "La nostra meta è la costa amalfitana.",
+  "tp": "travel",
+  "lv": "C1"
+ },
+ {
+  "w": "l'imprevisto",
+  "tr": "beklenmedik durum",
+  "ex": "Abbiamo avuto un imprevisto in viaggio.",
+  "tp": "travel",
+  "lv": "C1"
+ },
+ {
+  "w": "la nostalgia",
+  "tr": "özlem",
+  "ex": "Ho nostalgia della mia città.",
+  "tp": "daily",
+  "lv": "C1"
+ },
+ {
+  "w": "sfogarsi",
+  "tr": "içini dökmek",
+  "ex": "Avevo bisogno di sfogarmi con qualcuno.",
+  "tp": "daily",
+  "lv": "C1"
+ },
+ {
+  "w": "la battuta",
+  "tr": "espri, şaka",
+  "ex": "Non ho capito la battuta.",
+  "tp": "daily",
+  "lv": "C1"
  }
 ]

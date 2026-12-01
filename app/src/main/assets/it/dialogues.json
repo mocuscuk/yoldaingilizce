@@ -1424,5 +1424,368 @@
     "why": "Kız kardeşine değil erkek kardeşine soracak."
    }
   ]
+ },
+ {
+  "id": "it_c1_colloquio",
+  "lv": "C1",
+  "tr": "İş görüşmesi",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Buongiorno, si accomodi. Mi parli un po' di sé e della Sua esperienza."
+   },
+   {
+    "who": 1,
+    "t": "Buongiorno. Lavoro da otto anni nella logistica. Negli ultimi tre ho coordinato un gruppo di dodici persone in un'azienda di trasporti internazionali."
+   },
+   {
+    "who": 0,
+    "t": "Interessante. Qual è stata la difficoltà più grande che abbia dovuto affrontare?"
+   },
+   {
+    "who": 1,
+    "t": "Direi la riorganizzazione dei magazzini due anni fa. Abbiamo dovuto cambiare tutto il sistema in tre mesi, senza fermare le consegne."
+   },
+   {
+    "who": 0,
+    "t": "E come ci siete riusciti?"
+   },
+   {
+    "who": 1,
+    "t": "Coinvolgendo tutti fin dall'inizio. Ho preferito ascoltare le persone che lavoravano sul campo, perché conoscevano i problemi meglio di chiunque altro."
+   },
+   {
+    "who": 0,
+    "t": "Perché vorrebbe lasciare il Suo lavoro attuale?"
+   },
+   {
+    "who": 1,
+    "t": "Non è che mi trovi male, anzi. Ma cerco un ambiente in cui possa crescere ancora e usare le lingue. Parlo turco, inglese e, come sente, un po' di italiano."
+   },
+   {
+    "who": 0,
+    "t": "Più di un po', direi. Ha domande per noi?"
+   },
+   {
+    "who": 1,
+    "t": "Sì. Vorrei sapere come è organizzato il lavoro del team e se è prevista la possibilità di lavorare da remoto."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Il candidato lavora nella logistica da otto anni.",
+    "ok": true,
+    "at": 1,
+    "why": "Lojistikte sekiz yıldır çalışıyor."
+   },
+   {
+    "s": "Ha coordinato un gruppo di venti persone.",
+    "ok": false,
+    "at": 1,
+    "why": "Yirmi değil on iki kişilik bir ekibi yönetmiş."
+   },
+   {
+    "s": "La riorganizzazione è durata tre mesi.",
+    "ok": true,
+    "at": 3,
+    "why": "Bütün sistemi üç ayda değiştirmişler."
+   },
+   {
+    "s": "Vuole cambiare lavoro perché si trova male.",
+    "ok": false,
+    "at": 7,
+    "why": "Kötü olduğu için değil, gelişmek ve dilleri kullanmak için."
+   },
+   {
+    "s": "Chiede se si può lavorare da remoto.",
+    "ok": true,
+    "at": 9,
+    "why": "Uzaktan çalışma imkânını soruyor."
+   }
+  ]
+ },
+ {
+  "id": "it_c1_racconto",
+  "lv": "C1",
+  "tr": "Bir anı",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Ti ho mai raccontato di quando mio nonno arrivò in Italia?"
+   },
+   {
+    "who": 1,
+    "t": "No, mai. Raccontami."
+   },
+   {
+    "who": 0,
+    "t": "Era il millenovecentosessantacinque. Partì da un paesino vicino a Trabzon con una valigia e quasi nessun soldo. Non parlava una parola di italiano."
+   },
+   {
+    "who": 1,
+    "t": "Che coraggio! E come se la cavò?"
+   },
+   {
+    "who": 0,
+    "t": "All'inizio lavorò in una fabbrica di Torino. Diceva sempre che i colleghi lo avevano trattato come se fosse uno di famiglia. Fu uno di loro a insegnargli la lingua, la sera, dopo il turno."
+   },
+   {
+    "who": 1,
+    "t": "Che bella storia. Ed è rimasto qui?"
+   },
+   {
+    "who": 0,
+    "t": "Sì. Dopo dieci anni aprì un piccolo ristorante. Se non avesse avuto quella fortuna, probabilmente sarebbe tornato in Turchia, e io oggi non sarei qui."
+   },
+   {
+    "who": 1,
+    "t": "Il ristorante esiste ancora?"
+   },
+   {
+    "who": 0,
+    "t": "Purtroppo no, chiuse quando lui andò in pensione. Ma la ricetta del suo pane la faccio ancora io, ogni domenica."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Il nonno partì da un paese vicino a Trabzon.",
+    "ok": true,
+    "at": 2,
+    "why": "Trabzon yakınlarındaki bir köyden yola çıkmış."
+   },
+   {
+    "s": "Quando arrivò, parlava già un po' di italiano.",
+    "ok": false,
+    "at": 2,
+    "why": "Tek kelime İtalyanca bilmiyormuş."
+   },
+   {
+    "s": "Un collega gli insegnò l'italiano.",
+    "ok": true,
+    "at": 4,
+    "why": "Vardiyadan sonra bir iş arkadaşı dili öğretmiş."
+   },
+   {
+    "s": "Il ristorante è ancora aperto.",
+    "ok": false,
+    "at": 8,
+    "why": "Dede emekli olunca restoran kapanmış."
+   },
+   {
+    "s": "Lui prepara ancora il pane del nonno.",
+    "ok": true,
+    "at": 8,
+    "why": "Her pazar dedesinin ekmeğini yapıyor."
+   }
+  ]
+ },
+ {
+  "id": "it_c1_discussione",
+  "lv": "C1",
+  "tr": "Şehir merkezine araç yasağı",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Hai letto che il comune vuole chiudere il centro storico alle macchine?"
+   },
+   {
+    "who": 1,
+    "t": "Sì, e secondo me era ora. L'aria è irrespirabile e i turisti non riescono nemmeno a camminare."
+   },
+   {
+    "who": 0,
+    "t": "Sarà anche vero, ma pensa ai negozianti. Se i clienti non possono arrivare in macchina, perderanno un sacco di soldi."
+   },
+   {
+    "who": 1,
+    "t": "Non è detto. In altre città, dopo un primo periodo difficile, i negozi del centro hanno addirittura aumentato le vendite. La gente passeggia di più e si ferma di più."
+   },
+   {
+    "who": 0,
+    "t": "Può darsi. Però servirebbero più autobus e parcheggi fuori dal centro, altrimenti è solo un problema in più."
+   },
+   {
+    "who": 1,
+    "t": "Su questo sono d'accordo. Qualunque decisione prendano, deve essere accompagnata da trasporti pubblici migliori."
+   },
+   {
+    "who": 0,
+    "t": "Ecco, almeno su questo la pensiamo allo stesso modo."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Il comune vuole chiudere il centro alle macchine.",
+    "ok": true,
+    "at": 0,
+    "why": "Belediye tarihi merkezi araçlara kapatmak istiyor."
+   },
+   {
+    "s": "Lei è contraria alla chiusura.",
+    "ok": false,
+    "at": 1,
+    "why": "Karşı değil, 'era ora' yani artık zamanı geldi diyor."
+   },
+   {
+    "s": "Lui teme per i negozianti.",
+    "ok": true,
+    "at": 2,
+    "why": "Esnafın para kaybedeceğinden korkuyor."
+   },
+   {
+    "s": "In altre città le vendite dei negozi sono diminuite per sempre.",
+    "ok": false,
+    "at": 3,
+    "why": "Başka şehirlerde bir süre sonra satışlar artmış."
+   },
+   {
+    "s": "Alla fine sono d'accordo sui trasporti pubblici.",
+    "ok": true,
+    "at": 5,
+    "why": "Toplu taşımanın iyileşmesi gerektiğinde anlaşıyorlar."
+   }
+  ]
+ },
+ {
+  "id": "it_c1_reclamo",
+  "lv": "C1",
+  "tr": "Resmi şikâyet telefonu",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Servizio clienti, buongiorno. Sono Chiara, in che cosa posso esserLe utile?"
+   },
+   {
+    "who": 1,
+    "t": "Buongiorno. La chiamo per la terza volta riguardo a una lavatrice che ho acquistato un mese fa e che non funziona."
+   },
+   {
+    "who": 0,
+    "t": "Mi dispiace molto. Mi può dare il numero dell'ordine, per cortesia?"
+   },
+   {
+    "who": 1,
+    "t": "Certo. Il problema è che il tecnico sarebbe dovuto venire martedì scorso, ma non si è presentato nessuno, e nessuno mi ha avvisato."
+   },
+   {
+    "who": 0,
+    "t": "Ha perfettamente ragione, Le chiedo scusa a nome dell'azienda. Vedo che c'è stato un errore nell'assegnazione dell'intervento."
+   },
+   {
+    "who": 1,
+    "t": "Capisco, ma non posso continuare a prendere permessi dal lavoro. Qualora il tecnico non venisse neanche la prossima volta, vorrei la sostituzione dell'apparecchio."
+   },
+   {
+    "who": 0,
+    "t": "È una richiesta legittima. Le propongo questo: fissiamo l'intervento per sabato mattina, e nel caso in cui il guasto non si possa riparare, procediamo con la sostituzione gratuita."
+   },
+   {
+    "who": 1,
+    "t": "Sabato va bene. Mi può confermare tutto per email?"
+   },
+   {
+    "who": 0,
+    "t": "Certamente. Riceverà la conferma entro un'ora."
+   }
+  ],
+  "qs": [
+   {
+    "s": "È la prima volta che chiama.",
+    "ok": false,
+    "at": 1,
+    "why": "Üçüncü kez arıyor."
+   },
+   {
+    "s": "Il tecnico non si è presentato martedì.",
+    "ok": true,
+    "at": 3,
+    "why": "Salı günü teknisyen gelmemiş."
+   },
+   {
+    "s": "L'operatrice dice che il cliente ha torto.",
+    "ok": false,
+    "at": 4,
+    "why": "Tamamen haklısınız diyor ve özür diliyor."
+   },
+   {
+    "s": "Se non si può riparare, la lavatrice sarà sostituita gratis.",
+    "ok": true,
+    "at": 6,
+    "why": "Tamir edilemezse ücretsiz değiştirilecek."
+   },
+   {
+    "s": "Riceverà la conferma per posta tra una settimana.",
+    "ok": false,
+    "at": 8,
+    "why": "Onay bir saat içinde e-postayla gelecek."
+   }
+  ]
+ },
+ {
+  "id": "it_c1_radio",
+  "lv": "C1",
+  "tr": "Radyoda trafik bülteni",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Buongiorno e ben ritrovati con le notizie sul traffico. Sull'autostrada del Sole, tra Firenze e Bologna, si registrano code di sei chilometri a causa di un incidente che ha coinvolto due mezzi pesanti."
+   },
+   {
+    "who": 1,
+    "t": "Ci sono feriti?"
+   },
+   {
+    "who": 0,
+    "t": "Secondo le prime informazioni, non ci sarebbero feriti gravi. Tuttavia la carreggiata in direzione nord resterà parzialmente chiusa almeno fino a mezzogiorno."
+   },
+   {
+    "who": 1,
+    "t": "Che cosa consigliate a chi deve partire adesso?"
+   },
+   {
+    "who": 0,
+    "t": "A chi viaggia verso Bologna consigliamo di uscire a Barberino e di proseguire sulla statale, anche se il percorso è più lungo. Chi non ha fretta farebbe bene a rimandare la partenza al primo pomeriggio."
+   },
+   {
+    "who": 1,
+    "t": "E il tempo?"
+   },
+   {
+    "who": 0,
+    "t": "In mattinata è prevista nebbia in pianura padana, pertanto si raccomanda la massima prudenza e di mantenere la distanza di sicurezza."
+   }
+  ],
+  "qs": [
+   {
+    "s": "La coda è lunga sei chilometri.",
+    "ok": true,
+    "at": 0,
+    "why": "Altı kilometre kuyruk var."
+   },
+   {
+    "s": "Nell'incidente sono coinvolte due automobili.",
+    "ok": false,
+    "at": 0,
+    "why": "İki otomobil değil iki ağır vasıta karışmış."
+   },
+   {
+    "s": "Ci sarebbero feriti gravi.",
+    "ok": false,
+    "at": 2,
+    "why": "İlk bilgilere göre ağır yaralı yokmuş."
+   },
+   {
+    "s": "Consigliano di uscire a Barberino.",
+    "ok": true,
+    "at": 4,
+    "why": "Barberino'dan çıkıp devlet yolundan devam etmeyi öneriyorlar."
+   },
+   {
+    "s": "In pianura è prevista nebbia.",
+    "ok": true,
+    "at": 6,
+    "why": "Ova kesiminde sis bekleniyor."
+   }
+  ]
  }
 ]
