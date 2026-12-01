@@ -4,31 +4,58 @@ import android.content.Context
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
-import kotlinx.coroutines.flow.update
 import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
 import java.io.File
 import java.time.LocalDate
 
-/** The learner's progress, kept in one small JSON file. */
-class ProgressStore(dir: File) {
+/**
+ * The learner's progress in the language being learned, kept in small JSON files.
+ *
+ * Every language has its own progress file (see [Languages.folder]); English uses the
+ * progress.json it always had. Things shared by all languages (XP, the daily streak,
+ * settings, AI credits, the chosen language) live in the top level progress.json and are
+ * copied into [state], so the rest of the app sees one [Progress] as before.
+ */
+class ProgressStore(private val dir: File) {
     constructor(context: Context) : this(context.filesDir)
 
     private val json = Json { ignoreUnknownKeys = true; encodeDefaults = true }
-    private val file = File(dir, FILE)
-    private val _state = MutableStateFlow(load())
+    private val rootFile = File(dir, FILE)
+
+    /** The top level progress.json: English progress plus everything shared. */
+    private var root: Progress = read(rootFile) ?: Progress()
+    private val _state = MutableStateFlow(loadLanguage(root.language))
     val state: StateFlow<Progress> = _state.asStateFlow()
     val value: Progress get() = _state.value
 
+    /** Code of the language being learned. */
+    val language: String get() = value.language
+
     @Synchronized
     fun update(change: (Progress) -> Progress) {
-        _state.update(change)
-        save(_state.value)
+        val next = change(_state.value)
+        _state.value = next
+        save(next)
+    }
+
+    /**
+     * Switches to another language: its own progress comes back, the shared part stays.
+     * A language never studied starts from the beginning, with its placement test.
+     */
+    @Synchronized
+    fun switchLanguage(code: String) {
+        val current = _state.value
+        if (code == current.language) return
+        val shared = current.copy(language = code)
+        val next = (if (code == Languages.EN.code) root else read(fileFor(code)) ?: Progress()).withShared(shared)
+        _state.value = next
+        save(next)
     }
 
     fun addXp(points: Int) = update { it.copy(xp = it.xp + points) }
 
-    /** Counts today towards the daily streak. */
+    /** Counts today towards the daily streak, whatever the language. */
     fun markActiveToday() = update {
         val today = today()
         when (it.lastActiveDay) {
@@ -39,21 +66,34 @@ class ProgressStore(dir: File) {
     }
 
     fun reset() = update {
-        Progress(slow = it.slow, answerPauseMs = it.answerPauseMs, aiUsage = it.aiUsage, aiDailyLimit = it.aiDailyLimit)
+        Progress().withShared(it)
     }
 
     /** Counts one AI request of [task] that cost [cost] dollars. */
     fun addAiUse(task: String, cost: Double) = update { it.addAiUse(task, cost, today()) }
 
-    private fun load(): Progress =
-        runCatching { if (file.exists()) json.decodeFromString<Progress>(file.readText()) else null }
-            .getOrNull() ?: Progress()
+    private fun loadLanguage(code: String): Progress =
+        if (code == Languages.EN.code) root else (read(fileFor(code)) ?: Progress()).withShared(root)
+
+    private fun fileFor(code: String): File = File(Languages.folder(dir, code), FILE)
+
+    private fun read(file: File): Progress? =
+        runCatching { if (file.exists()) json.decodeFromString<Progress>(file.readText()) else null }.getOrNull()
 
     private fun save(p: Progress) {
+        root = if (p.language == Languages.EN.code) p else root.withShared(p).also { write(fileFor(p.language), p) }
+        write(rootFile, root)
+    }
+
+    private fun write(file: File, p: Progress) {
         runCatching {
+            file.parentFile?.mkdirs()
             val tmp = File(file.parentFile, file.name + ".tmp")
             tmp.writeText(json.encodeToString(p))
-            tmp.renameTo(file)
+            if (!tmp.renameTo(file)) {
+                file.delete()
+                tmp.renameTo(file)
+            }
         }
     }
 

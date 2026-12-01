@@ -15,16 +15,33 @@ import java.util.concurrent.atomic.AtomicBoolean
  * The learning memory (error notebook, grammar retry queue, trip history) in memory.json,
  * next to progress.json. Changes are visible at once; the file is written in the background,
  * several quick changes in one go.
+ *
+ * Every language has its own memory (see [Languages.folder]); English uses the memory.json it
+ * always had. The trip history is shared by all languages and lives in the top level file.
  */
-class MemoryStore(dir: File) {
+class MemoryStore(private val dir: File, language: String = Languages.EN.code) {
     private val json = Json { ignoreUnknownKeys = true; encodeDefaults = true }
     private val file = File(dir, FILE)
-    private val _state = MutableStateFlow(load())
-    val state: StateFlow<MemoryState> = _state.asStateFlow()
-    val value: MemoryState get() = _state.value
 
     /** True when memory.json was there when the app started. */
     val existed: Boolean = file.exists()
+
+    /** The top level memory.json: English memory plus the shared trip history. */
+    @Volatile private var root: MemoryState = read(file) ?: MemoryState()
+    @Volatile private var language: String = language
+    private val _state = MutableStateFlow(loadLanguage(language))
+    val state: StateFlow<MemoryState> = _state.asStateFlow()
+    val value: MemoryState get() = _state.value
+
+    /** Switches to another language's error notebook and grammar queue; the trip history stays. */
+    @Synchronized
+    fun switchLanguage(code: String) {
+        if (code == language) return
+        flush()
+        val trips = _state.value.trips
+        language = code
+        _state.value = loadLanguage(code).copy(trips = trips)
+    }
 
     private val writer = Executors.newSingleThreadExecutor { r -> Thread(r, "memory-writer").apply { isDaemon = true } }
     private val pending = AtomicBoolean(false)
@@ -35,7 +52,7 @@ class MemoryStore(dir: File) {
         if (pending.compareAndSet(false, true)) {
             writer.execute {
                 pending.set(false)
-                save(_state.value)
+                save(language, _state.value)
             }
         }
     }
@@ -69,12 +86,27 @@ class MemoryStore(dir: File) {
     fun scenarioPlayed(id: String, reached: Boolean) =
         update { it.copy(scenarios = Scenarios.record(it.scenarios, id, reached, ProgressStore.today())) }
 
-    private fun load(): MemoryState =
-        runCatching { if (file.exists()) json.decodeFromString<MemoryState>(file.readText()) else null }
-            .getOrNull() ?: MemoryState()
+    private fun loadLanguage(code: String): MemoryState =
+        if (code == Languages.EN.code) root
+        else (read(File(Languages.folder(dir, code), FILE)) ?: MemoryState()).copy(trips = root.trips)
 
-    private fun save(m: MemoryState) {
+    private fun read(f: File): MemoryState? =
+        runCatching { if (f.exists()) json.decodeFromString<MemoryState>(f.readText()) else null }.getOrNull()
+
+    /** Runs on the writer thread only, so it needs no lock (and must not take this store's lock: see [switchLanguage]). */
+    private fun save(code: String, m: MemoryState) {
+        if (code == Languages.EN.code) {
+            root = m
+        } else {
+            write(File(Languages.folder(dir, code), FILE), m.copy(trips = emptyList()))
+            root = root.copy(trips = m.trips)
+        }
+        write(file, root)
+    }
+
+    private fun write(file: File, m: MemoryState) {
         runCatching {
+            file.parentFile?.mkdirs()
             val tmp = File(file.parentFile, file.name + ".tmp")
             tmp.writeText(json.encodeToString(m))
             if (!tmp.renameTo(file)) {

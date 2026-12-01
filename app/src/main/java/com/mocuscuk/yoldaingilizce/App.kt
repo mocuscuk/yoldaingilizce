@@ -4,6 +4,7 @@ import android.app.Application
 import com.mocuscuk.yoldaingilizce.ai.AiClient
 import com.mocuscuk.yoldaingilizce.data.ContentRepository
 import com.mocuscuk.yoldaingilizce.data.EventLog
+import com.mocuscuk.yoldaingilizce.data.Languages
 import com.mocuscuk.yoldaingilizce.data.MemoryStore
 import com.mocuscuk.yoldaingilizce.data.Migrations
 import com.mocuscuk.yoldaingilizce.data.ProgressStore
@@ -34,10 +35,12 @@ class App : Application() {
     override fun onCreate() {
         super.onCreate()
         instance = this
-        content = ContentRepository(this)
         progress = ProgressStore(this)
+        val language = progress.language
+        Languages.current = Languages.byCode(language)
+        content = ContentRepository(this, language)
         ai = AiClient(this)
-        memory = MemoryStore(filesDir)
+        memory = MemoryStore(filesDir, language)
         events = EventLog(filesDir)
         reports = ReportStore(filesDir)
         trip = TripTracker(progress, memory)
@@ -48,6 +51,20 @@ class App : Application() {
         migrateGrammarStreak()
         runCatching { Migrations.run(filesDir, progress, memory) }
         refreshReports()
+    }
+
+    /**
+     * Switches the language being learned. Each language keeps its own level, words, grammar
+     * ladder and error notebook; XP, the daily streak, settings and reports are shared.
+     * Call it only while no lesson is running.
+     */
+    fun switchLanguage(code: String) {
+        val target = Languages.byCode(code)
+        if (target.code == progress.language) return
+        progress.switchLanguage(target.code)
+        memory.switchLanguage(target.code)
+        content.switchLanguage(target.code)
+        Languages.current = target
     }
 
     /** Works out this week's progress again in the background (reads the event log). */
