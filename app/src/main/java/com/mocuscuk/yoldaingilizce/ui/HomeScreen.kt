@@ -28,6 +28,7 @@ import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material.icons.materialIcon
 import androidx.compose.material.icons.materialPath
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.FilledIconButton
@@ -149,7 +150,7 @@ fun HomeScreen(
         }
 
         SectionTitle("⚙️ Ayarlar")
-        SettingsCard(progress, micAllowed, onVoiceEnabled)
+        SettingsCard(progress, micAllowed, onVoiceEnabled, onEndTrip)
 
         AiCard(configured = app.ai.configured, uid = uid)
     }
@@ -569,8 +570,20 @@ private fun SectionTitle(text: String) {
 }
 
 @Composable
-private fun SettingsCard(p: Progress, micAllowed: Boolean, onVoiceEnabled: () -> Unit) {
+private fun SettingsCard(p: Progress, micAllowed: Boolean, onVoiceEnabled: () -> Unit, onEndTrip: () -> Unit) {
     val progress = App.instance.progress
+    var askReset by remember { mutableStateOf(false) }
+    if (askReset) {
+        StartFromZeroDialog(
+            onConfirm = {
+                askReset = false
+                // Stop a running lesson first, so it cannot save its old place over the reset.
+                onEndTrip()
+                App.instance.startFromZero()
+            },
+            onDismiss = { askReset = false },
+        )
+    }
     Card(
         modifier = Modifier.fillMaxWidth(),
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer),
@@ -618,8 +631,42 @@ private fun SettingsCard(p: Progress, micAllowed: Boolean, onVoiceEnabled: () ->
                 progress.update { it.copy(voice = on) }
                 if (on) onVoiceEnabled()
             }
+            HorizontalDivider(Modifier.padding(horizontal = 16.dp), color = MaterialTheme.colorScheme.outlineVariant)
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 10.dp),
+            ) {
+                Column(Modifier.weight(1f)) {
+                    Text("Sıfırdan başla", style = MaterialTheme.typography.bodyLarge)
+                    Text(
+                        "Seviye testini atla, kelime ve gramere A1'den başla",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+                Spacer(Modifier.width(12.dp))
+                TextButton(onClick = { askReset = true }) { Text("Sıfırla") }
+            }
         }
     }
+}
+
+@Composable
+private fun StartFromZeroDialog(onConfirm: () -> Unit, onDismiss: () -> Unit) {
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text("Sıfırdan başlansın mı?") },
+        text = {
+            Text(
+                "Seviye testi atlanır. Kelimeler A1'den, gramer merdiveni 1. basamaktan başlar. " +
+                    "Çalışılan kelimeler, merdiven, ara sınavlar ve dinleme ilerlemesi silinir. " +
+                    "XP, gün serisi, hata defteri ve raporlar kalır. " +
+                    "Seviye testini istediğin zaman Oyun modlarından yapabilirsin."
+            )
+        },
+        confirmButton = { TextButton(onClick = onConfirm) { Text("Sıfırla") } },
+        dismissButton = { TextButton(onClick = onDismiss) { Text("Vazgeç") } },
+    )
 }
 
 @Composable
