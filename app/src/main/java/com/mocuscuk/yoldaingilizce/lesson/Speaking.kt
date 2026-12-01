@@ -7,6 +7,7 @@ import com.mocuscuk.yoldaingilizce.data.BuildItem
 import com.mocuscuk.yoldaingilizce.data.GrammarTopic
 import com.mocuscuk.yoldaingilizce.data.Skill
 import com.mocuscuk.yoldaingilizce.data.Word
+import com.mocuscuk.yoldaingilizce.data.learning
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withTimeoutOrNull
@@ -26,8 +27,8 @@ private val buildGenerating: MutableSet<String> = Collections.synchronizedSet(mu
  * then short Turkish sentences on your grammar topic, you say them in English.
  */
 suspend fun LessonContext.speakRound() {
-    show("Türkçeden İngilizceye", "Kelime ve cümle")
-    tr("Türkçeden İngilizceye. Ben Türkçesini söyleyeceğim, sen İngilizcesini söyle.")
+    show("Türkçeden ${learning.dat}", "Kelime ve cümle")
+    tr("Türkçeden ${learning.dat}. Ben Türkçesini söyleyeceğim, sen ${learning.acc} söyle.")
     speakWordsRound(size = 12)
     gap(800)
     buildRound(count = 6, fetchIfEmpty = true)
@@ -41,8 +42,8 @@ suspend fun LessonContext.speakRound() {
  */
 internal suspend fun LessonContext.produceWord(word: Word, hint: Boolean): Input? {
     clearInput()
-    show(word.tr, "İngilizcesi?")
-    tr("${word.tr}. İngilizcesi?")
+    show(word.tr, "${learning.poss}?")
+    tr("${word.tr}. ${learning.poss}?")
     if (!voiceOn) return produceWordByButtons(word, hint)
 
     var heard = listenText(Lang.EN, 7_000, longSpeech = false)
@@ -139,7 +140,7 @@ suspend fun LessonContext.buildRound(count: Int = 4, fetchIfEmpty: Boolean = fal
         return
     }
     show("Cümle kurma", topic.title)
-    tr("Cümle kurma. Konu: ${topic.tr}. Türkçe bir cümle söyleyeceğim, sen İngilizcesini söyle.")
+    tr("Cümle kurma. Konu: ${topic.tr}. Türkçe bir cümle söyleyeceğim, sen ${learning.acc} söyle.")
     if (!voiceOn) tr("Düşün, sonra doğrusunu söyleyeceğim. Bildiysen ileri, bilmediysen geri tuşuna bas.")
 
     var right = 0
@@ -165,7 +166,7 @@ suspend fun LessonContext.buildRound(count: Int = 4, fetchIfEmpty: Boolean = fal
 private suspend fun LessonContext.buildOne(topic: GrammarTopic, item: BuildItem): Boolean? {
     rememberBuild(item)
     clearInput()
-    show(item.tr, "İngilizcesi?")
+    show(item.tr, "${learning.poss}?")
     tr(item.tr)
     if (!voiceOn) return buildByButtons(topic, item)
 
@@ -254,7 +255,7 @@ private suspend fun LessonContext.praise(another: String?) {
 private suspend fun LessonContext.buildByButtons(topic: GrammarTopic, item: BuildItem): Boolean? {
     val early = awaitInput(8_000)
     show(item.en, item.tr)
-    tr("İngilizcesi:")
+    tr("${learning.poss}:")
     say(item.en, Lang.EN, factor = 0.9f)
     gap(400)
     say(item.en, Lang.EN, factor = 0.8f, interruptible = true)

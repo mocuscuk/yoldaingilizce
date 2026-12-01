@@ -20,6 +20,8 @@ data class LearningEvent(
     val ok: Boolean? = null,
     /** Grammar topic id or word theme, when there is one. */
     val topic: String = "",
+    /** Code of the language being learned (see [Languages]); answers from before languages are English. */
+    val lang: String = Languages.EN.code,
 )
 
 /** One sentence in the error notebook: what the learner said and how to say it right. */

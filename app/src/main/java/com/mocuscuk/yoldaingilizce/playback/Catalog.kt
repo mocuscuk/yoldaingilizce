@@ -2,8 +2,10 @@ package com.mocuscuk.yoldaingilizce.playback
 
 import androidx.media3.common.MediaItem
 import androidx.media3.common.MediaMetadata
+import com.mocuscuk.yoldaingilizce.data.Languages
 import com.mocuscuk.yoldaingilizce.data.Scenarios
 import com.mocuscuk.yoldaingilizce.data.WORD_TOPICS
+import com.mocuscuk.yoldaingilizce.data.learning
 import com.mocuscuk.yoldaingilizce.lesson.Lessons
 
 /** The browse tree Android Auto shows: the lessons, plus a folder of word themes. */
@@ -12,12 +14,12 @@ object Catalog {
     const val TOPICS = "topics"
     const val SCENARIOS = "scenarios"
 
-    private val entries = listOf(
+    private val entries get() = listOf(
         Triple(Lessons.JOURNEY, "Yolculuk modu", "Kelime ve gramer, sırayla"),
         Triple(Lessons.LISTENING, "Dinleme", "Kısa konuşmalar, ardından doğru/yanlış soruları"),
         Triple(Lessons.SCENARIO, "Senaryolu sohbet", "Otel, restoran, toplantı: hedefe ulaş"),
-        Triple(Lessons.CHAT, "Serbest sohbet", "Yapay zekayla İngilizce konuş"),
-        Triple(Lessons.SPEAK, "Türkçeden İngilizceye", "Türkçesini duy, İngilizcesini söyle"),
+        Triple(Lessons.CHAT, "Serbest sohbet", "Yapay zekayla ${learning.nameTr} konuş"),
+        Triple(Lessons.SPEAK, "Türkçeden ${learning.dat}", "Türkçesini duy, ${learning.acc} söyle"),
         Triple(Lessons.ERRORS, "Hata defterim", "Sohbetteki hatalarını tekrar et"),
         Triple(Lessons.VOCAB, "Kelime turu", "En yaygın kelimeler, aralıklı tekrar"),
         Triple(Lessons.REVIEW, "Öğrenilen kelimeleri tekrar et", "Sadece çalıştığın kelimeler, yeni kelime yok"),
@@ -38,15 +40,26 @@ object Catalog {
     }
 
     /** Playable lessons, for the phone screen. */
-    val lessons: List<MediaItem> = entries.map { (id, title, subtitle) -> playable(id, title, subtitle) }
+    val lessons: List<MediaItem> get() = perLanguage().first
 
     /** Picking one sets the word theme and starts the journey. */
-    val topics: List<MediaItem> =
-        WORD_TOPICS.map { playable(Lessons.TOPIC_PREFIX + it.id, it.tr, "Yolculuk modu, bu konudan kelimeler") } +
-            playable(Lessons.TOPIC_PREFIX + Lessons.TOPIC_ALL, "Karışık", "Konu seçimini kaldır")
+    val topics: List<MediaItem> get() = perLanguage().second
 
     /** What the car shows at the top level. */
-    val children: List<MediaItem> = lessons + scenariosFolder + topicsFolder
+    val children: List<MediaItem> get() = lessons + scenariosFolder + topicsFolder
+
+    /** Lessons and themes name the language being learned, so they are built again when it changes. */
+    @Volatile private var built: Triple<String, List<MediaItem>, List<MediaItem>>? = null
+
+    private fun perLanguage(): Pair<List<MediaItem>, List<MediaItem>> {
+        val code = Languages.current.code
+        built?.takeIf { it.first == code }?.let { return it.second to it.third }
+        val lessons = entries.map { (id, title, subtitle) -> playable(id, title, subtitle) }
+        val topics = WORD_TOPICS.map { playable(Lessons.TOPIC_PREFIX + it.id, it.tr, "Yolculuk modu, bu konudan kelimeler") } +
+            playable(Lessons.TOPIC_PREFIX + Lessons.TOPIC_ALL, "Karışık", "Konu seçimini kaldır")
+        built = Triple(code, lessons, topics)
+        return lessons to topics
+    }
 
     fun childrenOf(parentId: String): List<MediaItem> = when (parentId) {
         ROOT -> children

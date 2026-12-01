@@ -9,6 +9,7 @@ import com.mocuscuk.yoldaingilizce.data.BuildItem
 import com.mocuscuk.yoldaingilizce.data.Dialogue
 import com.mocuscuk.yoldaingilizce.data.GrammarItem
 import com.mocuscuk.yoldaingilizce.data.GrammarTopic
+import com.mocuscuk.yoldaingilizce.data.Languages
 import com.mocuscuk.yoldaingilizce.data.Scenario
 import com.mocuscuk.yoldaingilizce.data.Word
 import com.mocuscuk.yoldaingilizce.data.WordTopic
@@ -218,7 +219,8 @@ class AiClient(private val context: Context) {
         if (task in AiCredits.LIMITED_TASKS && !creditsLeft()) throw OutOfCredits()
         signIn()
         val summary = runCatching { learner?.invoke() }.getOrNull()
-        val body = if (summary != null) payload + ("learner" to summary) else payload
+        val withLanguage = payload + ("language" to Languages.current.code)
+        val body = if (summary != null) withLanguage + ("learner" to summary) else withLanguage
         val result = withTimeout(timeoutMs) {
             FirebaseFunctions.getInstance(REGION)
                 .getHttpsCallable("tutor")

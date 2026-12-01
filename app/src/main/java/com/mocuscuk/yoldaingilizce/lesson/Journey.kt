@@ -5,6 +5,7 @@ import com.mocuscuk.yoldaingilizce.data.ProgressStore
 import com.mocuscuk.yoldaingilizce.data.Skill
 import com.mocuscuk.yoldaingilizce.data.SkillScores
 import com.mocuscuk.yoldaingilizce.data.TripPlan
+import com.mocuscuk.yoldaingilizce.data.learning
 import com.mocuscuk.yoldaingilizce.data.wordTopic
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
@@ -54,7 +55,7 @@ fun skillName(kind: String): String = when (kind) {
     Skill.VOCAB.name -> "kelime"
     Skill.GRAMMAR.name -> "gramer"
     Skill.LISTENING.name -> "dinleme"
-    Skill.SPEAKING.name -> "Türkçeden İngilizceye konuşma"
+    Skill.SPEAKING.name -> "Türkçeden ${learning.dat} konuşma"
     Skill.COMMUNICATION.name -> "iletişim"
     ERRORS_KIND -> "hata defteri"
     else -> kind.lowercase()

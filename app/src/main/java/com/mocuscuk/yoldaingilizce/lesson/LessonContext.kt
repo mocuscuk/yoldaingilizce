@@ -10,6 +10,7 @@ import com.mocuscuk.yoldaingilizce.audio.Speaker
 import com.mocuscuk.yoldaingilizce.audio.VoiceCommands
 import com.mocuscuk.yoldaingilizce.data.ContentRepository
 import com.mocuscuk.yoldaingilizce.data.EventLog
+import com.mocuscuk.yoldaingilizce.data.Languages
 import com.mocuscuk.yoldaingilizce.data.LearningEvent
 import com.mocuscuk.yoldaingilizce.data.MemoryStore
 import com.mocuscuk.yoldaingilizce.data.ProgressStore
@@ -107,7 +108,7 @@ class LessonContext(
 
     /** Writes one answer to the event log. Never fails. */
     fun log(skill: Skill, kind: String, item: String, ok: Boolean?, topic: String = "") {
-        runCatching { events.log(LearningEvent(System.currentTimeMillis(), skill, kind, item.take(300), ok, topic)) }
+        runCatching { events.log(LearningEvent(System.currentTimeMillis(), skill, kind, item.take(300), ok, topic, Languages.current.code)) }
         if (ok != null && SkillScores.counts(kind)) {
             runCatching { store.update { it.copy(skillRecent = SkillScores.add(it.skillRecent, skill, ok)) } }
         }

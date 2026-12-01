@@ -4,6 +4,7 @@ import com.mocuscuk.yoldaingilizce.audio.Lang
 import com.mocuscuk.yoldaingilizce.data.LEVELS
 import com.mocuscuk.yoldaingilizce.data.PlacementState
 import com.mocuscuk.yoldaingilizce.data.PlacementTrack
+import com.mocuscuk.yoldaingilizce.data.learning
 import kotlin.random.Random
 
 private const val QUESTIONS = 40
@@ -75,7 +76,7 @@ suspend fun LessonContext.placementTest() {
         store.update { it.copy(placement = PlacementState()) }
         tr("Seviye tespit testi. Kırk soru, yaklaşık on beş dakika sürecek. Kelime ve gramer seviyeni ayrı ayrı ölçeceğim.")
         tr(
-            "Bir kelime ve bir anlam, bir İngilizce cümle, ya da bir cümle ve Türkçe anlamını duyacaksın. " +
+            "Bir kelime ve bir anlam, bir ${learning.nameTr} cümle, ya da bir cümle ve Türkçe anlamını duyacaksın. " +
                 "Söylenen doğruysa ileri, yanlışsa geri tuşuna bas."
         )
         howToAnswerPlacement(short = false)

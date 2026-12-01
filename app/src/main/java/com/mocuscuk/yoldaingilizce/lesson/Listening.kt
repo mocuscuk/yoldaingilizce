@@ -5,6 +5,7 @@ import com.mocuscuk.yoldaingilizce.data.Dialogue
 import com.mocuscuk.yoldaingilizce.data.LEVELS
 import com.mocuscuk.yoldaingilizce.data.Progress
 import com.mocuscuk.yoldaingilizce.data.Skill
+import com.mocuscuk.yoldaingilizce.data.learning
 import com.mocuscuk.yoldaingilizce.data.levelIndex
 import kotlinx.coroutines.launch
 
@@ -40,7 +41,7 @@ private fun speed(level: String): Float = when (level) {
 suspend fun LessonContext.listeningRound(dialogues: Int = 4) {
     show("Dinleme", "Seviye ${store.value.listeningLevelOrWord}")
     if (!store.value.listeningHintDone) {
-        tr("Dinleme çalışması. Kısa bir İngilizce konuşma dinleyeceksin, sonra onunla ilgili cümleler söyleyeceğim.")
+        tr("Dinleme çalışması. Kısa bir ${learning.nameTr} konuşma dinleyeceksin, sonra onunla ilgili cümleler söyleyeceğim.")
         tr(
             if (voiceOn) "Cümle doğruysa ileri tuşuna bas ya da doğru de. Yanlışsa geri tuşuna bas ya da yanlış de."
             else "Cümle doğruysa ileri tuşuna, yanlışsa geri tuşuna bas."

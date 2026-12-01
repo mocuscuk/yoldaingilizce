@@ -71,6 +71,7 @@ import com.mocuscuk.yoldaingilizce.data.aiCreditsLeft
 import com.mocuscuk.yoldaingilizce.data.aiSince
 import com.mocuscuk.yoldaingilizce.data.aiToday
 import com.mocuscuk.yoldaingilizce.data.WORD_TOPICS
+import com.mocuscuk.yoldaingilizce.data.learning
 import com.mocuscuk.yoldaingilizce.lesson.Lessons
 import com.mocuscuk.yoldaingilizce.lesson.tripLines
 import com.mocuscuk.yoldaingilizce.playback.Catalog
@@ -691,7 +692,7 @@ private fun SettingsCard(p: Progress, micAllowed: Boolean, onVoiceEnabled: () ->
                         FilterChip(
                             selected = p.wordTopic == topic.id,
                             onClick = { progress.update { it.copy(wordTopic = topic.id) } },
-                            label = { Text(topic.tr.removeSuffix(" İngilizcesi").removeSuffix(" konuşma")) },
+                            label = { Text(topic.tr.removeSuffix(" ${learning.poss}").removeSuffix(" konuşma")) },
                         )
                     }
                 }
@@ -699,7 +700,7 @@ private fun SettingsCard(p: Progress, micAllowed: Boolean, onVoiceEnabled: () ->
             HorizontalDivider(Modifier.padding(horizontal = 16.dp), color = MaterialTheme.colorScheme.outlineVariant)
             SettingRow(
                 title = "Yavaş konuş",
-                subtitle = "İngilizce cümleler daha yavaş okunur",
+                subtitle = "${learning.nameTr} cümleler daha yavaş okunur",
                 checked = p.slow,
             ) { slow -> progress.update { it.copy(slow = slow) } }
             HorizontalDivider(Modifier.padding(horizontal = 16.dp), color = MaterialTheme.colorScheme.outlineVariant)

@@ -5,6 +5,7 @@ import com.mocuscuk.yoldaingilizce.audio.Lang
 import com.mocuscuk.yoldaingilizce.audio.VoiceCommands
 import com.mocuscuk.yoldaingilizce.data.ErrorBook
 import com.mocuscuk.yoldaingilizce.data.Skill
+import com.mocuscuk.yoldaingilizce.data.learning
 import com.mocuscuk.yoldaingilizce.data.wordTopic
 import kotlinx.coroutines.CancellationException
 
@@ -21,7 +22,7 @@ private const val MAX_NOTED_PER_CHAT = 5
  * "stop" / "bitir" = end. Returns false when it can not run here.
  */
 suspend fun LessonContext.chat(): Boolean {
-    show("Serbest sohbet", "İngilizce konuş")
+    show("Serbest sohbet", "${learning.nameTr} konuş")
     if (!ai.configured) {
         tr("Sohbet modu için yapay zekanın bağlı olması gerekiyor. Yolculuk moduna geçiyorum.")
         return false
@@ -34,7 +35,7 @@ suspend fun LessonContext.chat(): Boolean {
         tr("Sohbet modu için mikrofon izni gerekiyor. Araba dururken telefonda uygulamayı açıp sesli cevabı aç. Şimdilik yolculuk moduna geçiyorum.")
         return false
     }
-    tr("Serbest sohbet. Ben İngilizce konuşacağım, sen de İngilizce cevap ver. Hata yaparsan doğrusunu söyleyeceğim.")
+    tr("Serbest sohbet. Ben ${learning.nameTr} konuşacağım, sen de ${learning.nameTr} cevap ver. Hata yaparsan doğrusunu söyleyeceğim.")
     tr("Bitirmek için stop de. İleri tuşu yeni konu açar, geri tuşu son cümlemi tekrarlar.")
 
     val history = mutableListOf<Pair<String, String>>()

@@ -6,6 +6,7 @@ import com.mocuscuk.yoldaingilizce.data.ProgressStore
 import com.mocuscuk.yoldaingilizce.data.Skill
 import com.mocuscuk.yoldaingilizce.data.Word
 import com.mocuscuk.yoldaingilizce.data.WordState
+import com.mocuscuk.yoldaingilizce.data.learning
 import com.mocuscuk.yoldaingilizce.data.levelIndex
 
 /** Days until the next review, by Leitner box. */
@@ -26,10 +27,10 @@ suspend fun LessonContext.vocabRound(size: Int = 15, newWords: Int = 6) {
 suspend fun LessonContext.speakWordsRound(size: Int = 12) {
     wordRound(
         reviewQueue(size),
-        title = "Türkçeden İngilizceye kelime",
+        title = "Türkçeden ${learning.dat} kelime",
         empty = "Henüz çalıştığın kelime yok. Önce kelime turuyla birkaç kelime çalış.",
-        done = "Kelimeler bitti. %d kelimenin İngilizcesini denedin.",
-        doneKnown = "Kelimeler bitti. %d kelimenin İngilizcesini denedin, %d tanesini bildin.",
+        done = "Kelimeler bitti. %d kelimenin ${learning.acc} denedin.",
+        doneKnown = "Kelimeler bitti. %d kelimenin ${learning.acc} denedin, %d tanesini bildin.",
         reverse = { true },
     )
 }
@@ -70,8 +71,8 @@ private suspend fun LessonContext.wordRound(
     }
     if (!store.value.speakHintDone && queue.any(reverse)) {
         tr(
-            if (voiceOn) "Bazı kelimelerin Türkçesini söyleyeceğim. O zaman İngilizcesini sesli söyle, ben kontrol edeyim."
-            else "Bazı kelimelerin Türkçesini söyleyeceğim. İngilizcesini düşün, sonra ben söyleyeceğim."
+            if (voiceOn) "Bazı kelimelerin Türkçesini söyleyeceğim. O zaman ${learning.acc} sesli söyle, ben kontrol edeyim."
+            else "Bazı kelimelerin Türkçesini söyleyeceğim. ${learning.acc} düşün, sonra ben söyleyeceğim."
         )
         store.update { it.copy(speakHintDone = true) }
     }
