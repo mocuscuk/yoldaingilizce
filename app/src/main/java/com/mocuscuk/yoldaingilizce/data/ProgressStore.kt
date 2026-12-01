@@ -38,7 +38,7 @@ class ProgressStore(dir: File) {
         }
     }
 
-    fun reset() = update { Progress(slow = it.slow) }
+    fun reset() = update { Progress(slow = it.slow, answerPauseMs = it.answerPauseMs) }
 
     private fun load(): Progress =
         runCatching { if (file.exists()) json.decodeFromString<Progress>(file.readText()) else null }
