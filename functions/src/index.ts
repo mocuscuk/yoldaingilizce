@@ -10,6 +10,7 @@ import * as logger from "firebase-functions/logger";
 import Anthropic from "@anthropic-ai/sdk";
 import { betaZodOutputFormat } from "@anthropic-ai/sdk/helpers/beta/zod";
 import { z } from "zod";
+import { AsyncLocalStorage } from "node:async_hooks";
 
 const ANTHROPIC_API_KEY = defineSecret("ANTHROPIC_API_KEY");
 const ALLOWED_UIDS = defineString("ALLOWED_UIDS", {
@@ -17,6 +18,28 @@ const ALLOWED_UIDS = defineString("ALLOWED_UIDS", {
 });
 
 const MODEL = "claude-opus-5-5";
+
+/** Dollars per million input and output tokens, to tell the app what each request cost. */
+const PRICES: Record<string, [number, number]> = {
+  "claude-opus-5-5": [4, 20],
+  "claude-opus-5": [5, 25],
+  "claude-opus-4-8": [5, 25],
+  "claude-sonnet-5-5": [2, 10],
+  "claude-sonnet-5": [2, 10],
+};
+
+/** Tokens and dollars spent while answering one call of the app. */
+type Usage = { input: number; output: number; cost: number };
+const spent = new AsyncLocalStorage<Usage>();
+
+function record(model: string, input: number, output: number) {
+  const u = spent.getStore();
+  if (!u) return;
+  const [inPrice, outPrice] = PRICES[model] ?? PRICES[MODEL];
+  u.input += input;
+  u.output += output;
+  u.cost += (input * inPrice + output * outPrice) / 1_000_000;
+}
 const LEVELS = ["A1", "A2", "B1", "B2", "C1"] as const;
 
 const WordBatch = z.object({
@@ -204,28 +227,35 @@ export const tutor = onCall(
     const data = (request.data ?? {}) as Record<string, unknown>;
     const client = new Anthropic({ apiKey: ANTHROPIC_API_KEY.value() });
 
-    switch (data.task) {
-      case "words":
-        return { json: JSON.stringify(await words(client, data)) };
-      case "grammar":
-        return { json: JSON.stringify(await grammar(client, data)) };
-      case "sentences":
-        return { json: JSON.stringify(await sentences(client, data)) };
-      case "check":
-        return { json: JSON.stringify(await check(client, data)) };
-      case "listening":
-        return { json: JSON.stringify(await listening(client, data)) };
-      case "chat":
-        return { json: JSON.stringify(await chat(client, data)) };
-      case "scenario":
-        return { json: JSON.stringify(await scenario(client, data)) };
-      case "scenario_end":
-        return { json: JSON.stringify(await scenarioEnd(client, data)) };
-      default:
-        throw new HttpsError("invalid-argument", "Unknown task.");
-    }
+    const used: Usage = { input: 0, output: 0, cost: 0 };
+    const json = await spent.run(used, () => run(client, data));
+    return { json, usage: used };
   },
 );
+
+/** Runs one task of the app and returns its answer as JSON text. */
+async function run(client: Anthropic, data: Record<string, unknown>): Promise<string> {
+  switch (data.task) {
+    case "words":
+      return JSON.stringify(await words(client, data));
+    case "grammar":
+      return JSON.stringify(await grammar(client, data));
+    case "sentences":
+      return JSON.stringify(await sentences(client, data));
+    case "check":
+      return JSON.stringify(await check(client, data));
+    case "listening":
+      return JSON.stringify(await listening(client, data));
+    case "chat":
+      return JSON.stringify(await chat(client, data));
+    case "scenario":
+      return JSON.stringify(await scenario(client, data));
+    case "scenario_end":
+      return JSON.stringify(await scenarioEnd(client, data));
+    default:
+      throw new HttpsError("invalid-argument", "Unknown task.");
+  }
+}
 
 function level(value: unknown): (typeof LEVELS)[number] {
   return LEVELS.find((l) => l === value) ?? "A1";
@@ -702,6 +732,7 @@ async function ask<T extends z.ZodType>(client: Anthropic, prompt: string, schem
       output_config: { effort: "low", format: betaZodOutputFormat(schema) },
       messages: [{ role: "user", content: prompt }],
     });
+    record(response.model, response.usage.input_tokens, response.usage.output_tokens);
     if (response.stop_reason === "refusal") {
       throw new HttpsError("failed-precondition", "The model declined this request.");
     }

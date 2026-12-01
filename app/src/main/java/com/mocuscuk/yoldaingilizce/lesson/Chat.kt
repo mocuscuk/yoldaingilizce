@@ -8,6 +8,9 @@ import com.mocuscuk.yoldaingilizce.data.Skill
 import com.mocuscuk.yoldaingilizce.data.wordTopic
 import kotlinx.coroutines.CancellationException
 
+/** Said when today's AI credits are used up. Other lessons do not use credits and go on. */
+internal const val OUT_OF_CREDITS = "Bugünkü yapay zeka kredin bitti. Sohbet ve senaryolar yarın yeniden açılacak."
+
 /** At most this many mistakes go into the error notebook per conversation (speech recognition can be wrong). */
 private const val MAX_NOTED_PER_CHAT = 5
 
@@ -21,6 +24,10 @@ suspend fun LessonContext.chat(): Boolean {
     show("Serbest sohbet", "İngilizce konuş")
     if (!ai.configured) {
         tr("Sohbet modu için yapay zekanın bağlı olması gerekiyor. Yolculuk moduna geçiyorum.")
+        return false
+    }
+    if (!ai.creditsLeft()) {
+        tr("$OUT_OF_CREDITS Şimdi yolculuk moduyla devam ediyorum.")
         return false
     }
     if (!voiceOn) {
@@ -105,6 +112,9 @@ private suspend fun LessonContext.askTutor(history: List<Pair<String, String>>):
         )
     } catch (e: CancellationException) {
         throw e
+    } catch (e: AiClient.OutOfCredits) {
+        tr("$OUT_OF_CREDITS Sohbeti burada bırakıyorum.")
+        null
     } catch (e: Exception) {
         android.util.Log.w("Chat", "tutor call failed", e)
         tr("Şu an yapay zekaya ulaşamıyorum, sohbete ara veriyorum.")

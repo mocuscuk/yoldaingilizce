@@ -46,7 +46,7 @@ fun journeyBlocks(): List<JourneyBlock> = listOf(
         if (canBuild()) buildRound(count = 3) else speakWordsRound(size = 6)
     },
     // A short role play; needs the AI and the microphone.
-    JourneyBlock(Skill.COMMUNICATION, available = { ai.configured && voiceOn }) { scenario(short = true) },
+    JourneyBlock(Skill.COMMUNICATION, available = { ai.configured && voiceOn && ai.creditsLeft() }) { scenario(short = true) },
 )
 
 /** Turkish name of a skill (or of the error notebook), for the spoken summary. */

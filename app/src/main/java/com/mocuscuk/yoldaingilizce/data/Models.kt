@@ -221,6 +221,10 @@ data class Progress(
     val skillRecent: Map<String, List<Boolean>> = emptyMap(),
     /** True once [skillRecent] was filled from the event log (answers from before the scores existed). */
     val skillSeeded: Boolean = false,
+    /** AI use per day, oldest first, for the credit meter. See [AiCredits]. */
+    val aiUsage: List<AiDay> = emptyList(),
+    /** Daily AI credits for conversation and role play; 0 means no limit. */
+    val aiDailyLimit: Int = AiCredits.DEFAULT_LIMIT,
 ) {
     /** Grammar level for display; old saves had one level for both. */
     val grammarLevelOrWord: String get() = grammarLevel.ifEmpty { level }
@@ -269,6 +273,8 @@ data class Progress(
         listeningHintDone = listeningHintDone,
         wordTopic = wordTopic,
         lastTrip = lastTrip,
+        aiUsage = aiUsage,
+        aiDailyLimit = aiDailyLimit,
     )
 }
 

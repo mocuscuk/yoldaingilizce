@@ -10,6 +10,7 @@ import com.mocuscuk.yoldaingilizce.data.ProgressStore
 import com.mocuscuk.yoldaingilizce.data.ReportStore
 import com.mocuscuk.yoldaingilizce.data.StudentSummary
 import com.mocuscuk.yoldaingilizce.data.TripTracker
+import com.mocuscuk.yoldaingilizce.data.aiCreditsLeft
 
 class App : Application() {
     lateinit var content: ContentRepository
@@ -41,6 +42,8 @@ class App : Application() {
         reports = ReportStore(filesDir)
         trip = TripTracker(progress, memory)
         ai.learner = { StudentSummary.build(progress.value, memory.value, content.topics).toPayload() }
+        ai.onUsage = { task, cost -> progress.addAiUse(task, cost) }
+        ai.creditsLeft = { progress.value.aiCreditsLeft(ProgressStore.today()) }
         migrateGrammarTopic()
         migrateGrammarStreak()
         runCatching { Migrations.run(filesDir, progress, memory) }
