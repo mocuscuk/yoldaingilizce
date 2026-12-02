@@ -46,6 +46,7 @@ dersi arabaya binince telefondaki **Oynat** tuşuyla başlat, sonra telefonu bı
 
 - **İtalyanca:** Telefonda **Öğrendiğim dil** kartından ya da Android Auto'daki **Dil seç** klasöründen İtalyancaya geçilir. Her dilin seviyesi, kelimeleri, gramer merdiveni ve hata defteri ayrıdır; seri, XP ve raporlar ortaktır. Gramer konuları Türkçe anlatılır, örnekler İtalyanca okunur, mikrofon İtalyanca dinler. İçerik `tools/italian/` altındaki dosyalardan `python3 tools/italian/build.py` ile üretilir ve `python3 tools/check_content.py it` ile kontrol edilir.
 - **İspanyolca:** İtalyanca gibi seçilir (İspanya İspanyolcası, `es-ES`). İçerik `tools/spanish/` altındaki dosyalardan `python3 tools/spanish/build.py` ile üretilir ve `python3 tools/check_content.py es` ile kontrol edilir.
+- **Almanca:** Aynı şekilde seçilir (Almanya Almancası, `de-DE`). İçerik `tools/german/` altındaki dosyalardan `python3 tools/german/build.py` ile üretilir ve `python3 tools/check_content.py de` ile kontrol edilir.
 
 Uygulama yapay zeka olmadan da çalışır (130 kelime ve 120 gramer sorusu içinde gelir).
 
@@ -68,7 +69,7 @@ Android Auto, Play Store dışından yüklenen medya uygulamalarını varsayıla
    Gerekirse Android Auto ayarlarında "Başlatıcıyı özelleştir" bölümünden ekle.
 
 Sesli başlatma: "Hey Google, Yolda Öğren'de gramer çal" ya da "kelime çal", "seviye testi çal", "sohbet çal", "senaryo çal", "seyahat çal", "özet çal", "rapor çal".
-Dil adı söylenirse önce o dile geçer: "İtalyanca çal", "İtalyanca gramer çal", "Yunanca çal", "İspanyolca çal", "İngilizce kelime çal".
+Dil adı söylenirse önce o dile geçer: "İtalyanca çal", "İtalyanca gramer çal", "Yunanca çal", "İspanyolca çal", "Almanca çal", "İngilizce kelime çal".
 Yunanca için telefonda Yunanca ses yüklü olmalı. Yoksa uygulama dil seçiminin altında "Yunanca sesi indir" düğmesi gösterir.
 
 ### 3. Yapay zekayı bağla (Firebase, bir kere yapılır)

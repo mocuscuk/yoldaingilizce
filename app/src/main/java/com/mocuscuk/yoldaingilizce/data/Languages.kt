@@ -53,8 +53,18 @@ object Languages {
         wordPrefix = Regex("^(el|la|los|las|un|una|unos|unas) "),
     )
 
+    /**
+     * German as spoken in Germany. Words are compared in [plain] form, so "tschüss" also
+     * matches "tschuss" and "ß" counts as "ss".
+     */
+    val DE = TargetLanguage(
+        "de", "Almanca", "Almancasını", "Almancası", "Almancaya", Locale.GERMANY, "🇩🇪",
+        endWords = listOf("tschüss", "auf wiedersehen", "ich bin fertig", "das ist alles", "wir sind fertig"),
+        wordPrefix = Regex("^(der|die|das|den|dem|des|ein|eine|einen|einem|einer|eines) "),
+    )
+
     /** Languages with content in the app. New ones are added here with their content folder. */
-    val ALL = listOf(EN, IT, EL, ES)
+    val ALL = listOf(EN, IT, EL, ES, DE)
 
     /**
      * The language a spoken request names ("İtalyanca çal", "italian"), or null.
@@ -67,6 +77,7 @@ object Languages {
             IT.code to listOf("italyanca", "italyan", "italian", "italiano"),
             EL.code to listOf("yunanca", "yunan", "greek", "ελληνικά", "ελληνικα"),
             ES.code to listOf("ispanyolca", "ispanyol", "spanish", "español", "espanol"),
+            DE.code to listOf("almanca", "alman", "german", "deutsch"),
         )
         return ALL.firstOrNull { lang -> names[lang.code].orEmpty().any { it in q } }
     }
