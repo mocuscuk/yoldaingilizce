@@ -1,0 +1,576 @@
+[
+ {
+  "w": "der Kaffee",
+  "tr": "kahve",
+  "ex": "Nach dem Essen trinke ich einen Kaffee.",
+  "tp": "daily",
+  "lv": "A1"
+ },
+ {
+  "w": "das Frühstück",
+  "tr": "kahvaltı",
+  "ex": "Das Frühstück ist um sieben.",
+  "tp": "daily",
+  "lv": "A1"
+ },
+ {
+  "w": "das Abendessen",
+  "tr": "akşam yemeği",
+  "ex": "Das Abendessen ist fertig.",
+  "tp": "daily",
+  "lv": "A1"
+ },
+ {
+  "w": "der Laden",
+  "tr": "dükkân",
+  "ex": "Der Laden schließt um acht.",
+  "tp": "daily",
+  "lv": "A1"
+ },
+ {
+  "w": "kaufen",
+  "tr": "satın almak",
+  "ex": "Ich muss noch Milch kaufen.",
+  "tp": "daily",
+  "lv": "A1"
+ },
+ {
+  "w": "der Bruder",
+  "tr": "erkek kardeş",
+  "ex": "Mein Bruder arbeitet bei einer Bank.",
+  "tp": "daily",
+  "lv": "A1"
+ },
+ {
+  "w": "die Schwester",
+  "tr": "kız kardeş",
+  "ex": "Meine Schwester hat zwei Kinder.",
+  "tp": "daily",
+  "lv": "A1"
+ },
+ {
+  "w": "das Wochenende",
+  "tr": "hafta sonu",
+  "ex": "Am Wochenende bleibe ich zu Hause.",
+  "tp": "daily",
+  "lv": "A1"
+ },
+ {
+  "w": "der Bahnhof",
+  "tr": "tren istasyonu",
+  "ex": "Der Bahnhof ist in der Nähe des Hotels.",
+  "tp": "travel",
+  "lv": "A1"
+ },
+ {
+  "w": "die Fahrkarte",
+  "tr": "bilet",
+  "ex": "Ich möchte eine Fahrkarte nach München.",
+  "tp": "travel",
+  "lv": "A1"
+ },
+ {
+  "w": "das Hotel",
+  "tr": "otel",
+  "ex": "Das Hotel hat einen schönen Blick.",
+  "tp": "travel",
+  "lv": "A1"
+ },
+ {
+  "w": "das Flugzeug",
+  "tr": "uçak",
+  "ex": "Das Flugzeug fliegt um zehn ab.",
+  "tp": "travel",
+  "lv": "A1"
+ },
+ {
+  "w": "der Koffer",
+  "tr": "bavul",
+  "ex": "Mein Koffer ist sehr schwer.",
+  "tp": "travel",
+  "lv": "A1"
+ },
+ {
+  "w": "der Strand",
+  "tr": "plaj",
+  "ex": "Im August fahren wir an den Strand.",
+  "tp": "travel",
+  "lv": "A1"
+ },
+ {
+  "w": "das Büro",
+  "tr": "ofis",
+  "ex": "Ich bin bis fünf im Büro.",
+  "tp": "business",
+  "lv": "A1"
+ },
+ {
+  "w": "der Chef",
+  "tr": "patron, şef",
+  "ex": "Mein Chef ist heute nicht da.",
+  "tp": "business",
+  "lv": "A1"
+ },
+ {
+  "w": "der Kollege",
+  "tr": "iş arkadaşı",
+  "ex": "Mein Kollege kommt aus Polen.",
+  "tp": "business",
+  "lv": "A1"
+ },
+ {
+  "w": "der Termin",
+  "tr": "randevu",
+  "ex": "Ich habe um zehn einen Termin.",
+  "tp": "business",
+  "lv": "A1"
+ },
+ {
+  "w": "der Supermarkt",
+  "tr": "süpermarket",
+  "ex": "Der Supermarkt ist bis zehn geöffnet.",
+  "tp": "daily",
+  "lv": "A2"
+ },
+ {
+  "w": "die Rechnung",
+  "tr": "hesap, fatura",
+  "ex": "Die Rechnung, bitte!",
+  "tp": "daily",
+  "lv": "A2"
+ },
+ {
+  "w": "die Apotheke",
+  "tr": "eczane",
+  "ex": "Die Apotheke ist neben der Post.",
+  "tp": "daily",
+  "lv": "A2"
+ },
+ {
+  "w": "der Arzt",
+  "tr": "doktor",
+  "ex": "Ich muss morgen zum Arzt.",
+  "tp": "daily",
+  "lv": "A2"
+ },
+ {
+  "w": "aufräumen",
+  "tr": "toplamak, düzenlemek",
+  "ex": "Am Samstag räume ich die Wohnung auf.",
+  "tp": "daily",
+  "lv": "A2"
+ },
+ {
+  "w": "die Miete",
+  "tr": "kira",
+  "ex": "Die Miete ist hier sehr hoch.",
+  "tp": "daily",
+  "lv": "A2"
+ },
+ {
+  "w": "das Gepäck",
+  "tr": "bagaj",
+  "ex": "Ihr Gepäck ist schon im Zimmer.",
+  "tp": "travel",
+  "lv": "A2"
+ },
+ {
+  "w": "der Flughafen",
+  "tr": "havalimanı",
+  "ex": "Wie komme ich zum Flughafen?",
+  "tp": "travel",
+  "lv": "A2"
+ },
+ {
+  "w": "die Abfahrt",
+  "tr": "kalkış",
+  "ex": "Die Abfahrt ist um sechs Uhr.",
+  "tp": "travel",
+  "lv": "A2"
+ },
+ {
+  "w": "die Verspätung",
+  "tr": "gecikme",
+  "ex": "Der Zug hat zwanzig Minuten Verspätung.",
+  "tp": "travel",
+  "lv": "A2"
+ },
+ {
+  "w": "das Gleis",
+  "tr": "peron",
+  "ex": "Der Zug fährt von Gleis drei ab.",
+  "tp": "travel",
+  "lv": "A2"
+ },
+ {
+  "w": "umsteigen",
+  "tr": "aktarma yapmak",
+  "ex": "In Frankfurt müssen Sie umsteigen.",
+  "tp": "travel",
+  "lv": "A2"
+ },
+ {
+  "w": "die Sehenswürdigkeit",
+  "tr": "görülecek yer",
+  "ex": "Der Dom ist die bekannteste Sehenswürdigkeit.",
+  "tp": "travel",
+  "lv": "A2"
+ },
+ {
+  "w": "die Reservierung",
+  "tr": "rezervasyon",
+  "ex": "Ich habe eine Reservierung für zwei Personen.",
+  "tp": "travel",
+  "lv": "A2"
+ },
+ {
+  "w": "der Ausweis",
+  "tr": "kimlik",
+  "ex": "Bitte zeigen Sie Ihren Ausweis.",
+  "tp": "travel",
+  "lv": "A2"
+ },
+ {
+  "w": "die Besprechung",
+  "tr": "toplantı",
+  "ex": "Die Besprechung dauert eine Stunde.",
+  "tp": "business",
+  "lv": "A2"
+ },
+ {
+  "w": "die Firma",
+  "tr": "şirket",
+  "ex": "Die Firma hat zweihundert Mitarbeiter.",
+  "tp": "business",
+  "lv": "A2"
+ },
+ {
+  "w": "der Kunde",
+  "tr": "müşteri",
+  "ex": "Der Kunde wartet am Empfang.",
+  "tp": "business",
+  "lv": "A2"
+ },
+ {
+  "w": "die Bewerbung",
+  "tr": "iş başvurusu",
+  "ex": "Ich schreibe eine Bewerbung.",
+  "tp": "business",
+  "lv": "A2"
+ },
+ {
+  "w": "das Gehalt",
+  "tr": "maaş",
+  "ex": "Das Gehalt kommt am Monatsende.",
+  "tp": "business",
+  "lv": "A2"
+ },
+ {
+  "w": "der Lebenslauf",
+  "tr": "özgeçmiş",
+  "ex": "Schicken Sie uns bitte Ihren Lebenslauf.",
+  "tp": "business",
+  "lv": "A2"
+ },
+ {
+  "w": "der Feierabend",
+  "tr": "mesai bitimi",
+  "ex": "Um fünf habe ich Feierabend.",
+  "tp": "business",
+  "lv": "A2"
+ },
+ {
+  "w": "die Abteilung",
+  "tr": "bölüm, departman",
+  "ex": "Sie arbeitet in der Abteilung Marketing.",
+  "tp": "business",
+  "lv": "A2"
+ },
+ {
+  "w": "kündigen",
+  "tr": "istifa etmek; feshetmek",
+  "ex": "Er hat seine Stelle gekündigt.",
+  "tp": "business",
+  "lv": "A2"
+ },
+ {
+  "w": "die Überstunde",
+  "tr": "fazla mesai",
+  "ex": "Diese Woche mache ich viele Überstunden.",
+  "tp": "business",
+  "lv": "A2"
+ },
+ {
+  "w": "der Drucker",
+  "tr": "yazıcı",
+  "ex": "Der Drucker funktioniert schon wieder nicht.",
+  "tp": "business",
+  "lv": "A2"
+ },
+ {
+  "w": "die Nebenkosten",
+  "tr": "aidat ve giderler",
+  "ex": "Die Nebenkosten sind im Winter höher.",
+  "tp": "daily",
+  "lv": "B1"
+ },
+ {
+  "w": "der Vermieter",
+  "tr": "ev sahibi",
+  "ex": "Der Vermieter repariert die Heizung.",
+  "tp": "daily",
+  "lv": "B1"
+ },
+ {
+  "w": "die Mülltrennung",
+  "tr": "çöp ayrıştırma",
+  "ex": "Mülltrennung ist in Deutschland sehr wichtig.",
+  "tp": "daily",
+  "lv": "B1"
+ },
+ {
+  "w": "der Haushalt",
+  "tr": "ev işleri",
+  "ex": "Wir teilen uns die Arbeit im Haushalt.",
+  "tp": "daily",
+  "lv": "B1"
+ },
+ {
+  "w": "die Unterkunft",
+  "tr": "konaklama yeri",
+  "ex": "Wir suchen eine günstige Unterkunft.",
+  "tp": "travel",
+  "lv": "B1"
+ },
+ {
+  "w": "die Rückfahrt",
+  "tr": "dönüş yolculuğu",
+  "ex": "Die Rückfahrt dauerte sechs Stunden.",
+  "tp": "travel",
+  "lv": "B1"
+ },
+ {
+  "w": "der Stau",
+  "tr": "trafik sıkışıklığı",
+  "ex": "Auf der Autobahn war ein langer Stau.",
+  "tp": "travel",
+  "lv": "B1"
+ },
+ {
+  "w": "die Grenze",
+  "tr": "sınır",
+  "ex": "An der Grenze wurden wir kontrolliert.",
+  "tp": "travel",
+  "lv": "B1"
+ },
+ {
+  "w": "die Ermäßigung",
+  "tr": "indirim",
+  "ex": "Studenten bekommen eine Ermäßigung.",
+  "tp": "travel",
+  "lv": "B1"
+ },
+ {
+  "w": "die Sitzung",
+  "tr": "oturum, toplantı",
+  "ex": "Die Sitzung wurde auf morgen verschoben.",
+  "tp": "business",
+  "lv": "B1"
+ },
+ {
+  "w": "der Vertrag",
+  "tr": "sözleşme",
+  "ex": "Ich habe den Vertrag unterschrieben.",
+  "tp": "business",
+  "lv": "B1"
+ },
+ {
+  "w": "die Frist",
+  "tr": "süre, son tarih",
+  "ex": "Die Frist endet am Freitag.",
+  "tp": "business",
+  "lv": "B1"
+ },
+ {
+  "w": "der Auftrag",
+  "tr": "sipariş, görev",
+  "ex": "Wir haben einen großen Auftrag bekommen.",
+  "tp": "business",
+  "lv": "B1"
+ },
+ {
+  "w": "das Vorstellungsgespräch",
+  "tr": "iş görüşmesi",
+  "ex": "Morgen habe ich ein Vorstellungsgespräch.",
+  "tp": "business",
+  "lv": "B1"
+ },
+ {
+  "w": "die Probezeit",
+  "tr": "deneme süresi",
+  "ex": "Die Probezeit dauert sechs Monate.",
+  "tp": "business",
+  "lv": "B1"
+ },
+ {
+  "w": "der Urlaubsantrag",
+  "tr": "izin dilekçesi",
+  "ex": "Ich habe meinen Urlaubsantrag abgegeben.",
+  "tp": "business",
+  "lv": "B1"
+ },
+ {
+  "w": "die Steuererklärung",
+  "tr": "vergi beyannamesi",
+  "ex": "Ich muss noch meine Steuererklärung machen.",
+  "tp": "daily",
+  "lv": "B2"
+ },
+ {
+  "w": "die Kündigungsfrist",
+  "tr": "fesih süresi",
+  "ex": "Die Kündigungsfrist beträgt drei Monate.",
+  "tp": "daily",
+  "lv": "B2"
+ },
+ {
+  "w": "die Versicherung",
+  "tr": "sigorta",
+  "ex": "Die Versicherung bezahlt den Schaden.",
+  "tp": "daily",
+  "lv": "B2"
+ },
+ {
+  "w": "die Pauschalreise",
+  "tr": "paket tur",
+  "ex": "Wir haben eine Pauschalreise gebucht.",
+  "tp": "travel",
+  "lv": "B2"
+ },
+ {
+  "w": "die Stornierung",
+  "tr": "iptal",
+  "ex": "Eine Stornierung ist bis gestern kostenlos.",
+  "tp": "travel",
+  "lv": "B2"
+ },
+ {
+  "w": "der Anschlusszug",
+  "tr": "aktarma treni",
+  "ex": "Ich habe meinen Anschlusszug verpasst.",
+  "tp": "travel",
+  "lv": "B2"
+ },
+ {
+  "w": "die Umleitung",
+  "tr": "trafik yönlendirmesi",
+  "ex": "Wegen der Baustelle gibt es eine Umleitung.",
+  "tp": "travel",
+  "lv": "B2"
+ },
+ {
+  "w": "der Umsatz",
+  "tr": "ciro",
+  "ex": "Der Umsatz ist um zehn Prozent gestiegen.",
+  "tp": "business",
+  "lv": "B2"
+ },
+ {
+  "w": "die Verhandlung",
+  "tr": "müzakere",
+  "ex": "Die Verhandlungen laufen noch.",
+  "tp": "business",
+  "lv": "B2"
+ },
+ {
+  "w": "der Lieferant",
+  "tr": "tedarikçi",
+  "ex": "Wir suchen einen neuen Lieferanten.",
+  "tp": "business",
+  "lv": "B2"
+ },
+ {
+  "w": "die Beförderung",
+  "tr": "terfi",
+  "ex": "Sie hat eine Beförderung bekommen.",
+  "tp": "business",
+  "lv": "B2"
+ },
+ {
+  "w": "das Angebot",
+  "tr": "teklif",
+  "ex": "Wir schicken Ihnen bis morgen ein Angebot.",
+  "tp": "business",
+  "lv": "B2"
+ },
+ {
+  "w": "die Behörde",
+  "tr": "resmi daire",
+  "ex": "Ich muss noch zur Behörde gehen.",
+  "tp": "daily",
+  "lv": "C1"
+ },
+ {
+  "w": "der Antrag",
+  "tr": "başvuru, dilekçe",
+  "ex": "Der Antrag muss persönlich gestellt werden.",
+  "tp": "daily",
+  "lv": "C1"
+ },
+ {
+  "w": "die Aufenthaltserlaubnis",
+  "tr": "oturma izni",
+  "ex": "Meine Aufenthaltserlaubnis wurde verlängert.",
+  "tp": "travel",
+  "lv": "C1"
+ },
+ {
+  "w": "die Reisewarnung",
+  "tr": "seyahat uyarısı",
+  "ex": "Für die Region gilt eine Reisewarnung.",
+  "tp": "travel",
+  "lv": "C1"
+ },
+ {
+  "w": "die Geschäftsführung",
+  "tr": "yönetim",
+  "ex": "Die Geschäftsführung hat neue Ziele festgelegt.",
+  "tp": "business",
+  "lv": "C1"
+ },
+ {
+  "w": "die Zielvereinbarung",
+  "tr": "hedef anlaşması",
+  "ex": "Wir besprechen die Zielvereinbarung im Januar.",
+  "tp": "business",
+  "lv": "C1"
+ },
+ {
+  "w": "der Wettbewerb",
+  "tr": "rekabet",
+  "ex": "Der Wettbewerb in der Branche ist hart.",
+  "tp": "business",
+  "lv": "C1"
+ },
+ {
+  "w": "die Haftung",
+  "tr": "sorumluluk, yükümlülük",
+  "ex": "Für Schäden übernehmen wir keine Haftung.",
+  "tp": "business",
+  "lv": "C1"
+ },
+ {
+  "w": "die Kennzahl",
+  "tr": "temel gösterge",
+  "ex": "Die wichtigsten Kennzahlen sind gestiegen.",
+  "tp": "business",
+  "lv": "C1"
+ },
+ {
+  "w": "die Fortbildung",
+  "tr": "meslek içi eğitim",
+  "ex": "Die Firma bezahlt die Fortbildung.",
+  "tp": "business",
+  "lv": "C1"
+ }
+]

@@ -1,0 +1,542 @@
+[
+ {
+  "lv": "A1",
+  "en": "Ich habe zwei Brüder.",
+  "tr": "İki erkek kardeşim var.",
+  "wrong": [
+   "İki kız kardeşim var.",
+   "İki erkek kardeşi var."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Der Laden öffnet um neun.",
+  "tr": "Dükkân dokuzda açılıyor.",
+  "wrong": [
+   "Dükkân dokuzda kapanıyor.",
+   "Dükkân onda açılıyor."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Ich mag keinen Tee.",
+  "tr": "Çayı sevmem.",
+  "wrong": [
+   "Kahveyi sevmem.",
+   "Çayı çok severim."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Meine Mutter wohnt in Hamburg.",
+  "tr": "Annem Hamburg'da yaşıyor.",
+  "wrong": [
+   "Babam Hamburg'da yaşıyor.",
+   "Annem Hamburg'a gidiyor."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Wir kommen zu spät.",
+  "tr": "Geç kalıyoruz.",
+  "wrong": [
+   "Erken geliyoruz.",
+   "Onlar geç kalıyor."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Das Zimmer ist klein.",
+  "tr": "Oda küçük.",
+  "wrong": [
+   "Oda büyük.",
+   "Ev küçük."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Ich nehme den Zug um acht.",
+  "tr": "Saat sekiz trenine biniyorum.",
+  "wrong": [
+   "Saat sekiz otobüsüne biniyorum.",
+   "Saat dokuz trenine biniyorum."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Hast du Hunger?",
+  "tr": "Aç mısın?",
+  "wrong": [
+   "Susadın mı?",
+   "Yorgun musun?"
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Hier in der Nähe ist ein Café.",
+  "tr": "Yakında bir kafe var.",
+  "wrong": [
+   "Yakında kafe yok.",
+   "Uzakta bir kafe var."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Heute ist es kalt.",
+  "tr": "Bugün hava soğuk.",
+  "wrong": [
+   "Bugün hava sıcak.",
+   "Yarın hava soğuk."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Ich arbeite in einem Büro.",
+  "tr": "Bir ofiste çalışıyorum.",
+  "wrong": [
+   "Bir bankada çalışıyorum.",
+   "Bir ofiste çalışıyor."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Morgen arbeite ich nicht.",
+  "tr": "Yarın çalışmıyorum.",
+  "wrong": [
+   "Bugün çalışmıyorum.",
+   "Yarın çalışıyorum."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Ich bin gestern spät nach Hause gekommen.",
+  "tr": "Dün eve geç geldim.",
+  "wrong": [
+   "Dün eve erken geldim.",
+   "Bugün eve geç geleceğim."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Der Zug hat zehn Minuten Verspätung.",
+  "tr": "Trenin on dakika gecikmesi var.",
+  "wrong": [
+   "Tren on dakika erken geldi.",
+   "Otobüsün on dakika gecikmesi var."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Kannst du mir bitte helfen?",
+  "tr": "Bana yardım edebilir misin?",
+  "wrong": [
+   "Sana yardım edebilir miyim?",
+   "Bana yardım etti mi?"
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Wir haben letzte Woche ein Auto gekauft.",
+  "tr": "Geçen hafta bir araba aldık.",
+  "wrong": [
+   "Geçen hafta bir araba sattık.",
+   "Gelecek hafta bir araba alacağız."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Das Kleid gefällt mir nicht.",
+  "tr": "Elbiseyi beğenmedim.",
+  "wrong": [
+   "Elbiseyi çok beğendim.",
+   "Elbise bana olmadı."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Ich muss morgen früh aufstehen.",
+  "tr": "Yarın erken kalkmam gerekiyor.",
+  "wrong": [
+   "Bugün erken kalktım.",
+   "Yarın geç kalkabilirim."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Wenn es regnet, bleiben wir zu Hause.",
+  "tr": "Yağmur yağarsa evde kalırız.",
+  "wrong": [
+   "Yağmur yağdığı için evde kaldık.",
+   "Yağmur yağsa da dışarı çıkarız."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Mein Bruder ist älter als ich.",
+  "tr": "Ağabeyim benden büyük.",
+  "wrong": [
+   "Kardeşim benden küçük.",
+   "Ağabeyim benden uzun."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Hier darf man nicht parken.",
+  "tr": "Buraya park etmek yasak.",
+  "wrong": [
+   "Buraya park edebilirsin.",
+   "Burada park yeri yok."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Ich freue mich auf das Wochenende.",
+  "tr": "Hafta sonunu dört gözle bekliyorum.",
+  "wrong": [
+   "Hafta sonu çok güzeldi.",
+   "Hafta sonu çalışmam gerekiyor."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Die Apotheke ist neben der Bank.",
+  "tr": "Eczane bankanın yanında.",
+  "wrong": [
+   "Eczane bankanın karşısında.",
+   "Banka eczanenin içinde."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Ich habe meinen Schlüssel vergessen.",
+  "tr": "Anahtarımı unuttum.",
+  "wrong": [
+   "Anahtarımı kaybettim.",
+   "Anahtarımı buldum."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Als ich ankam, war der Zug schon weg.",
+  "tr": "Vardığımda tren çoktan gitmişti.",
+  "wrong": [
+   "Vardığımda tren henüz gelmemişti.",
+   "Treni son anda yakaladım."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Ich würde gern in einer größeren Stadt wohnen.",
+  "tr": "Daha büyük bir şehirde yaşamak isterdim.",
+  "wrong": [
+   "Daha büyük bir şehirde yaşıyorum.",
+   "Daha küçük bir şehirde yaşamak isterdim."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Obwohl er müde war, hat er weitergearbeitet.",
+  "tr": "Yorgun olmasına rağmen çalışmaya devam etti.",
+  "wrong": [
+   "Yorgun olduğu için çalışmayı bıraktı.",
+   "Yorgun değildi ama çalışmadı."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Die Brücke wurde letztes Jahr gebaut.",
+  "tr": "Köprü geçen yıl inşa edildi.",
+  "wrong": [
+   "Köprü gelecek yıl inşa edilecek.",
+   "Köprü geçen yıl yıkıldı."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Wenn ich mehr Zeit hätte, würde ich Gitarre lernen.",
+  "tr": "Daha çok zamanım olsa gitar öğrenirdim.",
+  "wrong": [
+   "Daha çok zamanım olduğu için gitar öğreniyorum.",
+   "Gitar öğrenmek için hiç zamanım yok."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Er ist der Mann, der neben uns wohnt.",
+  "tr": "Yanımızda oturan adam o.",
+  "wrong": [
+   "Yanımızda oturan kadın o.",
+   "Bizimle yaşayan adam o."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Ich habe vergessen, dich anzurufen.",
+  "tr": "Seni aramayı unuttum.",
+  "wrong": [
+   "Seni aramayı unutmadım.",
+   "Beni aramayı unuttun."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Wir mussten zwei Stunden warten.",
+  "tr": "İki saat beklemek zorunda kaldık.",
+  "wrong": [
+   "İki saat beklemek zorunda değildik.",
+   "İki dakika bekledik."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Nachdem sie gegessen hatte, ging sie spazieren.",
+  "tr": "Yemek yedikten sonra yürüyüşe çıktı.",
+  "wrong": [
+   "Yürüyüşten sonra yemek yedi.",
+   "Yemek yemeden önce yürüyüşe çıktı."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Ich weiß nicht, ob er heute kommt.",
+  "tr": "Bugün gelip gelmeyeceğini bilmiyorum.",
+  "wrong": [
+   "Bugün geleceğini biliyorum.",
+   "Dün gelip gelmediğini bilmiyorum."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Wegen des Streiks fahren keine Busse.",
+  "tr": "Grev yüzünden otobüs çalışmıyor.",
+  "wrong": [
+   "Grev olmasına rağmen otobüsler çalışıyor.",
+   "Kar yüzünden otobüs çalışmıyor."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Er lernt Deutsch, um in Berlin zu studieren.",
+  "tr": "Berlin'de okumak için Almanca öğreniyor.",
+  "wrong": [
+   "Berlin'de çalışmak için Almanca öğreniyor.",
+   "Berlin'de okuduğu için Almanca biliyor."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Das Problem muss so schnell wie möglich gelöst werden.",
+  "tr": "Sorun olabildiğince çabuk çözülmeli.",
+  "wrong": [
+   "Sorun çoktan çözüldü.",
+   "Sorun çözülemez."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Wenn ich das gewusst hätte, wäre ich gekommen.",
+  "tr": "Bunu bilseydim gelirdim.",
+  "wrong": [
+   "Bunu bildiğim için geldim.",
+   "Bunu bilsem bile gelmezdim."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Der Minister sagte, die Lage sei ernst.",
+  "tr": "Bakan durumun ciddi olduğunu söyledi.",
+  "wrong": [
+   "Bakan durumun ciddi olmadığını söyledi.",
+   "Bakan durumu ciddiye almadı."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Er tut so, als ob er nichts wüsste.",
+  "tr": "Hiçbir şey bilmiyormuş gibi davranıyor.",
+  "wrong": [
+   "Gerçekten hiçbir şey bilmiyor.",
+   "Her şeyi biliyormuş gibi davranıyor."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Je länger ich warte, desto nervöser werde ich.",
+  "tr": "Ne kadar uzun beklersem o kadar sinirleniyorum.",
+  "wrong": [
+   "Beklerken sakinleşiyorum.",
+   "Uzun beklemeyi severim."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Ich habe mir die Haare schneiden lassen.",
+  "tr": "Saçlarımı kestirdim.",
+  "wrong": [
+   "Saçlarımı kendim kestim.",
+   "Saçlarımı uzatıyorum."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Er soll sehr reich sein.",
+  "tr": "Çok zenginmiş, öyle diyorlar.",
+  "wrong": [
+   "Çok zengin olmak istiyor.",
+   "Çok zengin olmalı, eminim."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Du brauchst nicht mitzukommen.",
+  "tr": "Gelmene gerek yok.",
+  "wrong": [
+   "Gelmen gerekiyor.",
+   "Gelmen yasak."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Wegen des Staus kam ich eine Stunde zu spät.",
+  "tr": "Trafik yüzünden bir saat geç kaldım.",
+  "wrong": [
+   "Trafiğe rağmen zamanında geldim.",
+   "Bir saat erken geldim."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Die Tür ist schon abgeschlossen.",
+  "tr": "Kapı çoktan kilitli.",
+  "wrong": [
+   "Kapı şimdi kilitleniyor.",
+   "Kapı açık."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Er wird den Zug verpasst haben.",
+  "tr": "Treni kaçırmıştır herhalde.",
+  "wrong": [
+   "Treni kaçıracak.",
+   "Treni yakaladı."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Weder mein Bruder noch meine Schwester war da.",
+  "tr": "Ne ağabeyim ne de kız kardeşim oradaydı.",
+  "wrong": [
+   "Hem ağabeyim hem kız kardeşim oradaydı.",
+   "Sadece kız kardeşim oradaydı."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Nach Abschluss der Bauarbeiten wird die Straße geöffnet.",
+  "tr": "Çalışmalar bitince yol açılacak.",
+  "wrong": [
+   "Çalışmalar nedeniyle yol kapatılacak.",
+   "Yol açıldıktan sonra çalışmalar başlayacak."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Das lässt sich leider nicht mehr ändern.",
+  "tr": "Ne yazık ki artık bu değiştirilemez.",
+  "wrong": [
+   "Bunu hemen değiştirebiliriz.",
+   "Bunu değiştirmek istemiyorum."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Sollten Sie Fragen haben, rufen Sie uns an.",
+  "tr": "Sorunuz olursa bizi arayın.",
+  "wrong": [
+   "Sorularınızı yazılı gönderin.",
+   "Sorunuz olmadığı için aramayın."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Das hätte ich wirklich wissen müssen.",
+  "tr": "Bunu gerçekten bilmem gerekirdi.",
+  "wrong": [
+   "Bunu gerçekten biliyordum.",
+   "Bunu bilmem gerekmiyordu."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Dem Bericht zufolge ist die Lage stabil.",
+  "tr": "Rapora göre durum istikrarlı.",
+  "wrong": [
+   "Rapora rağmen durum istikrarsız.",
+   "Rapor durumu açıklamıyor."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Auch wenn es schwer ist, gebe ich nicht auf.",
+  "tr": "Zor olsa bile pes etmiyorum.",
+  "wrong": [
+   "Zor olduğu için pes ediyorum.",
+   "Hiç zor değil, o yüzden devam ediyorum."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Er war so müde, dass er sofort einschlief.",
+  "tr": "O kadar yorgundu ki hemen uyudu.",
+  "wrong": [
+   "Yorgun olmasına rağmen uyumadı.",
+   "Uyumak için yorgun değildi."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Ich drücke dir die Daumen.",
+  "tr": "Sana şans diliyorum.",
+  "wrong": [
+   "Seninle aynı fikirdeyim.",
+   "Sana kızgınım."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Die Zeit ist zu knapp, als dass wir alles schaffen könnten.",
+  "tr": "Her şeyi yetiştiremeyecek kadar az zaman var.",
+  "wrong": [
+   "Her şeyi yetiştirmek için bolca zaman var.",
+   "Zaman kısa ama her şeyi bitirdik."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Was mich am meisten stört, ist der Lärm.",
+  "tr": "Beni en çok rahatsız eden gürültü.",
+  "wrong": [
+   "Gürültü beni hiç rahatsız etmiyor.",
+   "Beni en çok sevindiren sessizlik."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Am Bahnhof angekommen, rief sie ihre Mutter an.",
+  "tr": "İstasyona varınca annesini aradı.",
+  "wrong": [
+   "İstasyona gitmeden önce annesini aradı.",
+   "Annesi istasyonda onu karşıladı."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Ich kann mir kein neues Auto leisten.",
+  "tr": "Yeni bir arabaya param yetmiyor.",
+  "wrong": [
+   "Yeni bir araba almak istemiyorum.",
+   "Yeni arabamı çok seviyorum."
+  ]
+ }
+]

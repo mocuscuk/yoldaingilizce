@@ -1,0 +1,782 @@
+[
+ {
+  "w": "die Zeit",
+  "tr": "zaman",
+  "ex": "Heute habe ich keine Zeit.",
+  "lv": "A1"
+ },
+ {
+  "w": "das Haus",
+  "tr": "ev",
+  "ex": "Unser Haus ist nicht groß.",
+  "lv": "A1"
+ },
+ {
+  "w": "die Arbeit",
+  "tr": "iş",
+  "ex": "Die Arbeit beginnt um neun.",
+  "lv": "A1"
+ },
+ {
+  "w": "der Tag",
+  "tr": "gün",
+  "ex": "Ich arbeite fünf Tage pro Woche.",
+  "lv": "A1"
+ },
+ {
+  "w": "die Nacht",
+  "tr": "gece",
+  "ex": "Gute Nacht, schlaf gut!",
+  "lv": "A1"
+ },
+ {
+  "w": "der Morgen",
+  "tr": "sabah",
+  "ex": "Am Morgen trinke ich Kaffee.",
+  "lv": "A1"
+ },
+ {
+  "w": "der Freund",
+  "tr": "arkadaş; erkek arkadaş",
+  "ex": "Mein Freund wohnt in Bremen.",
+  "lv": "A1"
+ },
+ {
+  "w": "die Familie",
+  "tr": "aile",
+  "ex": "Meine Familie ist sehr groß.",
+  "lv": "A1"
+ },
+ {
+  "w": "das Wasser",
+  "tr": "su",
+  "ex": "Ein Glas Wasser, bitte.",
+  "lv": "A1"
+ },
+ {
+  "w": "das Brot",
+  "tr": "ekmek",
+  "ex": "Ich kaufe jeden Morgen Brot.",
+  "lv": "A1"
+ },
+ {
+  "w": "die Straße",
+  "tr": "sokak, cadde",
+  "ex": "Die Straße ist sehr lang.",
+  "lv": "A1"
+ },
+ {
+  "w": "die Stadt",
+  "tr": "şehir",
+  "ex": "Hamburg ist eine schöne Stadt.",
+  "lv": "A1"
+ },
+ {
+  "w": "das Auto",
+  "tr": "araba",
+  "ex": "Ich fahre mit dem Auto zur Arbeit.",
+  "lv": "A1"
+ },
+ {
+  "w": "der Zug",
+  "tr": "tren",
+  "ex": "Der Zug kommt um acht.",
+  "lv": "A1"
+ },
+ {
+  "w": "das Kind",
+  "tr": "çocuk",
+  "ex": "Das Kind schläft schon.",
+  "lv": "A1"
+ },
+ {
+  "w": "die Frau",
+  "tr": "kadın; eş",
+  "ex": "Die Frau dort ist meine Nachbarin.",
+  "lv": "A1"
+ },
+ {
+  "w": "der Mann",
+  "tr": "adam; koca",
+  "ex": "Der Mann im Café ist mein Onkel.",
+  "lv": "A1"
+ },
+ {
+  "w": "der Name",
+  "tr": "isim, ad",
+  "ex": "Wie ist Ihr Name?",
+  "lv": "A1"
+ },
+ {
+  "w": "das Zimmer",
+  "tr": "oda",
+  "ex": "Das Zimmer ist klein, aber sauber.",
+  "lv": "A1"
+ },
+ {
+  "w": "die Tür",
+  "tr": "kapı",
+  "ex": "Mach bitte die Tür zu.",
+  "lv": "A1"
+ },
+ {
+  "w": "groß",
+  "tr": "büyük",
+  "ex": "Wir haben einen großen Garten.",
+  "lv": "A1"
+ },
+ {
+  "w": "klein",
+  "tr": "küçük",
+  "ex": "Ich habe ein kleines Auto.",
+  "lv": "A1"
+ },
+ {
+  "w": "neu",
+  "tr": "yeni",
+  "ex": "Mein Handy ist neu.",
+  "lv": "A1"
+ },
+ {
+  "w": "schön",
+  "tr": "güzel",
+  "ex": "Was für ein schöner Tag!",
+  "lv": "A1"
+ },
+ {
+  "w": "gut",
+  "tr": "iyi",
+  "ex": "Das Essen ist sehr gut.",
+  "lv": "A1"
+ },
+ {
+  "w": "heiß",
+  "tr": "sıcak",
+  "ex": "Der Tee ist zu heiß.",
+  "lv": "A1"
+ },
+ {
+  "w": "kalt",
+  "tr": "soğuk",
+  "ex": "Im Winter ist es sehr kalt.",
+  "lv": "A1"
+ },
+ {
+  "w": "müde",
+  "tr": "yorgun",
+  "ex": "Heute Abend bin ich sehr müde.",
+  "lv": "A1"
+ },
+ {
+  "w": "sprechen",
+  "tr": "konuşmak",
+  "ex": "Ich spreche ein bisschen Deutsch.",
+  "lv": "A1"
+ },
+ {
+  "w": "essen",
+  "tr": "yemek yemek",
+  "ex": "Wir essen heute zu Hause.",
+  "lv": "A1"
+ },
+ {
+  "w": "trinken",
+  "tr": "içmek",
+  "ex": "Möchtest du etwas trinken?",
+  "lv": "A1"
+ },
+ {
+  "w": "gehen",
+  "tr": "gitmek, yürümek",
+  "ex": "Morgen gehe ich zum Arzt.",
+  "lv": "A1"
+ },
+ {
+  "w": "kommen",
+  "tr": "gelmek",
+  "ex": "Kommst du mit ins Kino?",
+  "lv": "A1"
+ },
+ {
+  "w": "machen",
+  "tr": "yapmak",
+  "ex": "Was machst du am Wochenende?",
+  "lv": "A1"
+ },
+ {
+  "w": "nehmen",
+  "tr": "almak",
+  "ex": "Ich nehme den Bus.",
+  "lv": "A1"
+ },
+ {
+  "w": "wohnen",
+  "tr": "oturmak, yaşamak",
+  "ex": "Ich wohne in einer kleinen Wohnung.",
+  "lv": "A1"
+ },
+ {
+  "w": "heute",
+  "tr": "bugün",
+  "ex": "Heute arbeite ich bis sechs.",
+  "lv": "A1"
+ },
+ {
+  "w": "morgen",
+  "tr": "yarın",
+  "ex": "Morgen fahre ich nach Köln.",
+  "lv": "A1"
+ },
+ {
+  "w": "immer",
+  "tr": "her zaman",
+  "ex": "Ich komme immer zu spät.",
+  "lv": "A1"
+ },
+ {
+  "w": "viel",
+  "tr": "çok",
+  "ex": "Ich habe viel Arbeit.",
+  "lv": "A1"
+ },
+ {
+  "w": "die Wohnung",
+  "tr": "daire, ev",
+  "ex": "Wir suchen eine größere Wohnung.",
+  "lv": "A2"
+ },
+ {
+  "w": "der Schlüssel",
+  "tr": "anahtar",
+  "ex": "Ich finde meinen Schlüssel nicht.",
+  "lv": "A2"
+ },
+ {
+  "w": "das Geld",
+  "tr": "para",
+  "ex": "Ich habe kein Geld dabei.",
+  "lv": "A2"
+ },
+ {
+  "w": "die Woche",
+  "tr": "hafta",
+  "ex": "Nächste Woche habe ich Urlaub.",
+  "lv": "A2"
+ },
+ {
+  "w": "das Wetter",
+  "tr": "hava",
+  "ex": "Wie ist das Wetter heute?",
+  "lv": "A2"
+ },
+ {
+  "w": "der Regen",
+  "tr": "yağmur",
+  "ex": "Bei Regen bleiben wir zu Hause.",
+  "lv": "A2"
+ },
+ {
+  "w": "der Nachbar",
+  "tr": "komşu",
+  "ex": "Unser Nachbar ist sehr freundlich.",
+  "lv": "A2"
+ },
+ {
+  "w": "die Gesundheit",
+  "tr": "sağlık",
+  "ex": "Gesundheit ist das Wichtigste.",
+  "lv": "A2"
+ },
+ {
+  "w": "die Erkältung",
+  "tr": "soğuk algınlığı",
+  "ex": "Ich habe eine starke Erkältung.",
+  "lv": "A2"
+ },
+ {
+  "w": "das Geschenk",
+  "tr": "hediye",
+  "ex": "Das Geschenk ist für meine Mutter.",
+  "lv": "A2"
+ },
+ {
+  "w": "die Ecke",
+  "tr": "köşe",
+  "ex": "Die Bäckerei ist gleich um die Ecke.",
+  "lv": "A2"
+ },
+ {
+  "w": "die Ampel",
+  "tr": "trafik ışığı",
+  "ex": "An der Ampel musst du links abbiegen.",
+  "lv": "A2"
+ },
+ {
+  "w": "der Unterricht",
+  "tr": "ders",
+  "ex": "Der Unterricht beginnt um acht.",
+  "lv": "A2"
+ },
+ {
+  "w": "die Prüfung",
+  "tr": "sınav",
+  "ex": "Morgen habe ich eine Prüfung.",
+  "lv": "A2"
+ },
+ {
+  "w": "vergessen",
+  "tr": "unutmak",
+  "ex": "Ich habe seinen Namen vergessen.",
+  "lv": "A2"
+ },
+ {
+  "w": "verstehen",
+  "tr": "anlamak",
+  "ex": "Ich verstehe dich nicht gut.",
+  "lv": "A2"
+ },
+ {
+  "w": "anrufen",
+  "tr": "telefon etmek",
+  "ex": "Ruf mich heute Abend an.",
+  "lv": "A2"
+ },
+ {
+  "w": "bezahlen",
+  "tr": "ödemek",
+  "ex": "Kann ich mit Karte bezahlen?",
+  "lv": "A2"
+ },
+ {
+  "w": "bekommen",
+  "tr": "almak, elde etmek",
+  "ex": "Ich habe eine E-Mail bekommen.",
+  "lv": "A2"
+ },
+ {
+  "w": "suchen",
+  "tr": "aramak",
+  "ex": "Wir suchen einen Parkplatz.",
+  "lv": "A2"
+ },
+ {
+  "w": "warten",
+  "tr": "beklemek",
+  "ex": "Ich warte auf den Bus.",
+  "lv": "A2"
+ },
+ {
+  "w": "zufrieden",
+  "tr": "memnun",
+  "ex": "Bist du mit dem Hotel zufrieden?",
+  "lv": "A2"
+ },
+ {
+  "w": "billig",
+  "tr": "ucuz",
+  "ex": "Das Obst auf dem Markt ist billig.",
+  "lv": "A2"
+ },
+ {
+  "w": "teuer",
+  "tr": "pahalı",
+  "ex": "Das Restaurant ist zu teuer.",
+  "lv": "A2"
+ },
+ {
+  "w": "pünktlich",
+  "tr": "dakik, zamanında",
+  "ex": "Der Zug ist heute pünktlich.",
+  "lv": "A2"
+ },
+ {
+  "w": "krank",
+  "tr": "hasta",
+  "ex": "Meine Tochter ist krank.",
+  "lv": "A2"
+ },
+ {
+  "w": "leicht",
+  "tr": "kolay; hafif",
+  "ex": "Die Aufgabe ist ganz leicht.",
+  "lv": "A2"
+ },
+ {
+  "w": "schwer",
+  "tr": "zor; ağır",
+  "ex": "Der Koffer ist sehr schwer.",
+  "lv": "A2"
+ },
+ {
+  "w": "früher",
+  "tr": "eskiden",
+  "ex": "Früher habe ich in Ankara gewohnt.",
+  "lv": "A2"
+ },
+ {
+  "w": "bald",
+  "tr": "yakında",
+  "ex": "Wir sehen uns bald.",
+  "lv": "A2"
+ },
+ {
+  "w": "die Erfahrung",
+  "tr": "deneyim",
+  "ex": "Sie hat viel Erfahrung im Verkauf.",
+  "lv": "B1"
+ },
+ {
+  "w": "die Meinung",
+  "tr": "fikir, görüş",
+  "ex": "Meiner Meinung nach hast du recht.",
+  "lv": "B1"
+ },
+ {
+  "w": "der Vorteil",
+  "tr": "avantaj",
+  "ex": "Das hat viele Vorteile.",
+  "lv": "B1"
+ },
+ {
+  "w": "der Nachteil",
+  "tr": "dezavantaj",
+  "ex": "Der Nachteil ist der lange Weg.",
+  "lv": "B1"
+ },
+ {
+  "w": "die Umwelt",
+  "tr": "çevre",
+  "ex": "Wir müssen die Umwelt schützen.",
+  "lv": "B1"
+ },
+ {
+  "w": "die Entscheidung",
+  "tr": "karar",
+  "ex": "Das war eine schwere Entscheidung.",
+  "lv": "B1"
+ },
+ {
+  "w": "die Möglichkeit",
+  "tr": "imkân, olasılık",
+  "ex": "Es gibt keine andere Möglichkeit.",
+  "lv": "B1"
+ },
+ {
+  "w": "der Unterschied",
+  "tr": "fark",
+  "ex": "Ich sehe keinen Unterschied.",
+  "lv": "B1"
+ },
+ {
+  "w": "die Ausbildung",
+  "tr": "meslek eğitimi",
+  "ex": "Er macht eine Ausbildung als Koch.",
+  "lv": "B1"
+ },
+ {
+  "w": "die Gewohnheit",
+  "tr": "alışkanlık",
+  "ex": "Das ist eine schlechte Gewohnheit.",
+  "lv": "B1"
+ },
+ {
+  "w": "sich erinnern",
+  "tr": "hatırlamak",
+  "ex": "Ich erinnere mich gut an den Tag.",
+  "lv": "B1"
+ },
+ {
+  "w": "sich entscheiden",
+  "tr": "karar vermek",
+  "ex": "Ich kann mich nicht entscheiden.",
+  "lv": "B1"
+ },
+ {
+  "w": "vorschlagen",
+  "tr": "önermek",
+  "ex": "Ich schlage vor, dass wir früher anfangen.",
+  "lv": "B1"
+ },
+ {
+  "w": "erreichen",
+  "tr": "ulaşmak, yetişmek",
+  "ex": "Wir haben den Zug noch erreicht.",
+  "lv": "B1"
+ },
+ {
+  "w": "vermeiden",
+  "tr": "kaçınmak",
+  "ex": "Ich versuche, Zucker zu vermeiden.",
+  "lv": "B1"
+ },
+ {
+  "w": "unterstützen",
+  "tr": "desteklemek",
+  "ex": "Meine Eltern unterstützen mich sehr.",
+  "lv": "B1"
+ },
+ {
+  "w": "ehrlich",
+  "tr": "dürüst",
+  "ex": "Sei bitte ehrlich zu mir.",
+  "lv": "B1"
+ },
+ {
+  "w": "wahrscheinlich",
+  "tr": "muhtemelen",
+  "ex": "Er kommt wahrscheinlich später.",
+  "lv": "B1"
+ },
+ {
+  "w": "eigentlich",
+  "tr": "aslında",
+  "ex": "Eigentlich wollte ich heute zu Hause bleiben.",
+  "lv": "B1"
+ },
+ {
+  "w": "trotzdem",
+  "tr": "yine de",
+  "ex": "Es war kalt, trotzdem sind wir geschwommen.",
+  "lv": "B1"
+ },
+ {
+  "w": "die Voraussetzung",
+  "tr": "ön koşul",
+  "ex": "Gute Deutschkenntnisse sind eine Voraussetzung.",
+  "lv": "B2"
+ },
+ {
+  "w": "die Herausforderung",
+  "tr": "zorluk, meydan okuma",
+  "ex": "Der neue Job ist eine große Herausforderung.",
+  "lv": "B2"
+ },
+ {
+  "w": "die Auswirkung",
+  "tr": "etki, sonuç",
+  "ex": "Die Auswirkungen der Krise sind spürbar.",
+  "lv": "B2"
+ },
+ {
+  "w": "die Ursache",
+  "tr": "neden, sebep",
+  "ex": "Die Ursache des Unfalls ist unklar.",
+  "lv": "B2"
+ },
+ {
+  "w": "der Zusammenhang",
+  "tr": "bağlantı, ilişki",
+  "ex": "Ich sehe keinen Zusammenhang.",
+  "lv": "B2"
+ },
+ {
+  "w": "die Verantwortung",
+  "tr": "sorumluluk",
+  "ex": "Er übernimmt die volle Verantwortung.",
+  "lv": "B2"
+ },
+ {
+  "w": "der Eindruck",
+  "tr": "izlenim",
+  "ex": "Ich habe den Eindruck, dass er lügt.",
+  "lv": "B2"
+ },
+ {
+  "w": "die Gesellschaft",
+  "tr": "toplum; şirket",
+  "ex": "Die Gesellschaft verändert sich schnell.",
+  "lv": "B2"
+ },
+ {
+  "w": "der Fortschritt",
+  "tr": "ilerleme",
+  "ex": "Du machst große Fortschritte.",
+  "lv": "B2"
+ },
+ {
+  "w": "die Lösung",
+  "tr": "çözüm",
+  "ex": "Wir haben endlich eine Lösung gefunden.",
+  "lv": "B2"
+ },
+ {
+  "w": "berücksichtigen",
+  "tr": "dikkate almak",
+  "ex": "Bitte berücksichtigen Sie meine Wünsche.",
+  "lv": "B2"
+ },
+ {
+  "w": "beeinflussen",
+  "tr": "etkilemek",
+  "ex": "Das Wetter beeinflusst meine Laune.",
+  "lv": "B2"
+ },
+ {
+  "w": "sich beschweren",
+  "tr": "şikâyet etmek",
+  "ex": "Die Nachbarn haben sich über den Lärm beschwert.",
+  "lv": "B2"
+ },
+ {
+  "w": "verzichten",
+  "tr": "vazgeçmek",
+  "ex": "Ich verzichte auf Zucker.",
+  "lv": "B2"
+ },
+ {
+  "w": "überzeugen",
+  "tr": "ikna etmek",
+  "ex": "Seine Argumente haben mich überzeugt.",
+  "lv": "B2"
+ },
+ {
+  "w": "nachhaltig",
+  "tr": "sürdürülebilir",
+  "ex": "Wir sollten nachhaltiger leben.",
+  "lv": "B2"
+ },
+ {
+  "w": "vorsichtig",
+  "tr": "dikkatli",
+  "ex": "Fahr bitte vorsichtig!",
+  "lv": "B2"
+ },
+ {
+  "w": "selbstständig",
+  "tr": "bağımsız; serbest çalışan",
+  "ex": "Sie arbeitet seit Jahren selbstständig.",
+  "lv": "B2"
+ },
+ {
+  "w": "allerdings",
+  "tr": "ancak, gerçi",
+  "ex": "Das Hotel war gut, allerdings etwas laut.",
+  "lv": "B2"
+ },
+ {
+  "w": "ohnehin",
+  "tr": "zaten",
+  "ex": "Ich muss ohnehin in die Stadt.",
+  "lv": "B2"
+ },
+ {
+  "w": "die Nachhaltigkeit",
+  "tr": "sürdürülebilirlik",
+  "ex": "Nachhaltigkeit spielt eine immer größere Rolle.",
+  "lv": "C1"
+ },
+ {
+  "w": "die Gleichberechtigung",
+  "tr": "eşitlik",
+  "ex": "Gleichberechtigung ist im Gesetz verankert.",
+  "lv": "C1"
+ },
+ {
+  "w": "die Wahrnehmung",
+  "tr": "algı",
+  "ex": "Die Wahrnehmung der Realität ist subjektiv.",
+  "lv": "C1"
+ },
+ {
+  "w": "der Widerspruch",
+  "tr": "çelişki; itiraz",
+  "ex": "Seine Aussagen stehen im Widerspruch zueinander.",
+  "lv": "C1"
+ },
+ {
+  "w": "die Abwägung",
+  "tr": "tartma, değerlendirme",
+  "ex": "Nach sorgfältiger Abwägung haben wir uns entschieden.",
+  "lv": "C1"
+ },
+ {
+  "w": "der Ansatz",
+  "tr": "yaklaşım",
+  "ex": "Das ist ein interessanter Ansatz.",
+  "lv": "C1"
+ },
+ {
+  "w": "die Tragweite",
+  "tr": "kapsam, önem",
+  "ex": "Die Tragweite der Entscheidung war allen bewusst.",
+  "lv": "C1"
+ },
+ {
+  "w": "das Anliegen",
+  "tr": "talep, dilek",
+  "ex": "Was ist Ihr Anliegen?",
+  "lv": "C1"
+ },
+ {
+  "w": "die Gelassenheit",
+  "tr": "sakinlik",
+  "ex": "Sie reagierte mit großer Gelassenheit.",
+  "lv": "C1"
+ },
+ {
+  "w": "der Aufwand",
+  "tr": "emek, masraf",
+  "ex": "Der Aufwand hat sich gelohnt.",
+  "lv": "C1"
+ },
+ {
+  "w": "bewältigen",
+  "tr": "üstesinden gelmek",
+  "ex": "Wir haben die Krise gemeinsam bewältigt.",
+  "lv": "C1"
+ },
+ {
+  "w": "hinterfragen",
+  "tr": "sorgulamak",
+  "ex": "Man sollte Nachrichten immer hinterfragen.",
+  "lv": "C1"
+ },
+ {
+  "w": "veranlassen",
+  "tr": "sağlamak, yol açmak",
+  "ex": "Ich werde alles Nötige veranlassen.",
+  "lv": "C1"
+ },
+ {
+  "w": "sich auseinandersetzen",
+  "tr": "ele almak, uğraşmak",
+  "ex": "Wir müssen uns mit dem Thema auseinandersetzen.",
+  "lv": "C1"
+ },
+ {
+  "w": "beitragen",
+  "tr": "katkıda bulunmak",
+  "ex": "Jeder kann zum Umweltschutz beitragen.",
+  "lv": "C1"
+ },
+ {
+  "w": "umstritten",
+  "tr": "tartışmalı",
+  "ex": "Das neue Gesetz ist sehr umstritten.",
+  "lv": "C1"
+ },
+ {
+  "w": "unverzichtbar",
+  "tr": "vazgeçilmez",
+  "ex": "Gute Kommunikation ist unverzichtbar.",
+  "lv": "C1"
+ },
+ {
+  "w": "nachvollziehbar",
+  "tr": "anlaşılır, makul",
+  "ex": "Ihre Entscheidung ist durchaus nachvollziehbar.",
+  "lv": "C1"
+ },
+ {
+  "w": "ausgerechnet",
+  "tr": "tam da, illa ki",
+  "ex": "Ausgerechnet heute ist mein Auto kaputt.",
+  "lv": "C1"
+ },
+ {
+  "w": "schließlich",
+  "tr": "sonuçta; nihayet",
+  "ex": "Schließlich haben wir doch eine Lösung gefunden.",
+  "lv": "C1"
+ }
+]
