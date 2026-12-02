@@ -214,5 +214,113 @@
    "Bu sabah yol doluydu.",
    "Bu akşam yol boştu."
   ]
+ },
+ {
+  "lv": "B1",
+  "en": "Αν είχα περισσότερο χρόνο, θα μάθαινα να παίζω κιθάρα.",
+  "tr": "Daha çok zamanım olsaydı gitar çalmayı öğrenirdim.",
+  "wrong": [
+   "Daha çok zamanım olunca gitar çalmayı öğreneceğim.",
+   "Daha çok zamanım olsaydı piyano çalmayı öğrenirdim."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Όταν φτάσαμε στο λιμάνι, το πλοίο είχε ήδη φύγει.",
+  "tr": "Limana vardığımızda gemi çoktan gitmişti.",
+  "wrong": [
+   "Limana vardığımızda gemi yeni geliyordu.",
+   "Limana vardığımızda gemi hâlâ bekliyordu."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Μου είπε ότι θα με περιμένει έξω από τον σταθμό.",
+  "tr": "Beni istasyonun dışında bekleyeceğini söyledi.",
+  "wrong": [
+   "Onu istasyonun dışında beklememi söyledi.",
+   "Beni istasyonun içinde bekleyeceğini söyledi."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Θα ήθελα να κλείσω ένα δωμάτιο για τρεις νύχτες.",
+  "tr": "Üç gecelik bir oda ayırtmak istiyorum.",
+  "wrong": [
+   "Üç kişilik bir oda ayırtmak istiyorum.",
+   "Üç gecelik odamı iptal etmek istiyorum."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Έχω ακούσει πολλά για αυτό το εστιατόριο.",
+  "tr": "Bu lokanta hakkında çok şey duydum.",
+  "wrong": [
+   "Bu lokantada hiç yemek yemedim.",
+   "Bu lokanta hakkında hiçbir şey duymadım."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Μόλις τελειώσει η συνάντηση, θα σου στείλω μήνυμα.",
+  "tr": "Toplantı biter bitmez sana mesaj atacağım.",
+  "wrong": [
+   "Toplantıdan önce sana mesaj atacağım.",
+   "Toplantı bitince seni arayacağım."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Φαίνεται ότι έχει πολλή κίνηση στην εθνική οδό.",
+  "tr": "Görünüşe göre otoyolda çok trafik var.",
+  "wrong": [
+   "Görünüşe göre otoyol boş.",
+   "Görünüşe göre şehir içinde çok trafik var."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Δεν βρήκαμε κανένα ελεύθερο τραπέζι.",
+  "tr": "Hiç boş masa bulamadık.",
+  "wrong": [
+   "Boş bir masa bulduk.",
+   "Hiç boş oda bulamadık."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Πήγα στην τράπεζα για να ανοίξω λογαριασμό.",
+  "tr": "Hesap açmak için bankaya gittim.",
+  "wrong": [
+   "Hesabımı kapatmak için bankaya gittim.",
+   "Hesap açmak için postaneye gittim."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Ακούω ελληνικά τραγούδια οδηγώντας στη δουλειά.",
+  "tr": "İşe araba sürerken Yunanca şarkılar dinliyorum.",
+  "wrong": [
+   "İşte çalışırken Yunanca şarkılar dinliyorum.",
+   "İşe yürürken Yunanca şarkılar dinliyorum."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Μπορεί να αργήσω λίγο, γιατί έχει βλάβη το αυτοκίνητο.",
+  "tr": "Biraz gecikebilirim çünkü arabada arıza var.",
+  "wrong": [
+   "Erken gelebilirim çünkü arabam yeni.",
+   "Biraz gecikebilirim çünkü otobüs gelmedi."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Η πόρτα ήταν κλειδωμένη και τα φώτα σβηστά.",
+  "tr": "Kapı kilitliydi ve ışıklar kapalıydı.",
+  "wrong": [
+   "Kapı açıktı ve ışıklar yanıyordu.",
+   "Kapı kilitliydi ama ışıklar yanıyordu."
+  ]
  }
 ]
