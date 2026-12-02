@@ -1,0 +1,1667 @@
+[
+ {
+  "id": "de_a1_baeckerei",
+  "lv": "A1",
+  "tr": "Fırında",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Guten Morgen! Was darf es sein?"
+   },
+   {
+    "who": 1,
+    "t": "Guten Morgen. Vier Brötchen, bitte."
+   },
+   {
+    "who": 0,
+    "t": "Gern. Sonst noch etwas?"
+   },
+   {
+    "who": 1,
+    "t": "Ja, ein Stück Apfelkuchen."
+   },
+   {
+    "who": 0,
+    "t": "Tut mir leid, Apfelkuchen haben wir nicht mehr. Wir haben noch Käsekuchen."
+   },
+   {
+    "who": 1,
+    "t": "Gut, dann ein Stück Käsekuchen. Was kostet das?"
+   },
+   {
+    "who": 0,
+    "t": "Das macht vier Euro fünfzig."
+   },
+   {
+    "who": 1,
+    "t": "Hier, bitte. Danke und einen schönen Tag."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Der Kunde möchte vier Brötchen.",
+    "ok": true,
+    "at": 1,
+    "why": "Vier Brötchen, bitte diyor."
+   },
+   {
+    "s": "Es gibt noch Apfelkuchen.",
+    "ok": false,
+    "at": 4,
+    "why": "Elmalı kek kalmamış, sadece peynirli kek var."
+   },
+   {
+    "s": "Der Kunde nimmt Käsekuchen.",
+    "ok": true,
+    "at": 5,
+    "why": "Dann ein Stück Käsekuchen diyor."
+   },
+   {
+    "s": "Er bezahlt fünf Euro fünfzig.",
+    "ok": false,
+    "at": 6,
+    "why": "Dört elli ödüyor: vier Euro fünfzig."
+   }
+  ]
+ },
+ {
+  "id": "de_a1_familie",
+  "lv": "A1",
+  "tr": "Aile fotoğrafı",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Ist das ein Foto von deiner Familie?"
+   },
+   {
+    "who": 1,
+    "t": "Ja. Das ist meine Frau, Elif."
+   },
+   {
+    "who": 0,
+    "t": "Und wer ist der Junge?"
+   },
+   {
+    "who": 1,
+    "t": "Das ist mein Sohn, Can. Er ist acht Jahre alt."
+   },
+   {
+    "who": 0,
+    "t": "Und das Mädchen?"
+   },
+   {
+    "who": 1,
+    "t": "Das ist meine Tochter, Deniz. Sie ist fünf."
+   },
+   {
+    "who": 0,
+    "t": "Habt ihr einen Hund?"
+   },
+   {
+    "who": 1,
+    "t": "Nein, wir haben eine Katze. Sie heißt Schnee."
+   },
+   {
+    "who": 0,
+    "t": "Eine weiße Katze?"
+   },
+   {
+    "who": 1,
+    "t": "Ja, ganz weiß."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Die Frau heißt Elif.",
+    "ok": true,
+    "at": 1,
+    "why": "Das ist meine Frau, Elif diyor."
+   },
+   {
+    "s": "Can ist fünf Jahre alt.",
+    "ok": false,
+    "at": 3,
+    "why": "Can sekiz yaşında, beş yaşında olan Deniz."
+   },
+   {
+    "s": "Die Familie hat einen Hund.",
+    "ok": false,
+    "at": 7,
+    "why": "Köpekleri yok, bir kedileri var."
+   },
+   {
+    "s": "Die Katze ist weiß.",
+    "ok": true,
+    "at": 9,
+    "why": "Ganz weiß, yani bembeyaz."
+   }
+  ]
+ },
+ {
+  "id": "de_a1_weg",
+  "lv": "A1",
+  "tr": "Yol sormak",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Entschuldigung, wo ist der Bahnhof?"
+   },
+   {
+    "who": 1,
+    "t": "Der Bahnhof? Der ist nicht weit. Gehen Sie hier geradeaus."
+   },
+   {
+    "who": 0,
+    "t": "Geradeaus, gut. Und dann?"
+   },
+   {
+    "who": 1,
+    "t": "Dann an der Apotheke rechts."
+   },
+   {
+    "who": 0,
+    "t": "Ist das weit zu Fuß?"
+   },
+   {
+    "who": 1,
+    "t": "Nein, nur zehn Minuten."
+   },
+   {
+    "who": 0,
+    "t": "Vielen Dank."
+   },
+   {
+    "who": 1,
+    "t": "Bitte schön, gute Reise."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Der Bahnhof ist weit.",
+    "ok": false,
+    "at": 1,
+    "why": "Nicht weit diyor, yani uzak değil."
+   },
+   {
+    "s": "An der Apotheke muss er rechts gehen.",
+    "ok": true,
+    "at": 3,
+    "why": "Dann an der Apotheke rechts diyor."
+   },
+   {
+    "s": "Zu Fuß sind es zehn Minuten.",
+    "ok": true,
+    "at": 5,
+    "why": "Nur zehn Minuten diyor."
+   },
+   {
+    "s": "Er muss links gehen.",
+    "ok": false,
+    "at": 3,
+    "why": "Sola değil sağa dönmeli: rechts."
+   }
+  ]
+ },
+ {
+  "id": "de_a1_hotel",
+  "lv": "A1",
+  "tr": "Otelde",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Guten Abend. Ich habe eine Reservierung. Mein Name ist Demir."
+   },
+   {
+    "who": 1,
+    "t": "Guten Abend, Herr Demir. Ein Einzelzimmer für zwei Nächte?"
+   },
+   {
+    "who": 0,
+    "t": "Ja, genau."
+   },
+   {
+    "who": 1,
+    "t": "Hier ist Ihr Schlüssel. Zimmer zweiundvierzig, im vierten Stock."
+   },
+   {
+    "who": 0,
+    "t": "Wann gibt es Frühstück?"
+   },
+   {
+    "who": 1,
+    "t": "Von sieben bis zehn, im Erdgeschoss."
+   },
+   {
+    "who": 0,
+    "t": "Gibt es hier WLAN?"
+   },
+   {
+    "who": 1,
+    "t": "Ja, das Passwort steht auf dem Schlüssel."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Herr Demir bleibt zwei Nächte.",
+    "ok": true,
+    "at": 1,
+    "why": "Ein Einzelzimmer für zwei Nächte diyor."
+   },
+   {
+    "s": "Das Zimmer ist im zweiten Stock.",
+    "ok": false,
+    "at": 3,
+    "why": "Oda dördüncü katta: im vierten Stock."
+   },
+   {
+    "s": "Frühstück gibt es bis zehn Uhr.",
+    "ok": true,
+    "at": 5,
+    "why": "Von sieben bis zehn diyor."
+   },
+   {
+    "s": "Es gibt kein WLAN.",
+    "ok": false,
+    "at": 7,
+    "why": "WLAN var, şifre anahtarın üstünde."
+   }
+  ]
+ },
+ {
+  "id": "de_a1_kino",
+  "lv": "A1",
+  "tr": "Sinema planı",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Hast du heute Abend Zeit?"
+   },
+   {
+    "who": 1,
+    "t": "Ja, warum?"
+   },
+   {
+    "who": 0,
+    "t": "Wir können ins Kino gehen. Es gibt einen neuen Film."
+   },
+   {
+    "who": 1,
+    "t": "Gute Idee! Um wie viel Uhr?"
+   },
+   {
+    "who": 0,
+    "t": "Der Film beginnt um acht."
+   },
+   {
+    "who": 1,
+    "t": "Um acht? Ich arbeite bis sieben. Das geht."
+   },
+   {
+    "who": 0,
+    "t": "Super. Wir treffen uns um halb acht vor dem Kino."
+   },
+   {
+    "who": 1,
+    "t": "Okay, bis später!"
+   }
+  ],
+  "qs": [
+   {
+    "s": "Sie gehen heute ins Kino.",
+    "ok": true,
+    "at": 2,
+    "why": "Wir können ins Kino gehen diyor."
+   },
+   {
+    "s": "Der Film beginnt um sieben.",
+    "ok": false,
+    "at": 4,
+    "why": "Film sekizde başlıyor."
+   },
+   {
+    "s": "Er arbeitet bis sieben.",
+    "ok": true,
+    "at": 5,
+    "why": "Ich arbeite bis sieben diyor."
+   },
+   {
+    "s": "Sie treffen sich im Café.",
+    "ok": false,
+    "at": 6,
+    "why": "Sinemanın önünde buluşuyorlar: vor dem Kino."
+   }
+  ]
+ },
+ {
+  "id": "de_a2_arzt",
+  "lv": "A2",
+  "tr": "Doktorda",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Guten Tag, Frau Kaya. Was fehlt Ihnen?"
+   },
+   {
+    "who": 1,
+    "t": "Ich habe seit drei Tagen Halsschmerzen und Fieber."
+   },
+   {
+    "who": 0,
+    "t": "Haben Sie auch Husten?"
+   },
+   {
+    "who": 1,
+    "t": "Ja, besonders in der Nacht. Ich kann kaum schlafen."
+   },
+   {
+    "who": 0,
+    "t": "Ich schreibe Ihnen ein Rezept. Nehmen Sie die Tabletten dreimal am Tag."
+   },
+   {
+    "who": 1,
+    "t": "Vor oder nach dem Essen?"
+   },
+   {
+    "who": 0,
+    "t": "Nach dem Essen. Und trinken Sie viel Tee."
+   },
+   {
+    "who": 1,
+    "t": "Muss ich zu Hause bleiben?"
+   },
+   {
+    "who": 0,
+    "t": "Ja, bleiben Sie bis Freitag zu Hause. Ich schreibe Sie krank."
+   },
+   {
+    "who": 1,
+    "t": "Vielen Dank, Herr Doktor."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Frau Kaya ist seit drei Tagen krank.",
+    "ok": true,
+    "at": 1,
+    "why": "Seit drei Tagen diyor, yani üç gündür."
+   },
+   {
+    "s": "Sie schläft in der Nacht gut.",
+    "ok": false,
+    "at": 3,
+    "why": "Geceleri neredeyse hiç uyuyamıyor: kaum schlafen."
+   },
+   {
+    "s": "Sie soll die Tabletten vor dem Essen nehmen.",
+    "ok": false,
+    "at": 6,
+    "why": "Haplar yemekten sonra alınmalı: nach dem Essen."
+   },
+   {
+    "s": "Sie soll bis Freitag zu Hause bleiben.",
+    "ok": true,
+    "at": 8,
+    "why": "Bleiben Sie bis Freitag zu Hause diyor."
+   }
+  ]
+ },
+ {
+  "id": "de_a2_wohnung",
+  "lv": "A2",
+  "tr": "Ev aramak",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Hallo, ich rufe wegen der Wohnung in der Gartenstraße an. Ist sie noch frei?"
+   },
+   {
+    "who": 1,
+    "t": "Ja, sie ist noch frei. Sie hat drei Zimmer und einen Balkon."
+   },
+   {
+    "who": 0,
+    "t": "Wie hoch ist die Miete?"
+   },
+   {
+    "who": 1,
+    "t": "Neunhundert Euro warm, also mit Heizung."
+   },
+   {
+    "who": 0,
+    "t": "Das ist in Ordnung. Gibt es auch einen Parkplatz?"
+   },
+   {
+    "who": 1,
+    "t": "Nein, leider nicht. Aber die Bushaltestelle ist direkt vor dem Haus."
+   },
+   {
+    "who": 0,
+    "t": "Kann ich die Wohnung morgen ansehen?"
+   },
+   {
+    "who": 1,
+    "t": "Morgen um fünf passt gut."
+   },
+   {
+    "who": 0,
+    "t": "Prima, dann bis morgen."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Die Wohnung hat drei Zimmer.",
+    "ok": true,
+    "at": 1,
+    "why": "Drei Zimmer und einen Balkon diyor."
+   },
+   {
+    "s": "Die Heizung kostet extra.",
+    "ok": false,
+    "at": 3,
+    "why": "Kiraya ısınma dahil: warm, also mit Heizung."
+   },
+   {
+    "s": "Es gibt einen Parkplatz.",
+    "ok": false,
+    "at": 5,
+    "why": "Park yeri yok, ama otobüs durağı kapının önünde."
+   },
+   {
+    "s": "Er sieht die Wohnung morgen um fünf an.",
+    "ok": true,
+    "at": 7,
+    "why": "Morgen um fünf passt gut diyor."
+   }
+  ]
+ },
+ {
+  "id": "de_a2_wochenende",
+  "lv": "A2",
+  "tr": "Hafta sonu ne yaptın",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Na, wie war dein Wochenende?"
+   },
+   {
+    "who": 1,
+    "t": "Sehr schön! Wir sind nach Heidelberg gefahren."
+   },
+   {
+    "who": 0,
+    "t": "Mit dem Zug?"
+   },
+   {
+    "who": 1,
+    "t": "Nein, mit dem Auto. Wir haben das Schloss besucht und sind am Fluss spazieren gegangen."
+   },
+   {
+    "who": 0,
+    "t": "Und das Wetter?"
+   },
+   {
+    "who": 1,
+    "t": "Am Samstag war es sonnig, aber am Sonntag hat es den ganzen Tag geregnet."
+   },
+   {
+    "who": 0,
+    "t": "Schade. Was habt ihr am Sonntag gemacht?"
+   },
+   {
+    "who": 1,
+    "t": "Wir waren im Museum und haben viel Kuchen gegessen."
+   },
+   {
+    "who": 0,
+    "t": "Das klingt gut. Ich war nur zu Hause und habe aufgeräumt."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Sie sind mit dem Zug nach Heidelberg gefahren.",
+    "ok": false,
+    "at": 3,
+    "why": "Trenle değil arabayla gitmişler."
+   },
+   {
+    "s": "Sie haben das Schloss besucht.",
+    "ok": true,
+    "at": 3,
+    "why": "Wir haben das Schloss besucht diyor."
+   },
+   {
+    "s": "Am Sonntag war das Wetter schön.",
+    "ok": false,
+    "at": 5,
+    "why": "Pazar günü bütün gün yağmur yağmış."
+   },
+   {
+    "s": "Der andere war am Wochenende zu Hause.",
+    "ok": true,
+    "at": 8,
+    "why": "Ich war nur zu Hause diyor."
+   }
+  ]
+ },
+ {
+  "id": "de_a2_restaurant",
+  "lv": "A2",
+  "tr": "Restoranda",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Guten Abend. Haben Sie reserviert?"
+   },
+   {
+    "who": 1,
+    "t": "Ja, auf den Namen Aydın, für zwei Personen."
+   },
+   {
+    "who": 0,
+    "t": "Bitte, hier am Fenster. Möchten Sie schon etwas trinken?"
+   },
+   {
+    "who": 1,
+    "t": "Ein Mineralwasser und ein Glas Rotwein, bitte."
+   },
+   {
+    "who": 0,
+    "t": "Und zum Essen?"
+   },
+   {
+    "who": 1,
+    "t": "Ich nehme das Schnitzel mit Kartoffelsalat. Meine Frau isst kein Fleisch."
+   },
+   {
+    "who": 0,
+    "t": "Dann empfehle ich die Gemüsesuppe oder die Käsespätzle."
+   },
+   {
+    "who": 1,
+    "t": "Gut, dann die Käsespätzle für sie."
+   },
+   {
+    "who": 0,
+    "t": "Sehr gern. Das Essen kommt in fünfzehn Minuten."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Sie haben einen Tisch für zwei Personen reserviert.",
+    "ok": true,
+    "at": 1,
+    "why": "Für zwei Personen diyor."
+   },
+   {
+    "s": "Sie trinken zwei Gläser Rotwein.",
+    "ok": false,
+    "at": 3,
+    "why": "Bir maden suyu ve bir kadeh kırmızı şarap."
+   },
+   {
+    "s": "Die Frau isst kein Fleisch.",
+    "ok": true,
+    "at": 5,
+    "why": "Meine Frau isst kein Fleisch diyor."
+   },
+   {
+    "s": "Das Essen kommt in einer Stunde.",
+    "ok": false,
+    "at": 8,
+    "why": "Yemek on beş dakikada geliyor."
+   }
+  ]
+ },
+ {
+  "id": "de_a2_buero",
+  "lv": "A2",
+  "tr": "Ofiste bir rica",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Hallo Jonas, hast du kurz Zeit?"
+   },
+   {
+    "who": 1,
+    "t": "Ja, klar. Was gibt es?"
+   },
+   {
+    "who": 0,
+    "t": "Der Drucker funktioniert schon wieder nicht. Kannst du mir helfen?"
+   },
+   {
+    "who": 1,
+    "t": "Ich schaue mal. Ah, es ist kein Papier drin."
+   },
+   {
+    "who": 0,
+    "t": "Oh, wie peinlich! Danke."
+   },
+   {
+    "who": 1,
+    "t": "Kein Problem. Übrigens, die Besprechung ist heute um drei, nicht um zwei."
+   },
+   {
+    "who": 0,
+    "t": "Wirklich? Das wusste ich nicht. Gut, dass du es sagst."
+   },
+   {
+    "who": 1,
+    "t": "Der Chef hat es heute Morgen geschrieben."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Der Drucker hat kein Papier.",
+    "ok": true,
+    "at": 3,
+    "why": "Es ist kein Papier drin diyor."
+   },
+   {
+    "s": "Jonas hat keine Zeit.",
+    "ok": false,
+    "at": 1,
+    "why": "Ja, klar diyor, yani vakti var."
+   },
+   {
+    "s": "Die Besprechung ist um zwei.",
+    "ok": false,
+    "at": 5,
+    "why": "Toplantı ikide değil üçte."
+   },
+   {
+    "s": "Der Chef hat am Morgen geschrieben.",
+    "ok": true,
+    "at": 7,
+    "why": "Heute Morgen geschrieben diyor."
+   }
+  ]
+ },
+ {
+  "id": "de_b1_vorstellung",
+  "lv": "B1",
+  "tr": "İş görüşmesi",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Guten Tag, Herr Öztürk. Erzählen Sie uns bitte etwas über sich."
+   },
+   {
+    "who": 1,
+    "t": "Gern. Ich bin Elektriker und habe acht Jahre in Izmir gearbeitet. Seit zwei Jahren lebe ich in Stuttgart."
+   },
+   {
+    "who": 0,
+    "t": "Warum möchten Sie bei uns arbeiten?"
+   },
+   {
+    "who": 1,
+    "t": "Ihre Firma ist bekannt für Solaranlagen, und dafür interessiere ich mich sehr. Ich habe auch schon einen Kurs dazu gemacht."
+   },
+   {
+    "who": 0,
+    "t": "Wie gut ist Ihr Deutsch für die Arbeit?"
+   },
+   {
+    "who": 1,
+    "t": "Ich habe das B1 Zertifikat. Im Alltag habe ich keine Probleme, nur bei Fachwörtern muss ich manchmal nachfragen."
+   },
+   {
+    "who": 0,
+    "t": "Das ist kein Problem. Könnten Sie auch am Wochenende arbeiten?"
+   },
+   {
+    "who": 1,
+    "t": "Ab und zu ja, aber nicht jedes Wochenende, weil ich zwei kleine Kinder habe."
+   },
+   {
+    "who": 0,
+    "t": "Verstehe. Wir melden uns bis Ende der Woche bei Ihnen."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Herr Öztürk hat acht Jahre in der Türkei gearbeitet.",
+    "ok": true,
+    "at": 1,
+    "why": "Acht Jahre in Izmir gearbeitet diyor."
+   },
+   {
+    "s": "Er wohnt seit acht Jahren in Stuttgart.",
+    "ok": false,
+    "at": 1,
+    "why": "Stuttgart'ta iki yıldır yaşıyor."
+   },
+   {
+    "s": "Er hat schon einen Kurs über Solaranlagen gemacht.",
+    "ok": true,
+    "at": 3,
+    "why": "Ich habe auch schon einen Kurs dazu gemacht diyor."
+   },
+   {
+    "s": "Er möchte jedes Wochenende arbeiten.",
+    "ok": false,
+    "at": 7,
+    "why": "Her hafta sonu değil, ara sıra çalışabilir."
+   }
+  ]
+ },
+ {
+  "id": "de_b1_reklamation",
+  "lv": "B1",
+  "tr": "Şikâyet",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Guten Tag, ich habe letzte Woche bei Ihnen eine Waschmaschine gekauft."
+   },
+   {
+    "who": 1,
+    "t": "Ja, und was ist das Problem?"
+   },
+   {
+    "who": 0,
+    "t": "Sie macht seit gestern sehr laute Geräusche, und das Wasser läuft nicht ab."
+   },
+   {
+    "who": 1,
+    "t": "Das tut mir leid. Haben Sie die Rechnung dabei?"
+   },
+   {
+    "who": 0,
+    "t": "Ja, hier ist sie. Ich möchte die Maschine eigentlich umtauschen."
+   },
+   {
+    "who": 1,
+    "t": "Ein Umtausch ist leider nur innerhalb von drei Tagen möglich. Aber Sie haben zwei Jahre Garantie."
+   },
+   {
+    "who": 0,
+    "t": "Und was bedeutet das konkret?"
+   },
+   {
+    "who": 1,
+    "t": "Ein Techniker kommt zu Ihnen nach Hause und repariert die Maschine kostenlos. Wann passt es Ihnen?"
+   },
+   {
+    "who": 0,
+    "t": "Am besten am Donnerstagvormittag, da bin ich zu Hause."
+   },
+   {
+    "who": 1,
+    "t": "Gut, ich trage Donnerstag zwischen acht und zwölf ein."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Die Waschmaschine wurde vor einer Woche gekauft.",
+    "ok": true,
+    "at": 0,
+    "why": "Letzte Woche gekauft diyor."
+   },
+   {
+    "s": "Die Kundin kann die Maschine umtauschen.",
+    "ok": false,
+    "at": 5,
+    "why": "Değişim sadece üç gün içinde mümkün."
+   },
+   {
+    "s": "Die Reparatur ist kostenlos.",
+    "ok": true,
+    "at": 7,
+    "why": "Kostenlos, yani ücretsiz tamir edilecek."
+   },
+   {
+    "s": "Der Techniker kommt am Freitag.",
+    "ok": false,
+    "at": 8,
+    "why": "Teknisyen perşembe sabahı geliyor."
+   }
+  ]
+ },
+ {
+  "id": "de_b1_umzug",
+  "lv": "B1",
+  "tr": "Taşınma",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Du siehst müde aus. Was ist los?"
+   },
+   {
+    "who": 1,
+    "t": "Wir ziehen am Samstag um, und ich habe noch nichts gepackt."
+   },
+   {
+    "who": 0,
+    "t": "Oh je! Braucht ihr Hilfe?"
+   },
+   {
+    "who": 1,
+    "t": "Das wäre super. Wir haben zwar einen Transporter gemietet, aber wir brauchen noch Leute zum Tragen."
+   },
+   {
+    "who": 0,
+    "t": "Ich kann um neun da sein. Soll ich meinen Bruder fragen? Er ist sehr stark."
+   },
+   {
+    "who": 1,
+    "t": "Gern! Die neue Wohnung ist im dritten Stock, und es gibt keinen Aufzug."
+   },
+   {
+    "who": 0,
+    "t": "Na toll. Dann bringe ich auf jeden Fall meinen Bruder mit."
+   },
+   {
+    "who": 1,
+    "t": "Danke! Als Dankeschön lade ich euch danach zum Essen ein."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Sie ziehen am Samstag um.",
+    "ok": true,
+    "at": 1,
+    "why": "Wir ziehen am Samstag um diyor."
+   },
+   {
+    "s": "Sie haben schon alles gepackt.",
+    "ok": false,
+    "at": 1,
+    "why": "Henüz hiçbir şey toplamamış."
+   },
+   {
+    "s": "Die neue Wohnung hat einen Aufzug.",
+    "ok": false,
+    "at": 5,
+    "why": "Asansör yok: es gibt keinen Aufzug."
+   },
+   {
+    "s": "Nach dem Umzug gibt es ein Essen.",
+    "ok": true,
+    "at": 7,
+    "why": "Ich lade euch danach zum Essen ein diyor."
+   }
+  ]
+ },
+ {
+  "id": "de_b1_nachrichten",
+  "lv": "B1",
+  "tr": "Radyo haberi",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Und nun zum Verkehr. Auf der A8 zwischen München und Stuttgart gibt es nach einem Unfall zwölf Kilometer Stau."
+   },
+   {
+    "who": 1,
+    "t": "Wurde jemand verletzt?"
+   },
+   {
+    "who": 0,
+    "t": "Nach Angaben der Polizei wurden zwei Personen leicht verletzt. Die Autobahn ist in Richtung Stuttgart gesperrt."
+   },
+   {
+    "who": 1,
+    "t": "Wie lange dauert die Sperrung?"
+   },
+   {
+    "who": 0,
+    "t": "Voraussichtlich bis vierzehn Uhr. Autofahrer sollen die Strecke über Ulm nehmen."
+   },
+   {
+    "who": 1,
+    "t": "Und wie wird das Wetter?"
+   },
+   {
+    "who": 0,
+    "t": "Am Nachmittag wird es sonnig bei bis zu zweiundzwanzig Grad. Am Abend sind im Süden Gewitter möglich."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Der Stau ist zwölf Kilometer lang.",
+    "ok": true,
+    "at": 0,
+    "why": "Zwölf Kilometer Stau diyor."
+   },
+   {
+    "s": "Bei dem Unfall gab es Schwerverletzte.",
+    "ok": false,
+    "at": 2,
+    "why": "İki kişi hafif yaralandı: leicht verletzt."
+   },
+   {
+    "s": "Die Sperrung dauert bis zum Abend.",
+    "ok": false,
+    "at": 4,
+    "why": "Kapanma muhtemelen saat on dörde kadar sürecek."
+   },
+   {
+    "s": "Am Abend kann es im Süden Gewitter geben.",
+    "ok": true,
+    "at": 6,
+    "why": "Am Abend sind im Süden Gewitter möglich diyor."
+   }
+  ]
+ },
+ {
+  "id": "de_b1_urlaubsplan",
+  "lv": "B1",
+  "tr": "Tatil planı",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Wohin fahren wir dieses Jahr in den Urlaub?"
+   },
+   {
+    "who": 1,
+    "t": "Ich würde gern ans Meer. Vielleicht nach Kroatien?"
+   },
+   {
+    "who": 0,
+    "t": "Das ist im August aber sehr teuer und voll. Wie wäre es mit den Bergen in Österreich?"
+   },
+   {
+    "who": 1,
+    "t": "Berge sind schön, aber ich möchte auch schwimmen."
+   },
+   {
+    "who": 0,
+    "t": "In Kärnten gibt es Seen, wo man schwimmen kann. Und wandern können wir auch."
+   },
+   {
+    "who": 1,
+    "t": "Das klingt gar nicht schlecht. Wie lange würden wir mit dem Auto fahren?"
+   },
+   {
+    "who": 0,
+    "t": "Ungefähr sieben Stunden. Wir könnten unterwegs in Salzburg übernachten."
+   },
+   {
+    "who": 1,
+    "t": "Gute Idee. Dann buche ich heute Abend ein Hotel am See."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Die Frau möchte zuerst ans Meer fahren.",
+    "ok": true,
+    "at": 1,
+    "why": "Ich würde gern ans Meer diyor."
+   },
+   {
+    "s": "Kroatien ist im August billig.",
+    "ok": false,
+    "at": 2,
+    "why": "Ağustosta çok pahalı ve kalabalık."
+   },
+   {
+    "s": "In Kärnten kann man schwimmen und wandern.",
+    "ok": true,
+    "at": 4,
+    "why": "Göllerde yüzülebilir, yürüyüş de yapılabilir."
+   },
+   {
+    "s": "Die Fahrt dauert drei Stunden.",
+    "ok": false,
+    "at": 6,
+    "why": "Yolculuk yaklaşık yedi saat."
+   }
+  ]
+ },
+ {
+  "id": "de_b2_homeoffice",
+  "lv": "B2",
+  "tr": "Evden çalışmak",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Seit wir zwei Tage pro Woche im Homeoffice arbeiten dürfen, bin ich viel zufriedener."
+   },
+   {
+    "who": 1,
+    "t": "Wirklich? Mir fällt es zu Hause schwer, mich zu konzentrieren. Die Kinder sind laut, und ständig klingelt jemand."
+   },
+   {
+    "who": 0,
+    "t": "Das verstehe ich. Bei mir ist es ruhiger, weil ich allein wohne. Ich spare vor allem die zwei Stunden Fahrt."
+   },
+   {
+    "who": 1,
+    "t": "Das ist natürlich ein großer Vorteil. Allerdings vermisse ich den Kontakt zu den Kollegen."
+   },
+   {
+    "who": 0,
+    "t": "Deshalb finde ich das Modell mit zwei Tagen ideal. An den anderen Tagen sehen wir uns ja im Büro."
+   },
+   {
+    "who": 1,
+    "t": "Stimmt. Vielleicht sollte ich mir einfach einen Platz in einem Coworking Raum suchen."
+   },
+   {
+    "who": 0,
+    "t": "Gute Idee. Die Firma würde einen Teil der Kosten übernehmen, wenn du einen Antrag stellst."
+   },
+   {
+    "who": 1,
+    "t": "Das wusste ich gar nicht. Dann frage ich morgen in der Personalabteilung nach."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Die erste Person arbeitet zwei Tage pro Woche zu Hause.",
+    "ok": true,
+    "at": 0,
+    "why": "Zwei Tage pro Woche im Homeoffice diyor."
+   },
+   {
+    "s": "Die zweite Person kann sich zu Hause gut konzentrieren.",
+    "ok": false,
+    "at": 1,
+    "why": "Evde konsantre olmakta zorlanıyor."
+   },
+   {
+    "s": "Die erste Person spart durch das Homeoffice Fahrzeit.",
+    "ok": true,
+    "at": 2,
+    "why": "İki saatlik yolculuğu kazanıyor."
+   },
+   {
+    "s": "Die Firma bezahlt den Coworking Raum komplett.",
+    "ok": false,
+    "at": 6,
+    "why": "Firma masrafın sadece bir kısmını üstlenir: einen Teil der Kosten."
+   }
+  ]
+ },
+ {
+  "id": "de_b2_mietstreit",
+  "lv": "B2",
+  "tr": "Kiracı ve ev sahibi",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Herr Lange, seit drei Wochen funktioniert die Heizung im Schlafzimmer nicht. Ich habe Ihnen schon zweimal geschrieben."
+   },
+   {
+    "who": 1,
+    "t": "Das tut mir leid, Frau Arslan. Der Handwerker hatte leider keinen früheren Termin."
+   },
+   {
+    "who": 0,
+    "t": "Es ist Dezember, und nachts sind es im Zimmer nur fünfzehn Grad. So kann man nicht schlafen."
+   },
+   {
+    "who": 1,
+    "t": "Das verstehe ich. Der Handwerker kommt nun definitiv am Montag."
+   },
+   {
+    "who": 0,
+    "t": "Ich habe mich informiert. Wenn die Heizung nicht funktioniert, darf ich die Miete mindern."
+   },
+   {
+    "who": 1,
+    "t": "Grundsätzlich haben Sie recht. Ich schlage vor, dass ich Ihnen für diesen Monat zehn Prozent erlasse."
+   },
+   {
+    "who": 0,
+    "t": "Damit bin ich einverstanden, vorausgesetzt, die Heizung ist nächste Woche repariert."
+   },
+   {
+    "who": 1,
+    "t": "Das verspreche ich Ihnen. Ich schicke Ihnen die Bestätigung schriftlich."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Die Heizung funktioniert seit drei Wochen nicht.",
+    "ok": true,
+    "at": 0,
+    "why": "Seit drei Wochen diyor."
+   },
+   {
+    "s": "Frau Arslan hat sich zum ersten Mal beschwert.",
+    "ok": false,
+    "at": 0,
+    "why": "Daha önce iki kez yazmış: schon zweimal."
+   },
+   {
+    "s": "Der Vermieter bietet zehn Prozent weniger Miete an.",
+    "ok": true,
+    "at": 5,
+    "why": "Bu ay için yüzde on indirim öneriyor."
+   },
+   {
+    "s": "Der Handwerker kommt am Freitag.",
+    "ok": false,
+    "at": 3,
+    "why": "Usta kesin olarak pazartesi geliyor."
+   },
+   {
+    "s": "Der Vermieter bestätigt alles schriftlich.",
+    "ok": true,
+    "at": 7,
+    "why": "Die Bestätigung schriftlich diyor."
+   }
+  ]
+ },
+ {
+  "id": "de_b2_ehrenamt",
+  "lv": "B2",
+  "tr": "Gönüllü çalışma",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Ich habe gehört, dass du dich ehrenamtlich engagierst. Was machst du genau?"
+   },
+   {
+    "who": 1,
+    "t": "Ich helfe zweimal pro Woche in einer Hausaufgabenhilfe für Kinder, deren Eltern kaum Deutsch sprechen."
+   },
+   {
+    "who": 0,
+    "t": "Das finde ich toll. Wie bist du darauf gekommen?"
+   },
+   {
+    "who": 1,
+    "t": "Als ich selbst nach Deutschland kam, hat mir eine ältere Dame sehr geholfen. Das möchte ich zurückgeben."
+   },
+   {
+    "who": 0,
+    "t": "Ist das nicht anstrengend, neben dem Job?"
+   },
+   {
+    "who": 1,
+    "t": "Manchmal schon. Aber wenn ein Kind plötzlich eine Aufgabe versteht, ist das ein unglaublich schönes Gefühl."
+   },
+   {
+    "who": 0,
+    "t": "Suchen sie noch Leute? Ich hätte am Mittwoch Zeit."
+   },
+   {
+    "who": 1,
+    "t": "Auf jeden Fall! Besonders Mathematik wird dringend gebraucht."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Sie hilft Kindern bei den Hausaufgaben.",
+    "ok": true,
+    "at": 1,
+    "why": "Hausaufgabenhilfe für Kinder diyor."
+   },
+   {
+    "s": "Sie arbeitet dort jeden Tag.",
+    "ok": false,
+    "at": 1,
+    "why": "Haftada iki kez yardım ediyor."
+   },
+   {
+    "s": "Früher hat ihr selbst jemand geholfen.",
+    "ok": true,
+    "at": 3,
+    "why": "Yaşlı bir hanım ona çok yardım etmiş."
+   },
+   {
+    "s": "Für Mathematik gibt es genug Helfer.",
+    "ok": false,
+    "at": 7,
+    "why": "Matematik için acilen yardım gerekiyor."
+   }
+  ]
+ },
+ {
+  "id": "de_b2_podcast",
+  "lv": "B2",
+  "tr": "Uyku üzerine söyleşi",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Frau Doktor Brandt, viele Menschen klagen über schlechten Schlaf. Woran liegt das?"
+   },
+   {
+    "who": 1,
+    "t": "Eine der Hauptursachen ist das Handy. Das blaue Licht signalisiert dem Körper, dass es noch Tag sei."
+   },
+   {
+    "who": 0,
+    "t": "Was empfehlen Sie also?"
+   },
+   {
+    "who": 1,
+    "t": "Mindestens eine Stunde vor dem Schlafen sollte man auf Bildschirme verzichten. Außerdem hilft es, immer zur gleichen Zeit ins Bett zu gehen."
+   },
+   {
+    "who": 0,
+    "t": "Auch am Wochenende?"
+   },
+   {
+    "who": 1,
+    "t": "Gerade am Wochenende. Wer samstags bis mittags schläft, hat am Sonntagabend Probleme einzuschlafen."
+   },
+   {
+    "who": 0,
+    "t": "Und was halten Sie von einem Mittagsschlaf?"
+   },
+   {
+    "who": 1,
+    "t": "Ein kurzer Mittagsschlaf von zwanzig Minuten kann durchaus sinnvoll sein. Länger sollte er aber nicht dauern."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Laut der Ärztin ist das Handy eine wichtige Ursache.",
+    "ok": true,
+    "at": 1,
+    "why": "Hauptursachen arasında telefon var diyor."
+   },
+   {
+    "s": "Man soll kurz vor dem Schlafen aufs Handy schauen.",
+    "ok": false,
+    "at": 3,
+    "why": "Uyumadan en az bir saat önce ekranlardan uzak durulmalı."
+   },
+   {
+    "s": "Am Wochenende darf man lange schlafen.",
+    "ok": false,
+    "at": 5,
+    "why": "Özellikle hafta sonu aynı saatte yatmak önemli."
+   },
+   {
+    "s": "Ein Mittagsschlaf soll nicht länger als zwanzig Minuten dauern.",
+    "ok": true,
+    "at": 7,
+    "why": "Zwanzig Minuten, daha uzun olmamalı diyor."
+   }
+  ]
+ },
+ {
+  "id": "de_b2_bewerbung",
+  "lv": "B2",
+  "tr": "Terfi görüşmesi",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Frau Yıldız, Sie haben um ein Gespräch gebeten. Worum geht es?"
+   },
+   {
+    "who": 1,
+    "t": "Ich arbeite jetzt seit vier Jahren im Team und habe in letzter Zeit viele zusätzliche Aufgaben übernommen. Deshalb möchte ich über eine Beförderung sprechen."
+   },
+   {
+    "who": 0,
+    "t": "Ihre Leistungen sind tatsächlich sehr gut. Welche Position schwebt Ihnen vor?"
+   },
+   {
+    "who": 1,
+    "t": "Ich würde gern die Teamleitung übernehmen, wenn Herr Schulz im Frühjahr in Rente geht."
+   },
+   {
+    "who": 0,
+    "t": "Das wäre denkbar. Allerdings bräuchten Sie dafür eine Weiterbildung im Bereich Führung."
+   },
+   {
+    "who": 1,
+    "t": "Dazu wäre ich sofort bereit. Würde die Firma die Kosten übernehmen?"
+   },
+   {
+    "who": 0,
+    "t": "Ja, zumindest zum großen Teil. Ich spreche nächste Woche mit der Geschäftsführung und melde mich dann."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Frau Yıldız arbeitet seit vier Jahren im Team.",
+    "ok": true,
+    "at": 1,
+    "why": "Seit vier Jahren diyor."
+   },
+   {
+    "s": "Herr Schulz geht im Herbst in Rente.",
+    "ok": false,
+    "at": 3,
+    "why": "Bay Schulz ilkbaharda emekli oluyor."
+   },
+   {
+    "s": "Für die Teamleitung braucht sie eine Weiterbildung.",
+    "ok": true,
+    "at": 4,
+    "why": "Liderlik alanında bir eğitim gerekiyor."
+   },
+   {
+    "s": "Die Firma übernimmt keine Kosten.",
+    "ok": false,
+    "at": 6,
+    "why": "Masrafların büyük kısmını firma üstleniyor."
+   }
+  ]
+ },
+ {
+  "id": "de_c1_debatte",
+  "lv": "C1",
+  "tr": "Tartışma: dört günlük çalışma haftası",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Herr Professor Vogel, immer mehr Unternehmen testen die Vier Tage Woche. Halten Sie das für ein Zukunftsmodell?"
+   },
+   {
+    "who": 1,
+    "t": "Grundsätzlich ja, allerdings nicht für alle Branchen. In der Pflege oder im Handel lässt sich das kaum umsetzen, ohne zusätzliches Personal einzustellen."
+   },
+   {
+    "who": 0,
+    "t": "Kritiker befürchten, dass die Produktivität sinkt."
+   },
+   {
+    "who": 1,
+    "t": "Die bisherigen Studien deuten auf das Gegenteil hin. Wer ausgeruht ist, arbeitet konzentrierter, und die Zahl der Krankheitstage geht zurück."
+   },
+   {
+    "who": 0,
+    "t": "Und was ist mit dem Fachkräftemangel? Können wir es uns leisten, weniger zu arbeiten?"
+   },
+   {
+    "who": 1,
+    "t": "Das ist in der Tat der wichtigste Einwand. Andererseits könnte ein attraktives Arbeitszeitmodell gerade helfen, Fachkräfte zu gewinnen."
+   },
+   {
+    "who": 0,
+    "t": "Was würden Sie Unternehmen also raten?"
+   },
+   {
+    "who": 1,
+    "t": "Sie sollten das Modell zunächst in einzelnen Abteilungen ausprobieren und die Ergebnisse genau auswerten, bevor sie es flächendeckend einführen."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Der Professor hält das Modell für alle Branchen geeignet.",
+    "ok": false,
+    "at": 1,
+    "why": "Bütün sektörler için uygun değil, örneğin bakım ve ticarette zor."
+   },
+   {
+    "s": "Laut den Studien steigt die Zahl der Krankheitstage.",
+    "ok": false,
+    "at": 3,
+    "why": "Tersine, hastalık günleri azalıyor: geht zurück."
+   },
+   {
+    "s": "Der Fachkräftemangel ist für ihn der wichtigste Einwand.",
+    "ok": true,
+    "at": 5,
+    "why": "Der wichtigste Einwand diyor."
+   },
+   {
+    "s": "Er empfiehlt, das Modell zuerst in einzelnen Abteilungen zu testen.",
+    "ok": true,
+    "at": 7,
+    "why": "Zunächst in einzelnen Abteilungen ausprobieren diyor."
+   }
+  ]
+ },
+ {
+  "id": "de_c1_beschwerde",
+  "lv": "C1",
+  "tr": "Resmi şikâyet görüşmesi",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Guten Tag, ich rufe an, weil ich mit der Bearbeitung meines Antrags äußerst unzufrieden bin. Ich warte bereits seit vier Monaten."
+   },
+   {
+    "who": 1,
+    "t": "Das bedauere ich sehr. Darf ich Sie um Ihr Aktenzeichen bitten?"
+   },
+   {
+    "who": 0,
+    "t": "Selbstverständlich. Mir wurde ursprünglich eine Bearbeitungszeit von sechs Wochen zugesagt."
+   },
+   {
+    "who": 1,
+    "t": "Ich sehe, dass in Ihrer Akte eine Bescheinigung Ihres Arbeitgebers fehlt. Infolgedessen konnte der Antrag nicht abgeschlossen werden."
+   },
+   {
+    "who": 0,
+    "t": "Davon wurde ich nie in Kenntnis gesetzt. Hätte man mich informiert, hätte ich die Bescheinigung sofort nachgereicht."
+   },
+   {
+    "who": 1,
+    "t": "Da haben Sie völlig recht, das hätte nicht passieren dürfen. Wenn Sie das Dokument per E-Mail schicken, sorge ich dafür, dass Ihr Antrag vorrangig bearbeitet wird."
+   },
+   {
+    "who": 0,
+    "t": "Und mit welcher Bearbeitungszeit muss ich dann rechnen?"
+   },
+   {
+    "who": 1,
+    "t": "Sofern alle Unterlagen vollständig sind, erhalten Sie den Bescheid innerhalb von zehn Werktagen."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Der Anrufer wartet seit vier Monaten.",
+    "ok": true,
+    "at": 0,
+    "why": "Seit vier Monaten diyor."
+   },
+   {
+    "s": "Ihm wurden ursprünglich drei Monate Bearbeitungszeit genannt.",
+    "ok": false,
+    "at": 2,
+    "why": "Başta altı hafta söylenmiş."
+   },
+   {
+    "s": "Der Antrag war unvollständig, weil ein Dokument fehlte.",
+    "ok": true,
+    "at": 3,
+    "why": "İşverenden bir belge eksik."
+   },
+   {
+    "s": "Der Anrufer wurde über das fehlende Dokument informiert.",
+    "ok": false,
+    "at": 4,
+    "why": "Hiç bilgilendirilmemiş: nie in Kenntnis gesetzt."
+   },
+   {
+    "s": "Nach Eingang aller Unterlagen dauert es zehn Werktage.",
+    "ok": true,
+    "at": 7,
+    "why": "Innerhalb von zehn Werktagen diyor."
+   }
+  ]
+ },
+ {
+  "id": "de_c1_ki",
+  "lv": "C1",
+  "tr": "Yapay zekâ ve iş hayatı",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Hast du den Artikel über künstliche Intelligenz in der Arbeitswelt gelesen? Ich fand ihn ziemlich beunruhigend."
+   },
+   {
+    "who": 1,
+    "t": "Ja, aber ich sehe das gelassener. Natürlich werden manche Tätigkeiten wegfallen, aber es entstehen auch neue Berufe."
+   },
+   {
+    "who": 0,
+    "t": "Das sagt man immer. Nur werden nicht alle, die ihren Job verlieren, einfach umschulen können."
+   },
+   {
+    "who": 1,
+    "t": "Da hast du nicht ganz unrecht. Deshalb müsste die Politik viel mehr in Weiterbildung investieren, und zwar jetzt, nicht erst, wenn es zu spät ist."
+   },
+   {
+    "who": 0,
+    "t": "Mich stört vor allem, dass kaum jemand hinterfragt, wer die Verantwortung trägt, wenn ein System Fehler macht."
+   },
+   {
+    "who": 1,
+    "t": "Das ist in der Tat eine der zentralen Fragen. Die rechtliche Lage hinkt der Technik weit hinterher."
+   },
+   {
+    "who": 0,
+    "t": "Immerhin sind wir uns einig, dass man das Thema nicht einfach den Konzernen überlassen sollte."
+   },
+   {
+    "who": 1,
+    "t": "Absolut. Je früher sich die Gesellschaft damit auseinandersetzt, desto besser."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Die erste Person fand den Artikel beunruhigend.",
+    "ok": true,
+    "at": 0,
+    "why": "Ziemlich beunruhigend diyor."
+   },
+   {
+    "s": "Die zweite Person glaubt, dass keine neuen Berufe entstehen.",
+    "ok": false,
+    "at": 1,
+    "why": "Yeni meslekler de ortaya çıkacak diyor."
+   },
+   {
+    "s": "Die zweite Person fordert mehr Investitionen in Weiterbildung.",
+    "ok": true,
+    "at": 3,
+    "why": "Politika eğitime daha çok yatırım yapmalı diyor."
+   },
+   {
+    "s": "Beide finden, dass die Konzerne allein entscheiden sollten.",
+    "ok": false,
+    "at": 6,
+    "why": "Konu şirketlere bırakılmamalı diye anlaşıyorlar."
+   }
+  ]
+ },
+ {
+  "id": "de_c1_vortrag",
+  "lv": "C1",
+  "tr": "Bir konuşmanın girişi",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Sehr geehrte Damen und Herren, ich freue mich, heute über das Thema Stadtentwicklung sprechen zu dürfen."
+   },
+   {
+    "who": 0,
+    "t": "Angesichts des Klimawandels stehen unsere Städte vor enormen Herausforderungen. Im Sommer heizen sich Innenstädte um bis zu zehn Grad stärker auf als das Umland."
+   },
+   {
+    "who": 1,
+    "t": "Entschuldigung, darf ich kurz nachfragen? Woran liegt das genau?"
+   },
+   {
+    "who": 0,
+    "t": "Gute Frage. Asphalt und Beton speichern die Wärme, und es fehlt an Grünflächen, die für Abkühlung sorgen könnten."
+   },
+   {
+    "who": 1,
+    "t": "Und welche Maßnahmen halten Sie für am wirksamsten?"
+   },
+   {
+    "who": 0,
+    "t": "Dazu komme ich gleich ausführlich. Kurz gesagt: mehr Bäume, begrünte Dächer und weniger versiegelte Flächen. Paris und Wien haben damit bereits beeindruckende Ergebnisse erzielt."
+   },
+   {
+    "who": 1,
+    "t": "Vielen Dank, dann bin ich gespannt auf den Rest des Vortrags."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Der Vortrag handelt von Stadtentwicklung.",
+    "ok": true,
+    "at": 0,
+    "why": "Das Thema Stadtentwicklung diyor."
+   },
+   {
+    "s": "Innenstädte sind im Sommer kühler als das Umland.",
+    "ok": false,
+    "at": 1,
+    "why": "Tersine, şehir merkezleri on dereceye kadar daha sıcak."
+   },
+   {
+    "s": "Asphalt und Beton speichern Wärme.",
+    "ok": true,
+    "at": 3,
+    "why": "Speichern die Wärme diyor."
+   },
+   {
+    "s": "Paris und Wien haben noch keine Ergebnisse.",
+    "ok": false,
+    "at": 5,
+    "why": "Etkileyici sonuçlar elde etmişler: beeindruckende Ergebnisse."
+   }
+  ]
+ },
+ {
+  "id": "de_c1_erbschaft",
+  "lv": "C1",
+  "tr": "Aile kararı",
+  "lines": [
+   {
+    "who": 0,
+    "t": "Wir müssen langsam entscheiden, was mit dem Haus unserer Eltern passieren soll."
+   },
+   {
+    "who": 1,
+    "t": "Ich weiß. Ehrlich gesagt fällt es mir schwer, überhaupt darüber nachzudenken. Wir sind dort aufgewachsen."
+   },
+   {
+    "who": 0,
+    "t": "Mir geht es genauso. Aber das Haus steht seit einem Jahr leer, und die Kosten laufen weiter."
+   },
+   {
+    "who": 1,
+    "t": "Könnten wir es nicht vermieten, statt es zu verkaufen? Dann bliebe es wenigstens in der Familie."
+   },
+   {
+    "who": 0,
+    "t": "Daran habe ich auch gedacht. Allerdings müsste vorher das Dach saniert werden, und das würde mindestens dreißigtausend Euro kosten."
+   },
+   {
+    "who": 1,
+    "t": "Das ist eine Menge Geld. Andererseits würden sich die Mieteinnahmen auf Dauer rechnen."
+   },
+   {
+    "who": 0,
+    "t": "Lass uns einen Gutachter beauftragen, damit wir wissen, worüber wir reden. Danach entscheiden wir in Ruhe."
+   },
+   {
+    "who": 1,
+    "t": "Einverstanden. Hauptsache, wir streiten uns nicht darüber."
+   }
+  ],
+  "qs": [
+   {
+    "s": "Das Haus steht seit einem Jahr leer.",
+    "ok": true,
+    "at": 2,
+    "why": "Seit einem Jahr leer diyor."
+   },
+   {
+    "s": "Die zweite Person möchte das Haus sofort verkaufen.",
+    "ok": false,
+    "at": 3,
+    "why": "Satmak yerine kiraya vermeyi öneriyor."
+   },
+   {
+    "s": "Vor einer Vermietung müsste das Dach saniert werden.",
+    "ok": true,
+    "at": 4,
+    "why": "Önce çatının yenilenmesi gerekiyor."
+   },
+   {
+    "s": "Sie entscheiden sich noch heute endgültig.",
+    "ok": false,
+    "at": 6,
+    "why": "Önce bir bilirkişi çağırıp sonra sakin kafayla karar verecekler."
+   }
+  ]
+ }
+]
