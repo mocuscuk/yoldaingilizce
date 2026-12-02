@@ -306,5 +306,306 @@
   "ex": "Necesito el informe para el viernes.",
   "tp": "business",
   "lv": "A2"
+ },
+ {
+  "w": "el retraso",
+  "tr": "gecikme, rötar",
+  "ex": "El vuelo tiene dos horas de retraso.",
+  "tp": "travel",
+  "lv": "B1"
+ },
+ {
+  "w": "la autopista",
+  "tr": "otoyol",
+  "ex": "En la autopista hay mucho tráfico.",
+  "tp": "travel",
+  "lv": "B1"
+ },
+ {
+  "w": "el peaje",
+  "tr": "otoyol ücreti",
+  "ex": "El peaje cuesta diez euros.",
+  "tp": "travel",
+  "lv": "B1"
+ },
+ {
+  "w": "el atasco",
+  "tr": "trafik sıkışıklığı",
+  "ex": "Llevo media hora en un atasco.",
+  "tp": "travel",
+  "lv": "B1"
+ },
+ {
+  "w": "la salida",
+  "tr": "çıkış; kalkış",
+  "ex": "Toma la próxima salida a la derecha.",
+  "tp": "travel",
+  "lv": "B1"
+ },
+ {
+  "w": "aparcar",
+  "tr": "park etmek",
+  "ex": "Es muy difícil aparcar en el centro.",
+  "tp": "travel",
+  "lv": "B1"
+ },
+ {
+  "w": "el alojamiento",
+  "tr": "konaklama",
+  "ex": "El alojamiento incluye el desayuno.",
+  "tp": "travel",
+  "lv": "B1"
+ },
+ {
+  "w": "el contrato",
+  "tr": "sözleşme",
+  "ex": "Mañana firmo el contrato.",
+  "tp": "business",
+  "lv": "B1"
+ },
+ {
+  "w": "el plazo",
+  "tr": "süre, son tarih",
+  "ex": "El plazo termina el viernes.",
+  "tp": "business",
+  "lv": "B1"
+ },
+ {
+  "w": "el presupuesto",
+  "tr": "bütçe; fiyat teklifi",
+  "ex": "El presupuesto es muy ajustado.",
+  "tp": "business",
+  "lv": "B1"
+ },
+ {
+  "w": "la factura",
+  "tr": "fatura",
+  "ex": "¿Me puede enviar la factura por correo?",
+  "tp": "business",
+  "lv": "B1"
+ },
+ {
+  "w": "el encargado",
+  "tr": "sorumlu, yönetici",
+  "ex": "Quiero hablar con el encargado.",
+  "tp": "business",
+  "lv": "B1"
+ },
+ {
+  "w": "la jubilación",
+  "tr": "emeklilik",
+  "ex": "Mi padre está pensando en la jubilación.",
+  "tp": "business",
+  "lv": "B1"
+ },
+ {
+  "w": "el alquiler",
+  "tr": "kira",
+  "ex": "El alquiler en Madrid es muy caro.",
+  "tp": "daily",
+  "lv": "B1"
+ },
+ {
+  "w": "la mudanza",
+  "tr": "taşınma",
+  "ex": "La mudanza es el próximo sábado.",
+  "tp": "daily",
+  "lv": "B1"
+ },
+ {
+  "w": "el electrodoméstico",
+  "tr": "beyaz eşya",
+  "ex": "Hemos comprado electrodomésticos nuevos.",
+  "tp": "daily",
+  "lv": "B1"
+ },
+ {
+  "w": "la cita",
+  "tr": "randevu",
+  "ex": "Tengo cita con el dentista a las cinco.",
+  "tp": "daily",
+  "lv": "B1"
+ },
+ {
+  "w": "el ayuntamiento",
+  "tr": "belediye",
+  "ex": "El ayuntamiento está en la plaza mayor.",
+  "tp": "daily",
+  "lv": "B1"
+ },
+ {
+  "w": "el desvío",
+  "tr": "yol sapması, dolambaç",
+  "ex": "Hay un desvío por obras.",
+  "tp": "travel",
+  "lv": "B2"
+ },
+ {
+  "w": "la multa",
+  "tr": "ceza",
+  "ex": "Me pusieron una multa por exceso de velocidad.",
+  "tp": "travel",
+  "lv": "B2"
+ },
+ {
+  "w": "el carné de conducir",
+  "tr": "ehliyet",
+  "ex": "¿Me enseña el carné de conducir?",
+  "tp": "travel",
+  "lv": "B2"
+ },
+ {
+  "w": "la avería",
+  "tr": "arıza",
+  "ex": "El coche tuvo una avería en la autopista.",
+  "tp": "travel",
+  "lv": "B2"
+ },
+ {
+  "w": "el seguro",
+  "tr": "sigorta",
+  "ex": "El seguro cubre los daños.",
+  "tp": "travel",
+  "lv": "B2"
+ },
+ {
+  "w": "la negociación",
+  "tr": "müzakere",
+  "ex": "La negociación duró toda la mañana.",
+  "tp": "business",
+  "lv": "B2"
+ },
+ {
+  "w": "el beneficio",
+  "tr": "kâr; fayda",
+  "ex": "Este año la empresa ha tenido beneficios.",
+  "tp": "business",
+  "lv": "B2"
+ },
+ {
+  "w": "la plantilla",
+  "tr": "personel kadrosu",
+  "ex": "La plantilla ha crecido mucho este año.",
+  "tp": "business",
+  "lv": "B2"
+ },
+ {
+  "w": "el despido",
+  "tr": "işten çıkarma",
+  "ex": "Hubo muchos despidos en la fábrica.",
+  "tp": "business",
+  "lv": "B2"
+ },
+ {
+  "w": "la competencia",
+  "tr": "rekabet; rakipler",
+  "ex": "La competencia es muy fuerte en este sector.",
+  "tp": "business",
+  "lv": "B2"
+ },
+ {
+  "w": "la hipoteca",
+  "tr": "konut kredisi",
+  "ex": "Pagamos la hipoteca cada mes.",
+  "tp": "daily",
+  "lv": "B2"
+ },
+ {
+  "w": "la vivienda",
+  "tr": "konut",
+  "ex": "El precio de la vivienda no para de subir.",
+  "tp": "daily",
+  "lv": "B2"
+ },
+ {
+  "w": "el trámite",
+  "tr": "resmi işlem",
+  "ex": "Tengo que hacer un trámite en el ayuntamiento.",
+  "tp": "daily",
+  "lv": "B2"
+ },
+ {
+  "w": "la guardería",
+  "tr": "kreş",
+  "ex": "Llevo a mi hija a la guardería.",
+  "tp": "daily",
+  "lv": "B2"
+ },
+ {
+  "w": "el reciclaje",
+  "tr": "geri dönüşüm",
+  "ex": "El reciclaje es obligatorio en mi barrio.",
+  "tp": "daily",
+  "lv": "B2"
+ },
+ {
+  "w": "la rentabilidad",
+  "tr": "kârlılık",
+  "ex": "Hay que mejorar la rentabilidad del negocio.",
+  "tp": "business",
+  "lv": "C1"
+ },
+ {
+  "w": "el balance",
+  "tr": "bilanço, değerlendirme",
+  "ex": "El balance del año es positivo.",
+  "tp": "business",
+  "lv": "C1"
+ },
+ {
+  "w": "la jornada laboral",
+  "tr": "iş günü, mesai",
+  "ex": "La jornada laboral es de ocho horas.",
+  "tp": "business",
+  "lv": "C1"
+ },
+ {
+  "w": "emprender",
+  "tr": "girişimde bulunmak",
+  "ex": "Decidió emprender su propio negocio.",
+  "tp": "business",
+  "lv": "C1"
+ },
+ {
+  "w": "el itinerario",
+  "tr": "güzergâh, rota",
+  "ex": "Hemos cambiado el itinerario del viaje.",
+  "tp": "travel",
+  "lv": "C1"
+ },
+ {
+  "w": "el casco antiguo",
+  "tr": "eski şehir merkezi",
+  "ex": "El casco antiguo de Toledo es precioso.",
+  "tp": "travel",
+  "lv": "C1"
+ },
+ {
+  "w": "la escapada",
+  "tr": "kısa kaçamak tatil",
+  "ex": "Haremos una escapada de fin de semana.",
+  "tp": "travel",
+  "lv": "C1"
+ },
+ {
+  "w": "el trámite burocrático",
+  "tr": "bürokratik işlem",
+  "ex": "Los trámites burocráticos son muy lentos.",
+  "tp": "daily",
+  "lv": "C1"
+ },
+ {
+  "w": "la conciliación",
+  "tr": "iş ve aile dengesi",
+  "ex": "La conciliación familiar es muy difícil.",
+  "tp": "daily",
+  "lv": "C1"
+ },
+ {
+  "w": "el puente",
+  "tr": "köprü; uzun hafta sonu",
+  "ex": "Este puente nos vamos a la sierra.",
+  "tp": "daily",
+  "lv": "C1"
  }
 ]
