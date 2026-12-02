@@ -1,0 +1,218 @@
+[
+ {
+  "lv": "A1",
+  "en": "Tengo dos hermanos.",
+  "tr": "İki erkek kardeşim var.",
+  "wrong": [
+   "İki kız kardeşim var.",
+   "İki erkek kardeşi var."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "La tienda abre a las nueve.",
+  "tr": "Dükkân dokuzda açılıyor.",
+  "wrong": [
+   "Dükkân dokuzda kapanıyor.",
+   "Dükkân onda açılıyor."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "No me gusta el té.",
+  "tr": "Çayı sevmem.",
+  "wrong": [
+   "Kahveyi sevmem.",
+   "Çayı çok severim."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Mi madre vive en Sevilla.",
+  "tr": "Annem Sevilla'da yaşıyor.",
+  "wrong": [
+   "Babam Sevilla'da yaşıyor.",
+   "Annem Sevilla'ya gidiyor."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Llegamos tarde.",
+  "tr": "Geç kalıyoruz.",
+  "wrong": [
+   "Erken geliyoruz.",
+   "Onlar geç kalıyor."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "La habitación es pequeña.",
+  "tr": "Oda küçük.",
+  "wrong": [
+   "Oda büyük.",
+   "Ev küçük."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Tomo el tren de las ocho.",
+  "tr": "Saat sekiz trenine biniyorum.",
+  "wrong": [
+   "Saat sekiz otobüsüne biniyorum.",
+   "Saat dokuz trenine biniyorum."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "¿Tienes hambre?",
+  "tr": "Aç mısın?",
+  "wrong": [
+   "Susadın mı?",
+   "Yorgun musun?"
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Hay un bar aquí cerca.",
+  "tr": "Yakında bir bar var.",
+  "wrong": [
+   "Yakında bar yok.",
+   "Uzakta bir bar var."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Hoy hace frío.",
+  "tr": "Bugün hava soğuk.",
+  "wrong": [
+   "Bugün hava sıcak.",
+   "Yarın hava soğuk."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Trabajo en una oficina.",
+  "tr": "Bir ofiste çalışıyorum.",
+  "wrong": [
+   "Bir bankada çalışıyorum.",
+   "Bir ofiste çalışıyor."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Mañana no trabajo.",
+  "tr": "Yarın çalışmıyorum.",
+  "wrong": [
+   "Bugün çalışmıyorum.",
+   "Yarın çalışıyorum."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Ayer fui al médico.",
+  "tr": "Dün doktora gittim.",
+  "wrong": [
+   "Yarın doktora gideceğim.",
+   "Dün eczaneye gittim."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "No he comido todavía.",
+  "tr": "Henüz yemek yemedim.",
+  "wrong": [
+   "Az önce yemek yedim.",
+   "Henüz kahvaltı yapmadım."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Me gustan mucho los perros.",
+  "tr": "Köpekleri çok severim.",
+  "wrong": [
+   "Kedileri çok severim.",
+   "Köpeklerden korkarım."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Vamos a llegar tarde.",
+  "tr": "Geç kalacağız.",
+  "wrong": [
+   "Erken varacağız.",
+   "Geç kaldık."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Antes vivía en el campo.",
+  "tr": "Eskiden köyde yaşıyordum.",
+  "wrong": [
+   "Şimdi köyde yaşıyorum.",
+   "Eskiden şehirde yaşıyordum."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "¿Puedes abrir la ventana?",
+  "tr": "Pencereyi açabilir misin?",
+  "wrong": [
+   "Kapıyı açabilir misin?",
+   "Pencereyi kapatabilir misin?"
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "El vuelo sale con retraso.",
+  "tr": "Uçuş rötarlı kalkıyor.",
+  "wrong": [
+   "Uçuş zamanında kalkıyor.",
+   "Uçuş iptal edildi."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Mi hermana es mayor que yo.",
+  "tr": "Ablam benden büyük.",
+  "wrong": [
+   "Kız kardeşim benden küçük.",
+   "Ablam benden uzun."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Te llamo dentro de una hora.",
+  "tr": "Bir saat sonra seni ararım.",
+  "wrong": [
+   "Bir saat önce seni aradım.",
+   "Yarım saat sonra seni ararım."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Llevo dos años en esta empresa.",
+  "tr": "İki yıldır bu şirketteyim.",
+  "wrong": [
+   "İki yıl önce bu şirketten ayrıldım.",
+   "Üç yıldır bu şirketteyim."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Estoy buscando aparcamiento.",
+  "tr": "Park yeri arıyorum.",
+  "wrong": [
+   "Benzin istasyonu arıyorum.",
+   "Park yeri buldum."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Esta semana he trabajado mucho.",
+  "tr": "Bu hafta çok çalıştım.",
+  "wrong": [
+   "Geçen hafta çok çalıştım.",
+   "Bu hafta hiç çalışmadım."
+  ]
+ }
+]

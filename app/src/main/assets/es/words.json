@@ -1,0 +1,422 @@
+[
+ {
+  "w": "el tiempo",
+  "tr": "zaman; hava",
+  "ex": "Hoy no tengo mucho tiempo.",
+  "lv": "A1"
+ },
+ {
+  "w": "la casa",
+  "tr": "ev",
+  "ex": "Mi casa está cerca del centro.",
+  "lv": "A1"
+ },
+ {
+  "w": "el trabajo",
+  "tr": "iş",
+  "ex": "El trabajo empieza a las nueve.",
+  "lv": "A1"
+ },
+ {
+  "w": "el día",
+  "tr": "gün",
+  "ex": "Trabajo cinco días a la semana.",
+  "lv": "A1"
+ },
+ {
+  "w": "la noche",
+  "tr": "gece, akşam",
+  "ex": "Por la noche veo la tele.",
+  "lv": "A1"
+ },
+ {
+  "w": "la mañana",
+  "tr": "sabah",
+  "ex": "Por la mañana tomo un café.",
+  "lv": "A1"
+ },
+ {
+  "w": "el amigo",
+  "tr": "arkadaş (erkek)",
+  "ex": "Mi amigo vive en Sevilla.",
+  "lv": "A1"
+ },
+ {
+  "w": "la familia",
+  "tr": "aile",
+  "ex": "Mi familia es muy grande.",
+  "lv": "A1"
+ },
+ {
+  "w": "el agua",
+  "tr": "su",
+  "ex": "Quiero un vaso de agua, por favor.",
+  "lv": "A1"
+ },
+ {
+  "w": "el pan",
+  "tr": "ekmek",
+  "ex": "Compro pan todas las mañanas.",
+  "lv": "A1"
+ },
+ {
+  "w": "la calle",
+  "tr": "sokak, cadde",
+  "ex": "Esta calle es muy larga.",
+  "lv": "A1"
+ },
+ {
+  "w": "la ciudad",
+  "tr": "şehir",
+  "ex": "Madrid es una ciudad muy viva.",
+  "lv": "A1"
+ },
+ {
+  "w": "el coche",
+  "tr": "araba",
+  "ex": "Voy al trabajo en coche.",
+  "lv": "A1"
+ },
+ {
+  "w": "el tren",
+  "tr": "tren",
+  "ex": "El tren llega a las ocho.",
+  "lv": "A1"
+ },
+ {
+  "w": "el niño",
+  "tr": "çocuk (erkek)",
+  "ex": "El niño duerme en su cuarto.",
+  "lv": "A1"
+ },
+ {
+  "w": "la mujer",
+  "tr": "kadın; eş",
+  "ex": "Esa mujer es mi vecina.",
+  "lv": "A1"
+ },
+ {
+  "w": "el hombre",
+  "tr": "adam",
+  "ex": "El hombre del bar es mi tío.",
+  "lv": "A1"
+ },
+ {
+  "w": "el nombre",
+  "tr": "isim, ad",
+  "ex": "¿Cuál es tu nombre?",
+  "lv": "A1"
+ },
+ {
+  "w": "la habitación",
+  "tr": "oda",
+  "ex": "La habitación es pequeña pero limpia.",
+  "lv": "A1"
+ },
+ {
+  "w": "la puerta",
+  "tr": "kapı",
+  "ex": "Cierra la puerta, por favor.",
+  "lv": "A1"
+ },
+ {
+  "w": "grande",
+  "tr": "büyük",
+  "ex": "Tenemos una casa grande.",
+  "lv": "A1"
+ },
+ {
+  "w": "pequeño",
+  "tr": "küçük",
+  "ex": "Tengo un coche pequeño.",
+  "lv": "A1"
+ },
+ {
+  "w": "nuevo",
+  "tr": "yeni",
+  "ex": "Mi teléfono es nuevo.",
+  "lv": "A1"
+ },
+ {
+  "w": "bonito",
+  "tr": "güzel",
+  "ex": "¡Qué día tan bonito!",
+  "lv": "A1"
+ },
+ {
+  "w": "bueno",
+  "tr": "iyi, lezzetli",
+  "ex": "Esta paella está muy buena.",
+  "lv": "A1"
+ },
+ {
+  "w": "caliente",
+  "tr": "sıcak (şey)",
+  "ex": "El café está muy caliente.",
+  "lv": "A1"
+ },
+ {
+  "w": "frío",
+  "tr": "soğuk",
+  "ex": "El agua del mar está fría.",
+  "lv": "A1"
+ },
+ {
+  "w": "cansado",
+  "tr": "yorgun",
+  "ex": "Esta noche estoy muy cansado.",
+  "lv": "A1"
+ },
+ {
+  "w": "hablar",
+  "tr": "konuşmak",
+  "ex": "Hablo un poco de español.",
+  "lv": "A1"
+ },
+ {
+  "w": "comer",
+  "tr": "yemek yemek",
+  "ex": "Comemos en casa esta noche.",
+  "lv": "A1"
+ },
+ {
+  "w": "beber",
+  "tr": "içmek",
+  "ex": "¿Quieres beber algo?",
+  "lv": "A1"
+ },
+ {
+  "w": "ir",
+  "tr": "gitmek",
+  "ex": "Mañana voy a Toledo.",
+  "lv": "A1"
+ },
+ {
+  "w": "venir",
+  "tr": "gelmek",
+  "ex": "¿Vienes conmigo al cine?",
+  "lv": "A1"
+ },
+ {
+  "w": "hacer",
+  "tr": "yapmak",
+  "ex": "¿Qué haces este fin de semana?",
+  "lv": "A1"
+ },
+ {
+  "w": "tomar",
+  "tr": "almak; içmek",
+  "ex": "Tomo un café en el bar.",
+  "lv": "A1"
+ },
+ {
+  "w": "vivir",
+  "tr": "yaşamak, oturmak",
+  "ex": "Vivo en un piso pequeño.",
+  "lv": "A1"
+ },
+ {
+  "w": "hoy",
+  "tr": "bugün",
+  "ex": "Hoy trabajo hasta las seis.",
+  "lv": "A1"
+ },
+ {
+  "w": "mañana",
+  "tr": "yarın",
+  "ex": "Mañana salgo para Madrid.",
+  "lv": "A1"
+ },
+ {
+  "w": "siempre",
+  "tr": "her zaman",
+  "ex": "Siempre llego tarde.",
+  "lv": "A1"
+ },
+ {
+  "w": "mucho",
+  "tr": "çok",
+  "ex": "Me gusta mucho esta canción.",
+  "lv": "A1"
+ },
+ {
+  "w": "el año",
+  "tr": "yıl",
+  "ex": "El año pasado fuimos a Perú.",
+  "lv": "A2"
+ },
+ {
+  "w": "la semana",
+  "tr": "hafta",
+  "ex": "La semana que viene tengo vacaciones.",
+  "lv": "A2"
+ },
+ {
+  "w": "el mes",
+  "tr": "ay",
+  "ex": "Este mes trabajo mucho.",
+  "lv": "A2"
+ },
+ {
+  "w": "la vez",
+  "tr": "kez, sefer",
+  "ex": "Voy al gimnasio tres veces por semana.",
+  "lv": "A2"
+ },
+ {
+  "w": "la gente",
+  "tr": "insanlar",
+  "ex": "Hay mucha gente en la plaza.",
+  "lv": "A2"
+ },
+ {
+  "w": "el dinero",
+  "tr": "para",
+  "ex": "No tengo dinero en efectivo.",
+  "lv": "A2"
+ },
+ {
+  "w": "la cosa",
+  "tr": "şey",
+  "ex": "Tengo que decirte una cosa.",
+  "lv": "A2"
+ },
+ {
+  "w": "el país",
+  "tr": "ülke",
+  "ex": "España es un país muy variado.",
+  "lv": "A2"
+ },
+ {
+  "w": "el barrio",
+  "tr": "mahalle",
+  "ex": "Vivo en un barrio tranquilo.",
+  "lv": "A2"
+ },
+ {
+  "w": "el vecino",
+  "tr": "komşu",
+  "ex": "Mi vecino tiene un perro grande.",
+  "lv": "A2"
+ },
+ {
+  "w": "la verdad",
+  "tr": "gerçek",
+  "ex": "Siempre dice la verdad.",
+  "lv": "A2"
+ },
+ {
+  "w": "el problema",
+  "tr": "sorun",
+  "ex": "No hay ningún problema.",
+  "lv": "A2"
+ },
+ {
+  "w": "la pregunta",
+  "tr": "soru",
+  "ex": "¿Puedo hacer una pregunta?",
+  "lv": "A2"
+ },
+ {
+  "w": "la respuesta",
+  "tr": "cevap",
+  "ex": "No sé la respuesta.",
+  "lv": "A2"
+ },
+ {
+  "w": "difícil",
+  "tr": "zor",
+  "ex": "El examen fue muy difícil.",
+  "lv": "A2"
+ },
+ {
+  "w": "fácil",
+  "tr": "kolay",
+  "ex": "Esta receta es muy fácil.",
+  "lv": "A2"
+ },
+ {
+  "w": "barato",
+  "tr": "ucuz",
+  "ex": "Este restaurante es barato y bueno.",
+  "lv": "A2"
+ },
+ {
+  "w": "caro",
+  "tr": "pahalı",
+  "ex": "La vida en la ciudad es cara.",
+  "lv": "A2"
+ },
+ {
+  "w": "lleno",
+  "tr": "dolu",
+  "ex": "El autobús va lleno por la mañana.",
+  "lv": "A2"
+ },
+ {
+  "w": "vacío",
+  "tr": "boş",
+  "ex": "La nevera está vacía.",
+  "lv": "A2"
+ },
+ {
+  "w": "esperar",
+  "tr": "beklemek; ummak",
+  "ex": "Te espero en la puerta.",
+  "lv": "A2"
+ },
+ {
+  "w": "buscar",
+  "tr": "aramak",
+  "ex": "Estoy buscando mis gafas.",
+  "lv": "A2"
+ },
+ {
+  "w": "encontrar",
+  "tr": "bulmak",
+  "ex": "No encuentro las llaves del coche.",
+  "lv": "A2"
+ },
+ {
+  "w": "pensar",
+  "tr": "düşünmek",
+  "ex": "Pienso mucho en mi familia.",
+  "lv": "A2"
+ },
+ {
+  "w": "ayudar",
+  "tr": "yardım etmek",
+  "ex": "¿Me puedes ayudar con la maleta?",
+  "lv": "A2"
+ },
+ {
+  "w": "olvidar",
+  "tr": "unutmak",
+  "ex": "Siempre olvido su nombre.",
+  "lv": "A2"
+ },
+ {
+  "w": "empezar",
+  "tr": "başlamak",
+  "ex": "La película empieza a las nueve.",
+  "lv": "A2"
+ },
+ {
+  "w": "terminar",
+  "tr": "bitirmek",
+  "ex": "Termino de trabajar a las seis.",
+  "lv": "A2"
+ },
+ {
+  "w": "todavía",
+  "tr": "hâlâ, henüz",
+  "ex": "Todavía no he comido.",
+  "lv": "A2"
+ },
+ {
+  "w": "ya",
+  "tr": "artık, zaten, çoktan",
+  "ex": "Ya he terminado el trabajo.",
+  "lv": "A2"
+ }
+]

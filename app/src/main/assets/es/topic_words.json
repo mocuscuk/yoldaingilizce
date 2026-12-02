@@ -1,0 +1,310 @@
+[
+ {
+  "w": "el café",
+  "tr": "kahve",
+  "ex": "Tomo un café después de comer.",
+  "tp": "daily",
+  "lv": "A1"
+ },
+ {
+  "w": "el desayuno",
+  "tr": "kahvaltı",
+  "ex": "El desayuno es a las siete.",
+  "tp": "daily",
+  "lv": "A1"
+ },
+ {
+  "w": "la cena",
+  "tr": "akşam yemeği",
+  "ex": "La cena está lista.",
+  "tp": "daily",
+  "lv": "A1"
+ },
+ {
+  "w": "la tienda",
+  "tr": "dükkân, mağaza",
+  "ex": "La tienda cierra a las ocho.",
+  "tp": "daily",
+  "lv": "A1"
+ },
+ {
+  "w": "comprar",
+  "tr": "satın almak",
+  "ex": "Tengo que comprar leche.",
+  "tp": "daily",
+  "lv": "A1"
+ },
+ {
+  "w": "el hermano",
+  "tr": "erkek kardeş",
+  "ex": "Mi hermano trabaja en un banco.",
+  "tp": "daily",
+  "lv": "A1"
+ },
+ {
+  "w": "la hermana",
+  "tr": "kız kardeş",
+  "ex": "Mi hermana tiene dos hijos.",
+  "tp": "daily",
+  "lv": "A1"
+ },
+ {
+  "w": "el fin de semana",
+  "tr": "hafta sonu",
+  "ex": "El fin de semana me quedo en casa.",
+  "tp": "daily",
+  "lv": "A1"
+ },
+ {
+  "w": "la estación",
+  "tr": "istasyon",
+  "ex": "La estación está cerca del hotel.",
+  "tp": "travel",
+  "lv": "A1"
+ },
+ {
+  "w": "el billete",
+  "tr": "bilet",
+  "ex": "Quiero un billete para Granada.",
+  "tp": "travel",
+  "lv": "A1"
+ },
+ {
+  "w": "el hotel",
+  "tr": "otel",
+  "ex": "El hotel tiene una vista preciosa.",
+  "tp": "travel",
+  "lv": "A1"
+ },
+ {
+  "w": "el avión",
+  "tr": "uçak",
+  "ex": "El avión sale a las diez.",
+  "tp": "travel",
+  "lv": "A1"
+ },
+ {
+  "w": "la maleta",
+  "tr": "bavul",
+  "ex": "Mi maleta pesa mucho.",
+  "tp": "travel",
+  "lv": "A1"
+ },
+ {
+  "w": "la playa",
+  "tr": "plaj",
+  "ex": "En agosto vamos a la playa.",
+  "tp": "travel",
+  "lv": "A1"
+ },
+ {
+  "w": "la oficina",
+  "tr": "ofis",
+  "ex": "Mi oficina está en el tercer piso.",
+  "tp": "business",
+  "lv": "A1"
+ },
+ {
+  "w": "el compañero",
+  "tr": "iş arkadaşı",
+  "ex": "Mi compañero es muy amable.",
+  "tp": "business",
+  "lv": "A1"
+ },
+ {
+  "w": "la reunión",
+  "tr": "toplantı",
+  "ex": "La reunión empieza a las diez.",
+  "tp": "business",
+  "lv": "A1"
+ },
+ {
+  "w": "el jefe",
+  "tr": "patron, şef",
+  "ex": "El jefe está en la oficina hoy.",
+  "tp": "business",
+  "lv": "A1"
+ },
+ {
+  "w": "la nevera",
+  "tr": "buzdolabı",
+  "ex": "La leche está en la nevera.",
+  "tp": "daily",
+  "lv": "A2"
+ },
+ {
+  "w": "la compra",
+  "tr": "alışveriş",
+  "ex": "Hago la compra los sábados.",
+  "tp": "daily",
+  "lv": "A2"
+ },
+ {
+  "w": "cocinar",
+  "tr": "yemek pişirmek",
+  "ex": "Mi marido cocina muy bien.",
+  "tp": "daily",
+  "lv": "A2"
+ },
+ {
+  "w": "limpiar",
+  "tr": "temizlemek",
+  "ex": "Hoy tengo que limpiar la casa.",
+  "tp": "daily",
+  "lv": "A2"
+ },
+ {
+  "w": "el médico",
+  "tr": "doktor",
+  "ex": "Mañana voy al médico.",
+  "tp": "daily",
+  "lv": "A2"
+ },
+ {
+  "w": "la farmacia",
+  "tr": "eczane",
+  "ex": "La farmacia de guardia está abierta.",
+  "tp": "daily",
+  "lv": "A2"
+ },
+ {
+  "w": "el supermercado",
+  "tr": "süpermarket",
+  "ex": "El supermercado está al lado de casa.",
+  "tp": "daily",
+  "lv": "A2"
+ },
+ {
+  "w": "el autobús",
+  "tr": "otobüs",
+  "ex": "Tomo el autobús a las ocho.",
+  "tp": "daily",
+  "lv": "A2"
+ },
+ {
+  "w": "acostarse",
+  "tr": "yatmak",
+  "ex": "Los niños se acuestan a las nueve.",
+  "tp": "daily",
+  "lv": "A2"
+ },
+ {
+  "w": "la reserva",
+  "tr": "rezervasyon",
+  "ex": "Tengo una reserva para dos noches.",
+  "tp": "travel",
+  "lv": "A2"
+ },
+ {
+  "w": "el aeropuerto",
+  "tr": "havalimanı",
+  "ex": "El aeropuerto está lejos del centro.",
+  "tp": "travel",
+  "lv": "A2"
+ },
+ {
+  "w": "el vuelo",
+  "tr": "uçuş",
+  "ex": "El vuelo sale con retraso.",
+  "tp": "travel",
+  "lv": "A2"
+ },
+ {
+  "w": "el pasaporte",
+  "tr": "pasaport",
+  "ex": "No olvides el pasaporte.",
+  "tp": "travel",
+  "lv": "A2"
+ },
+ {
+  "w": "la vuelta",
+  "tr": "dönüş",
+  "ex": "La vuelta es el domingo por la tarde.",
+  "tp": "travel",
+  "lv": "A2"
+ },
+ {
+  "w": "alquilar",
+  "tr": "kiralamak",
+  "ex": "Queremos alquilar un coche.",
+  "tp": "travel",
+  "lv": "A2"
+ },
+ {
+  "w": "el mapa",
+  "tr": "harita",
+  "ex": "Mira el mapa, estamos aquí.",
+  "tp": "travel",
+  "lv": "A2"
+ },
+ {
+  "w": "la gasolinera",
+  "tr": "benzin istasyonu",
+  "ex": "Paramos en la próxima gasolinera.",
+  "tp": "travel",
+  "lv": "A2"
+ },
+ {
+  "w": "el museo",
+  "tr": "müze",
+  "ex": "El museo cierra los lunes.",
+  "tp": "travel",
+  "lv": "A2"
+ },
+ {
+  "w": "la empresa",
+  "tr": "şirket",
+  "ex": "Trabajo en una empresa pequeña.",
+  "tp": "business",
+  "lv": "A2"
+ },
+ {
+  "w": "el cliente",
+  "tr": "müşteri",
+  "ex": "El cliente llega a las once.",
+  "tp": "business",
+  "lv": "A2"
+ },
+ {
+  "w": "el correo",
+  "tr": "e-posta; posta",
+  "ex": "Te mando un correo esta tarde.",
+  "tp": "business",
+  "lv": "A2"
+ },
+ {
+  "w": "el sueldo",
+  "tr": "maaş",
+  "ex": "El sueldo no está mal.",
+  "tp": "business",
+  "lv": "A2"
+ },
+ {
+  "w": "el proyecto",
+  "tr": "proje",
+  "ex": "El proyecto termina en marzo.",
+  "tp": "business",
+  "lv": "A2"
+ },
+ {
+  "w": "el horario",
+  "tr": "çalışma saatleri, tarife",
+  "ex": "Tengo un horario muy flexible.",
+  "tp": "business",
+  "lv": "A2"
+ },
+ {
+  "w": "la entrevista",
+  "tr": "görüşme, mülakat",
+  "ex": "Mañana tengo una entrevista de trabajo.",
+  "tp": "business",
+  "lv": "A2"
+ },
+ {
+  "w": "el informe",
+  "tr": "rapor",
+  "ex": "Necesito el informe para el viernes.",
+  "tp": "business",
+  "lv": "A2"
+ }
+]
