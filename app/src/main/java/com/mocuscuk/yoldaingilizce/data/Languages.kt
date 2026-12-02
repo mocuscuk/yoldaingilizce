@@ -46,8 +46,15 @@ object Languages {
         wordPrefix = Regex("^(ο|η|το|οι|τα|τον|την|ενασ|μια|ενα) "),
     )
 
+    /** Spanish as spoken in Spain. Words are compared in [plain] form, so "adiós" also matches "adios". */
+    val ES = TargetLanguage(
+        "es", "İspanyolca", "İspanyolcasını", "İspanyolcası", "İspanyolcaya", Locale.forLanguageTag("es-ES"), "🇪🇸",
+        endWords = listOf("basta", "adiós", "hasta luego", "he terminado", "eso es todo", "hemos terminado"),
+        wordPrefix = Regex("^(el|la|los|las|un|una|unos|unas) "),
+    )
+
     /** Languages with content in the app. New ones are added here with their content folder. */
-    val ALL = listOf(EN, IT, EL)
+    val ALL = listOf(EN, IT, EL, ES)
 
     /**
      * The language a spoken request names ("İtalyanca çal", "italian"), or null.
@@ -59,6 +66,7 @@ object Languages {
             EN.code to listOf("ingilizce", "english"),
             IT.code to listOf("italyanca", "italyan", "italian", "italiano"),
             EL.code to listOf("yunanca", "yunan", "greek", "ελληνικά", "ελληνικα"),
+            ES.code to listOf("ispanyolca", "ispanyol", "spanish", "español", "espanol"),
         )
         return ALL.firstOrNull { lang -> names[lang.code].orEmpty().any { it in q } }
     }

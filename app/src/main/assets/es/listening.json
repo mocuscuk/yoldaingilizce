@@ -1,0 +1,542 @@
+[
+ {
+  "lv": "A1",
+  "en": "Tengo dos hermanos.",
+  "tr": "İki erkek kardeşim var.",
+  "wrong": [
+   "İki kız kardeşim var.",
+   "İki erkek kardeşi var."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "La tienda abre a las nueve.",
+  "tr": "Dükkân dokuzda açılıyor.",
+  "wrong": [
+   "Dükkân dokuzda kapanıyor.",
+   "Dükkân onda açılıyor."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "No me gusta el té.",
+  "tr": "Çayı sevmem.",
+  "wrong": [
+   "Kahveyi sevmem.",
+   "Çayı çok severim."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Mi madre vive en Sevilla.",
+  "tr": "Annem Sevilla'da yaşıyor.",
+  "wrong": [
+   "Babam Sevilla'da yaşıyor.",
+   "Annem Sevilla'ya gidiyor."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Llegamos tarde.",
+  "tr": "Geç kalıyoruz.",
+  "wrong": [
+   "Erken geliyoruz.",
+   "Onlar geç kalıyor."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "La habitación es pequeña.",
+  "tr": "Oda küçük.",
+  "wrong": [
+   "Oda büyük.",
+   "Ev küçük."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Tomo el tren de las ocho.",
+  "tr": "Saat sekiz trenine biniyorum.",
+  "wrong": [
+   "Saat sekiz otobüsüne biniyorum.",
+   "Saat dokuz trenine biniyorum."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "¿Tienes hambre?",
+  "tr": "Aç mısın?",
+  "wrong": [
+   "Susadın mı?",
+   "Yorgun musun?"
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Hay un bar aquí cerca.",
+  "tr": "Yakında bir bar var.",
+  "wrong": [
+   "Yakında bar yok.",
+   "Uzakta bir bar var."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Hoy hace frío.",
+  "tr": "Bugün hava soğuk.",
+  "wrong": [
+   "Bugün hava sıcak.",
+   "Yarın hava soğuk."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Trabajo en una oficina.",
+  "tr": "Bir ofiste çalışıyorum.",
+  "wrong": [
+   "Bir bankada çalışıyorum.",
+   "Bir ofiste çalışıyor."
+  ]
+ },
+ {
+  "lv": "A1",
+  "en": "Mañana no trabajo.",
+  "tr": "Yarın çalışmıyorum.",
+  "wrong": [
+   "Bugün çalışmıyorum.",
+   "Yarın çalışıyorum."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Ayer fui al médico.",
+  "tr": "Dün doktora gittim.",
+  "wrong": [
+   "Yarın doktora gideceğim.",
+   "Dün eczaneye gittim."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "No he comido todavía.",
+  "tr": "Henüz yemek yemedim.",
+  "wrong": [
+   "Az önce yemek yedim.",
+   "Henüz kahvaltı yapmadım."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Me gustan mucho los perros.",
+  "tr": "Köpekleri çok severim.",
+  "wrong": [
+   "Kedileri çok severim.",
+   "Köpeklerden korkarım."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Vamos a llegar tarde.",
+  "tr": "Geç kalacağız.",
+  "wrong": [
+   "Erken varacağız.",
+   "Geç kaldık."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Antes vivía en el campo.",
+  "tr": "Eskiden köyde yaşıyordum.",
+  "wrong": [
+   "Şimdi köyde yaşıyorum.",
+   "Eskiden şehirde yaşıyordum."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "¿Puedes abrir la ventana?",
+  "tr": "Pencereyi açabilir misin?",
+  "wrong": [
+   "Kapıyı açabilir misin?",
+   "Pencereyi kapatabilir misin?"
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "El vuelo sale con retraso.",
+  "tr": "Uçuş rötarlı kalkıyor.",
+  "wrong": [
+   "Uçuş zamanında kalkıyor.",
+   "Uçuş iptal edildi."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Mi hermana es mayor que yo.",
+  "tr": "Ablam benden büyük.",
+  "wrong": [
+   "Kız kardeşim benden küçük.",
+   "Ablam benden uzun."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Te llamo dentro de una hora.",
+  "tr": "Bir saat sonra seni ararım.",
+  "wrong": [
+   "Bir saat önce seni aradım.",
+   "Yarım saat sonra seni ararım."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Llevo dos años en esta empresa.",
+  "tr": "İki yıldır bu şirketteyim.",
+  "wrong": [
+   "İki yıl önce bu şirketten ayrıldım.",
+   "Üç yıldır bu şirketteyim."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Estoy buscando aparcamiento.",
+  "tr": "Park yeri arıyorum.",
+  "wrong": [
+   "Benzin istasyonu arıyorum.",
+   "Park yeri buldum."
+  ]
+ },
+ {
+  "lv": "A2",
+  "en": "Esta semana he trabajado mucho.",
+  "tr": "Bu hafta çok çalıştım.",
+  "wrong": [
+   "Geçen hafta çok çalıştım.",
+   "Bu hafta hiç çalışmadım."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Si llueve, nos quedamos en casa.",
+  "tr": "Yağmur yağarsa evde kalırız.",
+  "wrong": [
+   "Yağmur yağsa da dışarı çıkarız.",
+   "Yağmur yağdığı için evde kaldık."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Acabo de llegar a la oficina.",
+  "tr": "Ofise az önce vardım.",
+  "wrong": [
+   "Ofise yarım saat sonra varacağım.",
+   "Ofisten az önce çıktım."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Me gustaría cambiar de trabajo.",
+  "tr": "İş değiştirmek isterdim.",
+  "wrong": [
+   "İş değiştirdim.",
+   "İşimi çok seviyorum."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Cuando llegué, ya se habían ido.",
+  "tr": "Vardığımda çoktan gitmişlerdi.",
+  "wrong": [
+   "Vardığımda beni bekliyorlardı.",
+   "Ben gittiğimde geldiler."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "No creo que venga hoy.",
+  "tr": "Bugün geleceğini sanmıyorum.",
+  "wrong": [
+   "Bugün kesin gelecek.",
+   "Bugün geldiğini sanmıyorum."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Se me olvidó el paraguas en el tren.",
+  "tr": "Şemsiyeyi trende unuttum.",
+  "wrong": [
+   "Şemsiyeyi otobüste unuttum.",
+   "Şemsiyemi trende buldum."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Deberías descansar un poco más.",
+  "tr": "Biraz daha dinlenmelisin.",
+  "wrong": [
+   "Biraz daha çalışmalısın.",
+   "Biraz dinlendin."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "He dejado de tomar café por la noche.",
+  "tr": "Akşamları kahve içmeyi bıraktım.",
+  "wrong": [
+   "Akşamları kahve içmeye başladım.",
+   "Sabahları kahve içmeyi bıraktım."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Sigo viviendo en el mismo barrio.",
+  "tr": "Hâlâ aynı mahallede yaşıyorum.",
+  "wrong": [
+   "Başka bir mahalleye taşındım.",
+   "Eskiden aynı mahallede yaşıyordum."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "Me duele la espalda desde ayer.",
+  "tr": "Dünden beri sırtım ağrıyor.",
+  "wrong": [
+   "Dünden beri başım ağrıyor.",
+   "Sırtım artık ağrımıyor."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "En cuanto pueda, te llamo.",
+  "tr": "Fırsat bulur bulmaz seni ararım.",
+  "wrong": [
+   "Seni aramam mümkün değil.",
+   "Az önce seni aradım."
+  ]
+ },
+ {
+  "lv": "B1",
+  "en": "No es caro, sino barato.",
+  "tr": "Pahalı değil, aksine ucuz.",
+  "wrong": [
+   "Pahalı ama güzel.",
+   "Hem pahalı hem ucuz."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Si hubiera salido antes, no habría perdido el avión.",
+  "tr": "Daha erken çıksaydım uçağı kaçırmazdım.",
+  "wrong": [
+   "Erken çıktığım için uçağı yakaladım.",
+   "Daha erken çıkarsam uçağı kaçırmam."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Me pidió que no se lo contara a nadie.",
+  "tr": "Bunu kimseye anlatmamamı istedi.",
+  "wrong": [
+   "Bunu herkese anlatmamı istedi.",
+   "Bunu kimseye anlatmadığını söyledi."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Ojalá me hubieras avisado antes.",
+  "tr": "Keşke bana daha önce haber verseydin.",
+  "wrong": [
+   "Bana önceden haber verdiğin iyi oldu.",
+   "Keşke ona daha önce haber verseydim."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Llevo media hora buscando aparcamiento.",
+  "tr": "Yarım saattir park yeri arıyorum.",
+  "wrong": [
+   "Yarım saat önce park yeri buldum.",
+   "Yarım saattir otobüs bekliyorum."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Te lo explico para que lo entiendas.",
+  "tr": "Anlaman için sana açıklıyorum.",
+  "wrong": [
+   "Anlamadığın için açıklamıyorum.",
+   "Anladığın için açıklamıyorum."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "No sé si podré ir a la boda.",
+  "tr": "Düğüne gidebilir miyim bilmiyorum.",
+  "wrong": [
+   "Düğüne kesin gideceğim.",
+   "Düğüne gittiğimi bilmiyorlar."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "A pesar del tráfico, llegamos a tiempo.",
+  "tr": "Trafiğe rağmen zamanında vardık.",
+  "wrong": [
+   "Trafik yüzünden geç kaldık.",
+   "Trafik olmadığı için erken vardık."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "El puente fue construido hace cien años.",
+  "tr": "Köprü yüz yıl önce yapıldı.",
+  "wrong": [
+   "Köprü yüz yıl sonra yıkılacak.",
+   "Köprü on yıl önce yapıldı."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Lo bueno es que no tenemos prisa.",
+  "tr": "İşin iyi yanı acelemiz yok.",
+  "wrong": [
+   "Kötü olan acelemizin olması.",
+   "Acele etmemiz iyi olur."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Me di cuenta de que había olvidado el móvil.",
+  "tr": "Telefonu unuttuğumu fark ettim.",
+  "wrong": [
+   "Telefonu bulduğumu fark ettim.",
+   "Telefonu unutmadığımı fark ettim."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Echo mucho de menos el mar.",
+  "tr": "Denizi çok özlüyorum.",
+  "wrong": [
+   "Denizden çok sıkıldım.",
+   "Denizi hiç sevmem."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Fue mi jefe quien me lo dijo.",
+  "tr": "Bunu bana söyleyen patronumdu.",
+  "wrong": [
+   "Bunu patronuma ben söyledim.",
+   "Patronum bana hiçbir şey söylemedi."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Por mucho que insistas, no voy a cambiar de opinión.",
+  "tr": "Ne kadar ısrar etsen de fikrimi değiştirmeyeceğim.",
+  "wrong": [
+   "Israr edersen fikrimi değiştiririm.",
+   "Israr etmediğin için fikrimi değiştirdim."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Habla como si lo supiera todo.",
+  "tr": "Her şeyi biliyormuş gibi konuşuyor.",
+  "wrong": [
+   "Her şeyi bildiği için konuşuyor.",
+   "Hiçbir şey bilmediğini söylüyor."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "De haberlo sabido, no habría venido.",
+  "tr": "Bilseydim gelmezdim.",
+  "wrong": [
+   "Bildiğim için geldim.",
+   "Bilirsem gelmem."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Pase lo que pase, cuenta conmigo.",
+  "tr": "Ne olursa olsun bana güvenebilirsin.",
+  "wrong": [
+   "Bir şey olursa beni ara.",
+   "Ne olduğunu bana anlat."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Busco a alguien que sepa programar.",
+  "tr": "Programlama bilen birini arıyorum.",
+  "wrong": [
+   "Programlama bilen birini tanıyorum.",
+   "Programlamayı öğrenmek istiyorum."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Se ha vuelto muy desconfiado.",
+  "tr": "Çok güvensiz biri oldu.",
+  "wrong": [
+   "Çok güvenilir biri oldu.",
+   "Biraz şaşırdı."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Me quedé sin palabras.",
+  "tr": "Söyleyecek söz bulamadım.",
+  "wrong": [
+   "Çok konuştum.",
+   "Sözümü tuttum."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Estoy hecho polvo después del viaje.",
+  "tr": "Yolculuktan sonra bitkinim.",
+  "wrong": [
+   "Yolculuktan sonra dinlendim.",
+   "Yolculuktan önce hazırım."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Como no te des prisa, perdemos el tren.",
+  "tr": "Acele etmezsen treni kaçıracağız.",
+  "wrong": [
+   "Acele ettiğin için treni yakaladık.",
+   "Tren yüzünden acele ediyoruz."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Terminada la reunión, nos fuimos a comer.",
+  "tr": "Toplantı bitince yemeğe gittik.",
+  "wrong": [
+   "Toplantıdan önce yemek yedik.",
+   "Toplantı bitmeden çıktık."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "A lo mejor no ha recibido el mensaje.",
+  "tr": "Belki mesajı almamıştır.",
+  "wrong": [
+   "Mesajı kesin aldı.",
+   "Mesajı göndermedim."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Te agradecería que me respondiera pronto.",
+  "tr": "Bana kısa sürede cevap verirseniz memnun olurum.",
+  "wrong": [
+   "Bana hemen cevap verdiğiniz için teşekkürler.",
+   "Size kısa sürede cevap vereceğim."
+  ]
+ }
+]

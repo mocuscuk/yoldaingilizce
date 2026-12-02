@@ -207,7 +207,7 @@ object VoiceCommands {
     /** "Stop" words for the conversation modes: Turkish, plus those of the language being learned. */
     fun isEndOfChat(text: String): Boolean {
         val t = " " + text.lowercase(tr).replace(Regex("[^\\p{L}' ]"), " ") + " "
-        // Greek and Italian words also match without their accents ("τελος", "e tutto").
+        // Greek, Italian and Spanish words also match without their accents ("τελος", "e tutto", "adios").
         val bare = " " + plain(text) + " "
         return (listOf("bitir", "stop") + learning.endWords).any { " $it " in t || " ${plain(it)} " in bare }
     }

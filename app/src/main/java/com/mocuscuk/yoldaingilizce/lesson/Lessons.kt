@@ -94,7 +94,7 @@ object Lessons {
         return when {
             listOf("dinleme", "dinle ", "listening", "diyalog", "dialogue").any { it in q } -> LISTENING
             listOf("seyahat", "travel", "tatil").any { it in q } -> TOPIC_PREFIX + "travel"
-            listOf("iş ingilizce", "iş italyanca", "iş yunanca", "business", "ofis", " iş ").any { it in q } -> TOPIC_PREFIX + "business"
+            listOf("iş ingilizce", "iş italyanca", "iş yunanca", "iş ispanyolca", "business", "ofis", " iş ").any { it in q } -> TOPIC_PREFIX + "business"
             listOf("günlük", "daily").any { it in q } -> TOPIC_PREFIX + "daily"
             listOf("karışık", "mixed").any { it in q } -> TOPIC_PREFIX + TOPIC_ALL
             listOf("türkçeden", "cümle kur", "speak", "say it").any { it in q } -> SPEAK

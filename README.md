@@ -45,6 +45,7 @@ dersi arabaya binince telefondaki **Oynat** tuşuyla başlat, sonra telefonu bı
 - **Gelişim raporları:** XP ve seri motivasyon için kalır, ama başarı beş beceride ayrı ölçülür: **kelime** (bir hafta ya da daha sonra tekrar sorulan kelimeyi hatırlama), **gramer** (ilk kez görülen cümlelerde doğru), **dinleme** (konuşma sorularında doğru), **konuşma** (Türkçeden İngilizceye kurulan cümlelerde doğru) ve **iletişim** (senaryoda hedefe ulaşma). Haftalık sonuçlar telefonda saklanır (`reports.json`). Telefondaki **Gelişim** kartı her beceri için bu haftayı geçen haftayla karşılaştırır, artış ▲ düşüş ▼ ile gösterilir. Haftanın ilk yolculuğunda (pazartesi ya da ondan sonraki ilk sürüş) yaklaşık 1 dakikalık **sesli haftalık rapor** gelir: ne kadar çalıştın, en çok neyi ilerlettin, en zayıf alanın ne ve bu hafta neye odaklanıyoruz. Odak beceri o hafta yolculukta daha sık çıkar. İleri tuşu raporu geçer; Android Auto'daki **Haftalık rapor** ile istediğin zaman tekrar dinlersin. Kartın altındaki **Aylık rapor** bu ayı geçen ayla karşılaştıran sade bir özet açar (çalışılan gün, dakika, yeni kelime, senaryo, beceri oranları, son haftalar ve öneri). Bir beceride yeterli cevap yoksa oran yerine — görünür.
 
 - **İtalyanca:** Telefonda **Öğrendiğim dil** kartından ya da Android Auto'daki **Dil seç** klasöründen İtalyancaya geçilir. Her dilin seviyesi, kelimeleri, gramer merdiveni ve hata defteri ayrıdır; seri, XP ve raporlar ortaktır. Gramer konuları Türkçe anlatılır, örnekler İtalyanca okunur, mikrofon İtalyanca dinler. İçerik `tools/italian/` altındaki dosyalardan `python3 tools/italian/build.py` ile üretilir ve `python3 tools/check_content.py it` ile kontrol edilir.
+- **İspanyolca:** İtalyanca gibi seçilir (İspanya İspanyolcası, `es-ES`). İçerik `tools/spanish/` altındaki dosyalardan `python3 tools/spanish/build.py` ile üretilir ve `python3 tools/check_content.py es` ile kontrol edilir.
 
 Uygulama yapay zeka olmadan da çalışır (130 kelime ve 120 gramer sorusu içinde gelir).
 
@@ -67,7 +68,7 @@ Android Auto, Play Store dışından yüklenen medya uygulamalarını varsayıla
    Gerekirse Android Auto ayarlarında "Başlatıcıyı özelleştir" bölümünden ekle.
 
 Sesli başlatma: "Hey Google, Yolda Öğren'de gramer çal" ya da "kelime çal", "seviye testi çal", "sohbet çal", "senaryo çal", "seyahat çal", "özet çal", "rapor çal".
-Dil adı söylenirse önce o dile geçer: "İtalyanca çal", "İtalyanca gramer çal", "Yunanca çal", "İngilizce kelime çal".
+Dil adı söylenirse önce o dile geçer: "İtalyanca çal", "İtalyanca gramer çal", "Yunanca çal", "İspanyolca çal", "İngilizce kelime çal".
 Yunanca için telefonda Yunanca ses yüklü olmalı. Yoksa uygulama dil seçiminin altında "Yunanca sesi indir" düğmesi gösterir.
 
 ### 3. Yapay zekayı bağla (Firebase, bir kere yapılır)
