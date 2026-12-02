@@ -430,5 +430,113 @@
    "Trafik olduğu için sekizden sonra varırız.",
    "Trafik yoksa sekizden önce varırız."
   ]
+ },
+ {
+  "lv": "C1",
+  "en": "Αν είχα σπουδάσει μηχανικός, τώρα θα δούλευα στο εξωτερικό.",
+  "tr": "Mühendislik okusaydım şimdi yurt dışında çalışıyor olurdum.",
+  "wrong": [
+   "Mühendislik okuduğum için şimdi yurt dışında çalışıyorum.",
+   "Mühendislik okusaydım yurt dışına gitmezdim."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Όσο κι αν προσπάθησα, δεν κατάφερα να τον πείσω.",
+  "tr": "Ne kadar uğraştıysam da onu ikna edemedim.",
+  "wrong": [
+   "Biraz uğraşınca onu ikna ettim.",
+   "Ne kadar uğraştıysam da onu bulamadım."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Η είσοδος επιτρέπεται μόνο σε όσους έχουν πρόσκληση.",
+  "tr": "Giriş sadece davetiyesi olanlara serbest.",
+  "wrong": [
+   "Giriş herkese serbest.",
+   "Davetiyesi olanların girişi yasak."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Μου είπε ότι θα με βοηθούσε, αλλά τελικά δεν εμφανίστηκε.",
+  "tr": "Bana yardım edeceğini söyledi ama sonunda gelmedi.",
+  "wrong": [
+   "Bana yardım etti ve erkenden geldi.",
+   "Ona yardım edeceğimi söyledim ama gidemedim."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Το ένα τρίτο του προϋπολογισμού θα πάει στην προώθηση.",
+  "tr": "Bütçenin üçte biri tanıtıma gidecek.",
+  "wrong": [
+   "Bütçenin yarısı tanıtıma gidecek.",
+   "Bütçenin üçte biri maaşlara gidecek."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Μακάρι να το είχα μάθει νωρίτερα.",
+  "tr": "Keşke bunu daha önce öğrenseydim.",
+  "wrong": [
+   "İyi ki bunu daha önce öğrendim.",
+   "Keşke bunu daha sonra öğrenseydim."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Εν τω μεταξύ, η κίνηση στην εθνική οδό είχε σταματήσει τελείως.",
+  "tr": "Bu arada otoyoldaki trafik tamamen durmuştu.",
+  "wrong": [
+   "Bu arada otoyoldaki trafik tamamen açılmıştı.",
+   "Bu arada şehir içindeki trafik tamamen durmuştu."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Σε περίπτωση που ακυρωθεί η πτήση, θα σας αποζημιώσουμε.",
+  "tr": "Uçuş iptal edilirse size tazminat ödeyeceğiz.",
+  "wrong": [
+   "Uçuş iptal edildiği için size tazminat ödedik.",
+   "Uçuş iptal edilirse size yeni bilet vermeyeceğiz."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Δεν πρόκειται να ξαναφάω σε αυτό το εστιατόριο.",
+  "tr": "Bu lokantada bir daha asla yemek yemeyeceğim.",
+  "wrong": [
+   "Bu lokantada yine yemek yiyeceğim.",
+   "Bu lokantada hiç yemek yemedim."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Η απόφαση εξαρτάται από τα αποτελέσματα της έρευνας.",
+  "tr": "Karar araştırmanın sonuçlarına bağlı.",
+  "wrong": [
+   "Karar araştırmadan önce verildi.",
+   "Araştırma kararın sonuçlarına bağlı."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Το να ζεις σε νησί έχει και τα μειονεκτήματά του.",
+  "tr": "Adada yaşamanın dezavantajları da var.",
+  "wrong": [
+   "Adada yaşamanın hiç dezavantajı yok.",
+   "Adada yaşamanın avantajları da var."
+  ]
+ },
+ {
+  "lv": "C1",
+  "en": "Κι όμως, ο Νίκος τελικά πήρε την προαγωγή.",
+  "tr": "Yine de Nikos sonunda terfiyi aldı.",
+  "wrong": [
+   "Nikos terfiyi alamadı.",
+   "Nikos sonunda işi bıraktı."
+  ]
  }
 ]
