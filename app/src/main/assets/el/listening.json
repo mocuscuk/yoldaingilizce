@@ -322,5 +322,113 @@
    "Kapı açıktı ve ışıklar yanıyordu.",
    "Kapı kilitliydi ama ışıklar yanıyordu."
   ]
+ },
+ {
+  "lv": "B2",
+  "en": "Μέχρι να φτάσεις, θα έχω ετοιμάσει το φαγητό.",
+  "tr": "Sen gelene kadar yemeği hazırlamış olacağım.",
+  "wrong": [
+   "Sen gelince yemeği hazırlamaya başlayacağım.",
+   "Sen gelene kadar yemeği yemiş olacağım."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Αν και έβρεχε όλη μέρα, περάσαμε πολύ ωραία.",
+  "tr": "Bütün gün yağmur yağmasına rağmen çok güzel vakit geçirdik.",
+  "wrong": [
+   "Bütün gün yağmur yağdığı için evde kaldık.",
+   "Bütün gün güneşliydi ve çok güzel vakit geçirdik."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Η πτήση ακυρώθηκε λόγω της απεργίας.",
+  "tr": "Uçuş grev yüzünden iptal edildi.",
+  "wrong": [
+   "Uçuş kötü hava yüzünden iptal edildi.",
+   "Uçuş grev yüzünden ertelendi."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Λυπάμαι που δεν σου τηλεφώνησα χθες.",
+  "tr": "Dün seni aramadığım için üzgünüm.",
+  "wrong": [
+   "Dün beni aramadığın için üzgünüm.",
+   "Dün seni aradığıma sevindim."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Δεν ξέρω αν θα προλάβουμε το τελευταίο πλοίο.",
+  "tr": "Son gemiye yetişip yetişemeyeceğimizi bilmiyorum.",
+  "wrong": [
+   "Son gemiyi kaçırdığımızı biliyorum.",
+   "İlk gemiye yetişip yetişemeyeceğimizi bilmiyorum."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Θα έπρεπε να είχαμε κλείσει δωμάτιο από πριν.",
+  "tr": "Önceden oda ayırtmamız gerekirdi.",
+  "wrong": [
+   "Önceden oda ayırtmıştık.",
+   "Önceden oda ayırtmamıza gerek yoktu."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Όποιος θέλει, μπορεί να μείνει μέχρι το τέλος.",
+  "tr": "İsteyen sonuna kadar kalabilir.",
+  "wrong": [
+   "Herkes sonuna kadar kalmak zorunda.",
+   "Kimse sonuna kadar kalamaz."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Δεν μένουν πια σε αυτό το σπίτι.",
+  "tr": "Artık bu evde oturmuyorlar.",
+  "wrong": [
+   "Hâlâ bu evde oturuyorlar.",
+   "Henüz bu eve taşınmadılar."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Φοβάμαι μήπως έχει πολλή κίνηση στη γέφυρα.",
+  "tr": "Köprüde çok trafik olabilir diye korkuyorum.",
+  "wrong": [
+   "Köprüde hiç trafik yok, sevindim.",
+   "Köprüden geçmekten korkuyorum."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Ήταν τόσο κουρασμένος που αποκοιμήθηκε στο τρένο.",
+  "tr": "O kadar yorgundu ki trende uyuyakaldı.",
+  "wrong": [
+   "O kadar yorgundu ki trene binemedi.",
+   "Trende uyuyamadığı için çok yorgundu."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Το μουσείο χτίστηκε στις αρχές του περασμένου αιώνα.",
+  "tr": "Müze geçen yüzyılın başında inşa edildi.",
+  "wrong": [
+   "Müze geçen yüzyılın sonunda inşa edildi.",
+   "Müze bu yüzyılın başında inşa edildi."
+  ]
+ },
+ {
+  "lv": "B2",
+  "en": "Ακόμα κι αν έχει κίνηση, θα φτάσουμε πριν τις οκτώ.",
+  "tr": "Trafik olsa bile saat sekizden önce varırız.",
+  "wrong": [
+   "Trafik olduğu için sekizden sonra varırız.",
+   "Trafik yoksa sekizden önce varırız."
+  ]
  }
 ]

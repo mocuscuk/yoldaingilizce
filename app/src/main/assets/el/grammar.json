@@ -2387,6 +2387,833 @@
      "t": "Türklerin sık hatası as'tan sonra na eklemek ya da tha kullanmaktır. Şimdi cümleleri dinle."
     }
    ]
+  },
+  {
+   "id": "future_perfect",
+   "title": "Future perfect: θα έχω τελειώσει",
+   "tr": "Gelecekte bitmiş iş: tha eho teliosi",
+   "lv": "B2",
+   "tip": "Tha eho teliosi: bitirmiş olacağım. Tha ve eho, arkasından -i ile biten biçim. Tahmin için de: tha ehi fiyi, gitmiştir.",
+   "intro": [
+    {
+     "t": "Bu konuda gelecekte belli bir andan önce bitmiş olacak işleri anlatmayı öğreniyoruz: saat altıda işi bitirmiş olacağım."
+    },
+    {
+     "t": "Tha ve eho kullanılır, arkasından eho grapsi'deki değişmeyen biçim gelir: tha eho grapsi, yazmış olacağım."
+    },
+    {
+     "t": "Μέχρι τις έξι θα έχω τελειώσει. Όταν έρθεις, θα έχουμε φάει.",
+     "en": true
+    },
+    {
+     "t": "Bu biçim geçmişle ilgili tahmin için de kullanılır: tha ehi fiyi, gitmiştir herhalde."
+    },
+    {
+     "t": "Μην τον πάρεις τώρα, θα έχει κοιμηθεί. Θα έχεις ακούσει τα νέα.",
+     "en": true
+    },
+    {
+     "t": "Mehri, ös to gibi sözler sık gelir: mehri to Savato, cumartesiye kadar."
+    },
+    {
+     "t": "Ως τον Ιούνιο θα έχουμε μετακομίσει.",
+     "en": true
+    },
+    {
+     "t": "Türklerin sık hatası tha eho'dan sonra tha grapso'daki biçimi söylemektir: tha eho grapso değil, tha eho grapsi. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "tha_guess",
+   "title": "Guessing with θα: θα είναι, θα το ξέχασε",
+   "tr": "Tahmin için tha: tha ine, tha to ksehase",
+   "lv": "B2",
+   "tip": "Tha ine spiti: evdedir herhalde. Tha to ksehase: unutmuştur. Tha ve geçmiş biçim, geçmişle ilgili tahmin.",
+   "intro": [
+    {
+     "t": "Bu konuda tha'nın tahmin anlamını öğreniyoruz. Türkçedeki -dir, herhalde gibi."
+    },
+    {
+     "t": "Şimdiki durum için tha ve şimdiki biçim: tha ine kurasmenos, yorgundur."
+    },
+    {
+     "t": "Δεν απαντάει, θα οδηγεί. Θα είναι κουρασμένος μετά το ταξίδι.",
+     "en": true
+    },
+    {
+     "t": "Geçmişle ilgili tahminde tha'dan sonra geçmiş biçim de gelebilir: tha to ksehase, unutmuştur."
+    },
+    {
+     "t": "Δεν ήρθε ακόμα, θα έχασε το λεωφορείο.",
+     "en": true
+    },
+    {
+     "t": "Süren geçmiş ile de olur: tha itan ikosi hronon tote, o zaman yirmi yaşındaydı herhalde."
+    },
+    {
+     "t": "Θα ήταν είκοσι χρονών όταν ήρθε στην Ελλάδα.",
+     "en": true
+    },
+    {
+     "t": "Bu yapı ancak bağlamdan anlaşılır. Türklerin sık hatası tahmin cümlesinde tha'yı atlayıp kesin bir şey söylemektir. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "passive_voice",
+   "title": "The passive: γράφεται, χτίστηκε από",
+   "tr": "Edilgen çatı: grafete, htistike apo",
+   "lv": "B2",
+   "tip": "Htizo inşa etmek, htizete inşa ediliyor, htistike inşa edildi. Yapan kişi apo ile: apo tus Romeus.",
+   "intro": [
+    {
+     "t": "Bu konuda edilgen çatıyı öğreniyoruz: ev yapıldı, mektup yazılıyor."
+    },
+    {
+     "t": "Yunancada edilgen -ome fiilleriyle yapılır. Şimdiki zaman: grafete, yazılıyor; pulietai, satılıyor."
+    },
+    {
+     "t": "Το σπίτι πουλιέται. Εδώ μιλιούνται πολλές γλώσσες.",
+     "en": true
+    },
+    {
+     "t": "Geçmişte -thike ya da -tike eki gelir: htistike, inşa edildi; graftike, yazıldı."
+    },
+    {
+     "t": "Η γέφυρα χτίστηκε το δυο χιλιάδες τέσσερα. Το βιβλίο γράφτηκε στην Κρήτη.",
+     "en": true
+    },
+    {
+     "t": "İşi yapanı söylemek için apo kullanılır: apo ton Niko, Nikos tarafından."
+    },
+    {
+     "t": "Το έργο σχεδιάστηκε από έναν Τούρκο αρχιτέκτονα.",
+     "en": true
+    },
+    {
+     "t": "Gelecekte tha ile: tha htisti, inşa edilecek."
+    },
+    {
+     "t": "Türklerin sık hatası edilgen cümlede etken fiil kullanmak ya da apo yerine me demektir. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "passive_perfect",
+   "title": "Passive perfect: έχει γραφτεί, είχε κλειστεί",
+   "tr": "Edilgen yakın geçmiş: ehi grafti",
+   "lv": "B2",
+   "tip": "Ehi grafti: yazılmış. Ihe klisti: kapatılmıştı. -ome fiillerinde -ti ya da -thi ile biter.",
+   "intro": [
+    {
+     "t": "Bu konuda -ome fiillerinin eho ile kullanılan biçimini öğreniyoruz."
+    },
+    {
+     "t": "Geçmişteki biçimden -ika atılır ve -i eklenir: kurastika, ehi kurasti; sikothika, eho sikothi."
+    },
+    {
+     "t": "Έχω κουραστεί πολύ. Έχεις ετοιμαστεί;",
+     "en": true
+    },
+    {
+     "t": "Edilgen anlamda da aynı biçim: to grama ehi grafti, mektup yazılmış."
+    },
+    {
+     "t": "Το γράμμα έχει γραφτεί. Τα εισιτήρια έχουν πουληθεί.",
+     "en": true
+    },
+    {
+     "t": "Iha ile miş'li geçmiş: ihe klisti, kapatılmıştı."
+    },
+    {
+     "t": "Ο δρόμος είχε κλειστεί λόγω του χιονιού.",
+     "en": true
+    },
+    {
+     "t": "Türklerin sık hatası eho'dan sonra geçmiş biçimi söylemektir: eho kurastika değil, eho kurasti. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "concession",
+   "title": "Although: αν και, παρόλο που, ωστόσο",
+   "tr": "Rağmen: an ke, parolo pu, ostoso",
+   "lv": "B2",
+   "tip": "An ke ve parolo pu: -e rağmen, -diği halde. Ostoso ve omos: yine de, ancak. Parolo pu'dan sonra fiil gelir.",
+   "intro": [
+    {
+     "t": "Bu konuda bir şeye rağmen olan durumları anlatmayı öğreniyoruz."
+    },
+    {
+     "t": "An ke ve parolo pu, -diği halde demektir; arkasından tam bir cümle gelir."
+    },
+    {
+     "t": "Αν και ήταν κουρασμένος, ήρθε στο πάρτι. Παρόλο που βρέχει, θα βγούμε.",
+     "en": true
+    },
+    {
+     "t": "Bir isimle parolo kullanılır, pu olmadan: parolo ti vrohi, yağmura rağmen."
+    },
+    {
+     "t": "Παρόλο το κρύο, κολυμπήσαμε.",
+     "en": true
+    },
+    {
+     "t": "Ostoso ve omos ikinci cümlenin başında, yine de anlamında gelir."
+    },
+    {
+     "t": "Ήταν ακριβό. Ωστόσο, το αγοράσαμε.",
+     "en": true
+    },
+    {
+     "t": "Türkçede rağmen fiilden sonra gelir, Yunancada an ke cümlenin başına gelir. Türklerin sık hatası an ke ile omos'u aynı cümlede birlikte kullanmaktır. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "even_if",
+   "title": "Even if: ακόμα κι αν, κι ας",
+   "tr": "-se bile: akoma ki an, ki as",
+   "lv": "B2",
+   "tip": "Akoma ki an vreksi: yağmur yağsa bile. Ki as: -e rağmen, olsun. Akoma ki: bile.",
+   "intro": [
+    {
+     "t": "Bu konuda 'bile' ve '-se bile' demeyi öğreniyoruz."
+    },
+    {
+     "t": "Akoma ki an, -se bile demek. Arkasından an'daki gibi fiil gelir: akoma ki an vreksi, yağmur yağsa bile."
+    },
+    {
+     "t": "Ακόμα κι αν βρέξει, θα πάμε. Ακόμα κι αν το ήξερα, δεν θα σου το έλεγα.",
+     "en": true
+    },
+    {
+     "t": "Akoma ki tek başına bile demektir: akoma ki o Nikos, Nikos bile."
+    },
+    {
+     "t": "Ακόμα κι ο Νίκος ήρθε. Το ξέρουν ακόμα και τα παιδιά.",
+     "en": true
+    },
+    {
+     "t": "Ki as, konuşma dilinde -e rağmen, -se de demek: ki as ine akrivo, pahalı olsa da."
+    },
+    {
+     "t": "Θα το αγοράσω, κι ας είναι ακριβό.",
+     "en": true
+    },
+    {
+     "t": "Türklerin sık hatası -se bile derken akoma ki an yerine sadece an kullanmaktır, o zaman anlam şart olur. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "cause",
+   "title": "Because, since: επειδή, αφού, καθώς, λόγω",
+   "tr": "Sebep: epidi, afu, kathos, logo",
+   "lv": "B2",
+   "tip": "Epidi: çünkü, -diği için. Afu: madem, -diğine göre. Kathos: -dığı için, resmî. Logo: yüzünden, isimle ve iyelik haliyle.",
+   "intro": [
+    {
+     "t": "Bu konuda sebep bildirmeyi öğreniyoruz. Yiati'yi A2'de gördük, şimdi diğerlerini öğreniyoruz."
+    },
+    {
+     "t": "Epidi cümlenin başına da gelebilir: epidi vrehi, menume spiti; yağdığı için evde kalıyoruz."
+    },
+    {
+     "t": "Επειδή βρέχει, μένουμε σπίτι. Δεν ήρθε επειδή ήταν άρρωστος.",
+     "en": true
+    },
+    {
+     "t": "Afu, madem ya da -diğine göre: afu to theli, as to kani; madem istiyor, yapsın."
+    },
+    {
+     "t": "Αφού είσαι κουρασμένος, πήγαινε για ύπνο.",
+     "en": true
+    },
+    {
+     "t": "Kathos daha resmîdir, haberlerde ve yazıda sık geçer."
+    },
+    {
+     "t": "Καθώς ο καιρός ήταν καλός, πήγαμε στη θάλασσα.",
+     "en": true
+    },
+    {
+     "t": "Logo isimle kullanılır ve isim tamlama halinde olur: logo tis vrohis, yağmur yüzünden."
+    },
+    {
+     "t": "Η πτήση ακυρώθηκε λόγω της απεργίας.",
+     "en": true
+    },
+    {
+     "t": "Türklerin sık hatası logo'dan sonra fiil ya da yalın isim kullanmaktır. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "result",
+   "title": "So: γι' αυτό, οπότε, επομένως, τόσο ... που",
+   "tr": "Sonuç: yi afto, opote, epomenos, toso ... pu",
+   "lv": "B2",
+   "tip": "Yi afto: bu yüzden. Opote: o halde, konuşmada. Epomenos: dolayısıyla, resmî. Toso ... pu: o kadar ... ki.",
+   "intro": [
+    {
+     "t": "Bu konuda sonuç bildirmeyi öğreniyoruz."
+    },
+    {
+     "t": "Yi afto, bu yüzden demek ve ikinci cümlenin başına gelir."
+    },
+    {
+     "t": "Έβρεχε, γι' αυτό μείναμε σπίτι.",
+     "en": true
+    },
+    {
+     "t": "Opote konuşmada çok kullanılır: o halde, öyleyse."
+    },
+    {
+     "t": "Το μαγαζί κλείνει στις οκτώ, οπότε πρέπει να βιαστούμε.",
+     "en": true
+    },
+    {
+     "t": "Epomenos daha resmîdir, iş yazışmalarında ve haberlerde geçer."
+    },
+    {
+     "t": "Δεν πληρώθηκε ο λογαριασμός, επομένως κόπηκε το ρεύμα.",
+     "en": true
+    },
+    {
+     "t": "Toso ... pu, o kadar ... ki demektir; tetio ... pu da öyle bir ... ki."
+    },
+    {
+     "t": "Ήμουν τόσο κουρασμένος που κοιμήθηκα στον καναπέ.",
+     "en": true
+    },
+    {
+     "t": "Türklerin sık hatası toso'dan sonra oti ya da oso kullanmaktır. Doğrusu toso ... pu. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "verbs_na_oti",
+   "title": "Verbs with να or ότι: ελπίζω να, νομίζω ότι",
+   "tr": "Fiillerden sonra na mı oti mi?",
+   "lv": "B2",
+   "tip": "Isteme, umma, deneme fiillerinden sonra na: elpizo na erthis. Düşünme, söyleme, bilme fiillerinden sonra oti ya da pos: nomizo oti.",
+   "intro": [
+    {
+     "t": "Bu konuda hangi fiilden sonra na, hangisinden sonra oti geldiğini öğreniyoruz."
+    },
+    {
+     "t": "Henüz olmamış, istenen ya da umulan işler için na gelir: thelo, elpizo, prospatho, skeftome na."
+    },
+    {
+     "t": "Ελπίζω να έρθεις. Προσπαθώ να κόψω το τσιγάρο.",
+     "en": true
+    },
+    {
+     "t": "Gerçek ya da öyle sanılan durumlar için oti ya da pos gelir: nomizo, ksero, leo, pistevo oti."
+    },
+    {
+     "t": "Νομίζω ότι έχεις δίκιο. Ξέρω πως είναι δύσκολο.",
+     "en": true
+    },
+    {
+     "t": "Bazı fiiller ikisini de alır ama anlam değişir: ksero na odigo, araba kullanmayı bilirim; ksero oti odigi, onun kullandığını biliyorum."
+    },
+    {
+     "t": "Ξέρω να μαγειρεύω. Ξέρω ότι μαγειρεύεις καλά.",
+     "en": true
+    },
+    {
+     "t": "Türklerin sık hatası nomizo'dan sonra na kullanmaktır. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "mipos_fear",
+   "title": "Fear and doubt: φοβάμαι μήπως, φοβάμαι να",
+   "tr": "Korku ve şüphe: fovame mipos",
+   "lv": "B2",
+   "tip": "Fovame mipos argisume: geç kalırız diye korkuyorum. Fovame na odigo: araba kullanmaktan korkuyorum. Mipos tek başına: acaba, yoksa.",
+   "intro": [
+    {
+     "t": "Bu konuda korku ve endişe bildirmeyi öğreniyoruz."
+    },
+    {
+     "t": "Bir şey olacak diye korkmak için fovame mipos ya da fovame min: fovame mipos vreksi, yağmur yağar diye korkuyorum."
+    },
+    {
+     "t": "Φοβάμαι μήπως χάσουμε το πλοίο. Ανησυχώ μήπως έπαθε κάτι.",
+     "en": true
+    },
+    {
+     "t": "Bir işi yapmaktan korkmak için fovame na: fovame na petakso, uçmaktan korkuyorum."
+    },
+    {
+     "t": "Φοβάται να οδηγεί τη νύχτα.",
+     "en": true
+    },
+    {
+     "t": "Mipos soru başında acaba ya da yoksa demektir."
+    },
+    {
+     "t": "Μήπως ξέρεις πού είναι ο Νίκος; Μήπως είσαι άρρωστος;",
+     "en": true
+    },
+    {
+     "t": "Türklerin sık hatası fovame'den sonra oti kullanmaktır. Endişe için mipos daha doğal. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "whoever",
+   "title": "Whoever, whatever: όποιος, ό,τι, όπου, όποτε",
+   "tr": "Kim olursa, ne olursa: opios, oti, opu, opote",
+   "lv": "B2",
+   "tip": "Opios: kim ... ise. Oti: ne ... ise, her ne. Opu: nereye ... ise. Opote: ne zaman ... ise. Opios isme uyar.",
+   "intro": [
+    {
+     "t": "Bu konuda Türkçedeki 'kim isterse', 'ne istersen' gibi yapıları öğreniyoruz."
+    },
+    {
+     "t": "Opios, kim ... ise demek; cinse ve hale uyar: opios, opia, opio, opion."
+    },
+    {
+     "t": "Όποιος θέλει, μπορεί να έρθει. Κάλεσε όποιον θέλεις.",
+     "en": true
+    },
+    {
+     "t": "Oti, ne ... ise ya da her ne. Yazıda virgülle yazılır: ό,τι. Oti, yani ki, ile karıştırma."
+    },
+    {
+     "t": "Πάρε ό,τι θέλεις. Ό,τι πεις εσύ.",
+     "en": true
+    },
+    {
+     "t": "Opu, nereye ya da nerede ... ise; opote, ne zaman ... ise."
+    },
+    {
+     "t": "Πήγαινε όπου θέλεις. Έλα όποτε μπορείς.",
+     "en": true
+    },
+    {
+     "t": "Türklerin sık hatası opios'u isme uydurmamak ve bu yapılarda soru kelimesi pios, ti kullanmaktır. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "pou_feelings",
+   "title": "Feelings with που: χαίρομαι που ήρθες",
+   "tr": "Duygu ve pu: herome pu irthes",
+   "lv": "B2",
+   "tip": "Herome pu irthes: geldiğine sevindim. Duygu fiillerinden sonra sebep için pu gelir, oti değil.",
+   "intro": [
+    {
+     "t": "Bu konuda duygu bildiren fiillerden sonra gelen pu'yu öğreniyoruz."
+    },
+    {
+     "t": "Sevinmek, üzülmek, pişman olmak gibi fiillerden sonra sebep pu ile söylenir: herome pu irthes, geldiğine sevindim."
+    },
+    {
+     "t": "Χαίρομαι που σε βλέπω. Λυπάμαι που δεν ήρθα.",
+     "en": true
+    },
+    {
+     "t": "Lipame pu, üzgünüm ki; metanio pu, pişmanım ki; ime perifanos pu, gurur duyuyorum ki."
+    },
+    {
+     "t": "Μετανιώνω που δεν έμαθα ελληνικά νωρίτερα.",
+     "en": true
+    },
+    {
+     "t": "Duygunun sebebi bir isimse ya ile söylenir: herome ya sena, senin için sevindim."
+    },
+    {
+     "t": "Χαίρομαι για σένα. Λυπάμαι για την καθυστέρηση.",
+     "en": true
+    },
+    {
+     "t": "Türklerin sık hatası bu fiillerden sonra oti kullanmaktır. Oti söyleme ve düşünme fiillerine aittir. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "indirect_questions",
+   "title": "Indirect questions: δεν ξέρω πού, αναρωτιέμαι αν",
+   "tr": "Dolaylı sorular: den ksero pu, anarotieme an",
+   "lv": "B2",
+   "tip": "Den ksero pu ine: nerede olduğunu bilmiyorum. Soru kelimesi aynen kalır, sıra değişmez. Evet hayır sorusu için an.",
+   "intro": [
+    {
+     "t": "Bu konuda soruyu başka bir cümlenin içine koymayı öğreniyoruz: nerede olduğunu bilmiyorum."
+    },
+    {
+     "t": "Soru kelimesi aynen kalır: pu, pote, pos, ti, yiati, pios."
+    },
+    {
+     "t": "Δεν ξέρω πού μένει. Πες μου τι ώρα φεύγει το τρένο.",
+     "en": true
+    },
+    {
+     "t": "Evet hayır sorusu için an gelir: anarotieme an tha erthi, gelip gelmeyeceğini merak ediyorum."
+    },
+    {
+     "t": "Αναρωτιέμαι αν θα έρθει. Ρώτα τον αν θέλει καφέ.",
+     "en": true
+    },
+    {
+     "t": "Dikkat: ti ve oti farklıdır. Ti, ne demek; oti, ki demek."
+    },
+    {
+     "t": "Δεν κατάλαβα τι είπε. Δεν κατάλαβα ότι ήταν θυμωμένος.",
+     "en": true
+    },
+    {
+     "t": "Türklerin sık hatası soru kelimesinden sonra oti eklemek ya da soru kelimesi yerine an kullanmaktır. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "verbal_nouns",
+   "title": "Nouns from verbs: η απόφαση, ο καθαρισμός",
+   "tr": "Fiilden isim: i apofasi, o katharismos",
+   "lv": "B2",
+   "tip": "Apofasizo, i apofasi. Katharizo, o katharismos. Plirono, i pliromi. -si ile bitenler dişil, -mos ile bitenler eril.",
+   "intro": [
+    {
+     "t": "Bu konuda fiillerden yapılan isimleri öğreniyoruz. Haberlerde ve işte çok kullanılır."
+    },
+    {
+     "t": "-si ile biten isimler dişildir: apofasizo karar vermek, i apofasi karar; eksigo açıklamak, i eksiyisi açıklama."
+    },
+    {
+     "t": "Πήραμε μια δύσκολη απόφαση. Η εξήγηση ήταν απλή.",
+     "en": true
+    },
+    {
+     "t": "-mos ile bitenler erildir: katharizo temizlemek, o katharismos temizlik; shediazo tasarlamak, o shediasmos tasarım."
+    },
+    {
+     "t": "Ο καθαρισμός του σπιτιού κράτησε όλη μέρα.",
+     "en": true
+    },
+    {
+     "t": "-mi ile bitenler dişildir: plirono ödemek, i pliromi ödeme."
+    },
+    {
+     "t": "Η πληρωμή γίνεται με κάρτα.",
+     "en": true
+    },
+    {
+     "t": "Çoğulda -si'ler -sis olur: i apofasis, kararlar. Tamlama halinde tis apofasis."
+    },
+    {
+     "t": "Türklerin sık hatası bu isimlerin cinsini karıştırmaktır. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "diminutives",
+   "title": "Diminutives: σπιτάκι, καφεδάκι, μανούλα",
+   "tr": "Küçültme ekleri: spitaki, kafedaki",
+   "lv": "B2",
+   "tip": "-aki nötrdür: to spitaki, to kafedaki. Dişil isimlerde -ula ve -itsa: i manula, i voltitsa.",
+   "intro": [
+    {
+     "t": "Bu konuda küçültme eklerini öğreniyoruz. Yunanlılar bunları sevgi ve samimiyet için çok kullanır."
+    },
+    {
+     "t": "En yaygın ek -aki ve hep nötrdür: to spiti, to spitaki; o kafes, to kafedaki."
+    },
+    {
+     "t": "Ένα καφεδάκι; Έχουν ένα σπιτάκι στο νησί.",
+     "en": true
+    },
+    {
+     "t": "Dişil isimlerde -ula ve -itsa yaygındır: i mana, i manula; i volta, i voltitsa."
+    },
+    {
+     "t": "Η μανούλα μου μαγειρεύει τέλεια. Μια βολτίτσα στην παραλία;",
+     "en": true
+    },
+    {
+     "t": "Eril isimlerde de çoğu zaman -aki kullanılır: o dromos, to dromaki."
+    },
+    {
+     "t": "Περπατήσαμε σε ένα στενό δρομάκι.",
+     "en": true
+    },
+    {
+     "t": "-aki eklenince isim nötr olur, artikel ve sıfat da değişir: o kafes, to kafedaki, ena zesto kafedaki."
+    },
+    {
+     "t": "Türklerin sık hatası -aki eklenince eski artikeli korumaktır. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "prefixes",
+   "title": "Prefixes: ξανα-, ξε-, παρα-",
+   "tr": "Ön ekler: ksana-, kse-, para-",
+   "lv": "B2",
+   "tip": "Ksana-: yeniden, ksanagrafo. Kse-: tersini yapmak, kseklidono kilidi açmak. Para-: fazla, parakimame uyuyakalmak.",
+   "intro": [
+    {
+     "t": "Bu konuda fiillerin önüne gelen üç kullanışlı eki öğreniyoruz."
+    },
+    {
+     "t": "Ksana- yeniden demek: ksanagrafo yeniden yazmak, ksanavlepo yeniden görmek."
+    },
+    {
+     "t": "Θα σε ξαναδώ αύριο. Ξαναδιάβασα το γράμμα.",
+     "en": true
+    },
+    {
+     "t": "Kse- çoğu zaman tersini yapmak demek: klidono kilitlemek, kseklidono kilidi açmak; dino giydirmek, ksedino soymak."
+    },
+    {
+     "t": "Ξεκλείδωσε την πόρτα. Ξεβάψου πριν κοιμηθείς.",
+     "en": true
+    },
+    {
+     "t": "Para- fazla ya da çok demek: paratrogo fazla yemek, parakimithika uyuyakaldım."
+    },
+    {
+     "t": "Παρακοιμήθηκα και άργησα. Παραφάγαμε χθες.",
+     "en": true
+    },
+    {
+     "t": "Ksana ayrı bir kelime olarak da söylenebilir: tha to kano ksana, onu yeniden yapacağım."
+    },
+    {
+     "t": "Türklerin sık hatası ksana'yı hem ön ek hem ayrı kelime olarak aynı cümlede iki kez söylemektir. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "clitic_doubling",
+   "title": "Doubling: τον Νίκο τον ξέρω",
+   "tr": "Zamir tekrarı: ton Niko ton ksero",
+   "lv": "B2",
+   "tip": "Nesne cümlenin başına gelirse zamirle tekrarlanır: to vivlio to diavasa. Vurgu ve konu belirtir.",
+   "intro": [
+    {
+     "t": "Bu konuda konuşma dilinde çok sık duyacağın bir yapıyı öğreniyoruz."
+    },
+    {
+     "t": "Belirli bir nesne cümlenin başına alınırsa fiilin önünde zamirle tekrar edilir: ton Niko ton ksero, Nikos'u tanırım."
+    },
+    {
+     "t": "Τον Νίκο τον ξέρω. Το βιβλίο το διάβασα.",
+     "en": true
+    },
+    {
+     "t": "Zamir, nesnenin cinsine ve sayısına uyar: tin Maria tin ida, ta klidia ta vrika."
+    },
+    {
+     "t": "Τη Μαρία την είδα χθες. Τα κλειδιά τα βρήκα.",
+     "en": true
+    },
+    {
+     "t": "Dolaylı nesnede de olur: tu Niku tu ipa, Nikos'a söyledim."
+    },
+    {
+     "t": "Στη μητέρα μου της τηλεφωνώ κάθε μέρα.",
+     "en": true
+    },
+    {
+     "t": "Türklerin sık hatası zamiri unutmak ya da yanlış cinste söylemektir. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "tricky_nouns",
+   "title": "Tricky nouns: το κράτος, το όνομα, η πόλη",
+   "tr": "Dikkat isteyen isimler: kratos, onoma, poli",
+   "lv": "B2",
+   "tip": "To kratos, tu kratus, ta krati. To onoma, tu onomatos, ta onomata. I poli, tis polis, i polis.",
+   "intro": [
+    {
+     "t": "Bu konuda çekimi farklı olan üç isim grubunu öğreniyoruz."
+    },
+    {
+     "t": "-os ile biten bazı isimler nötrdür: to kratos devlet, to meyethos boyut, to ethnos ulus. Çoğulu -i: ta krati."
+    },
+    {
+     "t": "Το κράτος πρέπει να βοηθήσει. Τι μέγεθος φοράτε;",
+     "en": true
+    },
+    {
+     "t": "-ma ile biten nötr isimler: to onoma, tu onomatos, ta onomata. To provlima, ta provlimata."
+    },
+    {
+     "t": "Ποιο είναι το όνομά σας; Έχουμε πολλά προβλήματα.",
+     "en": true
+    },
+    {
+     "t": "-i ile biten bazı dişil isimler: i poli, tis polis, i polis. Resmî dilde tamlama -eos da olur: tis poleos."
+    },
+    {
+     "t": "Το κέντρο της πόλης είναι γεμάτο. Οι πόλεις μεγαλώνουν.",
+     "en": true
+    },
+    {
+     "t": "Türklerin sık hatası to kratos'u eril sanıp o kratos demek ya da ta provlima demektir. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "adjectives_ys_is",
+   "title": "Tricky adjectives: πολύς, βαθύς, συνεχής",
+   "tr": "Dikkat isteyen sıfatlar: polis, vathis, sinehis",
+   "lv": "B2",
+   "tip": "Vathis, vathia, vathi: derin. Sinehis, sinehis, sinehes: sürekli. Polis, poli, poli: çok.",
+   "intro": [
+    {
+     "t": "Bu konuda çekimi düzensiz sıfatları öğreniyoruz."
+    },
+    {
+     "t": "-is ile biten bazı sıfatlar: vathis derin, fardis geniş, varis ağır. Dişili -ia, nötrü -i: vathia thalasa, vathi pigadi."
+    },
+    {
+     "t": "Η θάλασσα εδώ είναι βαθιά. Ο δρόμος είναι φαρδύς.",
+     "en": true
+    },
+    {
+     "t": "-is ile biten başka bir grup: sinehis sürekli, akrivis kesin, ilikrinis içten. Nötrü -es: sinehes."
+    },
+    {
+     "t": "Ακούγεται ένας συνεχής θόρυβος. Η ώρα είναι ακριβής.",
+     "en": true
+    },
+    {
+     "t": "Polis, çok: polis kosmos, poli zesti, poli nero. Zarf olan poli ile karıştırma: poli kalo."
+    },
+    {
+     "t": "Είχε πολύ κόσμο. Ήπια πολύ νερό. Κάνει πολλή ζέστη.",
+     "en": true
+    },
+    {
+     "t": "Yazımda dişil polli iki lambda ile yazılır: polli zesti."
+    },
+    {
+     "t": "Türklerin sık hatası bu sıfatları düzenli -os sıfatları gibi çekmektir. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "imperative_omai",
+   "title": "Imperative of -ομαι verbs: σήκω, κάτσε, ετοιμάσου",
+   "tr": "-ome fiillerinin emri: siko, katse, etimasu",
+   "lv": "B2",
+   "tip": "Sen için -su: etimasu, ksekurasu, ndisu. Siz için -thite ya da -tite: sikothite, etimastite. Düzensiz: siko, katse, ela.",
+   "intro": [
+    {
+     "t": "Bu konuda -ome fiillerinin emir kipini öğreniyoruz."
+    },
+    {
+     "t": "Sen için -su eki gelir: etimazome, etimasu, hazırlan; ksekurazome, ksekurasu, dinlen."
+    },
+    {
+     "t": "Ετοιμάσου, φεύγουμε! Ξεκουράσου λίγο.",
+     "en": true
+    },
+    {
+     "t": "Siz için -thite ya da -tite: sikothite, kalkın; etimastite, hazırlanın."
+    },
+    {
+     "t": "Σηκωθείτε, παρακαλώ. Ετοιμαστείτε για την αναχώρηση.",
+     "en": true
+    },
+    {
+     "t": "Sık kullanılan düzensizler: siko kalk, katse otur, ela gel, thimisu hatırla."
+    },
+    {
+     "t": "Σήκω, άργησες! Κάτσε εδώ. Θυμήσου να πάρεις ψωμί.",
+     "en": true
+    },
+    {
+     "t": "Olumsuzda na formu kullanılır: min kurastis, yorulma."
+    },
+    {
+     "t": "Türklerin sık hatası olumlu emri de min ile yapılan biçimle söylemektir. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "modal_past",
+   "title": "Should have: έπρεπε να, θα έπρεπε, μπορούσα να",
+   "tr": "Gerekirdi, yapabilirdim: eprepe na, tha eprepe",
+   "lv": "B2",
+   "tip": "Eprepe na fiyo: gitmem gerekiyordu. Tha eprepe na iha fiyi: gitmem gerekirdi. Borusa na: yapabilirdim.",
+   "intro": [
+    {
+     "t": "Bu konuda geçmişteki gereklilik ve olasılıkları anlatmayı öğreniyoruz."
+    },
+    {
+     "t": "Eprepe na, gerekiyordu demek: eprepe na fiyo noris, erken çıkmam gerekiyordu."
+    },
+    {
+     "t": "Έπρεπε να φύγω νωρίς. Δεν έπρεπε να το πεις.",
+     "en": true
+    },
+    {
+     "t": "Yapılmamış bir iş için pişmanlık: tha eprepe na iha, yapmam gerekirdi."
+    },
+    {
+     "t": "Θα έπρεπε να είχα φέρει ομπρέλα.",
+     "en": true
+    },
+    {
+     "t": "Borusa na, yapabilirdim ya da yapabiliyordum: borusa na se voithiso, sana yardım edebilirdim."
+    },
+    {
+     "t": "Μπορούσες να μου το πεις. Θα μπορούσαμε να πάμε με το τρένο.",
+     "en": true
+    },
+    {
+     "t": "Eprepe hiç değişmez, kişi na'dan sonraki fiilde belli olur. Borusa ise kişiye göre çekilir: borusa, boruses, boruse."
+    },
+    {
+     "t": "Türklerin sık hatası eprepe'yi kişiye göre çekmektir: eprepa değil, eprepe. Şimdi cümleleri dinle."
+    }
+   ]
+  },
+  {
+   "id": "already_still",
+   "title": "Already, still, anymore: ήδη, ακόμα, πια, κιόλας",
+   "tr": "Zaten, hâlâ, artık: idi, akoma, pia, kiolas",
+   "lv": "B2",
+   "tip": "Idi ve kiolas: zaten, çoktan. Akoma: hâlâ; olumsuzda henüz. Pia: artık, olumsuzda artık değil.",
+   "intro": [
+    {
+     "t": "Bu konuda zaman bildiren dört küçük kelimeyi öğreniyoruz."
+    },
+    {
+     "t": "Idi, zaten ya da çoktan: idi teliosa, zaten bitirdim. Kiolas da aynı anlamda ama şaşkınlık katar: irthes kiolas, geldin mi bile."
+    },
+    {
+     "t": "Έχω ήδη φάει. Ήρθες κιόλας;",
+     "en": true
+    },
+    {
+     "t": "Akoma, hâlâ demek; olumsuzda henüz: akoma perimeno, hâlâ bekliyorum; den irthe akoma, henüz gelmedi."
+    },
+    {
+     "t": "Ακόμα βρέχει. Δεν έχω τελειώσει ακόμα.",
+     "en": true
+    },
+    {
+     "t": "Pia, artık demek: den kapnizo pia, artık sigara içmiyorum. Olumlu cümlede de olur: ime pia megalos, artık büyüğüm."
+    },
+    {
+     "t": "Δεν μένει πια εδώ. Είναι πια αργά.",
+     "en": true
+    },
+    {
+     "t": "Türklerin sık hatası olumsuz cümlede henüz derken pia kullanmaktır. Henüz akoma, artık pia. Şimdi cümleleri dinle."
+    }
+   ]
   }
  ],
  "items": [
@@ -9123,6 +9950,2470 @@
    "ok": false,
    "fix": "Ας πιούμε έναν καφέ πρώτα.",
    "why": "Tek seferlik: as pyume."
+  },
+  {
+   "topic": "future_perfect",
+   "s": "Μέχρι την Παρασκευή θα έχω τελειώσει την αναφορά.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "future_perfect",
+   "s": "Όταν φτάσεις, θα έχουμε φάμε.",
+   "ok": false,
+   "fix": "Όταν φτάσεις, θα έχουμε φάει.",
+   "why": "Tha ehume'den sonra fai."
+  },
+  {
+   "topic": "future_perfect",
+   "s": "Του χρόνου τέτοια εποχή θα έχουμε μετακομίσει.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "future_perfect",
+   "s": "Μέχρι τις εννιά θα έχει φύγω.",
+   "ok": false,
+   "fix": "Μέχρι τις εννιά θα έχει φύγει.",
+   "why": "Tha ehi'den sonra fiyi."
+  },
+  {
+   "topic": "future_perfect",
+   "s": "Μην του τηλεφωνήσεις τώρα, θα έχει κοιμηθεί.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "future_perfect",
+   "s": "Μέχρι αύριο θα έχω τελειώσω το βιβλίο.",
+   "ok": false,
+   "fix": "Μέχρι αύριο θα έχω τελειώσει το βιβλίο.",
+   "why": "Doğru biçim: teliosi."
+  },
+  {
+   "topic": "future_perfect",
+   "s": "Θα έχεις ακούσει ότι ο Νίκος παντρεύεται.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "future_perfect",
+   "s": "Όταν γυρίσεις, θα έχουμε καθαρίσαμε το σπίτι.",
+   "ok": false,
+   "fix": "Όταν γυρίσεις, θα έχουμε καθαρίσει το σπίτι.",
+   "why": "Tha ehume'den sonra katharisi."
+  },
+  {
+   "topic": "future_perfect",
+   "s": "Ως το καλοκαίρι θα έχεις μάθει αρκετά ελληνικά.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "future_perfect",
+   "s": "Μέχρι το μεσημέρι θα έχουν φτάνει στην Αθήνα.",
+   "ok": false,
+   "fix": "Μέχρι το μεσημέρι θα έχουν φτάσει στην Αθήνα.",
+   "why": "Bitmiş iş: ftasi."
+  },
+  {
+   "topic": "future_perfect",
+   "s": "Το πλοίο θα έχει φύγει μέχρι να φτάσουμε.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "future_perfect",
+   "s": "Θα έχω είδει την ταινία μέχρι τότε.",
+   "ok": false,
+   "fix": "Θα έχω δει την ταινία μέχρι τότε.",
+   "why": "Görmek için di: tha eho di."
+  },
+  {
+   "topic": "future_perfect",
+   "s": "Σε δέκα χρόνια θα έχουν αλλάξει πολλά.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "future_perfect",
+   "s": "Μέχρι να ξυπνήσεις, εγώ θα έχει φύγει.",
+   "ok": false,
+   "fix": "Μέχρι να ξυπνήσεις, εγώ θα έχω φύγει.",
+   "why": "Ben için tha eho."
+  },
+  {
+   "topic": "future_perfect",
+   "s": "Ο σερβιτόρος θα έχει ξεχάσει την παραγγελία μας.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "future_perfect",
+   "s": "Ως τη Δευτέρα θα έχουμε υπογράψουμε τη σύμβαση.",
+   "ok": false,
+   "fix": "Ως τη Δευτέρα θα έχουμε υπογράψει τη σύμβαση.",
+   "why": "Tha ehume'den sonra ipograpsi."
+  },
+  {
+   "topic": "tha_guess",
+   "s": "Δεν σηκώνει το τηλέφωνο, θα οδηγεί.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "tha_guess",
+   "s": "Η Μαρία δεν ήρθε, θα ξεχνάει το ραντεβού.",
+   "ok": false,
+   "fix": "Η Μαρία δεν ήρθε, θα ξέχασε το ραντεβού.",
+   "why": "Geçmişle ilgili tahmin: tha ksehase."
+  },
+  {
+   "topic": "tha_guess",
+   "s": "Θα είναι κουρασμένοι μετά από τόσες ώρες.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "tha_guess",
+   "s": "Τα φώτα είναι σβηστά, θα έχουν φύγουν.",
+   "ok": false,
+   "fix": "Τα φώτα είναι σβηστά, θα έχουν φύγει.",
+   "why": "Tha ehun'dan sonra fiyi."
+  },
+  {
+   "topic": "tha_guess",
+   "s": "Θα ήταν μεσάνυχτα όταν γύρισαν.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "tha_guess",
+   "s": "Ο δρόμος είναι βρεγμένος, θα βρέχει χθες.",
+   "ok": false,
+   "fix": "Ο δρόμος είναι βρεγμένος, θα έβρεξε χθες.",
+   "why": "Dün için geçmiş: tha evrekse."
+  },
+  {
+   "topic": "tha_guess",
+   "s": "Θα έχασε το λεωφορείο, γι' αυτό αργεί.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "tha_guess",
+   "s": "Δεν απαντάει, θα είναι κοιμάται.",
+   "ok": false,
+   "fix": "Δεν απαντάει, θα κοιμάται.",
+   "why": "Tha ve fiil yeter, ine gerekmez."
+  },
+  {
+   "topic": "tha_guess",
+   "s": "Ποιος χτυπάει την πόρτα τέτοια ώρα; Θα είναι ο γείτονας.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "tha_guess",
+   "s": "Πόσο χρονών είναι ο παππούς; Θα ήταν ογδόντα.",
+   "ok": false,
+   "fix": "Πόσο χρονών είναι ο παππούς; Θα είναι ογδόντα.",
+   "why": "Şimdiki durum için tha ine."
+  },
+  {
+   "topic": "tha_guess",
+   "s": "Θα το άκουσες κι εσύ στις ειδήσεις.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "tha_guess",
+   "s": "Θα έχεις ακούσεις τα νέα για τον Νίκο.",
+   "ok": false,
+   "fix": "Θα έχεις ακούσει τα νέα για τον Νίκο.",
+   "why": "Tha ehis'ten sonra akusi."
+  },
+  {
+   "topic": "tha_guess",
+   "s": "Θα πεινάτε, ελάτε να φάτε.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "tha_guess",
+   "s": "Ο Κώστας δεν είναι εδώ, θα πάω στο γραφείο.",
+   "ok": false,
+   "fix": "Ο Κώστας δεν είναι εδώ, θα πήγε στο γραφείο.",
+   "why": "Kostas için tahmin: tha piye."
+  },
+  {
+   "topic": "tha_guess",
+   "s": "Θα ήταν πολύ νέος τότε.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "tha_guess",
+   "s": "Ακούω φωνές, θα παίζω τα παιδιά στον κήπο.",
+   "ok": false,
+   "fix": "Ακούω φωνές, θα παίζουν τα παιδιά στον κήπο.",
+   "why": "Çocuklar için pezun."
+  },
+  {
+   "topic": "passive_voice",
+   "s": "Αυτή η εκκλησία χτίστηκε πριν από τριακόσια χρόνια.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_voice",
+   "s": "Το σπίτι πουλάει εδώ και δύο μήνες.",
+   "ok": false,
+   "fix": "Το σπίτι πουλιέται εδώ και δύο μήνες.",
+   "why": "Satılıyor: pulietai."
+  },
+  {
+   "topic": "passive_voice",
+   "s": "Η συνάντηση αναβλήθηκε για την Τρίτη.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_voice",
+   "s": "Το βιβλίο γράφτηκε με έναν γνωστό συγγραφέα.",
+   "ok": false,
+   "fix": "Το βιβλίο γράφτηκε από έναν γνωστό συγγραφέα.",
+   "why": "Yapan kişi apo ile."
+  },
+  {
+   "topic": "passive_voice",
+   "s": "Οι υπάλληλοι ενημερώθηκαν με email.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_voice",
+   "s": "Η πόλη κατέστρεψε από τον σεισμό.",
+   "ok": false,
+   "fix": "Η πόλη καταστράφηκε από τον σεισμό.",
+   "why": "Edilgen: katastrafike."
+  },
+  {
+   "topic": "passive_voice",
+   "s": "Το καινούργιο νοσοκομείο θα χτιστεί κοντά στη θάλασσα.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_voice",
+   "s": "Η γέφυρα χτίζτηκε το χίλια εννιακόσια ενενήντα.",
+   "ok": false,
+   "fix": "Η γέφυρα χτίστηκε το χίλια εννιακόσια ενενήντα.",
+   "why": "Doğru biçim: htistike."
+  },
+  {
+   "topic": "passive_voice",
+   "s": "Σε αυτό το μαγαζί δεν γίνονται δεκτές κάρτες.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_voice",
+   "s": "Οι κλέφτες πιάστηκαν με την αστυνομία.",
+   "ok": false,
+   "fix": "Οι κλέφτες πιάστηκαν από την αστυνομία.",
+   "why": "Yapan apo ile: apo tin astinomia."
+  },
+  {
+   "topic": "passive_voice",
+   "s": "Το φαγητό σερβίρεται μέχρι τις έντεκα.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_voice",
+   "s": "Η ταινία γυρίστηκε από στην Ελλάδα.",
+   "ok": false,
+   "fix": "Η ταινία γυρίστηκε στην Ελλάδα.",
+   "why": "Yer için sadece stin."
+  },
+  {
+   "topic": "passive_voice",
+   "s": "Τα αποτελέσματα θα ανακοινωθούν αύριο.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_voice",
+   "s": "Τα εισιτήρια πουλήθηκε σε δύο ώρες.",
+   "ok": false,
+   "fix": "Τα εισιτήρια πουλήθηκαν σε δύο ώρες.",
+   "why": "Çoğul: pulithikan."
+  },
+  {
+   "topic": "passive_voice",
+   "s": "Ο ασθενής εξετάστηκε από δύο γιατρούς.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_voice",
+   "s": "Το μουσείο θα ανοίγει ξανά τον Μάιο μετά τις εργασίες.",
+   "ok": false,
+   "fix": "Το μουσείο θα ανοίξει ξανά τον Μάιο μετά τις εργασίες.",
+   "why": "Bir kerelik açılış: tha anoiksi."
+  },
+  {
+   "topic": "passive_perfect",
+   "s": "Έχω κουραστεί πολύ σήμερα.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_perfect",
+   "s": "Έχεις ετοιμάστηκες για το ταξίδι;",
+   "ok": false,
+   "fix": "Έχεις ετοιμαστεί για το ταξίδι;",
+   "why": "Ehis'ten sonra etimasti."
+  },
+  {
+   "topic": "passive_perfect",
+   "s": "Όλα τα εισιτήρια έχουν πουληθεί.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_perfect",
+   "s": "Η απόφαση έχει παρθώ ήδη.",
+   "ok": false,
+   "fix": "Η απόφαση έχει παρθεί ήδη.",
+   "why": "Doğru biçim: parthi."
+  },
+  {
+   "topic": "passive_perfect",
+   "s": "Ο δρόμος είχε κλειστεί λόγω του χιονιού.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_perfect",
+   "s": "Δεν έχουμε γνωριστήκαμε.",
+   "ok": false,
+   "fix": "Δεν έχουμε γνωριστεί.",
+   "why": "Ehume'den sonra gnoristi."
+  },
+  {
+   "topic": "passive_perfect",
+   "s": "Έχουν γραφτεί πολλά βιβλία για αυτό το θέμα.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_perfect",
+   "s": "Τα παιδιά έχουν κοιμηθούν ήδη.",
+   "ok": false,
+   "fix": "Τα παιδιά έχουν κοιμηθεί ήδη.",
+   "why": "Ehun'dan sonra kimithi."
+  },
+  {
+   "topic": "passive_perfect",
+   "s": "Η σύμβαση είχε υπογραφτεί πριν από τις διακοπές.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_perfect",
+   "s": "Έχω χαθώ τρεις φορές σε αυτή την πόλη.",
+   "ok": false,
+   "fix": "Έχω χαθεί τρεις φορές σε αυτή την πόλη.",
+   "why": "Doğru biçim: hathi."
+  },
+  {
+   "topic": "passive_perfect",
+   "s": "Πόσες φορές έχετε παντρευτεί;",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_perfect",
+   "s": "Όταν φτάσαμε, η πόρτα είχε κλειστώ.",
+   "ok": false,
+   "fix": "Όταν φτάσαμε, η πόρτα είχε κλειστεί.",
+   "why": "Ihe'den sonra klisti."
+  },
+  {
+   "topic": "passive_perfect",
+   "s": "Δεν έχω συνηθίσει ακόμα το κρύο.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_perfect",
+   "s": "Η πτήση έχει ακυρώθηκε.",
+   "ok": false,
+   "fix": "Η πτήση έχει ακυρωθεί.",
+   "why": "Ehi'den sonra akirothi."
+  },
+  {
+   "topic": "passive_perfect",
+   "s": "Έχεις θυμώσει μαζί μου;",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "passive_perfect",
+   "s": "Είχαμε ξεκουραστούμε πριν από τον αγώνα.",
+   "ok": false,
+   "fix": "Είχαμε ξεκουραστεί πριν από τον αγώνα.",
+   "why": "Ihame'den sonra ksekurasti."
+  },
+  {
+   "topic": "concession",
+   "s": "Αν και ήταν άρρωστη, πήγε στη δουλειά.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "concession",
+   "s": "Παρόλο βρέχει, θα πάμε για περίπατο.",
+   "ok": false,
+   "fix": "Παρόλο που βρέχει, θα πάμε για περίπατο.",
+   "why": "Cümleden önce parolo pu."
+  },
+  {
+   "topic": "concession",
+   "s": "Παρόλο το κρύο, τα παιδιά έπαιζαν έξω.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "concession",
+   "s": "Αν και ήταν κουρασμένος, αλλά ήρθε.",
+   "ok": false,
+   "fix": "Αν και ήταν κουρασμένος, ήρθε.",
+   "why": "An ke ile alla birlikte gelmez."
+  },
+  {
+   "topic": "concession",
+   "s": "Το ξενοδοχείο ήταν ακριβό. Ωστόσο, άξιζε.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "concession",
+   "s": "Παρόλο που την κίνηση, φτάσαμε στην ώρα μας.",
+   "ok": false,
+   "fix": "Παρόλο την κίνηση, φτάσαμε στην ώρα μας.",
+   "why": "İsimle pu olmadan: parolo tin kinisi."
+  },
+  {
+   "topic": "concession",
+   "s": "Παρόλο που μένει χρόνια εδώ, δεν μιλάει ελληνικά.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "concession",
+   "s": "Αν και να είναι νέος, ξέρει πολλά.",
+   "ok": false,
+   "fix": "Αν και είναι νέος, ξέρει πολλά.",
+   "why": "An ke'den sonra na gelmez."
+  },
+  {
+   "topic": "concession",
+   "s": "Μου αρέσει η δουλειά μου, αν και είναι κουραστική.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "concession",
+   "s": "Αν και έφαγα πολύ, όμως πεινάω ακόμα.",
+   "ok": false,
+   "fix": "Αν και έφαγα πολύ, πεινάω ακόμα.",
+   "why": "An ke ile omos birlikte gelmez."
+  },
+  {
+   "topic": "concession",
+   "s": "Η ταινία ήταν μεγάλη, όμως δεν βαρέθηκα.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "concession",
+   "s": "Παρόλο που ο καιρός ήταν κακός, γι' αυτό μείναμε σπίτι.",
+   "ok": false,
+   "fix": "Παρόλο που ο καιρός ήταν κακός, βγήκαμε.",
+   "why": "Rağmen derken sonuç ters olmalı."
+  },
+  {
+   "topic": "concession",
+   "s": "Παρόλο που ξεκινήσαμε νωρίς, χάσαμε το πλοίο.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "concession",
+   "s": "Ωστόσο ήταν δύσκολο, τα καταφέραμε.",
+   "ok": false,
+   "fix": "Αν και ήταν δύσκολο, τα καταφέραμε.",
+   "why": "İlk cümlenin başına an ke."
+  },
+  {
+   "topic": "concession",
+   "s": "Δεν είναι πλούσιος, ωστόσο βοηθάει πολύ κόσμο.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "concession",
+   "s": "Πήγαμε στη θάλασσα αν και του αέρα.",
+   "ok": false,
+   "fix": "Πήγαμε στη θάλασσα παρόλο τον αέρα.",
+   "why": "İsimle parolo: parolo ton aera."
+  },
+  {
+   "topic": "even_if",
+   "s": "Ακόμα κι αν βρέξει, ο αγώνας θα γίνει.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "even_if",
+   "s": "Ακόμα κι αν θα έρθει, δεν θα του μιλήσω.",
+   "ok": false,
+   "fix": "Ακόμα κι αν έρθει, δεν θα του μιλήσω.",
+   "why": "An'dan sonra tha gelmez."
+  },
+  {
+   "topic": "even_if",
+   "s": "Θα πάω, κι ας είμαι κουρασμένος.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "even_if",
+   "s": "Το ξέρει ακόμα κι αν ο παππούς μου.",
+   "ok": false,
+   "fix": "Το ξέρει ακόμα κι ο παππούς μου.",
+   "why": "Bile için akoma ki; an fazla."
+  },
+  {
+   "topic": "even_if",
+   "s": "Ακόμα και τα παιδιά το κατάλαβαν.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "even_if",
+   "s": "Κι ας ήμουν πλούσιος, δεν θα αγόραζα τέτοιο αυτοκίνητο.",
+   "ok": false,
+   "fix": "Ακόμα κι αν ήμουν πλούσιος, δεν θα αγόραζα τέτοιο αυτοκίνητο.",
+   "why": "Hayali durumda akoma ki an."
+  },
+  {
+   "topic": "even_if",
+   "s": "Δεν θα τον συγχωρήσω, ακόμα κι αν ζητήσει συγγνώμη.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "even_if",
+   "s": "Θα το αγοράσω, κι ας να κοστίζει πολύ.",
+   "ok": false,
+   "fix": "Θα το αγοράσω, κι ας κοστίζει πολύ.",
+   "why": "Ki as'tan sonra na gelmez."
+  },
+  {
+   "topic": "even_if",
+   "s": "Ακόμα κι αν το ήξερα, δεν θα σου το έλεγα.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "even_if",
+   "s": "Ακόμα αν κι βρέξει, θα πάμε.",
+   "ok": false,
+   "fix": "Ακόμα κι αν βρέξει, θα πάμε.",
+   "why": "Sıra: akoma ki an."
+  },
+  {
+   "topic": "even_if",
+   "s": "Γέλασε, κι ας ήταν λυπημένος.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "even_if",
+   "s": "Ακόμα κι αν είχα χρόνο, θα έρθω.",
+   "ok": false,
+   "fix": "Ακόμα κι αν είχα χρόνο, δεν θα ερχόμουν.",
+   "why": "Hayali durum: tha erhomun."
+  },
+  {
+   "topic": "even_if",
+   "s": "Ακόμα και σήμερα θυμάμαι εκείνη τη μέρα.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "even_if",
+   "s": "Ακόμα κι αν να μου το ζητήσεις, δεν θα το κάνω.",
+   "ok": false,
+   "fix": "Ακόμα κι αν μου το ζητήσεις, δεν θα το κάνω.",
+   "why": "An'dan sonra na gelmez."
+  },
+  {
+   "topic": "even_if",
+   "s": "Ακόμα κι αν αργήσεις, πάρε με τηλέφωνο.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "even_if",
+   "s": "Ακόμα κι αν έχει κίνηση, θα φτάναμε στην ώρα μας.",
+   "ok": false,
+   "fix": "Ακόμα κι αν έχει κίνηση, θα φτάσουμε στην ώρα μας.",
+   "why": "Gerçek durum: tha ftasume."
+  },
+  {
+   "topic": "cause",
+   "s": "Επειδή είχε κίνηση, αργήσαμε μισή ώρα.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "cause",
+   "s": "Το σχολείο έκλεισε λόγω το χιόνι.",
+   "ok": false,
+   "fix": "Το σχολείο έκλεισε λόγω του χιονιού.",
+   "why": "Logo'dan sonra tamlama hali: tu hioniu."
+  },
+  {
+   "topic": "cause",
+   "s": "Αφού δεν σου αρέσει, μην το φας.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "cause",
+   "s": "Λόγω βρέχει, δεν πήγαμε έξω.",
+   "ok": false,
+   "fix": "Επειδή βρέχει, δεν πήγαμε έξω.",
+   "why": "Fiille epidi."
+  },
+  {
+   "topic": "cause",
+   "s": "Η πτήση καθυστέρησε λόγω της ομίχλης.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "cause",
+   "s": "Επειδή του ήταν άρρωστος, έμεινε σπίτι.",
+   "ok": false,
+   "fix": "Επειδή ήταν άρρωστος, έμεινε σπίτι.",
+   "why": "Gereksiz zamir: tu."
+  },
+  {
+   "topic": "cause",
+   "s": "Καθώς δεν υπήρχαν εισιτήρια, γυρίσαμε πίσω.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "cause",
+   "s": "Αφού να είσαι εδώ, βοήθησέ με.",
+   "ok": false,
+   "fix": "Αφού είσαι εδώ, βοήθησέ με.",
+   "why": "Afu'dan sonra na gelmez."
+  },
+  {
+   "topic": "cause",
+   "s": "Τον προσέλαβαν επειδή μιλάει τρεις γλώσσες.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "cause",
+   "s": "Η συνάντηση αναβλήθηκε λόγω της απεργία.",
+   "ok": false,
+   "fix": "Η συνάντηση αναβλήθηκε λόγω της απεργίας.",
+   "why": "Tamlama hali: tis aperyias."
+  },
+  {
+   "topic": "cause",
+   "s": "Αφού το ξέρεις, γιατί ρωτάς;",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "cause",
+   "s": "Επειδή θα είναι αργά, πάμε σπίτι τώρα.",
+   "ok": false,
+   "fix": "Επειδή είναι αργά, πάμε σπίτι τώρα.",
+   "why": "Şimdiki durum: ine arga."
+  },
+  {
+   "topic": "cause",
+   "s": "Λόγω της ζέστης, τα μαγαζιά κλείνουν το μεσημέρι.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "cause",
+   "s": "Πήγαμε με το τρένο καθώς λόγω της απεργίας στα αεροδρόμια.",
+   "ok": false,
+   "fix": "Πήγαμε με το τρένο λόγω της απεργίας στα αεροδρόμια.",
+   "why": "Logo yeter, kathos fazla."
+  },
+  {
+   "topic": "cause",
+   "s": "Καθώς πλησίαζαν οι γιορτές, οι δρόμοι γέμισαν κόσμο.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "cause",
+   "s": "Η πτήση ακυρώθηκε λόγω ότι είχε ομίχλη.",
+   "ok": false,
+   "fix": "Η πτήση ακυρώθηκε επειδή είχε ομίχλη.",
+   "why": "Cümleyle epidi, logo isimle."
+  },
+  {
+   "topic": "result",
+   "s": "Είχε πολλή κίνηση, γι' αυτό αργήσαμε.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "result",
+   "s": "Ήταν τόσο ζεστό ότι δεν μπορούσαμε να κοιμηθούμε.",
+   "ok": false,
+   "fix": "Ήταν τόσο ζεστό που δεν μπορούσαμε να κοιμηθούμε.",
+   "why": "Toso ... pu."
+  },
+  {
+   "topic": "result",
+   "s": "Δεν έχω λεφτά, οπότε δεν θα έρθω.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "result",
+   "s": "Γι' αυτό ήμουν άρρωστος, δεν ήρθα.",
+   "ok": false,
+   "fix": "Ήμουν άρρωστος, γι' αυτό δεν ήρθα.",
+   "why": "Yi afto ikinci cümlenin başına gelir."
+  },
+  {
+   "topic": "result",
+   "s": "Η εταιρεία είχε ζημιές, επομένως έκλεισε δύο καταστήματα.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "result",
+   "s": "Μίλαγε τόσο γρήγορα όσο δεν καταλάβαινα τίποτα.",
+   "ok": false,
+   "fix": "Μίλαγε τόσο γρήγορα που δεν καταλάβαινα τίποτα.",
+   "why": "Sonuç için toso ... pu."
+  },
+  {
+   "topic": "result",
+   "s": "Είχε τέτοια κίνηση που χάσαμε την πτήση.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "result",
+   "s": "Είμαστε έτοιμοι, οπότε να πάμε;",
+   "ok": false,
+   "fix": "Είμαστε έτοιμοι, οπότε πάμε.",
+   "why": "Opote'den sonra na gerekmez."
+  },
+  {
+   "topic": "result",
+   "s": "Ήταν τόσο καλό το φαγητό που παραγγείλαμε δεύτερη μερίδα.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "result",
+   "s": "Έχασα τα κλειδιά, επειδή δεν μπήκα στο σπίτι.",
+   "ok": false,
+   "fix": "Έχασα τα κλειδιά, γι' αυτό δεν μπήκα στο σπίτι.",
+   "why": "Sonuç için yi afto."
+  },
+  {
+   "topic": "result",
+   "s": "Έκλεισε ο δρόμος, οπότε πήγαμε από το βουνό.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "result",
+   "s": "Η ταινία ήταν τόσο βαρετή κι αποκοιμήθηκα.",
+   "ok": false,
+   "fix": "Η ταινία ήταν τόσο βαρετή που αποκοιμήθηκα.",
+   "why": "Toso ... pu."
+  },
+  {
+   "topic": "result",
+   "s": "Ο Νίκος δεν απαντάει, οπότε θα του αφήσω μήνυμα.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "result",
+   "s": "Τα έξοδα αυξήθηκαν, επομένως να αυξήσουμε τις τιμές.",
+   "ok": false,
+   "fix": "Τα έξοδα αυξήθηκαν, επομένως θα αυξήσουμε τις τιμές.",
+   "why": "Sonuç cümlesi: tha afksisume."
+  },
+  {
+   "topic": "result",
+   "s": "Δεν είχαμε ομπρέλα, γι' αυτό βραχήκαμε.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "result",
+   "s": "Είχε τόσο κόσμο που γι' αυτό φύγαμε.",
+   "ok": false,
+   "fix": "Είχε τόσο κόσμο που φύγαμε.",
+   "why": "Toso ... pu yeter."
+  },
+  {
+   "topic": "verbs_na_oti",
+   "s": "Ελπίζω να σου αρέσει το δώρο.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verbs_na_oti",
+   "s": "Νομίζω να έχεις δίκιο.",
+   "ok": false,
+   "fix": "Νομίζω ότι έχεις δίκιο.",
+   "why": "Nomizo'dan sonra oti."
+  },
+  {
+   "topic": "verbs_na_oti",
+   "s": "Προσπάθησα να του εξηγήσω, αλλά δεν άκουγε.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verbs_na_oti",
+   "s": "Ελπίζω ότι να έρθεις στον γάμο.",
+   "ok": false,
+   "fix": "Ελπίζω να έρθεις στον γάμο.",
+   "why": "Elpizo'dan sonra sadece na."
+  },
+  {
+   "topic": "verbs_na_oti",
+   "s": "Πιστεύω πως θα τα καταφέρεις.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verbs_na_oti",
+   "s": "Ξέρω ότι οδηγώ, έχω δίπλωμα.",
+   "ok": false,
+   "fix": "Ξέρω να οδηγώ, έχω δίπλωμα.",
+   "why": "Bir beceri için ksero na."
+  },
+  {
+   "topic": "verbs_na_oti",
+   "s": "Σκέφτομαι να αλλάξω δουλειά.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verbs_na_oti",
+   "s": "Μου είπε ότι να περιμένω έξω.",
+   "ok": false,
+   "fix": "Μου είπε να περιμένω έξω.",
+   "why": "Emir aktarılırken sadece na."
+  },
+  {
+   "topic": "verbs_na_oti",
+   "s": "Ξέρεις ότι ο Νίκος παντρεύεται;",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verbs_na_oti",
+   "s": "Αποφάσισα ότι μείνω στην Ελλάδα.",
+   "ok": false,
+   "fix": "Αποφάσισα να μείνω στην Ελλάδα.",
+   "why": "Apofasisa'dan sonra na."
+  },
+  {
+   "topic": "verbs_na_oti",
+   "s": "Θυμάμαι ότι σου το είχα πει.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verbs_na_oti",
+   "s": "Θυμήσου ότι κλείσεις το παράθυρο.",
+   "ok": false,
+   "fix": "Θυμήσου να κλείσεις το παράθυρο.",
+   "why": "Yapılacak iş için na."
+  },
+  {
+   "topic": "verbs_na_oti",
+   "s": "Υποσχέθηκε να μας γράψει.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verbs_na_oti",
+   "s": "Πιστεύω να είναι καλή ιδέα.",
+   "ok": false,
+   "fix": "Πιστεύω ότι είναι καλή ιδέα.",
+   "why": "Pistevo'dan sonra oti."
+  },
+  {
+   "topic": "verbs_na_oti",
+   "s": "Βλέπω ότι έχεις κουραστεί.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verbs_na_oti",
+   "s": "Ξέχασα ότι αγοράσω ψωμί.",
+   "ok": false,
+   "fix": "Ξέχασα να αγοράσω ψωμί.",
+   "why": "Yapılmayan iş için na."
+  },
+  {
+   "topic": "mipos_fear",
+   "s": "Φοβάμαι μήπως αργήσουμε στο αεροδρόμιο.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "mipos_fear",
+   "s": "Φοβάται ότι πετάει με αεροπλάνο.",
+   "ok": false,
+   "fix": "Φοβάται να πετάει με αεροπλάνο.",
+   "why": "Bir işi yapmaktan korkmak: fovate na."
+  },
+  {
+   "topic": "mipos_fear",
+   "s": "Ανησυχώ μήπως έπαθε κάτι στον δρόμο.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "mipos_fear",
+   "s": "Φοβάμαι μήπως θα βρέξει αύριο.",
+   "ok": false,
+   "fix": "Φοβάμαι μήπως βρέξει αύριο.",
+   "why": "Mipos'tan sonra tha gelmez."
+  },
+  {
+   "topic": "mipos_fear",
+   "s": "Μήπως είδες τα γυαλιά μου κάπου;",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "mipos_fear",
+   "s": "Φοβάμαι να χάσουμε το λεωφορείο.",
+   "ok": false,
+   "fix": "Φοβάμαι μήπως χάσουμε το λεωφορείο.",
+   "why": "Olabilecek bir şey için mipos."
+  },
+  {
+   "topic": "mipos_fear",
+   "s": "Πρόσεχε μη σε δει κανείς.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "mipos_fear",
+   "s": "Μήπως να ξέρετε τι ώρα κλείνει;",
+   "ok": false,
+   "fix": "Μήπως ξέρετε τι ώρα κλείνει;",
+   "why": "Mipos'tan sonra na gerekmez."
+  },
+  {
+   "topic": "mipos_fear",
+   "s": "Φοβόταν να μιλήσει μπροστά σε κόσμο.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "mipos_fear",
+   "s": "Ανησυχούσα μήπως ξεχνούσες το ραντεβού.",
+   "ok": false,
+   "fix": "Ανησυχούσα μήπως ξεχάσεις το ραντεβού.",
+   "why": "Tek seferlik iş: ksehasis."
+  },
+  {
+   "topic": "mipos_fear",
+   "s": "Πάρε ομπρέλα, μήπως βρέξει.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "mipos_fear",
+   "s": "Κλείσε την πόρτα, μήπως μπαίνει ο σκύλος.",
+   "ok": false,
+   "fix": "Κλείσε την πόρτα, μήπως μπει ο σκύλος.",
+   "why": "Tek seferlik iş: bi."
+  },
+  {
+   "topic": "mipos_fear",
+   "s": "Μήπως θέλεις να έρθεις μαζί μας;",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "mipos_fear",
+   "s": "Ανησυχώ ότι μήπως χάθηκαν.",
+   "ok": false,
+   "fix": "Ανησυχώ μήπως χάθηκαν.",
+   "why": "Oti ile mipos birlikte gelmez."
+  },
+  {
+   "topic": "mipos_fear",
+   "s": "Δεν το είπα, γιατί φοβόμουν μήπως θυμώσει.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "mipos_fear",
+   "s": "Τα παιδιά φοβούνται μήπως να πάνε στον γιατρό.",
+   "ok": false,
+   "fix": "Τα παιδιά φοβούνται να πάνε στον γιατρό.",
+   "why": "Bir işi yapmaktan korkmak: fovunde na."
+  },
+  {
+   "topic": "whoever",
+   "s": "Όποιος θέλει καφέ, ας σηκώσει το χέρι.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "whoever",
+   "s": "Κάλεσε όποιος θέλεις στο πάρτι.",
+   "ok": false,
+   "fix": "Κάλεσε όποιον θέλεις στο πάρτι.",
+   "why": "Nesne olunca opion."
+  },
+  {
+   "topic": "whoever",
+   "s": "Ό,τι χρειαστείς, πάρε με τηλέφωνο.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "whoever",
+   "s": "Πάρε τι θέλεις από το ψυγείο.",
+   "ok": false,
+   "fix": "Πάρε ό,τι θέλεις από το ψυγείο.",
+   "why": "Ne istersen: oti thelis."
+  },
+  {
+   "topic": "whoever",
+   "s": "Μπορείς να καθίσεις όπου θέλεις.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "whoever",
+   "s": "Έλα πότε μπορείς, είμαι σπίτι.",
+   "ok": false,
+   "fix": "Έλα όποτε μπορείς, είμαι σπίτι.",
+   "why": "Ne zaman istersen: opote."
+  },
+  {
+   "topic": "whoever",
+   "s": "Όποια ταινία διαλέξεις, θα τη δούμε.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "whoever",
+   "s": "Όποιος φοιτήτριες τελειώσουν, μπορούν να φύγουν.",
+   "ok": false,
+   "fix": "Όποιες φοιτήτριες τελειώσουν, μπορούν να φύγουν.",
+   "why": "Dişil çoğul: opies."
+  },
+  {
+   "topic": "whoever",
+   "s": "Όπου κι αν πάω, σε σκέφτομαι.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "whoever",
+   "s": "Πού πας εσύ, πάω κι εγώ.",
+   "ok": false,
+   "fix": "Όπου πας εσύ, πάω κι εγώ.",
+   "why": "Nereye gidersen: opu."
+  },
+  {
+   "topic": "whoever",
+   "s": "Όποτε έρχεται στην Αθήνα, μας επισκέπτεται.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "whoever",
+   "s": "Θα κάνω ότι μπορώ να σε βοηθήσω.",
+   "ok": false,
+   "fix": "Θα κάνω ό,τι μπορώ για να σε βοηθήσω.",
+   "why": "Elimden geleni: oti boro, ya na."
+  },
+  {
+   "topic": "whoever",
+   "s": "Δώσε το σε όποιον το χρειάζεται.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "whoever",
+   "s": "Ποιος έρθει πρώτος, παίρνει την καλύτερη θέση.",
+   "ok": false,
+   "fix": "Όποιος έρθει πρώτος, παίρνει την καλύτερη θέση.",
+   "why": "Kim ilk gelirse: opios."
+  },
+  {
+   "topic": "whoever",
+   "s": "Ό,τι έγινε, έγινε.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "whoever",
+   "s": "Όποιο σπίτι μένεις, θα σε βρω.",
+   "ok": false,
+   "fix": "Όπου κι αν μένεις, θα σε βρω.",
+   "why": "Yer için opu ki an."
+  },
+  {
+   "topic": "pou_feelings",
+   "s": "Χαίρομαι πολύ που σε ξαναβλέπω.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "pou_feelings",
+   "s": "Λυπάμαι ότι δεν μπόρεσα να έρθω.",
+   "ok": false,
+   "fix": "Λυπάμαι που δεν μπόρεσα να έρθω.",
+   "why": "Duygu fiilinden sonra pu."
+  },
+  {
+   "topic": "pou_feelings",
+   "s": "Μετάνιωσα που δεν πήρα εκείνη τη δουλειά.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "pou_feelings",
+   "s": "Χαίρομαι που για την επιτυχία σου.",
+   "ok": false,
+   "fix": "Χαίρομαι για την επιτυχία σου.",
+   "why": "İsimle sadece ya."
+  },
+  {
+   "topic": "pou_feelings",
+   "s": "Είμαι περήφανος που τα κατάφερες μόνος σου.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "pou_feelings",
+   "s": "Ντρέπομαι ότι σε άφησα να περιμένεις.",
+   "ok": false,
+   "fix": "Ντρέπομαι που σε άφησα να περιμένεις.",
+   "why": "Duygu fiilinden sonra pu."
+  },
+  {
+   "topic": "pou_feelings",
+   "s": "Λυπάμαι για ό,τι έγινε χθες.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "pou_feelings",
+   "s": "Θύμωσε που να τον περίμενα τόσο πολύ.",
+   "ok": false,
+   "fix": "Θύμωσε που τον περίμενα τόσο πολύ.",
+   "why": "Pu'dan sonra na gelmez."
+  },
+  {
+   "topic": "pou_feelings",
+   "s": "Ευχαριστώ που με βοήθησες με τη μετακόμιση.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "pou_feelings",
+   "s": "Χάρηκα ότι σε γνώρισα.",
+   "ok": false,
+   "fix": "Χάρηκα που σε γνώρισα.",
+   "why": "Tanıştığıma sevindim: harika pu."
+  },
+  {
+   "topic": "pou_feelings",
+   "s": "Στενοχωριέμαι που φεύγεις τόσο σύντομα.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "pou_feelings",
+   "s": "Χαίρομαι που θα έρθεις αύριο ότι.",
+   "ok": false,
+   "fix": "Χαίρομαι που θα έρθεις αύριο.",
+   "why": "Sondaki oti fazla."
+  },
+  {
+   "topic": "pou_feelings",
+   "s": "Τον ενόχλησε που δεν τον καλέσαμε.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "pou_feelings",
+   "s": "Λυπάμαι πολύ που η καθυστέρηση.",
+   "ok": false,
+   "fix": "Λυπάμαι πολύ για την καθυστέρηση.",
+   "why": "İsimle ya."
+  },
+  {
+   "topic": "pou_feelings",
+   "s": "Είμαι τυχερός που έχω τέτοιους φίλους.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "pou_feelings",
+   "s": "Μετανιώνω ότι του μίλησα έτσι.",
+   "ok": false,
+   "fix": "Μετανιώνω που του μίλησα έτσι.",
+   "why": "Pişmanlıkta pu."
+  },
+  {
+   "topic": "indirect_questions",
+   "s": "Δεν ξέρω πού έβαλα τα κλειδιά μου.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "indirect_questions",
+   "s": "Αναρωτιέμαι ότι θα βρέξει αύριο.",
+   "ok": false,
+   "fix": "Αναρωτιέμαι αν θα βρέξει αύριο.",
+   "why": "Evet hayır sorusu için an."
+  },
+  {
+   "topic": "indirect_questions",
+   "s": "Μπορείτε να μου πείτε πώς πάω στον σταθμό;",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "indirect_questions",
+   "s": "Δεν θυμάμαι πού ότι πάρκαρα.",
+   "ok": false,
+   "fix": "Δεν θυμάμαι πού πάρκαρα.",
+   "why": "Soru kelimesinden sonra oti gelmez."
+  },
+  {
+   "topic": "indirect_questions",
+   "s": "Δεν καταλαβαίνω γιατί θύμωσε τόσο πολύ.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "indirect_questions",
+   "s": "Ρώτα τον αν πού μένει.",
+   "ok": false,
+   "fix": "Ρώτα τον πού μένει.",
+   "why": "Soru kelimesi varken an gelmez."
+  },
+  {
+   "topic": "indirect_questions",
+   "s": "Δεν έχω ιδέα ποιος το έκανε.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "indirect_questions",
+   "s": "Πες μου ότι θέλεις να φας.",
+   "ok": false,
+   "fix": "Πες μου τι θέλεις να φας.",
+   "why": "Ne istediğini: ti thelis."
+  },
+  {
+   "topic": "indirect_questions",
+   "s": "Αναρωτιόμουν αν θα σε ξαναδώ.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "indirect_questions",
+   "s": "Δεν ξέρω πόσο κάνει να ρωτήσω.",
+   "ok": false,
+   "fix": "Δεν ξέρω πόσο κάνει.",
+   "why": "Gereksiz kelimeler."
+  },
+  {
+   "topic": "indirect_questions",
+   "s": "Ξέρεις πότε ανοίγει το μουσείο;",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "indirect_questions",
+   "s": "Δεν ξέρω αν θα μπορέσω να έρθω ή.",
+   "ok": false,
+   "fix": "Δεν ξέρω αν θα μπορέσω να έρθω.",
+   "why": "Sondaki i fazla."
+  },
+  {
+   "topic": "indirect_questions",
+   "s": "Μου εξήγησε πώς δουλεύει το μηχάνημα.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "indirect_questions",
+   "s": "Δεν θυμάμαι ποια ήταν ο σκηνοθέτης.",
+   "ok": false,
+   "fix": "Δεν θυμάμαι ποιος ήταν ο σκηνοθέτης.",
+   "why": "Skinothetis eril: pios."
+  },
+  {
+   "topic": "indirect_questions",
+   "s": "Δεν ξέρουμε ακόμα πού θα πάμε διακοπές.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "indirect_questions",
+   "s": "Τον ρώτησα πότε έρχεται αν.",
+   "ok": false,
+   "fix": "Τον ρώτησα πότε έρχεται.",
+   "why": "Sondaki an fazla."
+  },
+  {
+   "topic": "verbal_nouns",
+   "s": "Η απόφαση πάρθηκε χθες το βράδυ.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verbal_nouns",
+   "s": "Ο απόφαση ήταν πολύ δύσκολη.",
+   "ok": false,
+   "fix": "Η απόφαση ήταν πολύ δύσκολη.",
+   "why": "Apofasi dişil: i."
+  },
+  {
+   "topic": "verbal_nouns",
+   "s": "Ο καθαρισμός γίνεται κάθε Δευτέρα.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verbal_nouns",
+   "s": "Η καθαρισμός του αυτοκινήτου κοστίζει δέκα ευρώ.",
+   "ok": false,
+   "fix": "Ο καθαρισμός του αυτοκινήτου κοστίζει δέκα ευρώ.",
+   "why": "Katharismos eril: o."
+  },
+  {
+   "topic": "verbal_nouns",
+   "s": "Η πληρωμή μπορεί να γίνει και με κάρτα.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verbal_nouns",
+   "s": "Πήραμε πολλές αποφάσεις σημαντικές αποφάσεις.",
+   "ok": false,
+   "fix": "Πήραμε πολλές σημαντικές αποφάσεις.",
+   "why": "Kelime tekrarı."
+  },
+  {
+   "topic": "verbal_nouns",
+   "s": "Η κατανάλωση βενζίνης είναι μικρή.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verbal_nouns",
+   "s": "Ο προγραμματισμός της ταξίδι ήταν δύσκολος.",
+   "ok": false,
+   "fix": "Ο προγραμματισμός του ταξιδιού ήταν δύσκολος.",
+   "why": "Taksidi nötr: tu taksidiu."
+  },
+  {
+   "topic": "verbal_nouns",
+   "s": "Περιμένουμε την έγκριση του διευθυντή.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verbal_nouns",
+   "s": "Το συνάντηση άρχισε στις δέκα.",
+   "ok": false,
+   "fix": "Η συνάντηση άρχισε στις δέκα.",
+   "why": "Sinandisi dişil: i."
+  },
+  {
+   "topic": "verbal_nouns",
+   "s": "Η μετακόμιση μας πήρε τρεις μέρες.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verbal_nouns",
+   "s": "Χρειάζομαι μια εξηγώ για αυτό.",
+   "ok": false,
+   "fix": "Χρειάζομαι μια εξήγηση για αυτό.",
+   "why": "İsim: eksiyisi."
+  },
+  {
+   "topic": "verbal_nouns",
+   "s": "Ο σχεδιασμός του νέου γραφείου τελείωσε.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verbal_nouns",
+   "s": "Οι λύσεις του προβλήματος ήταν εύκολος.",
+   "ok": false,
+   "fix": "Η λύση του προβλήματος ήταν εύκολη.",
+   "why": "Lisi dişil tekil: i lisi, efkoli."
+  },
+  {
+   "topic": "verbal_nouns",
+   "s": "Η ανακοίνωση έγινε το πρωί.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "verbal_nouns",
+   "s": "Η αλλαγή των προγράμματος ανακοινώθηκε χθες.",
+   "ok": false,
+   "fix": "Η αλλαγή του προγράμματος ανακοινώθηκε χθες.",
+   "why": "Tekil tamlama: tu programmatos."
+  },
+  {
+   "topic": "diminutives",
+   "s": "Πάμε για ένα καφεδάκι;",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "diminutives",
+   "s": "Θέλεις έναν καφεδάκι;",
+   "ok": false,
+   "fix": "Θέλεις ένα καφεδάκι;",
+   "why": "-aki nötr: ena."
+  },
+  {
+   "topic": "diminutives",
+   "s": "Έχουν ένα μικρό σπιτάκι δίπλα στη θάλασσα.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "diminutives",
+   "s": "Ο σπιτάκι μας είναι στο χωριό.",
+   "ok": false,
+   "fix": "Το σπιτάκι μας είναι στο χωριό.",
+   "why": "-aki nötr: to."
+  },
+  {
+   "topic": "diminutives",
+   "s": "Η γιαγιά μου είναι μια γλυκιά γυναικούλα.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "diminutives",
+   "s": "Πάμε ένα βολτίτσα στην παραλία;",
+   "ok": false,
+   "fix": "Πάμε μια βολτίτσα στην παραλία;",
+   "why": "Voltitsa dişil: mia."
+  },
+  {
+   "topic": "diminutives",
+   "s": "Πίνω ένα ποτηράκι κρασί με το φαγητό.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "diminutives",
+   "s": "Πήραμε μια ψωμάκι από τον φούρνο.",
+   "ok": false,
+   "fix": "Πήραμε ένα ψωμάκι από τον φούρνο.",
+   "why": "-aki nötr: ena."
+  },
+  {
+   "topic": "diminutives",
+   "s": "Το σκυλάκι τους είναι πολύ χαριτωμένο.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "diminutives",
+   "s": "Περπατήσαμε σε έναν στενό δρομάκι.",
+   "ok": false,
+   "fix": "Περπατήσαμε σε ένα στενό δρομάκι.",
+   "why": "Dromaki nötr: ena steno."
+  },
+  {
+   "topic": "diminutives",
+   "s": "Θα ήθελα λίγο νεράκι, παρακαλώ.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "diminutives",
+   "s": "Τα παιδάκι παίζουν στον κήπο.",
+   "ok": false,
+   "fix": "Τα παιδάκια παίζουν στον κήπο.",
+   "why": "Çoğul: pedakia."
+  },
+  {
+   "topic": "diminutives",
+   "s": "Περίμενε ένα λεπτάκι, έρχομαι.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "diminutives",
+   "s": "Η κουκλάκι της κόρης μου χάθηκε.",
+   "ok": false,
+   "fix": "Το κουκλάκι της κόρης μου χάθηκε.",
+   "why": "-aki nötr: to."
+  },
+  {
+   "topic": "diminutives",
+   "s": "Η μανούλα μου μου έστειλε ένα δεματάκι.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "diminutives",
+   "s": "Αγόρασα ένα καινούργιος αυτοκινητάκι.",
+   "ok": false,
+   "fix": "Αγόρασα ένα καινούργιο αυτοκινητάκι.",
+   "why": "Nötr sıfat: kenurio."
+  },
+  {
+   "topic": "prefixes",
+   "s": "Πρέπει να ξαναγράψω την αναφορά από την αρχή.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "prefixes",
+   "s": "Θα ξαναδώ την ταινία ξανά.",
+   "ok": false,
+   "fix": "Θα ξαναδώ την ταινία.",
+   "why": "Ksana iki kez söylenmez."
+  },
+  {
+   "topic": "prefixes",
+   "s": "Ξεκλείδωσα την πόρτα και μπήκα.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "prefixes",
+   "s": "Κλείδωσε την πόρτα για να μπούμε μέσα.",
+   "ok": false,
+   "fix": "Ξεκλείδωσε την πόρτα για να μπούμε μέσα.",
+   "why": "Girmek için kilidi açmak: kseklidose."
+  },
+  {
+   "topic": "prefixes",
+   "s": "Παρακοιμήθηκα και έχασα το λεωφορείο.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "prefixes",
+   "s": "Χθες παραέφαγα και τώρα πονάει η κοιλιά μου.",
+   "ok": false,
+   "fix": "Χθες παράφαγα και τώρα πονάει η κοιλιά μου.",
+   "why": "Doğru biçim: parafaga."
+  },
+  {
+   "topic": "prefixes",
+   "s": "Ξαναβρήκαμε τον δρόμο μετά από μία ώρα.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "prefixes",
+   "s": "Ξεντύσου τα ρούχα σου, κάνει κρύο έξω.",
+   "ok": false,
+   "fix": "Ντύσου καλά, κάνει κρύο έξω.",
+   "why": "Soğukta giyinmek: ndisu."
+  },
+  {
+   "topic": "prefixes",
+   "s": "Μην παραλές, δεν ήταν τόσο άσχημα.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "prefixes",
+   "s": "Ξαναπήγαμε εκεί ξανά πέρσι.",
+   "ok": false,
+   "fix": "Ξαναπήγαμε εκεί πέρσι.",
+   "why": "Ksana iki kez söylenmez."
+  },
+  {
+   "topic": "prefixes",
+   "s": "Ξέχασα να ξεπαγώσω το κρέας.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "prefixes",
+   "s": "Το φαγητό είναι ξεαλάτιστο, θέλει αλάτι.",
+   "ok": false,
+   "fix": "Το φαγητό είναι ανάλατο, θέλει αλάτι.",
+   "why": "Tuzsuz: analato."
+  },
+  {
+   "topic": "prefixes",
+   "s": "Ξεκουράσου λίγο, δούλεψες πολύ.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "prefixes",
+   "s": "Παραλυπάμαι, δεν μπορώ να έρθω.",
+   "ok": false,
+   "fix": "Λυπάμαι πολύ, δεν μπορώ να έρθω.",
+   "why": "Çok üzgünüm: lipame poli."
+  },
+  {
+   "topic": "prefixes",
+   "s": "Θα σου ξανατηλεφωνήσω το απόγευμα.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "prefixes",
+   "s": "Πρέπει να ξανακάνουμε ξανά τη συνάντηση.",
+   "ok": false,
+   "fix": "Πρέπει να ξανακάνουμε τη συνάντηση.",
+   "why": "Ksana iki kez söylenmez."
+  },
+  {
+   "topic": "clitic_doubling",
+   "s": "Τον Κώστα τον γνώρισα στο πανεπιστήμιο.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "clitic_doubling",
+   "s": "Τη Μαρία τον είδα στην αγορά.",
+   "ok": false,
+   "fix": "Τη Μαρία την είδα στην αγορά.",
+   "why": "Maria dişil: tin."
+  },
+  {
+   "topic": "clitic_doubling",
+   "s": "Το αυτοκίνητο το πούλησα πέρσι.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "clitic_doubling",
+   "s": "Τα κλειδιά το άφησα στο τραπέζι.",
+   "ok": false,
+   "fix": "Τα κλειδιά τα άφησα στο τραπέζι.",
+   "why": "Çoğul: ta."
+  },
+  {
+   "topic": "clitic_doubling",
+   "s": "Τις φωτογραφίες τις στέλνω αύριο.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "clitic_doubling",
+   "s": "Τον καφέ τον πίνω χωρίς ζάχαρη τον.",
+   "ok": false,
+   "fix": "Τον καφέ τον πίνω χωρίς ζάχαρη.",
+   "why": "Sondaki ton fazla."
+  },
+  {
+   "topic": "clitic_doubling",
+   "s": "Τη δουλειά την τελείωσα νωρίς σήμερα.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "clitic_doubling",
+   "s": "Το γράμμα την έγραψα μόνος μου.",
+   "ok": false,
+   "fix": "Το γράμμα το έγραψα μόνος μου.",
+   "why": "Grama nötr: to."
+  },
+  {
+   "topic": "clitic_doubling",
+   "s": "Τους γονείς μου τους βλέπω κάθε Κυριακή.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "clitic_doubling",
+   "s": "Την ταινία τη είδαμε δύο φορές.",
+   "ok": false,
+   "fix": "Την ταινία την είδαμε δύο φορές.",
+   "why": "Ünlüden önce tin."
+  },
+  {
+   "topic": "clitic_doubling",
+   "s": "Το φαγητό το έφτιαξε η γιαγιά.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "clitic_doubling",
+   "s": "Τους φίλους μου τις κάλεσα στο πάρτι.",
+   "ok": false,
+   "fix": "Τους φίλους μου τους κάλεσα στο πάρτι.",
+   "why": "Eril çoğul: tus."
+  },
+  {
+   "topic": "clitic_doubling",
+   "s": "Τα ελληνικά τα μαθαίνω στο αυτοκίνητο.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "clitic_doubling",
+   "s": "Το σπίτι αυτό τον αγοράσαμε πέρσι.",
+   "ok": false,
+   "fix": "Το σπίτι αυτό το αγοράσαμε πέρσι.",
+   "why": "Spiti nötr: to."
+  },
+  {
+   "topic": "clitic_doubling",
+   "s": "Τον λογαριασμό τον πλήρωσε ο Νίκος.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "clitic_doubling",
+   "s": "Τον Γιάννη το ξέρω από παιδί.",
+   "ok": false,
+   "fix": "Τον Γιάννη τον ξέρω από παιδί.",
+   "why": "Eril: ton."
+  },
+  {
+   "topic": "tricky_nouns",
+   "s": "Το κράτος δίνει βοήθεια στους αγρότες.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "tricky_nouns",
+   "s": "Ο κράτος πρέπει να κάνει κάτι.",
+   "ok": false,
+   "fix": "Το κράτος πρέπει να κάνει κάτι.",
+   "why": "Kratos nötr: to."
+  },
+  {
+   "topic": "tricky_nouns",
+   "s": "Έχουμε δύο μικρά προβλήματα με το σπίτι.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "tricky_nouns",
+   "s": "Έχουμε πολλά πρόβλημα στη δουλειά.",
+   "ok": false,
+   "fix": "Έχουμε πολλά προβλήματα στη δουλειά.",
+   "why": "Çoğul: provlimata."
+  },
+  {
+   "topic": "tricky_nouns",
+   "s": "Ποιο είναι το επώνυμό σας;",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "tricky_nouns",
+   "s": "Τα ονόματα των παιδιά είναι ελληνικά.",
+   "ok": false,
+   "fix": "Τα ονόματα των παιδιών είναι ελληνικά.",
+   "why": "Çoğul tamlama: ton pedion."
+  },
+  {
+   "topic": "tricky_nouns",
+   "s": "Στο κέντρο της πόλης έχει πολλή κίνηση.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "tricky_nouns",
+   "s": "Οι πόλης της Ελλάδας είναι όμορφες.",
+   "ok": false,
+   "fix": "Οι πόλεις της Ελλάδας είναι όμορφες.",
+   "why": "Çoğul: i polis, yazımı πόλεις."
+  },
+  {
+   "topic": "tricky_nouns",
+   "s": "Τι μέγεθος παπούτσια φοράς;",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "tricky_nouns",
+   "s": "Τα κράτη της Ευρώπης συνεργάζονται μαζί τους.",
+   "ok": false,
+   "fix": "Τα κράτη της Ευρώπης συνεργάζονται.",
+   "why": "Gereksiz: mazi tus."
+  },
+  {
+   "topic": "tricky_nouns",
+   "s": "Το θέμα της συνάντησης ήταν ο προϋπολογισμός.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "tricky_nouns",
+   "s": "Η θέμα είναι πολύ σοβαρό.",
+   "ok": false,
+   "fix": "Το θέμα είναι πολύ σοβαρό.",
+   "why": "Thema nötr: to."
+  },
+  {
+   "topic": "tricky_nouns",
+   "s": "Η θέση της πόλης είναι πολύ καλή.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "tricky_nouns",
+   "s": "Η τιμή του εισιτηρίου εξαρτάται από τη ώρα.",
+   "ok": false,
+   "fix": "Η τιμή του εισιτηρίου εξαρτάται από την ώρα.",
+   "why": "Ünlüden önce tin."
+  },
+  {
+   "topic": "tricky_nouns",
+   "s": "Τα σχέδια του έργου είναι έτοιμα.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "tricky_nouns",
+   "s": "Το χρώμα των τοίχων είναι άσπρος.",
+   "ok": false,
+   "fix": "Το χρώμα των τοίχων είναι άσπρο.",
+   "why": "Hroma nötr: aspro."
+  },
+  {
+   "topic": "adjectives_ys_is",
+   "s": "Η θάλασσα σε αυτή την παραλία είναι πολύ βαθιά.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "adjectives_ys_is",
+   "s": "Ο δρόμος είναι πολύ φαρδός.",
+   "ok": false,
+   "fix": "Ο δρόμος είναι πολύ φαρδύς.",
+   "why": "Doğru biçim: fardis."
+  },
+  {
+   "topic": "adjectives_ys_is",
+   "s": "Έχουμε συνεχή προβλήματα με το ίντερνετ.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "adjectives_ys_is",
+   "s": "Η βαλίτσα μου είναι πολύ βαρύ.",
+   "ok": false,
+   "fix": "Η βαλίτσα μου είναι πολύ βαριά.",
+   "why": "Dişil: varia."
+  },
+  {
+   "topic": "adjectives_ys_is",
+   "s": "Είχε πολύ κόσμο στη συναυλία.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "adjectives_ys_is",
+   "s": "Κάνει πολύ ζέστη σήμερα.",
+   "ok": false,
+   "fix": "Κάνει πολλή ζέστη σήμερα.",
+   "why": "Dişil isimle polli."
+  },
+  {
+   "topic": "adjectives_ys_is",
+   "s": "Μου έδωσε μια ακριβή απάντηση.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "adjectives_ys_is",
+   "s": "Ήπια πολλή νερό μετά το τρέξιμο.",
+   "ok": false,
+   "fix": "Ήπια πολύ νερό μετά το τρέξιμο.",
+   "why": "Nero nötr: poli."
+  },
+  {
+   "topic": "adjectives_ys_is",
+   "s": "Χρειαζόμαστε ένα φαρδύ τραπέζι για την κουζίνα.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "adjectives_ys_is",
+   "s": "Ο ήχος ήταν συνεχές όλη τη νύχτα.",
+   "ok": false,
+   "fix": "Ο ήχος ήταν συνεχής όλη τη νύχτα.",
+   "why": "Eril: sinehis."
+  },
+  {
+   "topic": "adjectives_ys_is",
+   "s": "Ήταν ένας ειλικρινής άνθρωπος.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "adjectives_ys_is",
+   "s": "Έχω πολύς δουλειά αυτή την εβδομάδα.",
+   "ok": false,
+   "fix": "Έχω πολλή δουλειά αυτή την εβδομάδα.",
+   "why": "Dişil: polli dulia."
+  },
+  {
+   "topic": "adjectives_ys_is",
+   "s": "Τα βαριά κουτιά είναι στο αυτοκίνητο.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "adjectives_ys_is",
+   "s": "Το πηγάδι είναι πολύ βαθύς.",
+   "ok": false,
+   "fix": "Το πηγάδι είναι πολύ βαθύ.",
+   "why": "Nötr: vathi."
+  },
+  {
+   "topic": "adjectives_ys_is",
+   "s": "Έχουμε πολλούς πελάτες τον Αύγουστο.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "adjectives_ys_is",
+   "s": "Οι τιμές δεν είναι ακριβής.",
+   "ok": false,
+   "fix": "Οι τιμές δεν είναι ακριβείς.",
+   "why": "Çoğul: akrivis, yazımı ακριβείς."
+  },
+  {
+   "topic": "imperative_omai",
+   "s": "Ετοιμάσου γρήγορα, το ταξί περιμένει.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "imperative_omai",
+   "s": "Σηκώσου εσείς, παρακαλώ.",
+   "ok": false,
+   "fix": "Σηκωθείτε, παρακαλώ.",
+   "why": "Siz için sikothite."
+  },
+  {
+   "topic": "imperative_omai",
+   "s": "Κάτσε λίγο να σου πω κάτι.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "imperative_omai",
+   "s": "Ξεκουράζου λίγο, φαίνεσαι κουρασμένος.",
+   "ok": false,
+   "fix": "Ξεκουράσου λίγο, φαίνεσαι κουρασμένος.",
+   "why": "Tek seferlik emir: ksekurasu."
+  },
+  {
+   "topic": "imperative_omai",
+   "s": "Θυμήσου να κλειδώσεις την πόρτα.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "imperative_omai",
+   "s": "Μην κουράσου πολύ.",
+   "ok": false,
+   "fix": "Μην κουραστείς πολύ.",
+   "why": "Olumsuzda kurastis."
+  },
+  {
+   "topic": "imperative_omai",
+   "s": "Ντύσου καλά, κάνει κρύο.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "imperative_omai",
+   "s": "Ετοιμάσου κι εσείς, φεύγουμε.",
+   "ok": false,
+   "fix": "Ετοιμαστείτε κι εσείς, φεύγουμε.",
+   "why": "Siz için etimastite."
+  },
+  {
+   "topic": "imperative_omai",
+   "s": "Σήκω, θα αργήσεις στη δουλειά.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "imperative_omai",
+   "s": "Θυμάσαι να πάρεις τα κλειδιά!",
+   "ok": false,
+   "fix": "Θυμήσου να πάρεις τα κλειδιά!",
+   "why": "Emir: thimisu."
+  },
+  {
+   "topic": "imperative_omai",
+   "s": "Καθίστε, παρακαλώ, ο γιατρός έρχεται.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "imperative_omai",
+   "s": "Ετοιμάζου, το ταξί ήρθε.",
+   "ok": false,
+   "fix": "Ετοιμάσου, το ταξί ήρθε.",
+   "why": "Tek seferlik emir: etimasu."
+  },
+  {
+   "topic": "imperative_omai",
+   "s": "Βιάσου, το πλοίο φεύγει σε πέντε λεπτά.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "imperative_omai",
+   "s": "Σηκωθώ, παιδιά, ήρθε η ώρα.",
+   "ok": false,
+   "fix": "Σηκωθείτε, παιδιά, ήρθε η ώρα.",
+   "why": "Çocuklar için sikothite."
+  },
+  {
+   "topic": "imperative_omai",
+   "s": "Μην ανησυχείτε, όλα θα πάνε καλά.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "imperative_omai",
+   "s": "Βιάζου, δεν έχουμε χρόνο.",
+   "ok": false,
+   "fix": "Βιάσου, δεν έχουμε χρόνο.",
+   "why": "Tek seferlik emir: viasu."
+  },
+  {
+   "topic": "modal_past",
+   "s": "Έπρεπε να φύγουμε νωρίτερα.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modal_past",
+   "s": "Έπρεπα να τηλεφωνήσω στη μητέρα μου.",
+   "ok": false,
+   "fix": "Έπρεπε να τηλεφωνήσω στη μητέρα μου.",
+   "why": "Eprepe değişmez."
+  },
+  {
+   "topic": "modal_past",
+   "s": "Θα έπρεπε να είχα κλείσει τραπέζι.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modal_past",
+   "s": "Δεν έπρεπε να είπες αυτό.",
+   "ok": false,
+   "fix": "Δεν έπρεπε να πεις αυτό.",
+   "why": "Na'dan sonra pis."
+  },
+  {
+   "topic": "modal_past",
+   "s": "Θα μπορούσες να με είχες ειδοποιήσει.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modal_past",
+   "s": "Θα έπρεπε να έχω φέρει ομπρέλα χθες.",
+   "ok": false,
+   "fix": "Θα έπρεπε να είχα φέρει ομπρέλα χθες.",
+   "why": "Geçmiş: na iha."
+  },
+  {
+   "topic": "modal_past",
+   "s": "Μπορούσαμε να πάμε με το τρένο, αλλά πήραμε το αυτοκίνητο.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modal_past",
+   "s": "Οι φίλοι μου έπρεπαν να φύγουν νωρίς.",
+   "ok": false,
+   "fix": "Οι φίλοι μου έπρεπε να φύγουν νωρίς.",
+   "why": "Eprepe değişmez."
+  },
+  {
+   "topic": "modal_past",
+   "s": "Δεν χρειαζόταν να έρθεις τόσο νωρίς.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modal_past",
+   "s": "Θα μπορούσε να με βοηθάει χθες.",
+   "ok": false,
+   "fix": "Θα μπορούσε να με βοηθήσει χθες.",
+   "why": "Tek seferlik: voithisi."
+  },
+  {
+   "topic": "modal_past",
+   "s": "Έπρεπε να ξυπνάω κάθε μέρα στις πέντε.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modal_past",
+   "s": "Πρέπει να το έλεγες νωρίτερα.",
+   "ok": false,
+   "fix": "Έπρεπε να το πεις νωρίτερα.",
+   "why": "Geçmiş için eprepe."
+  },
+  {
+   "topic": "modal_past",
+   "s": "Δεν μπορούσα να κοιμηθώ από τη ζέστη.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modal_past",
+   "s": "Χθες δεν μπορώ να έρθω, ήμουν άρρωστος.",
+   "ok": false,
+   "fix": "Χθες δεν μπορούσα να έρθω, ήμουν άρρωστος.",
+   "why": "Dün için borusa."
+  },
+  {
+   "topic": "modal_past",
+   "s": "Θα έπρεπε να είχαμε ρωτήσει πρώτα.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "modal_past",
+   "s": "Δεν χρειάζεται να έρθεις χθες.",
+   "ok": false,
+   "fix": "Δεν χρειαζόταν να έρθεις χθες.",
+   "why": "Dün için hriazotan."
+  },
+  {
+   "topic": "already_still",
+   "s": "Έχω ήδη πληρώσει τον λογαριασμό.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "already_still",
+   "s": "Δεν έχει έρθει πια το λεωφορείο, περιμένουμε.",
+   "ok": false,
+   "fix": "Δεν έχει έρθει ακόμα το λεωφορείο, περιμένουμε.",
+   "why": "Henüz: akoma."
+  },
+  {
+   "topic": "already_still",
+   "s": "Δεν καπνίζω πια.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "already_still",
+   "s": "Ακόμα δουλεύει εκεί; Όχι, δεν δουλεύει ακόμα εκεί.",
+   "ok": false,
+   "fix": "Ακόμα δουλεύει εκεί; Όχι, δεν δουλεύει πια εκεί.",
+   "why": "Artık değil: pia."
+  },
+  {
+   "topic": "already_still",
+   "s": "Τελείωσες κιόλας; Μπράβο!",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "already_still",
+   "s": "Είναι ήδη ακόμα αργά, πάμε σπίτι.",
+   "ok": false,
+   "fix": "Είναι ήδη αργά, πάμε σπίτι.",
+   "why": "Idi ile akoma birlikte gelmez."
+  },
+  {
+   "topic": "already_still",
+   "s": "Ακόμα θυμάμαι το πρώτο μου ταξίδι στην Ελλάδα.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "already_still",
+   "s": "Ο Νίκος δεν έχει φύγει ήδη, είναι στο γραφείο.",
+   "ok": false,
+   "fix": "Ο Νίκος δεν έχει φύγει ακόμα, είναι στο γραφείο.",
+   "why": "Olumsuzda henüz: akoma."
+  },
+  {
+   "topic": "already_still",
+   "s": "Τα παιδιά μεγάλωσαν πια.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "already_still",
+   "s": "Πια βρέχει, πάρε ομπρέλα.",
+   "ok": false,
+   "fix": "Ακόμα βρέχει, πάρε ομπρέλα.",
+   "why": "Hâlâ: akoma."
+  },
+  {
+   "topic": "already_still",
+   "s": "Είχε ήδη νυχτώσει όταν φτάσαμε στο χωριό.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "already_still",
+   "s": "Έχω δει την ταινία ακόμα, πάμε σε άλλη.",
+   "ok": false,
+   "fix": "Έχω δει ήδη την ταινία, πάμε σε άλλη.",
+   "why": "Zaten: idi."
+  },
+  {
+   "topic": "already_still",
+   "s": "Δεν τον έχω γνωρίσει ακόμα.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "already_still",
+   "s": "Δεν μιλάμε ακόμα, μαλώσαμε πέρσι.",
+   "ok": false,
+   "fix": "Δεν μιλάμε πια, μαλώσαμε πέρσι.",
+   "why": "Artık konuşmuyoruz: pia."
+  },
+  {
+   "topic": "already_still",
+   "s": "Ακόμα δεν έχουν ανοίξει τα μαγαζιά.",
+   "ok": true,
+   "fix": "",
+   "why": ""
+  },
+  {
+   "topic": "already_still",
+   "s": "Ξύπνησες ακόμα; Είναι μόνο έξι.",
+   "ok": false,
+   "fix": "Ξύπνησες κιόλας; Είναι μόνο έξι.",
+   "why": "Şaşkınlıkla bile: kiolas."
   }
  ]
 }
