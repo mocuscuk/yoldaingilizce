@@ -22,6 +22,12 @@ private const val EMPTY_BLOCK_MS = 5_000L
 /** How many blocks an empty block sits out before it is tried again. */
 private const val COOLDOWN = 3
 
+/** At least this many other blocks between two error notebook blocks, so mistakes do not take over the trip. */
+private const val ERRORS_GAP = 2
+
+/** At most this many error notebook sentences in one trip; the rest wait for the next drive. */
+private const val ERRORS_PER_TRIP = 12
+
 /** Due words at the start of a trip that get their own review block first. */
 private const val DUE_WORDS_FIRST = 5
 
@@ -66,7 +72,8 @@ fun skillName(kind: String): String = when (kind) {
  * The commute mode: on the first drive it asks whether to start from A1 or take the placement test,
  * then short blocks until you stop.
  * Each block is a few minutes, so stopping after five minutes still covers what matters most:
- *  1. Error notebook sentences that are due.
+ *  1. Error notebook sentences that are due, a few at a time with other blocks in between
+ *     ([ERRORS_GAP]) and at most [ERRORS_PER_TRIP] per trip.
  *  2. Due word reviews, when there are several (once per trip, at the start).
  *  3. The weakest skill.
  * After that the next block is drawn by chance, weak skills more often, every skill now and then.
@@ -94,24 +101,27 @@ suspend fun LessonContext.journey(greet: Boolean = true) {
     val blocks = journeyBlocks()
     val history = mutableListOf<Skill>()
     val restUntil = mutableMapOf<Skill, Int>()
-    var errorsLast = false
+    // The first block may be the error notebook; after that at least ERRORS_GAP other blocks in between.
+    var sinceErrors = ERRORS_GAP
+    var errorsAsked = 0
     var dueWordsChecked = false
     var weakestDone = false
     while (true) {
         prefetch()
-        // 1. Due error notebook sentences, a few at a time, between the other blocks.
-        if (!errorsLast && memory.dueErrors(1).isNotEmpty()) {
-            errorsLast = true
-            timed(ERRORS_KIND) { errorReview(max = 4, standalone = false) }
+        // 1. Due error notebook sentences, a few at a time, every few blocks, up to a limit per trip.
+        if (sinceErrors >= ERRORS_GAP && errorsAsked < ERRORS_PER_TRIP && memory.dueErrors(1).isNotEmpty()) {
+            sinceErrors = 0
+            val max = minOf(4, ERRORS_PER_TRIP - errorsAsked)
+            timed(ERRORS_KIND) { errorsAsked += errorReview(max = max, standalone = false) }
             gap(800)
             continue
         }
-        errorsLast = false
         // 2. Many due words at the start of the trip: review them before anything new.
         if (!dueWordsChecked) {
             dueWordsChecked = true
             if (dueWordCount() >= DUE_WORDS_FIRST) {
                 playBlock(Skill.VOCAB, history, restUntil) { vocabRound(size = 8, newWords = 0) }
+                sinceErrors++
                 continue
             }
         }
@@ -137,6 +147,7 @@ suspend fun LessonContext.journey(greet: Boolean = true) {
         else if (firstPick && scores[skill] != null) tr("Şimdi en çok zorlandığın alan: ${skillName(skill.name)}.")
         val block = ready.first { it.skill == skill }
         playBlock(skill, history, restUntil) { block.run(this) }
+        sinceErrors++
         if (history.size == 3) tr("Yolculuk bitince bitir de, ya da ekrandaki bitir tuşuna bas, özetini söyleyeyim.")
     }
 }
