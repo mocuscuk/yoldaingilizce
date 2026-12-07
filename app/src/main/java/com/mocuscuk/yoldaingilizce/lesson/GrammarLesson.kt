@@ -393,11 +393,20 @@ private fun Map<String, Int>.bump(id: String, by: Int): Map<String, Int> {
     return if (n == 0) this - id else this + (id to n)
 }
 
+/** Mistakes above this do not make a topic come up more often in mixed review. */
+private const val MISTAKES_CAP = 5
+
+/**
+ * Chance weight of a topic in mixed review: 1 for a topic without mistakes, at most 17 for one
+ * with many mistakes that is also weak and in review. The mistake count is capped, because
+ * mistakes made while climbing the ladder pile up (up to 50) and used to give one hard topic
+ * the weight of dozens of others.
+ */
 private fun LessonContext.weight(topic: GrammarTopic): Int {
     val p = store.value
-    return 1 + 3 * (p.grammarMistakes[topic.id] ?: 0) +
-        (if (topic.id in p.grammarWeak) 4 else 0) +
-        (if (topic.id in p.grammarReview) 4 else 0)
+    return 1 + 2 * minOf(p.grammarMistakes[topic.id] ?: 0, MISTAKES_CAP) +
+        (if (topic.id in p.grammarWeak) 3 else 0) +
+        (if (topic.id in p.grammarReview) 3 else 0)
 }
 
 private fun LessonContext.pickWeighted(avoid: String?): GrammarTopic {

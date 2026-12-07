@@ -58,8 +58,12 @@ object SkillScores {
  * skill keeps a share and none waits longer than two full turns of the others.
  */
 object TripPlan {
-    /** Every skill keeps at least this weight, however strong it is. */
-    const val FLOOR = 0.25
+    /**
+     * Every skill keeps at least this weight, however strong it is. With 0.5 the weakest skill
+     * comes about three times as often as the strongest (it was five times with 0.25, which felt
+     * like the same weak skill again and again).
+     */
+    const val FLOOR = 0.5
 
     /** The chance weight of a skill: higher when the score is lower. */
     fun weight(score: Double?): Double = FLOOR + (1 - (score ?: SkillScores.UNKNOWN))
