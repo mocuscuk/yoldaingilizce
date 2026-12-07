@@ -81,6 +81,7 @@ import com.mocuscuk.yoldaingilizce.data.Languages
 import com.mocuscuk.yoldaingilizce.data.MemoryState
 import com.mocuscuk.yoldaingilizce.data.Progress
 import com.mocuscuk.yoldaingilizce.data.ProgressStore
+import com.mocuscuk.yoldaingilizce.data.UsageDays
 import com.mocuscuk.yoldaingilizce.data.WORD_TOPICS
 import com.mocuscuk.yoldaingilizce.data.aiCreditsLeft
 import com.mocuscuk.yoldaingilizce.data.aiSince
@@ -205,7 +206,7 @@ fun HomeScreen(
                     ModeGroups(progress, onStart)
                 }
                 Tab.PROGRESS -> TabColumn(padding) {
-                    PageTitle("📈 İlerleme", "${Languages.byCode(progress.language).flag} ${learning.nameTr} · seri, XP ve beceriler")
+                    PageTitle("📈 İlerleme", "${Languages.byCode(progress.language).flag} ${learning.nameTr} · gün sayısı, XP ve beceriler")
                     StatsCard(progress)
                     ProgressCard(reports) { monthly = true }
                     ErrorBookCard(memory) { onStart(Lessons.ERRORS) }
@@ -290,7 +291,7 @@ private fun Header(p: Progress, onLanguage: () -> Unit, onStats: () -> Unit) {
                 Color(0xFF3A2400),
                 onStats,
             )
-            StatusPill("🔥 ${p.streakDays} gün", gradient(0xFFFF8A3D, 0xFFFF3D5A), Color.White, onStats)
+            StatusPill("📅 ${p.usedDays} gün · ${lang.flag} ${p.languageDays} gün", gradient(0xFFFF8A3D, 0xFFFF3D5A), Color.White, onStats)
             StatusPill("⭐ ${p.xp} XP", gradient(0xFF9B6BFF, 0xFF5B3DF5), Color.White, onStats)
         }
     }
@@ -613,7 +614,7 @@ private fun LanguageDialog(current: String, onPick: (String) -> Unit, onDismiss:
         text = {
             Column(Modifier.verticalScroll(rememberScrollState())) {
                 Text(
-                    "Her dilin ilerlemesi ayrı tutulur. Seri, XP ve raporlar ortak.",
+                    "Her dilin ilerlemesi ve gün sayısı ayrı tutulur. Toplam kullanım günü, XP ve raporlar ortak.",
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     modifier = Modifier.padding(bottom = 8.dp),
@@ -707,7 +708,7 @@ private fun LanguageCard(current: String, onPick: (String) -> Unit) {
             Column(Modifier.padding(horizontal = 8.dp)) {
                 Text("Öğrendiğim dil", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
                 Text(
-                    "Her dilin ilerlemesi ayrı tutulur. Seri, XP ve raporlar ortak.",
+                    "Her dilin ilerlemesi ve gün sayısı ayrı tutulur. Toplam kullanım günü, XP ve raporlar ortak.",
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
@@ -771,10 +772,12 @@ private fun StatsCard(p: Progress) {
             }
 
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
-                StatTile("🔥", "${p.streakDays}", "gün seri", gradient(0xFFFF8A3D, 0xFFFF3D5A), Modifier.weight(1f))
+                StatTile("📅", "${p.usedDays}", "gün kullanım", gradient(0xFFFF8A3D, 0xFFFF3D5A), Modifier.weight(1f))
                 StatTile("⭐", "${p.xp}", "toplam XP", gradient(0xFF9B6BFF, 0xFF5B3DF5), Modifier.weight(1f))
                 StatTile("🧠", "${p.seenWords}", "kelime", gradient(0xFF2BD99A, 0xFF0E9AA7), Modifier.weight(1f))
             }
+
+            LabelValue("Gün sayısı", UsageDays.shown(p, Languages.byCode(p.language)))
 
             Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 LabelValue(
@@ -978,7 +981,7 @@ private fun SettingsCard(
             title = { Text("Yedekten yüklensin mi?") },
             text = {
                 Text(
-                    "Seçeceğin yedek dosyası bu telefondaki ilerlemenin yerine geçer: bütün diller, seri, XP, " +
+                    "Seçeceğin yedek dosyası bu telefondaki ilerlemenin yerine geçer: bütün diller, gün sayıları, XP, " +
                         "hata defteri ve raporlar. Yükleme bitince uygulama yeniden açılır."
                 )
             },
@@ -1109,7 +1112,7 @@ private fun StartFromZeroDialog(onConfirm: () -> Unit, onDismiss: () -> Unit) {
             Text(
                 "Seviye testi atlanır. Kelimeler A1'den, gramer merdiveni 1. basamaktan başlar. " +
                     "Çalışılan kelimeler, merdiven, ara sınavlar ve dinleme ilerlemesi silinir. " +
-                    "XP, gün serisi, hata defteri ve raporlar kalır. " +
+                    "XP, gün sayıları, hata defteri ve raporlar kalır. " +
                     "Seviye testini istediğin zaman Dersler sekmesinden yapabilirsin."
             )
         },

@@ -21,7 +21,10 @@ data class TargetLanguage(
     val endWords: List<String> = emptyList(),
     /** Articles and the like that may come before a word ("the time", "il tempo"); ignored when checking a spoken word. */
     val wordPrefix: Regex = Regex("^$"),
-)
+) {
+    /** "İngilizcenin" ("İngilizcenin 4. günü"). Every name ends in -ca or -ce. */
+    val gen: String get() = nameTr + if (nameTr.endsWith("e")) "nin" else "nın"
+}
 
 object Languages {
     val EN = TargetLanguage(

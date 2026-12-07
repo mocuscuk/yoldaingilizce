@@ -203,8 +203,18 @@ data class Progress(
     val grammarAnswered: Int = 0,
     val grammarCorrect: Int = 0,
     val xp: Int = 0,
+    /** Old daily streak, which went back to 1 after a missed day. No longer counted; only read once, to seed [usedDays]. */
     val streakDays: Int = 0,
+    /** Last day (epoch day) the app was used, in any language. Shared. */
     val lastActiveDay: Long = -1,
+    /** Days the app was used, in any language. Never goes back: a day without driving is simply not counted. Shared. */
+    val usedDays: Int = 0,
+    /** True once [usedDays] and every language's [languageDays] were filled from the event log. Shared. */
+    val daysSeeded: Boolean = false,
+    /** Days this language was studied ("İngilizcenin 4. günü"). Kept per language. */
+    val languageDays: Int = 0,
+    /** Last day (epoch day) this language was studied. Kept per language. */
+    val languageLastDay: Long = -1,
     val slow: Boolean = false,
     /** Answer by voice ("biliyorum", "bilmiyorum", "tekrar") as well as buttons. */
     val voice: Boolean = true,
@@ -238,13 +248,15 @@ data class Progress(
 ) {
     /**
      * This language's progress with everything shared by all languages taken from [from]:
-     * XP, the daily streak, the settings, the last trip, the AI credits and the chosen language.
+     * XP, the days the app was used, the settings, the last trip, the AI credits and the chosen language.
      */
     fun withShared(from: Progress): Progress = copy(
         schema = from.schema,
         xp = from.xp,
         streakDays = from.streakDays,
         lastActiveDay = from.lastActiveDay,
+        usedDays = from.usedDays,
+        daysSeeded = from.daysSeeded,
         slow = from.slow,
         voice = from.voice,
         voiceHintDone = from.voiceHintDone,
@@ -257,6 +269,25 @@ data class Progress(
         aiDailyLimit = from.aiDailyLimit,
         language = from.language,
     )
+
+    /** Which day of using the app [today] is, counting today even before the first answer: "8. gün". */
+    fun usedDayNumber(today: Long): Int = usedDays + if (lastActiveDay == today) 0 else 1
+
+    /** Which day of studying this language [today] is, counting today: "İngilizcenin 4. günü". */
+    fun languageDayNumber(today: Long): Int = languageDays + if (languageLastDay == today) 0 else 1
+
+    /** Counts [today] as a day of using the app and of studying this language. Nothing is ever reset. */
+    fun markActive(today: Long): Progress {
+        var p = this
+        if (p.lastActiveDay != today) p = p.copy(usedDays = p.usedDays + 1, lastActiveDay = today)
+        if (p.languageLastDay != today) p = p.copy(languageDays = p.languageDays + 1, languageLastDay = today)
+        return p
+    }
+
+    /** Fills this language's day count from the days it has answers on, never lowering it. */
+    fun withLanguageDays(days: Set<Long>): Progress =
+        if (days.isEmpty()) this
+        else copy(languageDays = maxOf(languageDays, days.size), languageLastDay = maxOf(languageLastDay, days.max()))
 
     /** Grammar level for display; old saves had one level for both. */
     val grammarLevelOrWord: String get() = grammarLevel.ifEmpty { level }
@@ -283,7 +314,7 @@ data class Progress(
     /**
      * "Sıfırdan başla": skips the placement test and starts learning from A1 and the first
      * grammar topic, as if the test had put the learner there. Learning progress (words,
-     * ladder, checkpoints, listening, journey scores) is cleared; XP, the daily streak, the
+     * ladder, checkpoints, listening, journey scores) is cleared; XP, the usage days, the
      * last trip and the settings are kept. The placement test stays available.
      */
     fun startFromZero(firstTopicId: String): Progress = Progress(
@@ -297,6 +328,10 @@ data class Progress(
         xp = xp,
         streakDays = streakDays,
         lastActiveDay = lastActiveDay,
+        usedDays = usedDays,
+        daysSeeded = daysSeeded,
+        languageDays = languageDays,
+        languageLastDay = languageLastDay,
         slow = slow,
         voice = voice,
         voiceHintDone = voiceHintDone,
