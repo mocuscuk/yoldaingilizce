@@ -5,14 +5,15 @@ import com.mocuscuk.yoldaingilizce.data.ProgressStore
 import com.mocuscuk.yoldaingilizce.data.Skill
 import com.mocuscuk.yoldaingilizce.data.SkillScores
 import com.mocuscuk.yoldaingilizce.data.TripSummary
+import com.mocuscuk.yoldaingilizce.data.UsageDays
 import com.mocuscuk.yoldaingilizce.data.learning
 
-/** End of the drive: what you did on this trip and your daily streak, read aloud. */
+/** End of the drive: what you did on this trip and which day of using the app it is, read aloud. */
 suspend fun LessonContext.tripSummary() {
     val t = trip.finish(spoken = true)
     if (!t.empty) store.markActiveToday()
     val p = store.value
-    show("Yolculuk özeti", if (t.empty) "Bu yolculukta ders yok" else "${t.words} kelime · ${p.streakDays} günlük seri")
+    show("Yolculuk özeti", if (t.empty) "Bu yolculukta ders yok" else "${t.words} kelime · ${p.usedDays}. gün")
     tr("Yolculuk özeti.")
     if (t.empty) {
         tr("Bu yolculukta henüz ders yapmadık.")
@@ -27,7 +28,7 @@ suspend fun LessonContext.tripSummary() {
             )
         }
     }
-    streakLine(p.streakDays, p.lastActiveDay == ProgressStore.today())?.let { tr(it) }
+    UsageDays.spokenSummary(p, learning, ProgressStore.today())?.let { tr(it) }
     tr("İyi yolculuklar!")
 }
 
@@ -67,11 +68,4 @@ private fun weakLine(p: Progress): String? {
     val (weak, score) = scores.minBy { it.second }
     if (score >= 0.8) return null
     return "Şu an en çok zorlandığın alan ${skillName(weak.name)}. Yolculukta ona daha sık yer veriyorum."
-}
-
-private fun streakLine(days: Int, activeToday: Boolean): String? = when {
-    days <= 0 -> null
-    !activeToday -> "Serin $days gün. Bugün biraz dinlersen seri devam eder."
-    days == 1 -> "Bugün yeni bir seri başladı. Yarın da dinlersen iki gün olacak."
-    else -> "Serin $days gün oldu, harika! Yarın da dinlersen ${days + 1} gün olacak."
 }
