@@ -15,6 +15,8 @@ data class Word(
     val lv: String,
     /** Theme id from [WORD_TOPICS], empty for general words. */
     val tp: String = "",
+    /** Turkish of [ex]; only the warm-up words have it. */
+    val ext: String = "",
 )
 
 /** A word theme the learner can pick. */
@@ -237,6 +239,12 @@ data class Progress(
     val aiDailyLimit: Int = AiCredits.DEFAULT_LIMIT,
     /** Code of the language being learned (see [Languages]). Shared: kept in the top level progress.json. */
     val language: String = Languages.EN.code,
+    /**
+     * Warm-up stage of this language, see [Warmup]: [Warmup.UNDECIDED] until the learner has a
+     * level, [Warmup.ACTIVE] for a beginner who studies only words and short phrases for now,
+     * [Warmup.DONE] once it is over (or was never needed).
+     */
+    val warmup: Int = Warmup.UNDECIDED,
 ) {
     /**
      * This language's progress with everything shared by all languages taken from [from]:

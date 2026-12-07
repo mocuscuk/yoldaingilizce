@@ -5,6 +5,7 @@ import com.mocuscuk.yoldaingilizce.data.LEVELS
 import com.mocuscuk.yoldaingilizce.data.ProgressStore
 import com.mocuscuk.yoldaingilizce.data.Skill
 import com.mocuscuk.yoldaingilizce.data.Word
+import com.mocuscuk.yoldaingilizce.data.Warmup
 import com.mocuscuk.yoldaingilizce.data.WordState
 import com.mocuscuk.yoldaingilizce.data.learning
 import com.mocuscuk.yoldaingilizce.data.levelIndex
@@ -17,6 +18,8 @@ private val INTERVALS = longArrayOf(0, 1, 3, 7, 14, 30, 60)
  * Next = "I knew it", Previous = "I didn't know it". Silence = not sure.
  */
 suspend fun LessonContext.vocabRound(size: Int = 15, newWords: Int = 6) {
+    // Brings the warm-up stage up to date first: it decides which new words come.
+    warmupActive()
     wordRound(buildQueue(size, newWords), title = "Kelime turu", empty = "Şu an tekrar edilecek kelime yok.")
 }
 
@@ -84,10 +87,20 @@ private suspend fun LessonContext.wordRound(
     var known = 0
     var index = 0
     val retried = mutableSetOf<String>()
+    // In the warm-up a new word is taught first and asked a few words later.
+    val teach = warmupActive()
+    var taught = 0
     while (index < queue.size) {
         val word = queue[index]
         index++
         val isNew = word.w !in store.value.words
+        if (teach && isNew) {
+            teachWord(word, first = taught < 2)
+            taught++
+            queue.add(minOf(queue.size, index + 2), word)
+            gap(600)
+            continue
+        }
         val answer = if (!isNew && reverse(word)) produceWord(word, hint = index <= 3) else askWord(word, promptHint = index <= 3)
         trip.word(isNew = isNew, knew = when (answer) { Input.NEXT -> true; Input.PREV -> false; else -> null })
         when (answer) {
@@ -207,6 +220,10 @@ private fun LessonContext.reviewQueue(size: Int): List<Word> {
 /** Unseen words to teach next, in order. */
 private fun LessonContext.freshWords(): List<Word> {
     val p = store.value
+    if (p.warmup == Warmup.ACTIVE) {
+        // Warm-up words in their teaching order, before anything else (and before a theme).
+        freshWarmupWords().ifEmpty { null }?.let { return it }
+    }
     val start = levelIndex(p.level)
     val unseen = content.allWords().filter { it.w !in p.words }
     if (p.wordTopic.isNotEmpty()) {

@@ -161,7 +161,7 @@ suspend fun LessonContext.startFromZeroNow() {
     store.update { it.startFromZero(first) }
     memory.update { it.copy(grammarRetry = emptyList(), grammarRecent = emptyList()) }
     show("${learning.flag} ${learning.nameTr}", "A1 · ilk konu")
-    tr("Tamam, A1 seviyesinden, ilk konudan başlıyoruz. Seviye testini istediğin zaman menüden Seviye tespiti ile yapabilirsin.")
+    tr("Tamam, sıfırdan başlıyoruz. Seviye testini istediğin zaman menüden Seviye tespiti ile yapabilirsin.")
 }
 
 /**

@@ -86,6 +86,17 @@ def main(code):
             p(f"duplicate word: {w['w']}")
         wseen.add(plain(w["w"]))
 
+    if os.path.exists(os.path.join(folder, "warmup.json")):
+        warm = load("warmup.json")
+        if len(warm) < 150:
+            p(f"only {len(warm)} warm-up words")
+        for w in warm:
+            if not (clean(w["w"], 60) and w["tr"].strip() and clean(w["ex"], 200) and w["ext"].strip()
+                    and 1 <= nwords(w["ex"]) <= 6):
+                p(f"warm-up word: {w}")
+        if len({plain(w["w"]) for w in warm}) != len(warm):
+            p("duplicate warm-up words")
+
     for x in load("listening.json"):
         if not (clean(x["en"], 200) and x["tr"].strip() and len(x["wrong"]) == 2 and x["tr"] not in x["wrong"]):
             p(f"listening: {x}")

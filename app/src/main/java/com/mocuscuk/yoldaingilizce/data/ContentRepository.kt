@@ -27,6 +27,7 @@ class ContentRepository(private val context: Context, language: String = Languag
 
         val seedWords: List<Word> by lazy { readAsset(code, "words.json", serializer<List<Word>>()) ?: emptyList() }
         val topicWords: List<Word> by lazy { readAsset(code, "topic_words.json", serializer<List<Word>>()) ?: emptyList() }
+        val warmupWords: List<Word> by lazy { readAsset(code, "warmup.json", serializer<List<Word>>()) ?: emptyList() }
         val seedGrammar: GrammarFile by lazy {
             readAsset(code, "grammar.json", serializer<GrammarFile>()) ?: GrammarFile(emptyList(), emptyList())
         }
@@ -52,9 +53,15 @@ class ContentRepository(private val context: Context, language: String = Languag
 
     val topics: List<GrammarTopic> get() = c.seedGrammar.topics
 
-    /** All words, easiest level first, without duplicates. Themed words win over plain ones. */
+    /** Words taught first to a beginner, in teaching order (see [Warmup]). */
+    fun warmupWords(): List<Word> = c.warmupWords
+
+    /**
+     * All words, easiest level first, without duplicates. Warm-up words come first and win over
+     * the others; themed words win over plain ones.
+     */
     fun allWords(): List<Word> =
-        (c.topicWords + c.aiWords.filter { it.tp.isNotEmpty() } + c.seedWords + c.aiWords.filter { it.tp.isEmpty() })
+        (c.warmupWords + c.topicWords + c.aiWords.filter { it.tp.isNotEmpty() } + c.seedWords + c.aiWords.filter { it.tp.isEmpty() })
             .distinctBy { it.w.lowercase() }
             .sortedBy { levelIndex(it.lv) }
 
