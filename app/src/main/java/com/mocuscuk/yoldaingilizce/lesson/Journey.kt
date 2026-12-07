@@ -5,6 +5,7 @@ import com.mocuscuk.yoldaingilizce.data.ProgressStore
 import com.mocuscuk.yoldaingilizce.data.Skill
 import com.mocuscuk.yoldaingilizce.data.SkillScores
 import com.mocuscuk.yoldaingilizce.data.TripPlan
+import com.mocuscuk.yoldaingilizce.data.Warmup
 import com.mocuscuk.yoldaingilizce.data.learning
 import com.mocuscuk.yoldaingilizce.data.wordTopic
 import kotlinx.coroutines.Dispatchers
@@ -40,15 +41,21 @@ class JourneyBlock(
  * its answers count towards that skill when it calls [LessonContext.log] with it.
  */
 fun journeyBlocks(): List<JourneyBlock> = listOf(
-    JourneyBlock(Skill.VOCAB) { vocabRound(size = 8, newWords = 3) },
+    JourneyBlock(Skill.VOCAB) {
+        vocabRound(size = 8, newWords = if (inWarmup()) Warmup.NEW_PER_ROUND else 3)
+    },
     JourneyBlock(Skill.GRAMMAR) { grammarRound(questions = 5) },
     JourneyBlock(Skill.LISTENING) { listeningRound(dialogues = 1) },
-    JourneyBlock(Skill.SPEAKING, available = { canBuild() || store.value.seenWords >= 5 }) {
-        if (canBuild()) buildRound(count = 3) else speakWordsRound(size = 6)
+    // In the warm-up only single words are said from Turkish, no sentences.
+    JourneyBlock(Skill.SPEAKING, available = { (!inWarmup() && canBuild()) || store.value.seenWords >= 5 }) {
+        if (!inWarmup() && canBuild()) buildRound(count = 3) else speakWordsRound(size = 6)
     },
     // A short role play; needs the AI and the microphone.
     JourneyBlock(Skill.COMMUNICATION, available = { ai.configured && voiceOn && ai.creditsLeft() }) { scenario(short = true) },
 )
+
+/** True while the warm-up stage is on (as last brought up to date by [warmupActive]). */
+private fun LessonContext.inWarmup(): Boolean = store.value.warmup == Warmup.ACTIVE
 
 /** Turkish name of a skill (or of the error notebook), for the spoken summary. */
 fun skillName(kind: String): String = when (kind) {
@@ -86,6 +93,8 @@ suspend fun LessonContext.journey(greet: Boolean = true) {
         lastTripRecap()
         wordTopic(store.value.wordTopic)?.let { tr("Kelime konusu: ${it.tr}.") }
     }
+    // A beginner starts with the warm-up: words and short phrases only, see [Warmup].
+    if (warmupActive()) warmupIntro()
     seedSkillScores()
     // Monday, or the first drive after it: last week's report and this week's focus.
     if (store.value.placementDone && store.value.placement == null) weeklyReport()
@@ -115,7 +124,9 @@ suspend fun LessonContext.journey(greet: Boolean = true) {
             }
         }
         // 3. The weakest skill first, then a weighted draw.
-        val ready = blocks.filter { (restUntil[it.skill] ?: 0) <= history.size && it.available(this) }
+        val ready = blocks.filter {
+            (restUntil[it.skill] ?: 0) <= history.size && warmupAllows(it.skill) && it.available(this)
+        }
         if (ready.isEmpty()) {
             // Nothing can run right now (should not happen): wait a moment and try again.
             restUntil.clear()
@@ -135,7 +146,12 @@ suspend fun LessonContext.journey(greet: Boolean = true) {
         if (firstPick && skill == focus) tr("Şimdi bu haftanın odağı: ${skillName(skill.name)}.")
         else if (firstPick && scores[skill] != null) tr("Şimdi en çok zorlandığın alan: ${skillName(skill.name)}.")
         val block = ready.first { it.skill == skill }
+        val knownBefore = Warmup.known(store.value)
         playBlock(skill, history, restUntil) { block.run(this) }
+        if (store.value.warmup == Warmup.ACTIVE) {
+            warmupMilestone(knownBefore)
+            warmupActive()
+        }
         if (history.size == 3) tr("Yolculuk bitince bitir de, ya da ekrandaki bitir tuşuna bas, özetini söyleyeyim.")
     }
 }

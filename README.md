@@ -30,6 +30,7 @@ dersi arabaya binince telefondaki **Oynat** tuşuyla başlat, sonra telefonu bı
 ## Neler var (ilk sürüm)
 
 - **Seviye tespiti:** Yaklaşık 10 dakikalık, uyarlamalı doğru/yanlış testi. Seni A1 ile C1 arasında bir yere koyar.
+- **Isınma aşaması:** Bir dile sıfırdan başlayınca (ya da seviye testi A1 çıkınca) ilk günler sadece kelime ve 2-5 kelimelik kısa ifadeler çalışılır. Her dilde selamlaşma, sayılar, aile, yemek, yol gibi somut konulardan 150'den fazla ısınma kelimesi var. Yeni kelime önce öğretilir (kelime, Türkçesi, sesli tekrar, kısa bir ifade ve Türkçesi), birkaç kelime sonra sorulur. Diğer beceriler bildiğin kelime sayısına göre açılır: 100 kelimede gramer merdiveni, 150 kelimede dinleme, Türkçeden cümle kurma ve senaryolar. İçerik `tools/warmup/` altındaki listelerden `python3 tools/warmup/build.py` ile üretilir.
 - **Kelime turu:** En yaygın kelimeler, aralıklı tekrarla (Leitner kutuları). Bilmediğin kelime aynı turda bir kez daha ve sonraki günlerde daha sık gelir.
 - **Gramer merdiveni:** A1'den C1'e 100 konu. Son 10 cevabın en az 8'i doğruysa (doğru ve yanlış cümlelerden en az 3'er tane doğru bilinmişse) bir basamak çıkarsın. Merdivende geri düşme yoktur: zorlandığın konuda 20 cevaptan sonra konu tekrar anlatılır, 30 cevapta konu zayıf olarak işaretlenip bir sonrakine geçilir.
 - **Yolculuk modu:** İlk sürüşte seviye tespiti, sonra kelime ve gramer sırayla döner.

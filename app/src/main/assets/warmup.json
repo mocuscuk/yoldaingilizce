@@ -1,0 +1,1108 @@
+[
+ {
+  "w": "hello",
+  "tr": "merhaba",
+  "ex": "Hello, Anna.",
+  "ext": "Merhaba Anna.",
+  "lv": "A1"
+ },
+ {
+  "w": "good morning",
+  "tr": "günaydın",
+  "ex": "Good morning, Tom.",
+  "ext": "Günaydın Tom.",
+  "lv": "A1"
+ },
+ {
+  "w": "good evening",
+  "tr": "iyi akşamlar",
+  "ex": "Good evening, Maria.",
+  "ext": "İyi akşamlar Maria.",
+  "lv": "A1"
+ },
+ {
+  "w": "good night",
+  "tr": "iyi geceler",
+  "ex": "Good night, Tom.",
+  "ext": "İyi geceler Tom.",
+  "lv": "A1"
+ },
+ {
+  "w": "goodbye",
+  "tr": "hoşça kal",
+  "ex": "Goodbye, Anna.",
+  "ext": "Hoşça kal Anna.",
+  "lv": "A1"
+ },
+ {
+  "w": "yes",
+  "tr": "evet",
+  "ex": "Yes, please.",
+  "ext": "Evet, lütfen.",
+  "lv": "A1"
+ },
+ {
+  "w": "no",
+  "tr": "hayır",
+  "ex": "No, thank you.",
+  "ext": "Hayır, teşekkürler.",
+  "lv": "A1"
+ },
+ {
+  "w": "please",
+  "tr": "lütfen",
+  "ex": "Yes, please.",
+  "ext": "Evet, lütfen.",
+  "lv": "A1"
+ },
+ {
+  "w": "thank you",
+  "tr": "teşekkürler",
+  "ex": "Thank you very much.",
+  "ext": "Çok teşekkürler.",
+  "lv": "A1"
+ },
+ {
+  "w": "sorry",
+  "tr": "özür dilerim",
+  "ex": "Sorry, Anna.",
+  "ext": "Özür dilerim Anna.",
+  "lv": "A1"
+ },
+ {
+  "w": "okay",
+  "tr": "tamam",
+  "ex": "Okay, thank you.",
+  "ext": "Tamam, teşekkürler.",
+  "lv": "A1"
+ },
+ {
+  "w": "excuse me",
+  "tr": "affedersiniz",
+  "ex": "Excuse me, please.",
+  "ext": "Affedersiniz, lütfen.",
+  "lv": "A1"
+ },
+ {
+  "w": "how are you",
+  "tr": "nasılsın",
+  "ex": "Hello, how are you?",
+  "ext": "Merhaba, nasılsın?",
+  "lv": "A1"
+ },
+ {
+  "w": "fine",
+  "tr": "iyi",
+  "ex": "I am fine.",
+  "ext": "İyiyim.",
+  "lv": "A1"
+ },
+ {
+  "w": "my name is",
+  "tr": "benim adım",
+  "ex": "My name is Ali.",
+  "ext": "Benim adım Ali.",
+  "lv": "A1"
+ },
+ {
+  "w": "taxi",
+  "tr": "taksi",
+  "ex": "A taxi, please.",
+  "ext": "Bir taksi, lütfen.",
+  "lv": "A1"
+ },
+ {
+  "w": "hotel",
+  "tr": "otel",
+  "ex": "The hotel, please.",
+  "ext": "Otele, lütfen.",
+  "lv": "A1"
+ },
+ {
+  "w": "bus",
+  "tr": "otobüs",
+  "ex": "The bus is here.",
+  "ext": "Otobüs burada.",
+  "lv": "A1"
+ },
+ {
+  "w": "problem",
+  "tr": "sorun, problem",
+  "ex": "No problem.",
+  "ext": "Sorun yok.",
+  "lv": "A1"
+ },
+ {
+  "w": "doctor",
+  "tr": "doktor",
+  "ex": "She is a doctor.",
+  "ext": "O bir doktor.",
+  "lv": "A1"
+ },
+ {
+  "w": "music",
+  "tr": "müzik",
+  "ex": "Good music.",
+  "ext": "Güzel müzik.",
+  "lv": "A1"
+ },
+ {
+  "w": "phone",
+  "tr": "telefon",
+  "ex": "My phone, please.",
+  "ext": "Telefonum, lütfen.",
+  "lv": "A1"
+ },
+ {
+  "w": "radio",
+  "tr": "radyo",
+  "ex": "The radio, please.",
+  "ext": "Radyo, lütfen.",
+  "lv": "A1"
+ },
+ {
+  "w": "restaurant",
+  "tr": "restoran",
+  "ex": "A good restaurant.",
+  "ext": "İyi bir restoran.",
+  "lv": "A1"
+ },
+ {
+  "w": "chocolate",
+  "tr": "çikolata",
+  "ex": "Chocolate, please.",
+  "ext": "Çikolata, lütfen.",
+  "lv": "A1"
+ },
+ {
+  "w": "tomato",
+  "tr": "domates",
+  "ex": "A big tomato.",
+  "ext": "Büyük bir domates.",
+  "lv": "A1"
+ },
+ {
+  "w": "pizza",
+  "tr": "pizza",
+  "ex": "Pizza, please.",
+  "ext": "Pizza, lütfen.",
+  "lv": "A1"
+ },
+ {
+  "w": "I",
+  "tr": "ben",
+  "ex": "I am Ali.",
+  "ext": "Ben Ali'yim.",
+  "lv": "A1"
+ },
+ {
+  "w": "you",
+  "tr": "sen, siz",
+  "ex": "You are Anna.",
+  "ext": "Sen Anna'sın.",
+  "lv": "A1"
+ },
+ {
+  "w": "he",
+  "tr": "o (erkek)",
+  "ex": "He is Tom.",
+  "ext": "O Tom.",
+  "lv": "A1"
+ },
+ {
+  "w": "she",
+  "tr": "o (kadın)",
+  "ex": "She is Anna.",
+  "ext": "O Anna.",
+  "lv": "A1"
+ },
+ {
+  "w": "we",
+  "tr": "biz",
+  "ex": "We are fine.",
+  "ext": "Biz iyiyiz.",
+  "lv": "A1"
+ },
+ {
+  "w": "they",
+  "tr": "onlar",
+  "ex": "They are fine.",
+  "ext": "Onlar iyi.",
+  "lv": "A1"
+ },
+ {
+  "w": "friend",
+  "tr": "arkadaş",
+  "ex": "My friend Tom.",
+  "ext": "Arkadaşım Tom.",
+  "lv": "A1"
+ },
+ {
+  "w": "man",
+  "tr": "adam",
+  "ex": "A good man.",
+  "ext": "İyi bir adam.",
+  "lv": "A1"
+ },
+ {
+  "w": "woman",
+  "tr": "kadın",
+  "ex": "A young woman.",
+  "ext": "Genç bir kadın.",
+  "lv": "A1"
+ },
+ {
+  "w": "child",
+  "tr": "çocuk",
+  "ex": "A happy child.",
+  "ext": "Mutlu bir çocuk.",
+  "lv": "A1"
+ },
+ {
+  "w": "mother",
+  "tr": "anne",
+  "ex": "My mother is here.",
+  "ext": "Annem burada.",
+  "lv": "A1"
+ },
+ {
+  "w": "father",
+  "tr": "baba",
+  "ex": "My father is fine.",
+  "ext": "Babam iyi.",
+  "lv": "A1"
+ },
+ {
+  "w": "brother",
+  "tr": "erkek kardeş",
+  "ex": "My brother Tom.",
+  "ext": "Erkek kardeşim Tom.",
+  "lv": "A1"
+ },
+ {
+  "w": "sister",
+  "tr": "kız kardeş",
+  "ex": "My sister Anna.",
+  "ext": "Kız kardeşim Anna.",
+  "lv": "A1"
+ },
+ {
+  "w": "family",
+  "tr": "aile",
+  "ex": "My family.",
+  "ext": "Ailem.",
+  "lv": "A1"
+ },
+ {
+  "w": "wife",
+  "tr": "eş, karı",
+  "ex": "My wife Ayşe.",
+  "ext": "Eşim Ayşe.",
+  "lv": "A1"
+ },
+ {
+  "w": "husband",
+  "tr": "koca, eş",
+  "ex": "Her husband Tom.",
+  "ext": "Kocası Tom.",
+  "lv": "A1"
+ },
+ {
+  "w": "son",
+  "tr": "oğul",
+  "ex": "My son Can.",
+  "ext": "Oğlum Can.",
+  "lv": "A1"
+ },
+ {
+  "w": "daughter",
+  "tr": "kız evlat",
+  "ex": "My daughter Elif.",
+  "ext": "Kızım Elif.",
+  "lv": "A1"
+ },
+ {
+  "w": "one",
+  "tr": "bir",
+  "ex": "One coffee, please.",
+  "ext": "Bir kahve, lütfen.",
+  "lv": "A1"
+ },
+ {
+  "w": "two",
+  "tr": "iki",
+  "ex": "Two children.",
+  "ext": "İki çocuk.",
+  "lv": "A1"
+ },
+ {
+  "w": "three",
+  "tr": "üç",
+  "ex": "Three friends.",
+  "ext": "Üç arkadaş.",
+  "lv": "A1"
+ },
+ {
+  "w": "four",
+  "tr": "dört",
+  "ex": "Four pizzas, please.",
+  "ext": "Dört pizza, lütfen.",
+  "lv": "A1"
+ },
+ {
+  "w": "five",
+  "tr": "beş",
+  "ex": "Five minutes.",
+  "ext": "Beş dakika.",
+  "lv": "A1"
+ },
+ {
+  "w": "six",
+  "tr": "altı",
+  "ex": "Six taxis.",
+  "ext": "Altı taksi.",
+  "lv": "A1"
+ },
+ {
+  "w": "seven",
+  "tr": "yedi",
+  "ex": "Seven days.",
+  "ext": "Yedi gün.",
+  "lv": "A1"
+ },
+ {
+  "w": "eight",
+  "tr": "sekiz",
+  "ex": "Eight hours.",
+  "ext": "Sekiz saat.",
+  "lv": "A1"
+ },
+ {
+  "w": "nine",
+  "tr": "dokuz",
+  "ex": "Nine euros.",
+  "ext": "Dokuz avro.",
+  "lv": "A1"
+ },
+ {
+  "w": "ten",
+  "tr": "on",
+  "ex": "Ten minutes.",
+  "ext": "On dakika.",
+  "lv": "A1"
+ },
+ {
+  "w": "water",
+  "tr": "su",
+  "ex": "Water, please.",
+  "ext": "Su, lütfen.",
+  "lv": "A1"
+ },
+ {
+  "w": "coffee",
+  "tr": "kahve",
+  "ex": "A big coffee.",
+  "ext": "Büyük bir kahve.",
+  "lv": "A1"
+ },
+ {
+  "w": "tea",
+  "tr": "çay",
+  "ex": "Two teas, please.",
+  "ext": "İki çay, lütfen.",
+  "lv": "A1"
+ },
+ {
+  "w": "milk",
+  "tr": "süt",
+  "ex": "Coffee with milk.",
+  "ext": "Sütlü kahve.",
+  "lv": "A1"
+ },
+ {
+  "w": "bread",
+  "tr": "ekmek",
+  "ex": "Fresh bread.",
+  "ext": "Taze ekmek.",
+  "lv": "A1"
+ },
+ {
+  "w": "cheese",
+  "tr": "peynir",
+  "ex": "Bread and cheese.",
+  "ext": "Ekmek ve peynir.",
+  "lv": "A1"
+ },
+ {
+  "w": "egg",
+  "tr": "yumurta",
+  "ex": "Two eggs, please.",
+  "ext": "İki yumurta, lütfen.",
+  "lv": "A1"
+ },
+ {
+  "w": "apple",
+  "tr": "elma",
+  "ex": "A green apple.",
+  "ext": "Yeşil bir elma.",
+  "lv": "A1"
+ },
+ {
+  "w": "meat",
+  "tr": "et",
+  "ex": "No meat, please.",
+  "ext": "Et olmasın, lütfen.",
+  "lv": "A1"
+ },
+ {
+  "w": "fish",
+  "tr": "balık",
+  "ex": "Fish, please.",
+  "ext": "Balık, lütfen.",
+  "lv": "A1"
+ },
+ {
+  "w": "rice",
+  "tr": "pilav, pirinç",
+  "ex": "Fish and rice.",
+  "ext": "Balık ve pilav.",
+  "lv": "A1"
+ },
+ {
+  "w": "salad",
+  "tr": "salata",
+  "ex": "A small salad.",
+  "ext": "Küçük bir salata.",
+  "lv": "A1"
+ },
+ {
+  "w": "soup",
+  "tr": "çorba",
+  "ex": "Hot soup.",
+  "ext": "Sıcak çorba.",
+  "lv": "A1"
+ },
+ {
+  "w": "sugar",
+  "tr": "şeker",
+  "ex": "No sugar, please.",
+  "ext": "Şekersiz, lütfen.",
+  "lv": "A1"
+ },
+ {
+  "w": "breakfast",
+  "tr": "kahvaltı",
+  "ex": "Breakfast is ready.",
+  "ext": "Kahvaltı hazır.",
+  "lv": "A1"
+ },
+ {
+  "w": "dinner",
+  "tr": "akşam yemeği",
+  "ex": "Dinner is ready.",
+  "ext": "Akşam yemeği hazır.",
+  "lv": "A1"
+ },
+ {
+  "w": "car",
+  "tr": "araba",
+  "ex": "My car.",
+  "ext": "Arabam.",
+  "lv": "A1"
+ },
+ {
+  "w": "road",
+  "tr": "yol",
+  "ex": "A long road.",
+  "ext": "Uzun bir yol.",
+  "lv": "A1"
+ },
+ {
+  "w": "street",
+  "tr": "sokak",
+  "ex": "A quiet street.",
+  "ext": "Sakin bir sokak.",
+  "lv": "A1"
+ },
+ {
+  "w": "city",
+  "tr": "şehir",
+  "ex": "A big city.",
+  "ext": "Büyük bir şehir.",
+  "lv": "A1"
+ },
+ {
+  "w": "house",
+  "tr": "ev",
+  "ex": "A small house.",
+  "ext": "Küçük bir ev.",
+  "lv": "A1"
+ },
+ {
+  "w": "home",
+  "tr": "ev (yuva)",
+  "ex": "I am at home.",
+  "ext": "Evdeyim.",
+  "lv": "A1"
+ },
+ {
+  "w": "work",
+  "tr": "iş",
+  "ex": "I am at work.",
+  "ext": "İşteyim.",
+  "lv": "A1"
+ },
+ {
+  "w": "school",
+  "tr": "okul",
+  "ex": "The school is near.",
+  "ext": "Okul yakın.",
+  "lv": "A1"
+ },
+ {
+  "w": "shop",
+  "tr": "dükkan",
+  "ex": "A small shop.",
+  "ext": "Küçük bir dükkan.",
+  "lv": "A1"
+ },
+ {
+  "w": "station",
+  "tr": "istasyon",
+  "ex": "The station, please.",
+  "ext": "İstasyona, lütfen.",
+  "lv": "A1"
+ },
+ {
+  "w": "airport",
+  "tr": "havalimanı",
+  "ex": "The airport, please.",
+  "ext": "Havalimanına, lütfen.",
+  "lv": "A1"
+ },
+ {
+  "w": "left",
+  "tr": "sol, sola",
+  "ex": "Turn left.",
+  "ext": "Sola dön.",
+  "lv": "A1"
+ },
+ {
+  "w": "right",
+  "tr": "sağ, sağa",
+  "ex": "Turn right.",
+  "ext": "Sağa dön.",
+  "lv": "A1"
+ },
+ {
+  "w": "straight on",
+  "tr": "düz, dümdüz",
+  "ex": "Go straight on.",
+  "ext": "Düz git.",
+  "lv": "A1"
+ },
+ {
+  "w": "here",
+  "tr": "burada, buraya",
+  "ex": "Stop here, please.",
+  "ext": "Burada dur, lütfen.",
+  "lv": "A1"
+ },
+ {
+  "w": "there",
+  "tr": "orada",
+  "ex": "It is there.",
+  "ext": "Orada.",
+  "lv": "A1"
+ },
+ {
+  "w": "near",
+  "tr": "yakın",
+  "ex": "Very near.",
+  "ext": "Çok yakın.",
+  "lv": "A1"
+ },
+ {
+  "w": "far",
+  "tr": "uzak",
+  "ex": "Is it far?",
+  "ext": "Uzak mı?",
+  "lv": "A1"
+ },
+ {
+  "w": "traffic",
+  "tr": "trafik",
+  "ex": "A lot of traffic.",
+  "ext": "Çok trafik var.",
+  "lv": "A1"
+ },
+ {
+  "w": "toilet",
+  "tr": "tuvalet",
+  "ex": "Where is the toilet?",
+  "ext": "Tuvalet nerede?",
+  "lv": "A1"
+ },
+ {
+  "w": "today",
+  "tr": "bugün",
+  "ex": "Not today.",
+  "ext": "Bugün değil.",
+  "lv": "A1"
+ },
+ {
+  "w": "tomorrow",
+  "tr": "yarın",
+  "ex": "See you tomorrow.",
+  "ext": "Yarın görüşürüz.",
+  "lv": "A1"
+ },
+ {
+  "w": "yesterday",
+  "tr": "dün",
+  "ex": "Yesterday morning.",
+  "ext": "Dün sabah.",
+  "lv": "A1"
+ },
+ {
+  "w": "now",
+  "tr": "şimdi",
+  "ex": "Not now.",
+  "ext": "Şimdi değil.",
+  "lv": "A1"
+ },
+ {
+  "w": "morning",
+  "tr": "sabah",
+  "ex": "Every morning.",
+  "ext": "Her sabah.",
+  "lv": "A1"
+ },
+ {
+  "w": "evening",
+  "tr": "akşam",
+  "ex": "This evening.",
+  "ext": "Bu akşam.",
+  "lv": "A1"
+ },
+ {
+  "w": "night",
+  "tr": "gece",
+  "ex": "At night.",
+  "ext": "Geceleyin.",
+  "lv": "A1"
+ },
+ {
+  "w": "day",
+  "tr": "gün",
+  "ex": "A long day.",
+  "ext": "Uzun bir gün.",
+  "lv": "A1"
+ },
+ {
+  "w": "week",
+  "tr": "hafta",
+  "ex": "Next week.",
+  "ext": "Gelecek hafta.",
+  "lv": "A1"
+ },
+ {
+  "w": "hour",
+  "tr": "saat (süre)",
+  "ex": "One hour.",
+  "ext": "Bir saat.",
+  "lv": "A1"
+ },
+ {
+  "w": "minute",
+  "tr": "dakika",
+  "ex": "Wait a minute.",
+  "ext": "Bir dakika bekle.",
+  "lv": "A1"
+ },
+ {
+  "w": "I want",
+  "tr": "istiyorum",
+  "ex": "I want water.",
+  "ext": "Su istiyorum.",
+  "lv": "A1"
+ },
+ {
+  "w": "I have",
+  "tr": "benim ... var",
+  "ex": "I have a car.",
+  "ext": "Bir arabam var.",
+  "lv": "A1"
+ },
+ {
+  "w": "I go",
+  "tr": "gidiyorum",
+  "ex": "I go home.",
+  "ext": "Eve gidiyorum.",
+  "lv": "A1"
+ },
+ {
+  "w": "come",
+  "tr": "gel",
+  "ex": "Come here, please.",
+  "ext": "Buraya gel, lütfen.",
+  "lv": "A1"
+ },
+ {
+  "w": "I eat",
+  "tr": "yiyorum",
+  "ex": "I eat bread.",
+  "ext": "Ekmek yiyorum.",
+  "lv": "A1"
+ },
+ {
+  "w": "I drink",
+  "tr": "içiyorum",
+  "ex": "I drink tea.",
+  "ext": "Çay içiyorum.",
+  "lv": "A1"
+ },
+ {
+  "w": "I like",
+  "tr": "seviyorum, hoşlanıyorum",
+  "ex": "I like coffee.",
+  "ext": "Kahveyi seviyorum.",
+  "lv": "A1"
+ },
+ {
+  "w": "I know",
+  "tr": "biliyorum",
+  "ex": "Yes, I know.",
+  "ext": "Evet, biliyorum.",
+  "lv": "A1"
+ },
+ {
+  "w": "I don't understand",
+  "tr": "anlamıyorum",
+  "ex": "Sorry, I don't understand.",
+  "ext": "Özür dilerim, anlamıyorum.",
+  "lv": "A1"
+ },
+ {
+  "w": "I speak",
+  "tr": "konuşuyorum",
+  "ex": "I speak Turkish.",
+  "ext": "Türkçe konuşuyorum.",
+  "lv": "A1"
+ },
+ {
+  "w": "I need",
+  "tr": "ihtiyacım var",
+  "ex": "I need a taxi.",
+  "ext": "Bir taksiye ihtiyacım var.",
+  "lv": "A1"
+ },
+ {
+  "w": "help",
+  "tr": "yardım",
+  "ex": "Help, please!",
+  "ext": "Yardım edin, lütfen!",
+  "lv": "A1"
+ },
+ {
+  "w": "I live",
+  "tr": "yaşıyorum",
+  "ex": "I live here.",
+  "ext": "Burada yaşıyorum.",
+  "lv": "A1"
+ },
+ {
+  "w": "wait",
+  "tr": "bekle",
+  "ex": "Please wait.",
+  "ext": "Lütfen bekle.",
+  "lv": "A1"
+ },
+ {
+  "w": "I buy",
+  "tr": "satın alıyorum",
+  "ex": "I buy bread.",
+  "ext": "Ekmek alıyorum.",
+  "lv": "A1"
+ },
+ {
+  "w": "I pay",
+  "tr": "ödüyorum",
+  "ex": "I pay now.",
+  "ext": "Şimdi ödüyorum.",
+  "lv": "A1"
+ },
+ {
+  "w": "I drive",
+  "tr": "araba sürüyorum",
+  "ex": "I drive to work.",
+  "ext": "İşe arabayla gidiyorum.",
+  "lv": "A1"
+ },
+ {
+  "w": "big",
+  "tr": "büyük",
+  "ex": "A big car.",
+  "ext": "Büyük bir araba.",
+  "lv": "A1"
+ },
+ {
+  "w": "small",
+  "tr": "küçük",
+  "ex": "A small car.",
+  "ext": "Küçük bir araba.",
+  "lv": "A1"
+ },
+ {
+  "w": "good",
+  "tr": "iyi",
+  "ex": "Very good!",
+  "ext": "Çok iyi!",
+  "lv": "A1"
+ },
+ {
+  "w": "bad",
+  "tr": "kötü",
+  "ex": "Not bad.",
+  "ext": "Fena değil.",
+  "lv": "A1"
+ },
+ {
+  "w": "hot",
+  "tr": "sıcak",
+  "ex": "Hot coffee.",
+  "ext": "Sıcak kahve.",
+  "lv": "A1"
+ },
+ {
+  "w": "cold",
+  "tr": "soğuk",
+  "ex": "Cold water.",
+  "ext": "Soğuk su.",
+  "lv": "A1"
+ },
+ {
+  "w": "new",
+  "tr": "yeni",
+  "ex": "A new car.",
+  "ext": "Yeni bir araba.",
+  "lv": "A1"
+ },
+ {
+  "w": "old",
+  "tr": "eski, yaşlı",
+  "ex": "An old friend.",
+  "ext": "Eski bir arkadaş.",
+  "lv": "A1"
+ },
+ {
+  "w": "beautiful",
+  "tr": "güzel",
+  "ex": "A beautiful day.",
+  "ext": "Güzel bir gün.",
+  "lv": "A1"
+ },
+ {
+  "w": "tired",
+  "tr": "yorgun",
+  "ex": "I am tired.",
+  "ext": "Yorgunum.",
+  "lv": "A1"
+ },
+ {
+  "w": "hungry",
+  "tr": "aç",
+  "ex": "I am hungry.",
+  "ext": "Açım.",
+  "lv": "A1"
+ },
+ {
+  "w": "happy",
+  "tr": "mutlu",
+  "ex": "I am happy.",
+  "ext": "Mutluyum.",
+  "lv": "A1"
+ },
+ {
+  "w": "open",
+  "tr": "açık",
+  "ex": "The shop is open.",
+  "ext": "Dükkan açık.",
+  "lv": "A1"
+ },
+ {
+  "w": "closed",
+  "tr": "kapalı",
+  "ex": "The shop is closed.",
+  "ext": "Dükkan kapalı.",
+  "lv": "A1"
+ },
+ {
+  "w": "expensive",
+  "tr": "pahalı",
+  "ex": "Very expensive.",
+  "ext": "Çok pahalı.",
+  "lv": "A1"
+ },
+ {
+  "w": "cheap",
+  "tr": "ucuz",
+  "ex": "Very cheap.",
+  "ext": "Çok ucuz.",
+  "lv": "A1"
+ },
+ {
+  "w": "red",
+  "tr": "kırmızı",
+  "ex": "A red car.",
+  "ext": "Kırmızı bir araba.",
+  "lv": "A1"
+ },
+ {
+  "w": "white",
+  "tr": "beyaz",
+  "ex": "A white house.",
+  "ext": "Beyaz bir ev.",
+  "lv": "A1"
+ },
+ {
+  "w": "black",
+  "tr": "siyah",
+  "ex": "Black coffee.",
+  "ext": "Sade kahve.",
+  "lv": "A1"
+ },
+ {
+  "w": "blue",
+  "tr": "mavi",
+  "ex": "A blue bus.",
+  "ext": "Mavi bir otobüs.",
+  "lv": "A1"
+ },
+ {
+  "w": "what",
+  "tr": "ne",
+  "ex": "What is this?",
+  "ext": "Bu ne?",
+  "lv": "A1"
+ },
+ {
+  "w": "where",
+  "tr": "nerede",
+  "ex": "Where is the hotel?",
+  "ext": "Otel nerede?",
+  "lv": "A1"
+ },
+ {
+  "w": "who",
+  "tr": "kim",
+  "ex": "Who is he?",
+  "ext": "O kim?",
+  "lv": "A1"
+ },
+ {
+  "w": "how much",
+  "tr": "ne kadar",
+  "ex": "How much is it?",
+  "ext": "Ne kadar?",
+  "lv": "A1"
+ },
+ {
+  "w": "when",
+  "tr": "ne zaman",
+  "ex": "When is dinner?",
+  "ext": "Akşam yemeği ne zaman?",
+  "lv": "A1"
+ },
+ {
+  "w": "this",
+  "tr": "bu",
+  "ex": "This is my car.",
+  "ext": "Bu benim arabam.",
+  "lv": "A1"
+ },
+ {
+  "w": "that",
+  "tr": "şu, o",
+  "ex": "That is my house.",
+  "ext": "Şu benim evim.",
+  "lv": "A1"
+ },
+ {
+  "w": "and",
+  "tr": "ve",
+  "ex": "You and me.",
+  "ext": "Sen ve ben.",
+  "lv": "A1"
+ },
+ {
+  "w": "with",
+  "tr": "ile",
+  "ex": "Tea with sugar.",
+  "ext": "Şekerli çay.",
+  "lv": "A1"
+ },
+ {
+  "w": "very",
+  "tr": "çok",
+  "ex": "Very cold.",
+  "ext": "Çok soğuk.",
+  "lv": "A1"
+ },
+ {
+  "w": "money",
+  "tr": "para",
+  "ex": "No money.",
+  "ext": "Para yok.",
+  "lv": "A1"
+ },
+ {
+  "w": "door",
+  "tr": "kapı",
+  "ex": "Open the door.",
+  "ext": "Kapıyı aç.",
+  "lv": "A1"
+ },
+ {
+  "w": "room",
+  "tr": "oda",
+  "ex": "A quiet room.",
+  "ext": "Sessiz bir oda.",
+  "lv": "A1"
+ },
+ {
+  "w": "key",
+  "tr": "anahtar",
+  "ex": "My car key.",
+  "ext": "Araba anahtarım.",
+  "lv": "A1"
+ },
+ {
+  "w": "bag",
+  "tr": "çanta",
+  "ex": "My bag is here.",
+  "ext": "Çantam burada.",
+  "lv": "A1"
+ },
+ {
+  "w": "ticket",
+  "tr": "bilet",
+  "ex": "One ticket, please.",
+  "ext": "Bir bilet, lütfen.",
+  "lv": "A1"
+ },
+ {
+  "w": "book",
+  "tr": "kitap",
+  "ex": "A good book.",
+  "ext": "İyi bir kitap.",
+  "lv": "A1"
+ },
+ {
+  "w": "name",
+  "tr": "ad, isim",
+  "ex": "What is your name?",
+  "ext": "Adın ne?",
+  "lv": "A1"
+ }
+]
