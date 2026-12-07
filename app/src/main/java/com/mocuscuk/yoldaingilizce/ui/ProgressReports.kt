@@ -38,19 +38,21 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.mocuscuk.yoldaingilizce.App
+import com.mocuscuk.yoldaingilizce.data.Languages
 import com.mocuscuk.yoldaingilizce.data.MonthStats
 import com.mocuscuk.yoldaingilizce.data.ReportState
 import com.mocuscuk.yoldaingilizce.data.Reports
 import com.mocuscuk.yoldaingilizce.data.Skill
 import com.mocuscuk.yoldaingilizce.data.Trend
+import com.mocuscuk.yoldaingilizce.data.UsageDays
 import com.mocuscuk.yoldaingilizce.data.WeekStats
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.withContext
 import java.time.LocalDate
 import java.time.YearMonth
 import java.time.ZoneId
 import java.time.format.TextStyle
 import java.util.Locale
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 
 private val TR = Locale.forLanguageTag("tr-TR")
 
@@ -107,7 +109,7 @@ private fun SkillRow(skill: Skill, now: Int?, before: Int?, beforeLabel: String)
 
 /**
  * The "Gelişim" card on the home screen: each skill this week against last week.
- * XP and the streak stay above; this is where success is measured.
+ * XP and the usage days stay above; this is where success is measured.
  */
 @Composable
 fun ProgressCard(r: ReportState, onMonthly: () -> Unit) {
@@ -240,7 +242,7 @@ fun MonthlyReportScreen(onBack: () -> Unit) {
                 HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
                 val p = app.progress.value
                 Text(
-                    "XP ve seri motivasyon için: ${p.xp} XP · ${p.streakDays} günlük seri. Asıl ölçü yukarıdaki oranlar.",
+                    "XP ve gün sayısı motivasyon için: ${p.xp} XP · ${UsageDays.shown(p, Languages.byCode(p.language))}. Asıl ölçü yukarıdaki oranlar.",
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )

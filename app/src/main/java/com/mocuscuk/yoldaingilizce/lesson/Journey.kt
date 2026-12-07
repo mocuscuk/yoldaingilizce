@@ -5,12 +5,13 @@ import com.mocuscuk.yoldaingilizce.data.ProgressStore
 import com.mocuscuk.yoldaingilizce.data.Skill
 import com.mocuscuk.yoldaingilizce.data.SkillScores
 import com.mocuscuk.yoldaingilizce.data.TripPlan
+import com.mocuscuk.yoldaingilizce.data.UsageDays
 import com.mocuscuk.yoldaingilizce.data.learning
 import com.mocuscuk.yoldaingilizce.data.wordTopic
+import java.time.YearMonth
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import java.time.YearMonth
 
 /** Time kind of the error notebook blocks in [com.mocuscuk.yoldaingilizce.data.TripSummary.seconds]. */
 const val ERRORS_KIND = "ERRORS"
@@ -82,7 +83,7 @@ suspend fun LessonContext.journey(greet: Boolean = true) {
         tr("Merhaba! Yarım kalan seviye testini bitirelim.")
         placementTest()
     } else if (greet) {
-        tr("Merhaba! Yolculuk modu başlıyor. ${store.value.streakDays} günlük serin var.")
+        tr("Merhaba! Yolculuk modu başlıyor. " + UsageDays.spokenToday(store.value, learning, ProgressStore.today()))
         lastTripRecap()
         wordTopic(store.value.wordTopic)?.let { tr("Kelime konusu: ${it.tr}.") }
     }

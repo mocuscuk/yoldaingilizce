@@ -1,14 +1,14 @@
 package com.mocuscuk.yoldaingilizce.data
 
 import android.util.Log
-import kotlinx.serialization.encodeToString
-import kotlinx.serialization.json.Json
 import java.io.File
 import java.time.Instant
 import java.time.YearMonth
 import java.time.ZoneId
 import java.util.concurrent.Executors
 import java.util.concurrent.TimeUnit
+import kotlinx.serialization.encodeToString
+import kotlinx.serialization.json.Json
 
 /**
  * Every answer, one JSON line each, in events/YYYY-MM.jsonl. Only ever appended to.
@@ -43,6 +43,21 @@ class EventLog(dir: File, private val zone: ZoneId = ZoneId.systemDefault()) {
         return f.readLines().mapNotNull { line ->
             runCatching { json.decodeFromString<LearningEvent>(line) }.getOrNull()
         }
+    }
+
+    /**
+     * The days (epoch days) with at least one answer in the kept months, per language code.
+     * Used once to fill the usage day counters of learners from before they existed.
+     */
+    fun daysByLanguage(now: YearMonth = YearMonth.now(zone)): Map<String, Set<Long>> {
+        val days = mutableMapOf<String, MutableSet<Long>>()
+        for (i in 0 until KEEP_MONTHS) {
+            read(now.minusMonths(i.toLong())).forEach { e ->
+                val day = Instant.ofEpochMilli(e.t).atZone(zone).toLocalDate().toEpochDay()
+                days.getOrPut(e.lang) { mutableSetOf() }.add(day)
+            }
+        }
+        return days
     }
 
     fun fileFor(month: YearMonth): File = File(folder, "$month.jsonl")

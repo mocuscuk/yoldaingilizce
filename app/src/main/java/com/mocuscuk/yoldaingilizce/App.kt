@@ -50,12 +50,24 @@ class App : Application() {
         migrateGrammarTopic()
         migrateGrammarStreak()
         runCatching { Migrations.run(filesDir, progress, memory) }
+        seedUsageDays()
         refreshReports()
+    }
+
+    /** Learners from before the usage day counters: count their days from the event log, once, in the background. */
+    private fun seedUsageDays() {
+        if (progress.value.daysSeeded) return
+        Thread({
+            runCatching {
+                val byLanguage = events.daysByLanguage()
+                progress.seedDays(byLanguage.values.flatten().toSet(), byLanguage)
+            }
+        }, "usage-days").apply { isDaemon = true }.start()
     }
 
     /**
      * Switches the language being learned. Each language keeps its own level, words, grammar
-     * ladder and error notebook; XP, the daily streak, settings and reports are shared.
+     * ladder, error notebook and day count; XP, the days used, settings and reports are shared.
      * Call it only while no lesson is running.
      */
     fun switchLanguage(code: String) {
