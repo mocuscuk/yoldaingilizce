@@ -1,6 +1,7 @@
 package com.mocuscuk.yoldaingilizce.playback
 
 import android.net.Uri
+import android.os.Bundle
 import androidx.media3.common.MediaItem
 import androidx.media3.common.MediaMetadata
 import com.mocuscuk.yoldaingilizce.data.Languages
@@ -16,6 +17,8 @@ object Catalog {
     const val SCENARIOS = "scenarios"
     const val LANGUAGES = "languages"
     private const val PACKAGE = "com.mocuscuk.yoldaingilizce"
+    const val CONTENT_STYLE_PLAYABLE_HINT = "android.media.browse.CONTENT_STYLE_PLAYABLE_HINT"
+    const val CONTENT_STYLE_LIST_ITEM = 1
 
     private val entries get() = listOf(
         Triple(Lessons.JOURNEY, "Yolculuk modu", "Kelime ve gramer, sırayla"),
@@ -36,7 +39,14 @@ object Catalog {
     val root: MediaItem = folder(ROOT, "Yolda Öğren", "")
     val topicsFolder: MediaItem = folder(TOPICS, "Kelime konusu", "İş, seyahat, günlük konuşma", "ic_tab_topics")
     val scenariosFolder: MediaItem = folder(SCENARIOS, "Senaryolar", "Bir senaryo seç", "ic_tab_scenarios")
-    val languagesFolder: MediaItem = folder(LANGUAGES, "Dil seç", Languages.ALL.joinToString(", ") { it.nameTr }, "ic_tab_languages")
+    /**
+     * Android Auto lays the grid out four tiles to a row on a car screen, so the fifth language
+     * dropped below the edge. This folder asks for a list instead: one short row per language.
+     */
+    val languagesFolder: MediaItem = folder(
+        LANGUAGES, "Dil seç", Languages.ALL.joinToString(", ") { it.nameTr }, "ic_tab_languages",
+        childStyle = CONTENT_STYLE_LIST_ITEM,
+    )
 
     /** Picking one switches the language being learned and starts the journey. */
     val languages: List<MediaItem> = Languages.ALL.map {
@@ -102,7 +112,13 @@ object Catalog {
      * to its theme, so a coloured picture turns into a plain white square. Folders with a
      * [tabIcon] get a white vector drawable instead, by resource URI.
      */
-    private fun folder(id: String, title: String, subtitle: String, tabIcon: String? = null): MediaItem =
+    private fun folder(
+        id: String,
+        title: String,
+        subtitle: String,
+        tabIcon: String? = null,
+        childStyle: Int? = null,
+    ): MediaItem =
         MediaItem.Builder()
             .setMediaId(id)
             .setMediaMetadata(
@@ -116,6 +132,10 @@ object Catalog {
                     .setIsBrowsable(true)
                     .setIsPlayable(false)
                     .setMediaType(MediaMetadata.MEDIA_TYPE_FOLDER_MIXED)
+                    .apply {
+                        // Overrides the root's grid hint for this folder's children only.
+                        if (childStyle != null) setExtras(Bundle().apply { putInt(CONTENT_STYLE_PLAYABLE_HINT, childStyle) })
+                    }
                     .build()
             )
             .build()
