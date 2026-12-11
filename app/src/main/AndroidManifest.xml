@@ -10,6 +10,8 @@
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <!-- Voice answers ("biliyorum", "bilmiyorum", "tekrar") and the conversation mode. -->
     <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <!-- Switches listening to the car hands-free or Bluetooth headset microphone. -->
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
 
     <!-- Speech recognition service, needed to find it on Android 11 and later. -->
     <queries>

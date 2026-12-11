@@ -23,6 +23,13 @@ import kotlin.coroutines.resume
  * silent (never while it speaks), so it does not hear itself.
  */
 class Ear(context: Context) {
+    private companion object {
+        /** A short answer (one word) ends after this much silence when recorded for the cloud. */
+        const val SHORT_PAUSE_MS = 1_200L
+        /** Recording for the cloud gives up when nobody spoke for this long. */
+        const val NO_SPEECH_MS = 6_000L
+    }
+
     private val context = context.applicationContext
     private val main = Handler(Looper.getMainLooper())
 
@@ -40,6 +47,18 @@ class Ear(context: Context) {
 
     val available: Boolean
         get() = !broken && hasPermission && SpeechRecognizer.isRecognitionAvailable(context)
+
+    /** Uses the car's hands-free or a Bluetooth headset microphone while listening. */
+    private val carMic = CarMic(context)
+
+    /** True when the car or headset microphone should be used. Set by the lesson service. */
+    @Volatile var useCarMic: () -> Boolean = { true }
+
+    /** Cloud recognition for answers in the learned language; null when not set up. */
+    @Volatile var cloud: CloudEar? = null
+
+    /** True when cloud recognition is switched on. Set by the lesson service. */
+    @Volatile var useCloud: () -> Boolean = { false }
 
     /**
      * When words were last recognised (elapsedRealtime), from partial or final results.
@@ -70,6 +89,54 @@ class Ear(context: Context) {
         hints: List<String> = emptyList(),
     ): List<String>? {
         if (!available) return null
+        return holdMic {
+            val cloudEar = cloud
+            val cloudResult = if (lang == Lang.EN && cloudEar != null && useCloud() && cloudEar.usable) {
+                listening = true
+                try {
+                    cloudEar.hear(
+                        language = lang.locale.toLanguageTag(),
+                        endSilenceMs = if (longSpeech) silenceMs else SHORT_PAUSE_MS,
+                        noSpeechMs = wordsWithinMs ?: NO_SPEECH_MS,
+                        hints = hints,
+                    )
+                } finally {
+                    listening = false
+                }
+            } else {
+                null
+            }
+            if (cloudResult != null) {
+                if (cloudResult.lastWordsAt > 0) lastWordsAt = cloudResult.lastWordsAt
+                cloudResult.texts
+            } else {
+                hearOnPhone(lang, longSpeech, silenceMs, wordsWithinMs, hints)
+            }
+        }
+    }
+
+    /**
+     * Keeps the car's (or headset's) microphone in use while [block] runs, so that a
+     * listening loop does not switch it on and off between tries.
+     */
+    suspend fun <T> holdMic(block: suspend () -> T): T {
+        val mic = if (useCarMic()) carMic else null
+        mic?.acquire()
+        try {
+            return block()
+        } finally {
+            mic?.release()
+        }
+    }
+
+    /** The phone's own recognizer (Google's, usually). */
+    private suspend fun hearOnPhone(
+        lang: Lang,
+        longSpeech: Boolean,
+        silenceMs: Long,
+        wordsWithinMs: Long?,
+        hints: List<String>,
+    ): List<String>? {
         return suspendCancellableCoroutine { cont ->
             val recognizer = SpeechRecognizer.createSpeechRecognizer(context)
             var done = false

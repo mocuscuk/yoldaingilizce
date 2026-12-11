@@ -258,6 +258,11 @@ class LessonContext(
      */
     suspend fun listenText(lang: Lang, timeoutMs: Long, longSpeech: Boolean = true, hints: List<String> = emptyList()): Heard {
         val e = ear ?: return Heard.Silence
+        // The car microphone stays on between tries, instead of switching for each one.
+        return e.holdMic { listenTextOn(e, lang, timeoutMs, longSpeech, hints) }
+    }
+
+    private suspend fun listenTextOn(e: Ear, lang: Lang, timeoutMs: Long, longSpeech: Boolean, hints: List<String>): Heard {
         val deadline = SystemClock.elapsedRealtime() + timeoutMs
         while (SystemClock.elapsedRealtime() < deadline) {
             paused.first { !it }
@@ -354,6 +359,10 @@ class LessonContext(
 
     private suspend fun listenForCommand() {
         val e = ear ?: return
+        e.holdMic { listenForCommandOn(e) }
+    }
+
+    private suspend fun listenForCommandOn(e: Ear) {
         while (true) {
             val heard = e.hear(Lang.TR) ?: return
             when (VoiceCommands.parse(heard, delete = acceptDelete)) {

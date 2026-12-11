@@ -1023,6 +1023,20 @@ private fun SettingsCard(
             if (on) onVoiceEnabled()
         }
         SettingsDivider()
+        SettingRow(
+            title = "Araba / kulaklık mikrofonu",
+            subtitle = "Bluetooth ile bağlı araba ya da kulaklık varsa seni onun mikrofonuyla dinler. Araba ekranında kısa bir arama simgesi görünebilir.",
+            checked = p.carMic,
+        ) { on -> progress.update { it.copy(carMic = on) } }
+        SettingsDivider()
+        if (App.instance.ai.configured) {
+            SettingRow(
+                title = "Bulut ses tanıma",
+                subtitle = "${learning.nameTr} cevaplarını Google bulut tanıması çözer: aksanı daha iyi anlar. İnternet ister, dakikası yaklaşık 1,5 sent. İnternet yoksa telefonun tanıması kullanılır.",
+                checked = p.cloudSpeech,
+            ) { on -> progress.update { it.copy(cloudSpeech = on) } }
+            SettingsDivider()
+        }
         Column(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
             Text("Cevabımı bekle", style = MaterialTheme.typography.bodyLarge)
             Text(
