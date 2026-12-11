@@ -182,11 +182,11 @@ private suspend fun LessonContext.ladder(questions: Int, explain: Boolean) {
 private suspend fun LessonContext.mixedReview(questions: Int, explain: Boolean, greet: Boolean = true) {
     show("Gramer", "Karışık tekrar")
     if (greet) {
-        tr("Gramer karışık tekrar. Bütün konulardan sorular geliyor, en çok zorlandığın konular daha sık çıkacak.")
+        tr("Gramer karışık tekrar. Bütün konulardan sorular geliyor, biraz daha pratik isteyen konular daha sık çıkacak.")
     }
     if (explain) {
         val weakest = weakestTopic()
-        tr("En çok zorlandığın konuyu anlatayım: ${weakest.tr}.")
+        tr("Bir konuya birlikte biraz daha bakalım: ${weakest.tr}.")
         introduce(weakest, force = true)
     }
     howToAnswer()
@@ -586,7 +586,7 @@ private suspend fun LessonContext.reviewQuestion(topic: GrammarTopic) {
         ?: content.itemsFor(topic.id).randomOrNull() ?: return
     remember(item)
     show("Tekrar · ${topic.title}", "")
-    tr("Araya bir tekrar sorusu, ara sınavda zorlandığın konudan: ${topic.tr}.")
+    tr("Araya küçük bir tekrar sorusu, konu: ${topic.tr}.")
     val answer = ask(topic, item)
     if (answer == null) {
         tr("Cevap gelmedi, geçiyorum.")

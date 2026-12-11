@@ -155,7 +155,7 @@ suspend fun LessonContext.journey(greet: Boolean = true) {
             TripPlan.next(skills, scores, history)
         } ?: skills.first()
         if (firstPick && skill == focus) tr("Şimdi bu haftanın odağı: ${skillName(skill.name)}.")
-        else if (firstPick && scores[skill] != null) tr("Şimdi en çok zorlandığın alan: ${skillName(skill.name)}.")
+        else if (firstPick && scores[skill] != null) tr("Şimdi biraz ${skillName(skill.name)} çalışalım.")
         val block = ready.first { it.skill == skill }
         val knownBefore = Warmup.known(store.value)
         playBlock(skill, history, restUntil) { block.run(this) }
