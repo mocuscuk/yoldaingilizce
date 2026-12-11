@@ -4,6 +4,7 @@ import android.Manifest
 import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
+import android.os.Build
 import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
@@ -57,12 +58,16 @@ class Ear(context: Context) {
      * [com.mocuscuk.yoldaingilizce.lesson.LessonContext.listenText].
      * With [wordsWithinMs], listening gives up (returns empty) when no word has been
      * recognised that long after the microphone opened.
+     * [hints] are the words or sentence expected: on Android 13 and later the recognizer is
+     * asked to prefer them when unsure (engines that do not support it ignore them). Only
+     * single words use them: a graded sentence must not be nudged towards the right one.
      */
     suspend fun hear(
         lang: Lang,
         longSpeech: Boolean = false,
         silenceMs: Long = 2_500,
         wordsWithinMs: Long? = null,
+        hints: List<String> = emptyList(),
     ): List<String>? {
         if (!available) return null
         return suspendCancellableCoroutine { cont ->
@@ -142,9 +147,14 @@ class Ear(context: Context) {
             val intent = Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH)
                 .putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
                 .putExtra(RecognizerIntent.EXTRA_LANGUAGE, lang.locale.toLanguageTag())
-                .putExtra(RecognizerIntent.EXTRA_MAX_RESULTS, 5)
+                // Every candidate is checked against the answer, so more candidates mean fewer misses.
+                .putExtra(RecognizerIntent.EXTRA_MAX_RESULTS, 10)
                 .putExtra(RecognizerIntent.EXTRA_CALLING_PACKAGE, context.packageName)
                 .putExtra(RecognizerIntent.EXTRA_PARTIAL_RESULTS, true)
+            val bias = hints.filter { it.isNotBlank() }.distinct()
+            if (bias.isNotEmpty() && Build.VERSION.SDK_INT >= 33) {
+                intent.putStringArrayListExtra(RecognizerIntent.EXTRA_BIASING_STRINGS, ArrayList(bias))
+            }
             if (longSpeech) {
                 intent.putExtra(RecognizerIntent.EXTRA_SPEECH_INPUT_COMPLETE_SILENCE_LENGTH_MILLIS, silenceMs)
                 intent.putExtra(RecognizerIntent.EXTRA_SPEECH_INPUT_POSSIBLY_COMPLETE_SILENCE_LENGTH_MILLIS, silenceMs)

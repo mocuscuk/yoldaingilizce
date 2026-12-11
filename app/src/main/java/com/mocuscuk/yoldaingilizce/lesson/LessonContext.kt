@@ -256,13 +256,13 @@ class LessonContext(
      * ends after [pauseMs] without a new word, when the driver says "tamam" at the end,
      * or presses a button (the press then only means "I'm done").
      */
-    suspend fun listenText(lang: Lang, timeoutMs: Long, longSpeech: Boolean = true): Heard {
+    suspend fun listenText(lang: Lang, timeoutMs: Long, longSpeech: Boolean = true, hints: List<String> = emptyList()): Heard {
         val e = ear ?: return Heard.Silence
         val deadline = SystemClock.elapsedRealtime() + timeoutMs
         while (SystemClock.elapsedRealtime() < deadline) {
             paused.first { !it }
             if (ended.value) throw EndTrip()
-            when (val result = hearOrEvent { e.hear(lang, longSpeech = longSpeech, silenceMs = pauseMs) }) {
+            when (val result = hearOrEvent { e.hear(lang, longSpeech = longSpeech, silenceMs = pauseMs, hints = hints) }) {
                 null -> return Heard.Silence // recognition not possible
                 is Input -> {
                     input.value = null
@@ -274,7 +274,7 @@ class LessonContext(
                     val all = result.filterIsInstance<String>().filter { it.isNotBlank() }
                     if (all.isNotEmpty()) {
                         if (!longSpeech || LongAnswer.isQuickCommand(all)) return Heard.Speech(all.first(), all)
-                        return continueAnswer(e, lang, all)
+                        return continueAnswer(e, lang, all, hints)
                     }
                     delay(200)
                 }
@@ -284,7 +284,7 @@ class LessonContext(
     }
 
     /** Keeps listening after the first piece of a long answer, until the driver is done. */
-    private suspend fun continueAnswer(e: Ear, lang: Lang, first: List<String>): Heard {
+    private suspend fun continueAnswer(e: Ear, lang: Lang, first: List<String>, hints: List<String>): Heard {
         val pieces = mutableListOf(first)
         val started = SystemClock.elapsedRealtime()
         var lastWords = maxOf(e.lastWordsAt, started - 300)
@@ -299,7 +299,7 @@ class LessonContext(
             if (left <= 0) break
             show("Dinliyorum…", LongAnswer.join(pieces).firstOrNull().orEmpty())
             when (val result = hearOrEvent {
-                e.hear(lang, longSpeech = true, silenceMs = pauseMs, wordsWithinMs = maxOf(left, 700))
+                e.hear(lang, longSpeech = true, silenceMs = pauseMs, wordsWithinMs = maxOf(left, 700), hints = hints)
             }) {
                 null -> break
                 is Input -> {
