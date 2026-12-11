@@ -11,6 +11,7 @@ import Anthropic from "@anthropic-ai/sdk";
 import { betaZodOutputFormat } from "@anthropic-ai/sdk/helpers/beta/zod";
 import { z } from "zod";
 import { AsyncLocalStorage } from "node:async_hooks";
+import { SPEECH_PRICE_PER_MINUTE, transcribe } from "./speech.js";
 
 const ANTHROPIC_API_KEY = defineSecret("ANTHROPIC_API_KEY");
 const ALLOWED_UIDS = defineString("ALLOWED_UIDS", {
@@ -272,6 +273,12 @@ async function run(client: Anthropic, data: Record<string, unknown>): Promise<st
       return JSON.stringify(await scenario(client, data));
     case "scenario_end":
       return JSON.stringify(await scenarioEnd(client, data));
+    case "transcribe": {
+      const t = await transcribe(data);
+      const u = current.getStore()?.usage;
+      if (u) u.cost += (t.seconds / 60) * SPEECH_PRICE_PER_MINUTE;
+      return JSON.stringify({ alternatives: t.alternatives });
+    }
     default:
       throw new HttpsError("invalid-argument", "Unknown task.");
   }

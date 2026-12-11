@@ -90,6 +90,24 @@ class AiClient(private val context: Context) {
         return json.decodeFromString<BuildBatch>(text).items.map { BuildItem(topic = topic.id, tr = it.tr, en = it.en) }
     }
 
+    /**
+     * Speech to text in the cloud. [pcm] is 16 kHz mono 16-bit audio; [hints] are words the
+     * recognizer should prefer. Returns the candidate transcripts, best first.
+     */
+    suspend fun transcribe(pcm: ByteArray, language: String, hints: List<String>): List<String> {
+        val text = call(
+            mapOf(
+                "task" to "transcribe",
+                "audio" to android.util.Base64.encodeToString(pcm, android.util.Base64.NO_WRAP),
+                "locale" to language,
+                "hints" to hints.take(5).map { it.take(100) },
+            ),
+            timeoutMs = 20_000,
+            withLearner = false,
+        )
+        return json.decodeFromString<Transcript>(text).alternatives
+    }
+
     /** Checks the learner's spoken English for a Turkish sentence. */
     suspend fun checkSentence(tr: String, en: String, said: List<String>, level: String, topic: GrammarTopic?): Check {
         val text = call(
@@ -213,12 +231,12 @@ class AiClient(private val context: Context) {
         return result.user?.uid ?: error("Anonymous sign-in returned no user")
     }
 
-    private suspend fun call(payload: Map<String, Any>, timeoutMs: Long = 90_000): String {
+    private suspend fun call(payload: Map<String, Any>, timeoutMs: Long = 90_000, withLearner: Boolean = true): String {
         check(configured) { "Firebase is not configured" }
         val task = payload["task"] as? String ?: ""
         if (task in AiCredits.LIMITED_TASKS && !creditsLeft()) throw OutOfCredits()
         signIn()
-        val summary = runCatching { learner?.invoke() }.getOrNull()
+        val summary = if (withLearner) runCatching { learner?.invoke() }.getOrNull() else null
         val withLanguage = payload + ("language" to Languages.current.code)
         val body = if (summary != null) withLanguage + ("learner" to summary) else withLanguage
         val result = withTimeout(timeoutMs) {
@@ -236,6 +254,9 @@ class AiClient(private val context: Context) {
     }
 
     /** The tutor's answer in conversation mode. */
+    @Serializable
+    data class Transcript(val alternatives: List<String> = emptyList())
+
     @Serializable
     data class ChatReply(
         /** The learner's sentence said correctly, empty when it was fine. */
