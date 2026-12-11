@@ -140,7 +140,11 @@ class LessonService : MediaLibraryService(), LessonPlayer.Listener {
         val (language, lessonId) = Lessons.splitLanguage(id)
         val languageChanged = language != null && language != app.progress.language &&
             Languages.ALL.any { it.code == language }
-        if (languageChanged) app.switchLanguage(language!!)
+        if (languageChanged) {
+            app.switchLanguage(language!!)
+            // The car's language tab leaves out the current language, so it has to ask again.
+            session?.notifyChildrenChanged(Catalog.LANGUAGES, Catalog.languages.size, null)
+        }
         val ctx = LessonContext(
             speaker = speaker,
             store = app.progress,
