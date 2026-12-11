@@ -13,7 +13,7 @@ suspend fun LessonContext.tripSummary() {
     val t = trip.finish(spoken = true)
     if (!t.empty) store.markActiveToday()
     val p = store.value
-    show("Yolculuk özeti", if (t.empty) "Bu yolculukta ders yok" else "${t.words} kelime · ${p.usedDays}. gün")
+    show("Yolculuk özeti", if (t.empty) "Bu yolculukta ders yok" else "${t.words} kelime · ${p.usedDays} gün")
     tr("Yolculuk özeti.")
     if (t.empty) {
         tr("Bu yolculukta henüz ders yapmadık.")
