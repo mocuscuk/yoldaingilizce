@@ -44,25 +44,20 @@ class UsageDaysTest {
     fun `spoken line counts today before the first answer`() {
         val p = Progress(usedDays = 7, lastActiveDay = 99, languageDays = 3, languageLastDay = 99)
         assertEquals(
-            "Bugün bu uygulamayı kullandığın 8'inci gün, İngilizcenin 4'üncü günü.",
+            "Toplam 8 gündür benimle çalışıyorsun, bunun 4 günü İngilizce.",
             UsageDays.spokenToday(p, Languages.EN, 100),
         )
         val active = p.markActive(100)
         assertEquals(
-            "Bugün bu uygulamayı kullandığın 8'inci gün, İtalyancanın 4'üncü günü.",
+            "Toplam 8 gündür benimle çalışıyorsun, bunun 4 günü İtalyanca.",
             UsageDays.spokenToday(active, Languages.IT, 100),
         )
     }
 
     @Test
-    fun `turkish ordinals`() {
-        val expected = mapOf(
-            1 to "1'inci", 2 to "2'nci", 3 to "3'üncü", 4 to "4'üncü", 5 to "5'inci", 6 to "6'ncı",
-            7 to "7'nci", 8 to "8'inci", 9 to "9'uncu", 10 to "10'uncu", 20 to "20'nci", 30 to "30'uncu",
-            40 to "40'ıncı", 50 to "50'nci", 60 to "60'ıncı", 70 to "70'inci", 80 to "80'inci",
-            90 to "90'ıncı", 100 to "100'üncü", 1000 to "1000'inci", 126 to "126'ncı",
-        )
-        expected.forEach { (n, s) -> assertEquals(s, UsageDays.ordinal(n)) }
+    fun `spoken line skips the language part when every day was in it`() {
+        val p = Progress(usedDays = 6, lastActiveDay = 99, languageDays = 6, languageLastDay = 99)
+        assertEquals("Toplam 7 gündür benimle çalışıyorsun.", UsageDays.spokenToday(p, Languages.EN, 100))
     }
 
     @Test
