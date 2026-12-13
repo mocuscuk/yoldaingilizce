@@ -11,6 +11,11 @@ if (file("google-services.json").exists()) {
     apply(plugin = "com.google.gms.google-services")
 }
 
+// Every CI build gets its own number: versionCode is the GitHub Actions run number,
+// so each new APK is newer than the last and installs as an update.
+// Local builds (no GITHUB_RUN_NUMBER) stay at 0.1.0 / 1.
+val ciRunNumber = System.getenv("GITHUB_RUN_NUMBER")?.toIntOrNull()
+
 android {
     namespace = "com.mocuscuk.yoldaingilizce"
     compileSdk = 35
@@ -19,8 +24,8 @@ android {
         applicationId = "com.mocuscuk.yoldaingilizce"
         minSdk = 26
         targetSdk = 35
-        versionCode = 1
-        versionName = "0.1.0"
+        versionCode = ciRunNumber ?: 1
+        versionName = if (ciRunNumber != null) "0.1.$ciRunNumber" else "0.1.0"
     }
 
     signingConfigs {
@@ -49,6 +54,7 @@ android {
     }
     buildFeatures {
         compose = true
+        buildConfig = true
     }
     testOptions {
         // Plain JVM tests: Android calls (e.g. Log) return defaults instead of throwing.
