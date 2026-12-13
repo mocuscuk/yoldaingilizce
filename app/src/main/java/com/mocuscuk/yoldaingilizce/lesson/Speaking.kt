@@ -78,7 +78,7 @@ internal suspend fun LessonContext.produceWord(word: Word, hint: Boolean): Input
                 tr("Tamam, doğru sayıyorum.")
                 return Input.NEXT
             }
-            noteMistake("word", word.tr, heard.text, word.w, "")
+            noteMistake(WORD_MISTAKE, word.tr, heard.text, word.w, "")
             return Input.PREV
         }
         is Heard.Button -> {
