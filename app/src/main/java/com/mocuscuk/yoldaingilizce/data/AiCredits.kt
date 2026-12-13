@@ -30,7 +30,14 @@ object AiCredits {
     /** Making new content costs about four times a conversation turn. */
     private val CONTENT_TASKS = setOf("words", "grammar", "sentences", "listening")
 
-    fun creditsFor(task: String): Int = if (task in CONTENT_TASKS) 4 else 1
+    /** Cloud speech recognition: its cost is counted, but it uses no credits, so conversation does not stop sooner. */
+    private val FREE_TASKS = setOf("transcribe")
+
+    fun creditsFor(task: String): Int = when (task) {
+        in FREE_TASKS -> 0
+        in CONTENT_TASKS -> 4
+        else -> 1
+    }
 }
 
 /** Today's AI use (empty when nothing was used today). */

@@ -6,9 +6,9 @@ import com.mocuscuk.yoldaingilizce.audio.VoiceCommands
 import com.mocuscuk.yoldaingilizce.data.BuildItem
 import com.mocuscuk.yoldaingilizce.data.GrammarTopic
 import com.mocuscuk.yoldaingilizce.data.Skill
+import com.mocuscuk.yoldaingilizce.data.SpokenMatch
 import com.mocuscuk.yoldaingilizce.data.Word
 import com.mocuscuk.yoldaingilizce.data.learning
-import com.mocuscuk.yoldaingilizce.data.plain
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withTimeoutOrNull
@@ -47,10 +47,10 @@ internal suspend fun LessonContext.produceWord(word: Word, hint: Boolean): Input
     tr("${word.tr}. ${learning.poss}?")
     if (!voiceOn) return produceWordByButtons(word, hint)
 
-    var heard = listenText(Lang.EN, 7_000, longSpeech = false)
+    var heard = listenText(Lang.EN, 7_000, longSpeech = false, hints = listOf(word.w))
     if (heard is Heard.Speech && !matchesWord(word.w, heard.all) && commandIn(heard.all) == VoiceCommands.Command.REPEAT) {
         tr(word.tr)
-        heard = listenText(Lang.EN, 7_000, longSpeech = false)
+        heard = listenText(Lang.EN, 7_000, longSpeech = false, hints = listOf(word.w))
     }
     return when (heard) {
         is Heard.Speech -> {
@@ -237,7 +237,7 @@ private suspend fun LessonContext.checkBuilt(topic: GrammarTopic, item: BuildIte
     noteMistake("build", item.tr, heard.text, fixed, check.note, topic.id)
     // Saying the right sentence once helps it stick. Nothing is graded here.
     tr("Sen de bir kez söyle.")
-    when (val again = listenText(Lang.EN, 9_000)) {
+    when (val again = listenText(Lang.EN, 9_000, hints = listOf(fixed))) {
         is Heard.Speech -> if (again.all.any { sameAnswer(it, fixed) }) tr("Güzel.") else say(fixed, Lang.EN, factor = 0.85f)
         else -> Unit
     }
@@ -334,43 +334,26 @@ private fun commandIn(all: List<String>): VoiceCommands.Command? = VoiceCommands
 private fun isOnlyRepeat(text: String): Boolean =
     text.trim().split(Regex("\\s+")).size <= 2 && VoiceCommands.parse(listOf(text)) == VoiceCommands.Command.REPEAT
 
-/** Lowercase letters, digits and apostrophes only, single spaces. */
-private fun norm(s: String): String = plain(s)
-
+/**
+ * True when two sentences say the same. Besides punctuation and capitals, contractions
+ * and numbers may be written either way ("I'm 5" and "I am five", see [SpokenMatch.words]).
+ */
 internal fun sameAnswer(a: String, b: String): Boolean {
-    fun n(s: String) = norm(s).replace("'", "")
+    fun n(s: String) = SpokenMatch.words(s, learning.code).replace("'", "")
     return n(a) == n(b)
 }
 
 /**
  * True when one of the transcripts says the word. Articles and "to" in front are ignored
- * (see [com.mocuscuk.yoldaingilizce.data.TargetLanguage.wordPrefix]),
- * the word may come inside a short phrase ("the time"), and one letter off is
- * forgiven in longer words (speech recognition slips).
+ * (see [com.mocuscuk.yoldaingilizce.data.TargetLanguage.wordPrefix]), the word may come
+ * inside a short phrase ("the time"), a word that sounds the same counts ("no" for
+ * "know", "4" for "four"), and small slips are forgiven (see [SpokenMatch.sameWord]).
  */
 internal fun matchesWord(target: String, heard: List<String>): Boolean {
     val prefix = learning.wordPrefix
-    fun strip(s: String) = norm(s).replace(prefix, "")
+    val code = learning.code
+    fun strip(s: String) = SpokenMatch.words(s, code).replace(prefix, "")
     val t = strip(target)
     if (t.isEmpty()) return false
-    return heard.any { raw ->
-        val h = strip(raw)
-        h == t ||
-            " $h ".contains(" $t ") && h.split(" ").size <= t.split(" ").size + 2 ||
-            (t.length >= 5 && editDistance(h, t) <= 1)
-    }
-}
-
-private fun editDistance(a: String, b: String): Int {
-    if (kotlin.math.abs(a.length - b.length) > 1) return 2
-    val prev = IntArray(b.length + 1) { it }
-    val cur = IntArray(b.length + 1)
-    for (i in 1..a.length) {
-        cur[0] = i
-        for (j in 1..b.length) {
-            cur[j] = minOf(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + if (a[i - 1] == b[j - 1]) 0 else 1)
-        }
-        cur.copyInto(prev)
-    }
-    return prev[b.length]
+    return heard.any { SpokenMatch.saysWord(strip(it), t, code) }
 }

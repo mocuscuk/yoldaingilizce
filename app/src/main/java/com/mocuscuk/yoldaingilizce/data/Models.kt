@@ -221,6 +221,10 @@ data class Progress(
     val voiceHintDone: Boolean = false,
     /** How long a pause inside a spoken answer may be before the answer counts as finished. */
     val answerPauseMs: Int = 2_500,
+    /** Listen with the car's hands-free or a Bluetooth headset microphone when one is connected. */
+    val carMic: Boolean = true,
+    /** Recognise answers in the learned language with Google's cloud recognition (needs the internet). */
+    val cloudSpeech: Boolean = false,
     /** The "I say the Turkish, you say the English" hint was played. */
     val speakHintDone: Boolean = false,
     /** Word theme id, empty means mixed. */
@@ -261,6 +265,8 @@ data class Progress(
         voice = from.voice,
         voiceHintDone = from.voiceHintDone,
         answerPauseMs = from.answerPauseMs,
+        carMic = from.carMic,
+        cloudSpeech = from.cloudSpeech,
         speakHintDone = from.speakHintDone,
         listeningHintDone = from.listeningHintDone,
         wordTopic = from.wordTopic,
@@ -336,6 +342,8 @@ data class Progress(
         voice = voice,
         voiceHintDone = voiceHintDone,
         answerPauseMs = answerPauseMs,
+        carMic = carMic,
+        cloudSpeech = cloudSpeech,
         speakHintDone = speakHintDone,
         listeningHintDone = listeningHintDone,
         wordTopic = wordTopic,
