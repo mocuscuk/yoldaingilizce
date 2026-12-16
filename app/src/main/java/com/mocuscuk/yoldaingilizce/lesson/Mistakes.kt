@@ -2,6 +2,9 @@ package com.mocuscuk.yoldaingilizce.lesson
 
 import com.mocuscuk.yoldaingilizce.data.Skill
 
+/** [noteMistake] kind of a single word said wrongly. */
+const val WORD_MISTAKE = "word"
+
 /**
  * Writes a mistake into the error notebook, from any lesson. [prompt] is the Turkish
  * meaning (asked again later as "say it in English"), [said] what the learner said,

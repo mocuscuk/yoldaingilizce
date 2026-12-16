@@ -51,8 +51,7 @@ suspend fun LessonContext.errorReview(max: Int = 10, standalone: Boolean = true)
             val entry = queue[index]
             index++
             asked++
-            // Box parity alternates the two kinds; without a Turkish meaning only "Is it correct?" works.
-            val recall = entry.tr.isNotBlank() && entry.box % 2 == 0
+            val recall = reviewKind(entry) == ReviewKind.RECALL
             val result = if (recall) recallQuestion(entry, hint = asked == 1) else judgeQuestion(entry, hint = asked == 1)
             when (result) {
                 ReviewAnswer.DELETED -> {
@@ -88,6 +87,35 @@ suspend fun LessonContext.errorReview(max: Int = 10, standalone: Boolean = true)
 }
 
 private enum class ReviewAnswer { RIGHT, WRONG, NONE, DELETED }
+
+internal enum class ReviewKind { RECALL, JUDGE }
+
+/**
+ * Which question an entry gets. Box parity alternates the two kinds, but "Is it correct?" only
+ * makes sense for a real correction of a sentence: a single word that was misheard (or another
+ * sentence altogether) is right or wrong only against its Turkish meaning, so those are always
+ * asked as "say it in English". Without a Turkish meaning only "Is it correct?" works.
+ */
+internal fun reviewKind(entry: ErrorEntry): ReviewKind = when {
+    entry.tr.isBlank() -> ReviewKind.JUDGE
+    entry.rule == WORD_MISTAKE -> ReviewKind.RECALL
+    !isCorrection(entry.said, entry.fixed) -> ReviewKind.RECALL
+    entry.box % 2 == 0 -> ReviewKind.RECALL
+    else -> ReviewKind.JUDGE
+}
+
+/**
+ * True when [fixed] is a small correction of [said]: a sentence of at least three words that keeps
+ * at least half of the words that were said. Otherwise what was heard is something else (noise,
+ * a misheard word, a different sentence) and reading it back as "Is it correct?" makes no sense.
+ */
+internal fun isCorrection(said: String, fixed: String): Boolean {
+    val a = ErrorBook.normalize(said).split(" ").filter { it.isNotEmpty() }
+    val b = ErrorBook.normalize(fixed).split(" ").filter { it.isNotEmpty() }
+    if (b.size < 3 || a.isEmpty() || ErrorBook.same(said, fixed)) return false
+    val kept = a.toSet().count { it in b.toSet() }
+    return kept * 2 >= a.toSet().size
+}
 
 /** "Say it in English." */
 private suspend fun LessonContext.recallQuestion(entry: ErrorEntry, hint: Boolean): ReviewAnswer {
@@ -143,12 +171,15 @@ private suspend fun LessonContext.recallQuestion(entry: ErrorEntry, hint: Boolea
 
 /** "Is it correct?" with the old wrong sentence or its correction, half and half. */
 private suspend fun LessonContext.judgeQuestion(entry: ErrorEntry, hint: Boolean): ReviewAnswer {
-    val showWrong = !ErrorBook.same(entry.said, entry.fixed) && Random.nextBoolean()
+    val showWrong = isCorrection(entry.said, entry.fixed) && Random.nextBoolean()
     val sentence = if (showWrong) entry.said else entry.fixed
     clearInput()
-    show("Hata defteri", sentence)
+    show(entry.tr.ifBlank { "Doğru mu?" }, sentence)
+    // The question and the meaning come first, so the sentence is not read without context.
+    tr(if (hint) "Bu cümle doğru mu? Doğruysa ileri, yanlışsa geri." else "Bu cümle doğru mu?")
+    if (entry.tr.isNotBlank()) tr("Anlamı: ${entry.tr}")
     say(sentence, Lang.EN, 0.9f, interruptible = true)
-    tr(if (hint) "Doğru mu? Doğruysa ileri, yanlışsa geri." else "Doğru mu?", interruptible = true)
+    tr("Doğru mu?", interruptible = true)
     val answer = awaitAnswer(9_000) {
         say(sentence, Lang.EN, 0.8f)
         tr("Doğru mu?")

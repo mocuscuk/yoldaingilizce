@@ -31,6 +31,7 @@ import com.google.common.util.concurrent.Futures
 import com.google.common.util.concurrent.ListenableFuture
 import com.mocuscuk.yoldaingilizce.App
 import com.mocuscuk.yoldaingilizce.R
+import com.mocuscuk.yoldaingilizce.audio.CloudEar
 import com.mocuscuk.yoldaingilizce.audio.Ear
 import com.mocuscuk.yoldaingilizce.audio.Speaker
 import com.mocuscuk.yoldaingilizce.lesson.Input
@@ -70,6 +71,10 @@ class LessonService : MediaLibraryService(), LessonPlayer.Listener {
         super.onCreate()
         speaker = Speaker(this)
         ear = Ear(this)
+        val app = App.instance
+        ear.useCarMic = { app.progress.value.carMic }
+        ear.useCloud = { app.progress.value.cloudSpeech && app.ai.configured }
+        ear.cloud = CloudEar(this) { pcm, language, hints -> app.ai.transcribe(pcm, language, hints) }
         player = LessonPlayer(Looper.getMainLooper(), this)
         audioManager = getSystemService(AudioManager::class.java)
         focusRequest = AudioFocusRequest.Builder(AudioManager.AUDIOFOCUS_GAIN)
@@ -140,7 +145,13 @@ class LessonService : MediaLibraryService(), LessonPlayer.Listener {
         val (language, lessonId) = Lessons.splitLanguage(id)
         val languageChanged = language != null && language != app.progress.language &&
             Languages.ALL.any { it.code == language }
-        if (languageChanged) app.switchLanguage(language!!)
+        if (languageChanged) {
+            app.switchLanguage(language!!)
+            // The car's tabs show the current flag and leave the current language out of the
+            // language tab, so Android Auto has to ask for both again.
+            session?.notifyChildrenChanged(Catalog.ROOT, Catalog.children.size, null)
+            session?.notifyChildrenChanged(Catalog.LANGUAGES, Catalog.languages.size, null)
+        }
         val ctx = LessonContext(
             speaker = speaker,
             store = app.progress,

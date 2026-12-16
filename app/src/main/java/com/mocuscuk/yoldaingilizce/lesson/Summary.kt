@@ -13,7 +13,7 @@ suspend fun LessonContext.tripSummary() {
     val t = trip.finish(spoken = true)
     if (!t.empty) store.markActiveToday()
     val p = store.value
-    show("Yolculuk özeti", if (t.empty) "Bu yolculukta ders yok" else "${t.words} kelime · ${p.usedDays}. gün")
+    show("Yolculuk özeti", if (t.empty) "Bu yolculukta ders yok" else "${t.words} kelime · ${p.usedDays} gün")
     tr("Yolculuk özeti.")
     if (t.empty) {
         tr("Bu yolculukta henüz ders yapmadık.")
@@ -67,5 +67,5 @@ private fun weakLine(p: Progress): String? {
     if (scores.size < 2) return null
     val (weak, score) = scores.minBy { it.second }
     if (score >= 0.8) return null
-    return "Şu an en çok zorlandığın alan ${skillName(weak.name)}. Yolculukta ona daha sık yer veriyorum."
+    return "Biraz daha pratik isteyen alan: ${skillName(weak.name)}. Yolculukta ona daha sık yer veriyorum."
 }
