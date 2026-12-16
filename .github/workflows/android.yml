@@ -35,10 +35,20 @@ jobs:
           chmod +x gradlew
           ./gradlew --no-daemon testDebugUnitTest assembleDebug
 
+      # The APK is named after its version (same number the app shows in Ayarlar),
+      # e.g. yolda-ogren-0.1.178.apk, so downloads are easy to tell apart.
+      - name: Name APK by version
+        run: |
+          VERSION="0.1.${{ github.run_number }}"
+          mkdir -p dist
+          cp app/build/outputs/apk/debug/app-debug.apk "dist/yolda-ogren-$VERSION.apk"
+          echo "APK_VERSION=$VERSION" >> "$GITHUB_ENV"
+
       - uses: actions/upload-artifact@v4
         with:
-          name: yolda-ingilizce-apk
-          path: app/build/outputs/apk/debug/app-debug.apk
+          name: yolda-ogren-${{ env.APK_VERSION }}
+          path: dist/*.apk
+          retention-days: 14
 
   functions:
     runs-on: ubuntu-latest

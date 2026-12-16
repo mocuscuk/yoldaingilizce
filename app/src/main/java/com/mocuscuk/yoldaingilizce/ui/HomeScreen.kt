@@ -67,6 +67,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
@@ -74,6 +75,7 @@ import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.media3.common.MediaItem
 import com.mocuscuk.yoldaingilizce.App
+import com.mocuscuk.yoldaingilizce.BuildConfig
 import com.mocuscuk.yoldaingilizce.audio.LongAnswer
 import com.mocuscuk.yoldaingilizce.data.AiCredits
 import com.mocuscuk.yoldaingilizce.data.ErrorBook
@@ -217,6 +219,13 @@ fun HomeScreen(
                     LanguageCard(progress.language, switchLanguage)
                     SettingsCard(progress, micAllowed, onVoiceEnabled, onEndTrip, onBackup, onRestore)
                     AiCard(configured = app.ai.configured, uid = uid)
+                    Text(
+                        "Sürüm ${BuildConfig.VERSION_NAME} (${BuildConfig.VERSION_CODE})",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.fillMaxWidth(),
+                        textAlign = TextAlign.Center,
+                    )
                 }
             }
         }
