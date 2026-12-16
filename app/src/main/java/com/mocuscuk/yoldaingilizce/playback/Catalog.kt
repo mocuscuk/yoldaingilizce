@@ -36,12 +36,26 @@ object Catalog {
     val root: MediaItem = folder(ROOT, "Yolda Öğren", "")
     val topicsFolder: MediaItem = folder(TOPICS, "Kelime konusu", "İş, seyahat, günlük konuşma", "ic_tab_topics")
     val scenariosFolder: MediaItem = folder(SCENARIOS, "Senaryolar", "Bir senaryo seç", "ic_tab_scenarios")
-    val languagesFolder: MediaItem = folder(LANGUAGES, "Dil seç", Languages.ALL.joinToString(", ") { it.nameTr }, "ic_tab_languages")
+    /**
+     * Android Auto cannot show an app's own picture beside its logo at the top, so the language
+     * tab carries the flag of the language being learned in its title instead ("🇬🇧 Dil seç").
+     * Tab icons are tinted white, so the flag has to be text.
+     */
+    val languagesFolder: MediaItem get() =
+        folder(LANGUAGES, "${Languages.current.flag} Dil seç", Languages.ALL.joinToString(", ") { it.nameTr }, "ic_tab_languages")
 
-    /** Picking one switches the language being learned and starts the journey. */
-    val languages: List<MediaItem> = Languages.ALL.map {
+    /** Every language, so a spoken or saved "lang:xx" id is always found. */
+    private val allLanguages: List<MediaItem> = Languages.ALL.map {
         playable(Lessons.LANG_PREFIX + it.code, "${it.flag} ${it.nameTr}", "Bu dile geç, yolculuk modu")
     }
+
+    /**
+     * Picking one switches the language being learned and starts the journey. The language
+     * already being learned is left out: Android Auto puts four big tiles in a row on a car
+     * screen and a second row falls below the edge, so the other four fit on one row.
+     */
+    val languages: List<MediaItem> get() =
+        allLanguages.filter { it.mediaId != Lessons.LANG_PREFIX + Languages.current.code }
 
     /** Every role play, easiest first. */
     val scenarios: List<MediaItem> = Scenarios.ALL.map {
@@ -84,7 +98,7 @@ object Catalog {
         TOPICS -> topicsFolder
         SCENARIOS -> scenariosFolder
         LANGUAGES -> languagesFolder
-        else -> (lessons + topics + scenarios + languages).firstOrNull { it.mediaId == id } ?: languageLesson(id)
+        else -> (lessons + topics + scenarios + allLanguages).firstOrNull { it.mediaId == id } ?: languageLesson(id)
     }
 
     /** "lang:it:grammar", from a spoken request: the lesson, played after switching to that language. */

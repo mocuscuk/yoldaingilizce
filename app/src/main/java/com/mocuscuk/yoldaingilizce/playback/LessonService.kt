@@ -145,7 +145,13 @@ class LessonService : MediaLibraryService(), LessonPlayer.Listener {
         val (language, lessonId) = Lessons.splitLanguage(id)
         val languageChanged = language != null && language != app.progress.language &&
             Languages.ALL.any { it.code == language }
-        if (languageChanged) app.switchLanguage(language!!)
+        if (languageChanged) {
+            app.switchLanguage(language!!)
+            // The car's tabs show the current flag and leave the current language out of the
+            // language tab, so Android Auto has to ask for both again.
+            session?.notifyChildrenChanged(Catalog.ROOT, Catalog.children.size, null)
+            session?.notifyChildrenChanged(Catalog.LANGUAGES, Catalog.languages.size, null)
+        }
         val ctx = LessonContext(
             speaker = speaker,
             store = app.progress,
