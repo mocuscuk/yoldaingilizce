@@ -67,5 +67,5 @@ private fun weakLine(p: Progress): String? {
     if (scores.size < 2) return null
     val (weak, score) = scores.minBy { it.second }
     if (score >= 0.8) return null
-    return "Şu an en çok zorlandığın alan ${skillName(weak.name)}. Yolculukta ona daha sık yer veriyorum."
+    return "Biraz daha pratik isteyen alan: ${skillName(weak.name)}. Yolculukta ona daha sık yer veriyorum."
 }
